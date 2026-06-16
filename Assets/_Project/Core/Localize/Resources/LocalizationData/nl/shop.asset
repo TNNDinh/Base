@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: shop
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - battle_pass_package
+    - chain_package
+    - golden_cup
+    - lucky_spin
+    - daily_free_rewards
+    - piggy_bank_package
+    - bundle
+    - coin
+    - remove_ads_purchased
+    - daily_deals
+    - daily_deals_2
+    - shop
+    - gem
+    - store
+    - get_more_enegry
+    - nice_boost
+    - supply_chests
+    - silver_weekly_pass
+    - golden_weekly_pass
+    - video_bonus
+    - weekly_pass
+    - weekly_pass_des_0
+    - weekly_pass_des_1
+    - weekly_pass_des_2
+    - weekly_pass_des_3
+    - weekly_pass_des_4
+    - level_pass
+    - level_pass_desc
+    - daily_rewards
+    - instant_rewards
+    - first_purchase
+    - standard_diamond
+    - luxurious
+    - last_chance
+    - des_piggy_bank_confirm
+    - soft_tut_piggy_bank_1
+    - soft_tut_piggy_bank_2
+    - soft_tut_piggy_bank_3
+    - energy_pack
+    - enjoy_the_benefits
+    - energy_trilogy
+    - energy_trilogy_des
+    - best_value
+    - buying_opportunity
+    - happiness_express_desc
+    - happiness_express_title
+    - openning_pack_title
+    - big_flash_sale
+    - diamond_discount_offer
+    - touch_to_scratch
+    - sold_out
+    - percent_discount
+    - energy_pack_desc
+    - value
+    values:
+    - Koffiepas
+    - Videobonussen
+    - Gouden Beker
+    - Gelukkige draai
+    - Gratis beloningen
+    - Spaarvarken
+    - Bundel
+    - Munt
+    - Aankoop succes
+    - Dagelijkse specials
+    - Superaanbiedingen
+    - Winkel
+    - Edelsteen
+    - Winkel
+    - 
+    - Mooie boost
+    - Bevoorradingskisten
+    - Zilveren weekpas
+    - Gouden weekpas
+    - Krijg alles zonder advertenties!
+    - Weekpas
+    - 1. Krijg meer MAX-energie.
+    - 2. Verhoogde energierecuperatie.
+    - 3. Ontvang elke dag gratis diamanten met een geldige Weekpas.
+    - 4. Ontvang diamanten direct nadat u een Weekpas hebt gekocht.
+    - 5. Silver en Golden Weekly Passes kunnen tegelijkertijd worden gekocht.
+    - Niveau Pass
+    - Ontgrendel om meer beloningen te verzamelen!
+    - Dagelijkse beloningen
+    - Directe beloningen
+    - Eerste aankoopaanbieding
+    - Standaard Diamant Aanbieding
+    - Luxe aanbieding
+    - Laatste kans
+    - Weet je zeker dat je dit aanbod wilt afslaan? Dit is je laatste kans!
+    - Gebruik energie om diamanten te verzamelen.
+    - Spaar minstens {0} diamanten\nom de spaarpot te openen.
+    - Blijf diamanten verzamelen en profiteer van hogere kortingen!
+    - Energiepakket
+    - Geniet van de voordelen
+    - Energie-trilogie
+    - Kies een energiepakket om je game-ervaring te verbeteren!
+    - Beste prijs-kwaliteitverhouding
+    - Koopkans
+    - Er is zojuist een expreslevering aangekomen! Laten we hem uitpakken.
+    - Joy Express
+    - Verpakking openen
+    - Grote flitsverkoop
+    - Diamanten kortingsaanbieding
+    - Aanraken om te krassen
+    - Uitverkocht
+    - '{0}% Meer'
+    - Verdien meer energie en diamanten!
+    - '{0}x Waarde'

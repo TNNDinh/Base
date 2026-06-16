@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: shop
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - battle_pass_package
+    - chain_package
+    - golden_cup
+    - lucky_spin
+    - daily_free_rewards
+    - piggy_bank_package
+    - bundle
+    - coin
+    - remove_ads_purchased
+    - daily_deals
+    - daily_deals_2
+    - shop
+    - gem
+    - store
+    - get_more_enegry
+    - nice_boost
+    - supply_chests
+    - silver_weekly_pass
+    - golden_weekly_pass
+    - video_bonus
+    - weekly_pass
+    - weekly_pass_des_0
+    - weekly_pass_des_1
+    - weekly_pass_des_2
+    - weekly_pass_des_3
+    - weekly_pass_des_4
+    - level_pass
+    - level_pass_desc
+    - daily_rewards
+    - instant_rewards
+    - first_purchase
+    - standard_diamond
+    - luxurious
+    - last_chance
+    - des_piggy_bank_confirm
+    - soft_tut_piggy_bank_1
+    - soft_tut_piggy_bank_2
+    - soft_tut_piggy_bank_3
+    - energy_pack
+    - enjoy_the_benefits
+    - energy_trilogy
+    - energy_trilogy_des
+    - best_value
+    - buying_opportunity
+    - happiness_express_desc
+    - happiness_express_title
+    - openning_pack_title
+    - big_flash_sale
+    - diamond_discount_offer
+    - touch_to_scratch
+    - sold_out
+    - percent_discount
+    - energy_pack_desc
+    - value
+    values:
+    - Kaffeepass
+    - Video-Bonusmaterial
+    - Goldener Pokal
+    - "Gl\xFCcksrad"
+    - "Gratis-Pr\xE4mien"
+    - Sparschwein
+    - "B\xFCndeln"
+    - "M\xFCnze"
+    - Kauferfolg
+    - Tagesangebote
+    - Top-Angebote
+    - "Gesch\xE4ft"
+    - Juwel
+    - Speichern
+    - 
+    - "Sch\xF6ner Boost"
+    - Vorratskisten
+    - Silberner Wochenpass
+    - Goldener Wochenpass
+    - Alles ohne Werbung!
+    - Wochenkarte
+    - 1. Erhalte mehr MAX-Energie.
+    - "2. Erh\xF6hte Energier\xFCckgewinnung."
+    - "3. Mit einem g\xFCltigen Wochenpass erh\xE4ltst du jeden Tag gratis Diamanten."
+    - 4. Erhalte Diamanten direkt nach dem Kauf eines Wochenpasses.
+    - "5. Silberne und goldene Wochenp\xE4sse k\xF6nnen gleichzeitig erworben werden."
+    - Level Pass
+    - Schalte das Spiel frei, um weitere Belohnungen zu erhalten!
+    - "T\xE4gliche Belohnungen"
+    - Sofortbelohnungen
+    - Erstkaufangebot
+    - Standard-Diamantenangebot
+    - "Luxuri\xF6ses Angebot"
+    - Letzte Chance
+    - Sind Sie sicher, dass Sie dieses Angebot ausschlagen wollen? Das ist Ihre letzte
+      Chance!
+    - Nutze Energie, um Diamanten zu gewinnen.
+    - "Sammle mindestens {0} Diamanten,\\num das Sparschwein zu \xF6ffnen."
+    - "Sammle flei\xDFig Diamanten, um einen noch gr\xF6\xDFeren Rabatt zu erhalten!"
+    - Energiepaket
+    - "Genie\xDFen Sie die Vorteile"
+    - Energie-Trilogie
+    - "W\xE4hle ein Energiepaket, um dein Spielerlebnis zu verbessern!"
+    - "Bestes Preis-Leistungs-Verh\xE4ltnis"
+    - Kaufgelegenheit
+    - Eine Expresslieferung ist gerade angekommen! Packen wir sie aus.
+    - Joy Express
+    - "\xD6ffnungspackung"
+    - "Gro\xDFer Blitzverkauf"
+    - Diamanten-Rabattangebot
+    - "Zum Kratzen ber\xFChren"
+    - Ausverkauft
+    - '{0}% Mehr'
+    - Erhalte mehr Energie und Diamanten!
+    - '{0}x Wert'

@@ -1,0 +1,71 @@
+key~value
+mail_title~Kotak Masuk
+mail_title_general~Penyintas Terakhir
+mail_system~Sistem
+mail_day_ago~{0} hari yang lalu
+mail_expired~Kadaluarsa dalam {0} hari
+mail_cannot_delete~Tidak dapat menghapus
+mail_cannot_claim~Tidak dapat mengklaim
+mail_delete~Hapus email
+mail_delete_confirm~Apakah Anda ingin menghapus?
+mail_empty~Kosong
+mail_banned_title~Akun diblokir
+mail_banned_content~Sistem mendeteksi perilaku Anda sebagai peretasan/kecurangan, jika Anda
+mail_welcome_title~Selamat datang di The Last Survivor
+mail_welcome_content~Semoga kamu bisa menikmati momen-momen santai saat bermain game ini, ayo kita mulai...!
+mail_wait_refresh~Tunggu selama {0}
+mail_wait_cannot_refresh~Email sedang dimuat...!
+mail_updated~Email telah diperbarui
+mail_title_temp_1~Uji Coba Gratis Tanpa Iklan
+mail_title_temp_2~Petualangan Berakhir!
+mail_title_temp_3~Pengundian Berhadiah Telah Dimulai!
+mail_title_temp_4~Email pemberitahuan kompensasi perawatan!
+mail_title_temp_5~Hero baru sudah tersedia!!!
+mail_title_temp_6~Acara wisata untuk minggu ini telah resmi dimulai!
+mail_title_temp_7~Musim baru Arena telah dimulai!
+mail_title_temp_8~Kode hadiah untuk versi game terbaru!
+mail_title_temp_9~mail_title_temp_9
+mail_title_temp_10~mail_title_temp_10
+mail_content_temp_1~Hero,\nSilakan coba paket uji coba tanpa iklan dari kami. Semoga Anda mendapatkan pengalaman yang menyenangkan dengan paket ini.
+mail_content_temp_2~Hero,\nSemoga pesan ini menemukanmu dalam keadaan sehat. Aku ingin berbagi kabar bahwa petualangan seru kita telah resmi berakhir!\n\nSalam hangat.
+mail_content_temp_3~Undian Berhadiah kini dibuka! Ikuti undian untuk kesempatan memenangkan hero baru!\n\nSalam Hormat.
+mail_content_temp_4~Hero,\nKami mohon maaf atas ketidaknyamanan yang disebabkan oleh pemeliharaan ini. Mohon terima hadiah ini sebagai kompensasi.
+mail_content_temp_5~Seorang pahlawan baru akan tiba di kota! Jangan lewatkan kesempatan untuk mencobanya dan merasakan keseruannya secara langsung!\n\nSalam Hormat.
+mail_content_temp_6~Hero,\nSemoga kamu baik-baik saja. Aku ingin memberitahumu bahwa acara perjalanan kita telah resmi berakhir!\n\nSalam hangat.
+mail_content_temp_7~Hero,\nSemoga kamu baik-baik saja. Aku ingin memberitahumu bahwa musim Arena kita telah resmi berakhir!\n\nSalam hangat.
+mail_content_temp_8~Pembaruan baru sudah siap, kami kirimkan kode hadiahnya, selamat bermain: <color=yellow>{0}</color>
+mail_content_temp_9~mail_content_temp_9
+mail_content_temp_10~konten surat sementara 10
+mail_travel_ranking_reward_title~Hadiah peringkat perjalanan
+mail_travel_ranking_reward_content_1~Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP 1</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi dalam acara kami; kami harap Anda menikmati pengalaman ini.
+mail_travel_ranking_reward_content_2~Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP 2</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi dalam acara kami; kami harap Anda menikmati pengalaman ini.
+mail_travel_ranking_reward_content_3~Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP 3</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi dalam acara kami; kami harap Anda menikmati pengalaman ini.
+mail_travel_ranking_reward_content_4~Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP 4</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi dalam acara kami; kami harap Anda menikmati pengalaman ini.
+mail_travel_ranking_reward_content_5~Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP 5</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi dalam acara kami; kami harap Anda menikmati pengalaman ini.
+mail_travel_ranking_reward_content_6~Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP 6</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi dalam acara kami; kami harap Anda menikmati pengalaman ini.
+mail_travel_ranking_reward_content_7~Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>7 TERATAS</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi dalam acara kami; kami harap Anda menikmati pengalaman ini.
+mail_travel_ranking_reward_content_8~Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP 8</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi dalam acara kami; kami harap Anda menikmati pengalaman ini.
+mail_travel_ranking_reward_content_9~Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP 9</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi dalam acara kami; kami harap Anda menikmati pengalaman ini.
+mail_travel_ranking_reward_content_10~Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>10 Besar</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi dalam acara kami; kami harap Anda menikmati pengalaman ini.
+mail_travel_ranking_reward_content_11~Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>11 Besar</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi dalam acara kami; kami harap Anda menikmati pengalaman ini.
+mail_travel_ranking_reward_content_21~Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP 21</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi dalam acara kami; kami harap Anda menikmati pengalaman ini.
+title_mail_open_arena~Musim Arena yang baru telah resmi dimulai!
+title_mail_close_arena~Arena akan segera berakhir.
+title_mail_open_dungeon~Musim Dungeon yang baru telah resmi dimulai!
+title_mail_close_dungeon~Musim Dungeon hampir berakhir, pastikan untuk bergabung.
+title_mail_open_travel~Acara perjalanan baru kini telah dimulai!
+title_mail_close_travel~Perjalanan akan segera berakhir!
+title_mail_open_adventure~Musim Petualangan baru telah resmi dimulai!
+title_mail_close_adventure~Petualangan musim ini akan segera berakhir!
+title_mail_open_luckydraw~Undian Berhadiah Baru Telah Dimulai!
+title_mail_close_luckydraw~Hitungan mundur untuk undian berhadiah hampir berakhir!
+content_mail_open_arena~Halo Hero,\nArena musim baru telah dibuka, pastikan untuk bergabung agar meningkatkan kemampuanmu.\n\nSalam hangat.
+content_mail_close_arena~Halo Hero,\nSemoga kamu baik-baik saja! Aku ingin mengingatkanmu bahwa musim Arena saat ini akan segera berakhir. Jangan lewatkan kesempatanmu untuk mengklaim semua hadiah.\n\nSalam hangat.
+content_mail_open_dungeon~Halo Pahlawan,\nSelamat pagi, pahlawan kesayangan kami. Kami ingin memberitahukan bahwa musim Dungeon saat ini telah dibuka. Bergabunglah dalam pertempuran dan kumpulkan banyak sumber daya!\n\nSalam hangat.
+content_mail_close_dungeon~Halo Hero,\nSemoga kamu baik-baik saja! Aku ingin memberitahumu bahwa musim Dungeon saat ini akan segera berakhir. Jangan lupa untuk mengklaim hadiahmu sebelum musim berakhir.\n\nSalam hangat.
+content_mail_open_travel~Halo Pahlawan,\nSelamat siang, pahlawan kesayangan kami! Kami ingin memberi tahu Anda bahwa musim perjalanan baru telah dibuka. Bergabunglah dalam petualangan dan dapatkan kesempatan untuk menerima banyak hadiah. Kami berharap Anda beruntung!\n\nSalam hangat.
+content_mail_close_travel~Halo Hero,\nKami ingin memberi tahu Anda bahwa acara perjalanan akan segera berakhir. Jangan lewatkan kesempatan Anda untuk mencapai puncak!\n\nSalam hangat.
+content_mail_open_adventure~Halo Pahlawan,\nSemoga harimu menyenangkan, pahlawan kesayangan kami! Petualangan baru kini telah dimulai. Ikuti perjalanan dan selamatkan para pahlawan baru. Kami doakan semoga kamu beruntung.\n\nSalam hangat.
+content_mail_close_adventure~Halo Pahlawan,\nKami ingin memberitahukan bahwa petualangan musim ini akan segera berakhir. Jangan lewatkan kesempatanmu untuk menyelamatkan dan memiliki pahlawan baru!\n\nSalam hangat.
+content_mail_open_luckydraw~Halo Pahlawan,\nSelamat siang! Undian Beruntung terbaru telah hadir. Bergabunglah sekarang untuk kesempatan mendapatkan pahlawan baru jika Anda tidak berhasil menyelamatkan mereka dalam petualangan. Semoga beruntung!\n\nSalam hangat.
+content_mail_close_luckydraw~Halo Hero,\nKami ingin memberitahukan bahwa Undian Beruntung akan segera berakhir. Jangan lewatkan kesempatanmu untuk mendapatkan hero baru. Semoga beruntung!\n\nSalam hangat

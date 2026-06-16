@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - tut_1
+    - tut_2
+    - tut_3
+    - tut_4
+    - tut_5
+    - tut_6
+    - tut_7
+    - tut_8
+    - tut_9
+    - tut_10
+    - tut_11
+    - tut_13
+    - tut_14
+    - tut_17
+    - tut_19
+    - tut_20
+    - tut_30
+    - tut_31
+    - tut_33
+    - tut_34
+    - tut_37
+    - tut_38
+    - tut_39
+    - tut_42
+    - tut_69
+    - tut_76
+    - tut_77
+    - tut_79
+    - tut_83
+    - tut_85
+    - tut_86
+    - tut_87
+    - tut_expand_f1015
+    - tuttes1
+    - tuttes2
+    - tut_drag_item_1010_to_tool
+    - tut_select_bubble
+    - tut_explode_bubble
+    - tut_booster_plus
+    - tut_shop_get_daily_gift
+    - tut_unlock_level_pass
+    - screentut11_2
+    - tut_click_card_tool
+    values:
+    - Piacere di conoscerti! Sono Clara. Andiamo a dare un'occhiata alla nostra splendida
+      cucina!
+    - Mettiamo a posto questa cucina disordinata. Trascina gli elementi corrispondenti
+      per unirli!
+    - "Continua ad abbinare! Qual \xE8 l'oggetto del livello successivo?"
+    - Sblocca le scatole! Unisci l'oggetto confezionato per liberare gli ingredienti
+      al suo interno.
+    - "Un nuovo generatore! Possiamo ottenere <color=#09bc00>Chicchi di caff\xE8</color>
+      da esso."
+    - <color=#09bc00>Tocca</color> il generatore per ottenere gli ingredienti per
+      il tuo primo ordine!
+    - Perfetto! Ma ci serve altro Coffee Bean, giusto? Un altro rubinetto, per favore!
+    - <color=#09bc00>Trascina e uniscili</color> per completare il tuo primo ordine!
+    - Incredibile! <color=#09bc00>Tocca l'ordine</color> per servire il cliente e
+      raccogliere il tuo <color=#09bc00>oro</color>!
+    - Ottimo lavoro! Continua ad aggiungere gli articoli corrispondenti per completare
+      gli ordini!
+    - "L'ordine \xE8 pronto! Tocca per servire il cliente!"
+    - I soldi sono pronti! Puliamo e decoriamo il posto per renderlo fantastico!
+    - "\xC8 ora di fare pulizia! Iniziamo da questo posto!"
+    - Fantastico! Un altro generatore! Uniamoli per un potenziamento!
+    - Abbiamo un nuovo ordine! Scopriamo insieme come possiamo realizzarlo.
+    - Ecco come procurarsi gli ingredienti!
+    - Uff! Abbiamo finito un sacco di ordini. Torniamo al ristorante!
+    - "Questa splendida insegna dar\xE0 un tocco di classe al nostro bar!"
+    - Ottimo lavoro! Siamo saliti di livello! Tocca qui per vedere i tuoi premi!
+    - <color=#09bc00>Tocca</color> e <color=#09bc00>richiedi</color> il tuo premio!
+    - Ecco i tuoi premi! Tocca per posizionarli sulla scacchiera e unirli in un generatore
+      completamente nuovo!
+    - Guarda, un altro generatore! Produce <color=#09bc00>Frutta</color> e <color=#09bc00>Zucchero
+      e Caramelle</color>.
+    - Tocca il distributore di bevande per offrire al nostro cliente acqua fresca!
+    - "Wow! <color=#09bc00>Serve Mania</color> \xE8 arrivata. Serviamo i nostri clienti
+      per ottenere ricompense speciali!"
+    - Hai esaurito l'energia! Tocca qui per ricaricarla.
+    - Un cliente ha appena ordinato del succo! Tocca qui per scoprire come prepararlo.
+    - Un cliente ha appena ordinato della marmellata! Tocca qui per scoprire come
+      prepararla.
+    - Tocca qui per vedere come realizzarlo.
+    - Qui puoi vedere tutti gli elementi all'interno dell'apparecchiatura. Premi
+      'Start' per attivarla!
+    - "Usando un <color=#09bc00>Boost di cottura</color> \xE8 possibile ridurre i
+      tempi di cottura. Questa volta \xE8 gratis!"
+    - "La marmellata di mirtilli \xE8 pronta. Tocca il bancone dello chef per ritirarla."
+    - Il generatore si sta <color=#09bc00>ricaricando</color>. Non preoccuparti,
+      puoi toccare qui per <color=#09bc00>saltare l'attesa</color>!
+    - Tocca la bottiglia del latte per ricevere una bottiglia di vetro!
+    - Tocca i chicchi di cacao per ottenere la <color=#09bc00>cacao in polvere</color>!
+    - Tocca qui per vedere come utilizzare l'attrezzatura!
+    - Metti i mirtilli nel bancone dello chef per preparare la marmellata di mirtilli!
+    - "Oh, guarda! C'\xE8 un ingrediente intrappolato all'interno della bolla."
+    - "Sono a tempo limitato! Usa i diamanti per riscattarli prima che scompaiano.
+      Questa volta \xE8 gratis!"
+    - Trascina questo potenziatore sul generatore e aggiungi dei rubinetti.
+    - Visita il negozio ogni giorno per scoprire le offerte del giorno e ricevere
+      un omaggio!
+    - "Sblocca il Pass Livello per ottenere ancora pi\xF9 ricompense!"
+    - Tocca le scatole regalo per riscattare i tuoi premi!
+    - Tocca qui per riservare uno spazio al bancone dello chef.

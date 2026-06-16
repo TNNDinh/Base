@@ -1,0 +1,32 @@
+2.png
+size:2840,2200
+filter:Linear,Linear
+pma:true
+Group 2 (merged)
+bounds:1175,51,2147,1170
+offsets:2,2,2150,1173
+rotate:90
+Layer 21
+bounds:2434,2,122,71
+offsets:1,1,125,73
+rotate:90
+floor_2
+bounds:2,11,2187,1171
+offsets:3,2,2191,1175
+rotate:90
+highlight
+bounds:2347,126,341,625
+offsets:30,27,401,679
+smoke1/smoke1_01
+bounds:2347,753,489,474
+offsets:9,39,533,552
+smoke1/smoke1_02
+bounds:2347,1709,489,491
+offsets:36,28,546,549
+rotate:90
+smoke1/smoke1_03
+bounds:2347,1229,491,478
+offsets:34,39,560,558
+star1
+bounds:2347,17,85,107
+offsets:21,11,128,128

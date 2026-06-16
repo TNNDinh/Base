@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: email
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - mail_title
+    - mail_title_general
+    - mail_system
+    - mail_day_ago
+    - mail_expired
+    - mail_cannot_delete
+    - mail_cannot_claim
+    - mail_delete
+    - mail_delete_confirm
+    - mail_empty
+    - mail_banned_title
+    - mail_banned_content
+    - mail_welcome_title
+    - mail_welcome_content
+    - mail_wait_refresh
+    - mail_wait_cannot_refresh
+    - mail_updated
+    - mail_title_temp_1
+    - mail_title_temp_2
+    - mail_title_temp_3
+    - mail_title_temp_4
+    - mail_title_temp_5
+    - mail_title_temp_6
+    - mail_title_temp_7
+    - mail_title_temp_8
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - mail_content_temp_1
+    - mail_content_temp_2
+    - mail_content_temp_3
+    - mail_content_temp_4
+    - mail_content_temp_5
+    - mail_content_temp_6
+    - mail_content_temp_7
+    - mail_content_temp_8
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - mail_travel_ranking_reward_title
+    - mail_travel_ranking_reward_content_1
+    - mail_travel_ranking_reward_content_2
+    - mail_travel_ranking_reward_content_3
+    - mail_travel_ranking_reward_content_4
+    - mail_travel_ranking_reward_content_5
+    - mail_travel_ranking_reward_content_6
+    - mail_travel_ranking_reward_content_7
+    - mail_travel_ranking_reward_content_8
+    - mail_travel_ranking_reward_content_9
+    - mail_travel_ranking_reward_content_10
+    - mail_travel_ranking_reward_content_11
+    - mail_travel_ranking_reward_content_21
+    - title_mail_open_arena
+    - title_mail_close_arena
+    - title_mail_open_dungeon
+    - title_mail_close_dungeon
+    - title_mail_open_travel
+    - title_mail_close_travel
+    - title_mail_open_adventure
+    - title_mail_close_adventure
+    - title_mail_open_luckydraw
+    - title_mail_close_luckydraw
+    - content_mail_open_arena
+    - content_mail_close_arena
+    - content_mail_open_dungeon
+    - content_mail_close_dungeon
+    - content_mail_open_travel
+    - content_mail_close_travel
+    - content_mail_open_adventure
+    - content_mail_close_adventure
+    - content_mail_open_luckydraw
+    - content_mail_close_luckydraw
+    values:
+    - Skrzynka odbiorcza
+    - "Ostatni ocala\u0142y"
+    - System
+    - '{0} dni temu'
+    - "Wygas\u0142o za {0} dni"
+    - "Nie mo\u017Cna usun\u0105\u0107"
+    - "Nie mo\u017Cna ubiega\u0107 si\u0119"
+    - "Usu\u0144 poczt\u0119"
+    - "Czy chcesz usun\u0105\u0107?"
+    - Pusty
+    - Konto zablokowane
+    - "System wykry\u0142, \u017Ce Twoje zachowanie jest oszustwem/hackowaniem, je\u015Bli"
+    - Witamy w The Last Survivor
+    - "Mam nadziej\u0119, \u017Ce gra zapewni Ci chwile relaksu, zaczynajmy...!"
+    - Poczekaj na {0}
+    - "Trwa \u0142adowanie poczty...!"
+    - Poczta jest aktualizowana
+    - "Bezp\u0142atna wersja pr\xF3bna bez reklam"
+    - "Przygoda zako\u0144czona!"
+    - "Rozpocz\u0119\u0142o si\u0119 losowanie!"
+    - "E-mail z informacj\u0105 o odszkodowaniu za konserwacj\u0119!"
+    - "Nowy bohater ju\u017C dost\u0119pny!!!"
+    - "Wydarzenie podr\xF3\u017Cnicze w tym tygodniu oficjalnie si\u0119 rozpocz\u0119\u0142o!"
+    - "Nowy sezon Areny ju\u017C si\u0119 rozpocz\u0105\u0142!"
+    - "Kod podarunkowy na now\u0105 wersj\u0119 gry!"
+    - "tytu\u0142_poczty_temp_9"
+    - "tytu\u0142_poczty_temp_10"
+    - "Bohaterze,\\nProsz\u0119, skorzystaj z naszego pakietu pr\xF3bnego bez reklam.
+      Mamy nadziej\u0119, \u017Ce ten pakiet b\u0119dzie dla Ciebie wspania\u0142ym
+      do\u015Bwiadczeniem."
+    - "Bohaterze,\\nMam nadziej\u0119, \u017Ce ta wiadomo\u015B\u0107 zastanie Ci\u0119
+      w dobrym zdrowiu. Chcia\u0142em si\u0119 podzieli\u0107 z Tob\u0105 wiadomo\u015Bci\u0105,
+      \u017Ce nasza ekscytuj\u0105ca przygoda oficjalnie dobieg\u0142a ko\u0144ca!\\n\\nZ
+      powa\u017Caniem."
+    - "Losowanie nagr\xF3d ju\u017C otwarte! Do\u0142\u0105cz do nas i zdob\u0105d\u017A
+      szans\u0119 na wygranie nowego bohatera!\\n\\nZ powa\u017Caniem."
+    - "Bohaterze,\\nPrzepraszamy za wszelkie niedogodno\u015Bci spowodowane konserwacj\u0105.
+      Prosimy przyj\u0105\u0107 t\u0119 nagrod\u0119 jako rekompensat\u0119."
+    - "Do miasta przybywa nowy bohater! Nie przegap okazji, by go wypr\xF3bowa\u0107
+      i poczu\u0107 emocje na w\u0142asnej sk\xF3rze!\\n\\nZ powa\u017Caniem."
+    - "Bohaterze,\\nMam nadziej\u0119, \u017Ce wszystko u Ciebie w porz\u0105dku.
+      Chcia\u0142em Ci\u0119 poinformowa\u0107, \u017Ce nasza podr\xF3\u017Cnicza
+      przygoda oficjalnie dobieg\u0142a ko\u0144ca!\\n\\nZ powa\u017Caniem."
+    - "Bohaterze,\\nMam nadziej\u0119, \u017Ce masz si\u0119 dobrze. Chcia\u0142em
+      Ci\u0119 poinformowa\u0107, \u017Ce nasz sezon Areny oficjalnie dobieg\u0142
+      ko\u0144ca!\\n\\nZ powa\u017Caniem."
+    - "Nowa aktualizacja jest ju\u017C gotowa, wysy\u0142amy Ci kod podarunkowy,
+      baw si\u0119 dobrze graj\u0105c w gr\u0119: <color=yellow>{0}</color>"
+    - "temp_zawarto\u015Bci_poczty_9"
+    - "temp_zawarto\u015Bci_poczty_10"
+    - "Nagroda za ranking podr\xF3\u017Cy"
+    - "Gratulacje! To Twoja ostateczna nagroda za zaj\u0119cie <color=#ffdf46>miejsca
+      w TOP 1</color> rankingu podr\xF3\u017Cy. Dzi\u0119kujemy za udzia\u0142 w
+      naszym wydarzeniu; mamy nadziej\u0119, \u017Ce Ci si\u0119 podoba\u0142o."
+    - "Gratulacje! To Twoja ostateczna nagroda za zaj\u0119cie <color=#ffdf46>miejsca
+      w TOP 2</color> w rankingu podr\xF3\u017Cy. Dzi\u0119kujemy za udzia\u0142
+      w naszym wydarzeniu; mamy nadziej\u0119, \u017Ce Ci si\u0119 podoba\u0142o."
+    - "Gratulacje! To Twoja ostateczna nagroda za zaj\u0119cie <color=#ffdf46>miejsca
+      w TOP 3</color> rankingu podr\xF3\u017Cy. Dzi\u0119kujemy za udzia\u0142 w
+      naszym wydarzeniu; mamy nadziej\u0119, \u017Ce Ci si\u0119 podoba\u0142o."
+    - "Gratulacje! To Twoja ostatnia nagroda za zaj\u0119cie <color=#ffdf46>miejsca
+      w TOP 4</color> rankingu podr\xF3\u017Cy. Dzi\u0119kujemy za udzia\u0142 w
+      naszym wydarzeniu; mamy nadziej\u0119, \u017Ce Ci si\u0119 podoba\u0142o."
+    - "Gratulacje! To Twoja ostateczna nagroda za zaj\u0119cie <color=#ffdf46>TOP
+      5</color> w rankingu podr\xF3\u017Cy. Dzi\u0119kujemy za udzia\u0142 w naszym
+      wydarzeniu; mamy nadziej\u0119, \u017Ce Ci si\u0119 podoba\u0142o."
+    - "Gratulacje! To Twoja ostateczna nagroda za zaj\u0119cie <color=#ffdf46>miejsca
+      w TOP 6</color> rankingu podr\xF3\u017Cy. Dzi\u0119kujemy za udzia\u0142 w
+      naszym wydarzeniu; mamy nadziej\u0119, \u017Ce Ci si\u0119 podoba\u0142o."
+    - "Gratulacje! To Twoja ostateczna nagroda za zaj\u0119cie <color=#ffdf46>miejsca
+      w TOP 7</color> rankingu podr\xF3\u017Cy. Dzi\u0119kujemy za udzia\u0142 w
+      naszym wydarzeniu; mamy nadziej\u0119, \u017Ce Ci si\u0119 podoba\u0142o."
+    - "Gratulacje! To Twoja ostateczna nagroda za zaj\u0119cie <color=#ffdf46>miejsca
+      w TOP 8</color> rankingu podr\xF3\u017Cy. Dzi\u0119kujemy za udzia\u0142 w
+      naszym wydarzeniu; mamy nadziej\u0119, \u017Ce Ci si\u0119 podoba\u0142o."
+    - "Gratulacje! To Twoja ostatnia nagroda za zaj\u0119cie <color=#ffdf46>miejsca
+      w TOP 9</color> rankingu podr\xF3\u017Cy. Dzi\u0119kujemy za udzia\u0142 w
+      naszym wydarzeniu; mamy nadziej\u0119, \u017Ce Ci si\u0119 podoba\u0142o."
+    - "Gratulacje! To Twoja ostateczna nagroda za zaj\u0119cie <color=#ffdf46>TOP
+      10</color> w rankingu podr\xF3\u017Cy. Dzi\u0119kujemy za udzia\u0142 w naszym
+      wydarzeniu; mamy nadziej\u0119, \u017Ce Ci si\u0119 podoba\u0142o."
+    - "Gratulacje! To Twoja ostateczna nagroda za zaj\u0119cie <color=#ffdf46>miejsca
+      w TOP 11</color> rankingu podr\xF3\u017Cy. Dzi\u0119kujemy za udzia\u0142 w
+      naszym wydarzeniu; mamy nadziej\u0119, \u017Ce Ci si\u0119 podoba\u0142o."
+    - "Gratulacje! To Twoja ostateczna nagroda za zaj\u0119cie <color=#ffdf46>miejsca
+      w TOP 21</color> rankingu podr\xF3\u017Cy. Dzi\u0119kujemy za udzia\u0142 w
+      naszym wydarzeniu; mamy nadziej\u0119, \u017Ce Ci si\u0119 podoba\u0142o."
+    - "Nowy sezon Areny oficjalnie si\u0119 rozpocz\u0105\u0142!"
+    - "Arena wkr\xF3tce si\u0119 zako\u0144czy"
+    - "Nowy sezon Dungeon oficjalnie si\u0119 rozpocz\u0105\u0142!"
+    - "Sezon Dungeon prawie dobieg\u0142 ko\u0144ca, koniecznie do\u0142\u0105cz"
+    - "Nowe wydarzenie podr\xF3\u017Cnicze jest ju\u017C dost\u0119pne!"
+    - "Podr\xF3\u017C wkr\xF3tce dobiegnie ko\u0144ca!"
+    - "Nowy Sezon Przyg\xF3d oficjalnie si\u0119 rozpocz\u0105\u0142!"
+    - "Przygoda tego sezonu wkr\xF3tce dobiegnie ko\u0144ca!"
+    - "Rozpocz\u0119\u0142o si\u0119 nowe losowanie!"
+    - "Odliczanie do losowania nagr\xF3d prawie dobieg\u0142o ko\u0144ca!"
+    - "Witaj Bohaterze,\\nNowy sezon Areny zosta\u0142 otwarty. Do\u0142\u0105cz,
+      aby zwi\u0119kszy\u0107 swoj\u0105 ku\u017Ani\u0119.\\n\\nPozdrawiam."
+    - "\\nWitaj Bohaterze,\\nMam nadziej\u0119, \u017Ce wszystko u Ciebie w porz\u0105dku!
+      Chcia\u0142em Ci przypomnie\u0107, \u017Ce obecny sezon Areny wkr\xF3tce si\u0119
+      ko\u0144czy. Nie przegap szansy na zdobycie wszystkich nagr\xF3d.\\n\\nPozdrawiam."
+    - "Witaj Bohaterze,\\nGudday, nasz ukochany bohaterze. Chcieli\u015Bmy Ci\u0119
+      poinformowa\u0107, \u017Ce obecny sezon Loch\xF3w jest ju\u017C otwarty. Do\u0142\u0105cz
+      do walki i zbierz mn\xF3stwo zasob\xF3w!\\n\\nPozdrawiam."
+    - "Witaj Bohaterze,\\nMam nadziej\u0119, \u017Ce masz si\u0119 dobrze! Chcia\u0142em
+      Ci\u0119 poinformowa\u0107, \u017Ce obecny sezon Loch\xF3w wkr\xF3tce dobiegnie
+      ko\u0144ca. Nie zapomnij odebra\u0107 nagr\xF3d przed ko\u0144cem sezonu.\\n\\nPozdrawiam."
+    - "Witaj Bohaterze,\\nDzie\u0144 dobry, nasz kochany bohaterze! Chcieli\u015Bmy
+      Ci\u0119 poinformowa\u0107, \u017Ce nowy sezon podr\xF3\u017Cniczy jest ju\u017C
+      otwarty. Do\u0142\u0105cz do przygody i zyskaj szans\u0119 na zdobycie mn\xF3stwa
+      nagr\xF3d. \u017Byczymy Ci powodzenia!\\n\\nPozdrawiamy."
+    - "Witaj Bohaterze,\\nChcieli\u015Bmy Ci\u0119 poinformowa\u0107, \u017Ce wydarzenie
+      podr\xF3\u017Cnicze wkr\xF3tce si\u0119 ko\u0144czy. Nie przegap szansy na
+      zdobycie szczytu!\\n\\nPozdrawiam serdecznie."
+    - "Witaj Bohaterze,\\n\u017Byczymy Ci wspania\u0142ego dnia, nasz ukochany bohaterze!
+      Nowa przygoda jest ju\u017C dost\u0119pna. We\u017A udzia\u0142 w wyprawie
+      i uratuj nowych bohater\xF3w. \u017Byczymy Ci powodzenia.\\n\\nPozdrawiamy."
+    - "Witaj Bohaterze,\\nChcieli\u015Bmy Ci\u0119 poinformowa\u0107, \u017Ce przygoda
+      tego sezonu wkr\xF3tce dobiegnie ko\u0144ca. Nie przegap szansy na uratowanie
+      i zdobycie nowego bohatera!\\n\\nPozdrawiam serdecznie."
+    - "Witaj Bohaterze,\\nDzie\u0144 dobry! Nowe losowanie nagr\xF3d ju\u017C dost\u0119pne.
+      Do\u0142\u0105cz ju\u017C teraz, aby mie\u0107 szans\u0119 na wylosowanie nowych
+      bohater\xF3w, je\u015Bli nie uda\u0142o Ci si\u0119 ich uratowa\u0107 w przygodzie.
+      Powodzenia!\\n\\nPozdrawiam."
+    - "Witaj Bohaterze,\\nChcieli\u015Bmy Ci\u0119 poinformowa\u0107, \u017Ce losowanie
+      nagr\xF3d wkr\xF3tce si\u0119 zako\u0144czy. Nie przegap szansy na wy\u0142onienie
+      nowego bohatera. \u017Byczymy Ci powodzenia!\\n\\nPozdrawiamy"

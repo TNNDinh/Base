@@ -1,0 +1,209 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: email
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - mail_title
+    - mail_title_general
+    - mail_system
+    - mail_day_ago
+    - mail_expired
+    - mail_cannot_delete
+    - mail_cannot_claim
+    - mail_delete
+    - mail_delete_confirm
+    - mail_empty
+    - mail_banned_title
+    - mail_banned_content
+    - mail_welcome_title
+    - mail_welcome_content
+    - mail_wait_refresh
+    - mail_wait_cannot_refresh
+    - mail_updated
+    - mail_title_temp_1
+    - mail_title_temp_2
+    - mail_title_temp_3
+    - mail_title_temp_4
+    - mail_title_temp_5
+    - mail_title_temp_6
+    - mail_title_temp_7
+    - mail_title_temp_8
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - mail_content_temp_1
+    - mail_content_temp_2
+    - mail_content_temp_3
+    - mail_content_temp_4
+    - mail_content_temp_5
+    - mail_content_temp_6
+    - mail_content_temp_7
+    - mail_content_temp_8
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - mail_travel_ranking_reward_title
+    - mail_travel_ranking_reward_content_1
+    - mail_travel_ranking_reward_content_2
+    - mail_travel_ranking_reward_content_3
+    - mail_travel_ranking_reward_content_4
+    - mail_travel_ranking_reward_content_5
+    - mail_travel_ranking_reward_content_6
+    - mail_travel_ranking_reward_content_7
+    - mail_travel_ranking_reward_content_8
+    - mail_travel_ranking_reward_content_9
+    - mail_travel_ranking_reward_content_10
+    - mail_travel_ranking_reward_content_11
+    - mail_travel_ranking_reward_content_21
+    - title_mail_open_arena
+    - title_mail_close_arena
+    - title_mail_open_dungeon
+    - title_mail_close_dungeon
+    - title_mail_open_travel
+    - title_mail_close_travel
+    - title_mail_open_adventure
+    - title_mail_close_adventure
+    - title_mail_open_luckydraw
+    - title_mail_close_luckydraw
+    - content_mail_open_arena
+    - content_mail_close_arena
+    - content_mail_open_dungeon
+    - content_mail_close_dungeon
+    - content_mail_open_travel
+    - content_mail_close_travel
+    - content_mail_open_adventure
+    - content_mail_close_adventure
+    - content_mail_open_luckydraw
+    - content_mail_close_luckydraw
+    values:
+    - Inbox
+    - De laatste overlevende
+    - Systeem
+    - 0 dagen geleden
+    - Verlopen over {0} dag(en)
+    - Kan niet verwijderen
+    - Kan niet claimen
+    - E-mail verwijderen
+    - Wil je het verwijderen?
+    - Leeg
+    - Account geblokkeerd
+    - Het systeem heeft gedetecteerd dat uw gedrag neerkomt op hacken/valsspelen.
+      Als u
+    - Welkom bij The Last Survivor
+    - Ik hoop dat je ontspannende momenten beleeft met het spel, laten we beginnen...!
+    - Wacht op {0}
+    - De e-mail wordt geladen...!
+    - E-mail is bijgewerkt
+    - Gratis proefperiode zonder advertenties
+    - Het avontuur is voorbij!
+    - De loting is begonnen!
+    - E-mail met vergoeding voor onderhoudskosten!
+    - De nieuwe held is nu verkrijgbaar!!!
+    - Het reisevenement van deze week is officieel van start gegaan!
+    - Het nieuwe seizoen van de Arena is van start gegaan!
+    - Cadeaucode voor de nieuwe gameversie!
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - Held,\nProbeer dit advertentievrije proefpakket eens uit. We hopen dat je een
+      fantastische ervaring zult hebben met dit pakket.
+    - Held,\nIk hoop dat dit bericht je goed bereikt. Ik wilde je laten weten dat
+      ons spannende avontuur officieel ten einde is gekomen!\n\nMet vriendelijke
+      groet.
+    - De loterij is geopend! Doe mee en maak kans op een nieuwe held!\n\nMet vriendelijke
+      groet.
+    - Held,\nOnze excuses voor het ongemak veroorzaakt door het onderhoud. Accepteer
+      alstublieft deze beloning als compensatie.
+    - Er komt een nieuwe held naar de stad! Mis de kans niet om ze uit te proberen
+      en de spanning zelf te ervaren!\n\nMet vriendelijke groet.
+    - Held,\nIk hoop dat alles goed met je gaat. Ik wilde je laten weten dat ons
+      reisevenement officieel is afgelopen!\n\nMet vriendelijke groet.
+    - Held,\nIk hoop dat alles goed met je gaat. Ik wilde je laten weten dat ons
+      Arena-seizoen officieel is afgelopen!\n\nMet vriendelijke groet.
+    - 'De nieuwe update is klaar, we sturen je een cadeaucode. Veel plezier met het
+      spelen: <color=yellow>{0}</color>'
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - Reisranglijstbeloning
+    - Gefeliciteerd! Dit is je laatste beloning voor het behalen van de <color=#ffdf46>TOP
+      1</color>-positie in het reisklassement. Bedankt voor je deelname aan ons evenement;
+      we hopen dat je ervan genoten hebt.
+    - Gefeliciteerd! Dit is je laatste beloning voor het behalen van een plek in
+      de <color=#ffdf46>TOP 2</color> van het reisklassement. Bedankt voor je deelname
+      aan ons evenement; we hopen dat je ervan genoten hebt.
+    - Gefeliciteerd! Dit is je laatste beloning voor het behalen van een plek in
+      de <color=#ffdf46>TOP 3</color> van het reisklassement. Bedankt voor je deelname
+      aan ons evenement; we hopen dat je ervan genoten hebt.
+    - Gefeliciteerd! Dit is je laatste beloning voor het behalen van een plek in
+      de <color=#ffdf46>TOP 4</color> van het reisklassement. Bedankt voor je deelname
+      aan ons evenement; we hopen dat je ervan genoten hebt.
+    - Gefeliciteerd! Dit is je laatste beloning voor het behalen van een plek in
+      de <color=#ffdf46>TOP 5</color> van het reisklassement. Bedankt voor je deelname
+      aan ons evenement; we hopen dat je ervan genoten hebt.
+    - Gefeliciteerd! Dit is je laatste beloning voor het behalen van een plek in
+      de <color=#ffdf46>TOP 6</color> van het reisklassement. Bedankt voor je deelname
+      aan ons evenement; we hopen dat je ervan genoten hebt.
+    - Gefeliciteerd! Dit is je laatste beloning voor het behalen van een plek in
+      de <color=#ffdf46>TOP 7</color> van het reisklassement. Bedankt voor je deelname
+      aan ons evenement; we hopen dat je ervan genoten hebt.
+    - Gefeliciteerd! Dit is je laatste beloning voor het behalen van een plek in
+      de <color=#ffdf46>TOP 8</color> van het reisklassement. Bedankt voor je deelname
+      aan ons evenement; we hopen dat je ervan genoten hebt.
+    - Gefeliciteerd! Dit is je laatste beloning voor het behalen van een plek in
+      de <color=#ffdf46>TOP 9</color> van het reisklassement. Bedankt voor je deelname
+      aan ons evenement; we hopen dat je ervan genoten hebt.
+    - Gefeliciteerd! Dit is je laatste beloning voor het bereiken van de <color=#ffdf46>TOP
+      10</color> van het reisklassement. Bedankt voor je deelname aan ons evenement;
+      we hopen dat je ervan genoten hebt.
+    - Gefeliciteerd! Dit is je laatste beloning voor het bereiken van de <color=#ffdf46>TOP
+      11</color> van het reisklassement. Bedankt voor je deelname aan ons evenement;
+      we hopen dat je ervan genoten hebt.
+    - Gefeliciteerd! Dit is je laatste beloning voor het bereiken van de <color=#ffdf46>TOP
+      21</color> van het reisklassement. Bedankt voor je deelname aan ons evenement;
+      we hopen dat je ervan genoten hebt.
+    - Het nieuwe Arena-seizoen is officieel van start gegaan!
+    - De Arena loopt binnenkort ten einde.
+    - Het nieuwe Dungeon-seizoen is officieel van start gegaan!
+    - Het Dungeon-seizoen loopt bijna ten einde, zorg dat je erbij bent!
+    - Het nieuwe reisevenement is nu live!
+    - De reis loopt binnenkort ten einde!
+    - Het nieuwe avonturenseizoen is officieel van start gegaan!
+    - Het avontuur van dit seizoen loopt binnenkort ten einde!
+    - De nieuwe loterij is van start gegaan!
+    - De aftelling voor de loterijtrekking is bijna voorbij!
+    - Hallo held,\nHet nieuwe seizoen van de Arena is geopend, zorg dat je meedoet
+      om je forge te verbeteren.\n\nMet vriendelijke groeten.
+    - Hallo held,\nik hoop dat alles goed met je gaat! Ik wilde je er even aan herinneren
+      dat het huidige Arena-seizoen binnenkort eindigt. Mis je kans niet om alle
+      beloningen te claimen.\n\nMet vriendelijke groeten.
+    - Hallo held,\nGoedendag, onze geliefde held. We wilden je laten weten dat het
+      huidige kerkerseizoen nu geopend is. Doe mee aan de strijd en verzamel bergen
+      grondstoffen!\n\nMet vriendelijke groeten.
+    - Hallo held,\nIk hoop dat alles goed met je gaat! Ik wilde je laten weten dat
+      het huidige kerkerseizoen binnenkort ten einde loopt. Vergeet niet je beloningen
+      op te halen voordat het seizoen eindigt.\n\nMet vriendelijke groeten.
+    - Hallo held,\nGoedendag, onze geliefde held! We wilden je laten weten dat het
+      nieuwe reisseizoen is geopend. Ga mee op avontuur en maak kans op talloze beloningen.
+      We wensen je veel succes!\n\nMet vriendelijke groeten.
+    - Hallo held,\nWe wilden je laten weten dat het reisevenement binnenkort eindigt.
+      Mis je kans niet om de top te bereiken!\n\nMet vriendelijke groeten.
+    - Hallo held,\nWe wensen je een fantastische dag, onze geliefde held! Het nieuwe
+      avontuur is nu live. Ga mee op reis en red nieuwe helden. We wensen je veel
+      succes!\n\nMet vriendelijke groeten.
+    - "Hallo held,\\nWe wilden je laten weten dat het avontuur van dit seizoen binnenkort
+      ten einde loopt. Mis je kans niet om een \u200B\u200Bnieuwe held te redden
+      en te bemachtigen!\\n\\nMet vriendelijke groeten."
+    - Hallo held,\nGoedendag! De nieuwe loterij is begonnen. Doe nu mee en maak kans
+      op nieuwe helden als je ze niet hebt kunnen redden tijdens je avontuur. Veel
+      succes!\n\nMet vriendelijke groet.
+    - "Hallo held,\\nWe wilden je laten weten dat de loterij binnenkort eindigt.
+      Mis je kans niet om een \u200B\u200Bnieuwe held te bemachtigen. We wensen je
+      veel geluk!\\n\\nMet vriendelijke groeten"

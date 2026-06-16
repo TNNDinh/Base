@@ -1,0 +1,34 @@
+33.png
+size:2908,2212
+filter:Linear,Linear
+pma:true
+Layer 12
+bounds:2747,877,195,110
+offsets:1,1,197,112
+rotate:90
+Layer 9
+bounds:2747,1074,193,112
+offsets:1,1,195,114
+rotate:90
+floor_2
+bounds:1284,2,2208,1279
+offsets:1,1,2210,1281
+rotate:90
+floor_3
+bounds:2,2,2208,1280
+offsets:1,1,2210,1283
+rotate:90
+highlight
+bounds:2565,1585,341,625
+offsets:30,27,401,679
+railing
+bounds:2565,1269,314,332
+rotate:90
+railing_shadow
+bounds:2565,902,365,180
+offsets:8,4,379,185
+rotate:90
+star1
+bounds:2565,815,85,107
+offsets:21,11,128,128
+rotate:90

@@ -1,0 +1,71 @@
+key~value
+mail_title~Boîte de réception
+mail_title_general~Le dernier survivant
+mail_system~Système
+mail_day_ago~il y a {0} jour(s)
+mail_expired~Expiré dans {0} jour(s)
+mail_cannot_delete~Impossible de supprimer
+mail_cannot_claim~Impossible de réclamer
+mail_delete~Supprimer le courrier
+mail_delete_confirm~Voulez-vous supprimer ?
+mail_empty~Vide
+mail_banned_title~Compte banni
+mail_banned_content~Le système a détecté que votre comportement est du piratage/de la triche, si vous
+mail_welcome_title~Bienvenue dans The Last Survivor
+mail_welcome_content~J'espère que vous passerez des moments de détente avec ce jeu, c'est parti...!
+mail_wait_refresh~Attendez {0}
+mail_wait_cannot_refresh~Le courrier est en cours de chargement… !
+mail_updated~La messagerie est mise à jour
+mail_title_temp_1~Essai gratuit sans publicité
+mail_title_temp_2~L'aventure est terminée !
+mail_title_temp_3~Le tirage au sort a commencé !
+mail_title_temp_4~Courriel de compensation de maintenance !
+mail_title_temp_5~Le nouveau héros est enfin disponible !!!
+mail_title_temp_6~L'événement voyage de cette semaine a officiellement commencé !
+mail_title_temp_7~La nouvelle saison de l'Arena a commencé !
+mail_title_temp_8~Code cadeau pour la nouvelle version du jeu !
+mail_title_temp_9~mail_title_temp_9
+mail_title_temp_10~mail_title_temp_10
+mail_content_temp_1~Héros,\n\nVeuillez profiter de notre offre d'essai sans publicité. Nous espérons que vous apprécierez pleinement cette expérience.
+mail_content_temp_2~Cher héros,\n\nJ'espère que tu vas bien. Je voulais t'annoncer que notre aventure palpitante est officiellement terminée !\n\nBien cordialement.
+mail_content_temp_3~Le tirage au sort est ouvert ! Tentez votre chance et gagnez un nouveau héros !\n\nCordialement.
+mail_content_temp_4~Héros,\n\nNous regrettons tout inconvénient causé par la maintenance. Veuillez accepter cette récompense en guise de compensation.
+mail_content_temp_5~Un nouveau héros débarque en ville ! Ne manquez pas l'occasion de l'essayer et de vivre l'aventure par vous-même !\n\nCordialement.
+mail_content_temp_6~Héros,\n\nJ'espère que tu vas bien. Je voulais t'informer que notre voyage est officiellement terminé !\n\nBien cordialement.
+mail_content_temp_7~Héros,\n\nJ'espère que tu vas bien. Je voulais t'informer que notre saison en arène est officiellement terminée !\n\nBien cordialement.
+mail_content_temp_8~Une nouvelle mise à jour est disponible, nous vous envoyons un code cadeau, amusez-vous bien : <color=yellow>{0}</color>
+mail_content_temp_9~mail_content_temp_9
+mail_content_temp_10~mail_content_temp_10
+mail_travel_ranking_reward_title~Récompense de classement de voyage
+mail_travel_ranking_reward_content_1~Félicitations ! Voici votre récompense finale pour avoir atteint la première place du classement des voyageurs. Merci d'avoir participé à notre événement ; nous espérons que vous avez apprécié l'expérience.
+mail_travel_ranking_reward_content_2~Félicitations ! Voici votre récompense finale pour avoir atteint la <color=#ffdf46>TOP 2</color> du classement des voyages. Merci d'avoir participé à notre événement ; nous espérons que vous avez apprécié l'expérience.
+mail_travel_ranking_reward_content_3~Félicitations ! Voici votre récompense finale pour avoir atteint le <color=#ffdf46>TOP 3</color> du classement des voyages. Merci d'avoir participé à notre événement ; nous espérons que vous avez apprécié l'expérience.
+mail_travel_ranking_reward_content_4~Félicitations ! Voici votre récompense finale pour avoir atteint le <color=#ffdf46>TOP 4</color> du classement des voyages. Merci d'avoir participé à notre événement ; nous espérons que vous avez apprécié l'expérience.
+mail_travel_ranking_reward_content_5~Félicitations ! Voici votre récompense finale pour avoir atteint le <color=#ffdf46>TOP 5</color> du classement des voyages. Merci d'avoir participé à notre événement ; nous espérons que vous avez apprécié l'expérience.
+mail_travel_ranking_reward_content_6~Félicitations ! Voici votre récompense finale pour avoir atteint le <color=#ffdf46>TOP 6</color> du classement des voyages. Merci d'avoir participé à notre événement ; nous espérons que vous avez apprécié l'expérience.
+mail_travel_ranking_reward_content_7~Félicitations ! Voici votre récompense finale pour avoir atteint le <color=#ffdf46>TOP 7</color> du classement des voyages. Merci d'avoir participé à notre événement ; nous espérons que vous avez apprécié l'expérience.
+mail_travel_ranking_reward_content_8~Félicitations ! Voici votre récompense finale pour avoir atteint le <color=#ffdf46>TOP 8</color> du classement des voyages. Merci d'avoir participé à notre événement ; nous espérons que vous avez apprécié l'expérience.
+mail_travel_ranking_reward_content_9~Félicitations ! Voici votre récompense finale pour avoir atteint le <color=#ffdf46>TOP 9</color> du classement des voyages. Merci d'avoir participé à notre événement ; nous espérons que vous avez apprécié l'expérience.
+mail_travel_ranking_reward_content_10~Félicitations ! Voici votre récompense finale pour avoir atteint le <color=#ffdf46>TOP 10</color> du classement des voyages. Merci d'avoir participé à notre événement ; nous espérons que vous avez apprécié l'expérience.
+mail_travel_ranking_reward_content_11~Félicitations ! Voici votre récompense finale pour avoir atteint le <color=#ffdf46>TOP 11</color> du classement des voyages. Merci d'avoir participé à notre événement ; nous espérons que vous avez apprécié l'expérience.
+mail_travel_ranking_reward_content_21~Félicitations ! Voici votre récompense finale pour avoir atteint le <color=#ffdf46>TOP 21</color> du classement des voyages. Merci d'avoir participé à notre événement ; nous espérons que vous avez apprécié l'expérience.
+title_mail_open_arena~La nouvelle saison en aréna a officiellement commencé !
+title_mail_close_arena~L'Arena va bientôt se terminer.
+title_mail_open_dungeon~La nouvelle saison des donjons a officiellement commencé !
+title_mail_close_dungeon~La saison des donjons touche à sa fin, assurez-vous de nous rejoindre !
+title_mail_open_travel~Le nouvel événement Voyage est maintenant en ligne !
+title_mail_close_travel~Le voyage touche bientôt à sa fin !
+title_mail_open_adventure~La nouvelle saison des aventures a officiellement commencé !
+title_mail_close_adventure~L'aventure de cette saison touche bientôt à sa fin !
+title_mail_open_luckydraw~Le nouveau tirage au sort a commencé !
+title_mail_close_luckydraw~Le compte à rebours pour le tirage au sort est presque terminé !
+content_mail_open_arena~Salut Héros,\n\nLa nouvelle saison de l'Arène est ouverte ! Rejoignez-nous pour améliorer votre forge.\n\nCordialement.
+content_mail_close_arena~Salut Héros,\n\nJ'espère que tu vas bien ! Je voulais te rappeler que la saison actuelle de l'Arène se termine bientôt. Ne rate pas l'occasion de récupérer toutes les récompenses.\n\nCordialement.
+content_mail_open_dungeon~Salut Héros,\n\nBonjour, notre cher héros. Nous voulions t'informer que la saison des donjons est désormais ouverte. Rejoins le combat et amasse des tonnes de ressources !\n\nCordialement.
+content_mail_close_dungeon~Salut Héros,\n\nJ'espère que tu vas bien ! Je voulais t'informer que la saison des donjons touche bientôt à sa fin. N'oublie pas de récupérer tes récompenses avant la fin de la saison.\n\nCordialement.
+content_mail_open_travel~Bonjour Héros,\n\nBonjour, cher héros ! Nous voulions vous informer que la nouvelle saison de voyage est ouverte. Rejoignez l'aventure et tentez de gagner de nombreuses récompenses. Bonne chance !\n\nBien cordialement.
+content_mail_close_travel~Salut Héros,\n\nNous voulions t'informer que cet événement de voyage se termine bientôt. Ne rate pas ta chance d'atteindre le sommet !\n\nCordialement.
+content_mail_open_adventure~Bonjour Héros,\n\nNous te souhaitons une excellente journée, notre cher héros ! La nouvelle aventure est disponible. Rejoins-nous et sauve de nouveaux héros. Bonne chance !\n\nBien cordialement.
+content_mail_close_adventure~Salut Héros,\n\nNous voulions t'informer que l'aventure de cette saison touche bientôt à sa fin. Ne rate pas ta chance de sauver et d'adopter un nouveau héros !\n\nBien cordialement.
+content_mail_open_luckydraw~Salut Héros,\n\nBonjour ! Le nouveau tirage au sort est arrivé. Participez dès maintenant pour tenter de recruter de nouveaux héros si vous n'avez pas pu les secourir lors de votre aventure. Bonne chance !\n\nCordialement.
+content_mail_close_luckydraw~Salut Héros,\n\nNous voulions t'informer que le tirage au sort se termine bientôt. Ne rate pas ta chance de déployer un nouveau héros. Bonne chance !\n\nCordialement

@@ -1,0 +1,244 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.6f2
+CRC: 1956269393
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: af16066ca5a08cc07da39154adb92388
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 4564c8958e1c171625fc8b683d60eb97
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: b6afbe29de3c3f50e4521563fcc5cb5d
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 49
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: ec8da9418a6bf493e93ef4c7b7575847, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c8ae40f5b9aeceb46a92021c6512c2f7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f1b3b4b945939a54ea0b23d3396115fb, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 212
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: AddressBuildUpGoalModel
+- AssemblyName: Assembly-CSharp
+  ClassName: ThemeType
+- AssemblyName: spine-unity
+  ClassName: Spine.Unity.BlendModeMaterials
+- AssemblyName: spine-unity
+  ClassName: Spine.Unity.SkeletonRenderer/SpriteMaskInteractionMaterials
+Assets:
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/5/5_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/14/14.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/11/11.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/1_destroy/1_destroy_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/7/7_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/10/10_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/16/16.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/27/27.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/17/17.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/4/4_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/7/7.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/24/24_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/23/23_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/17/17_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/27/27_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/10/10.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/24/24.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/2/2_tiled_floor_1_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/3/3.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/14/14.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/20/20_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/5/5_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/5/5_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/30/30.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/5/5.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/6/6.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/10/10_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/19/19.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/23/23.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/8/8.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/2/2_tiled_floor_1.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/18/18.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/29/29_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/3/3_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/2/2_tiled_floor_1_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/30/30_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/30/30_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/18/18_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/7/7.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/19/19.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/29/29.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/8/8.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/26/26.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/14/14_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/27/27.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/16/16.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/27/27_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/2/2_tiled_floor_1.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/17/17_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/4/4_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/19/19_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Scene_03.psd
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/30/30.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/12/12.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/12/12.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/9/9_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/15/15_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/16/16_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/25/25_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/20/20.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/21/21.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/15/15_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/3/3_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/9/9.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/9/9_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/22/22_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/20/20_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/25/25_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/28/28.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/23/23_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/8/8_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/24/24.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/2/2_tiled_floor_1.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/29/29.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/8/8_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/6/6.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/22/22.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/14/14.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/27/27.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/11/11_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/17/17.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/24/24.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/12/12_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/20/20.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/23/23.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/21/21_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/20/20.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/25/25.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Scene_03_Variant.prefab
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/19/19.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/21/21_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/1_destroy/1_destroy.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/6/6.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/21/21_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/19/19_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/16/16.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/27/27_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/18/18.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/3/3.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/4/4.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/14/14_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/12/12_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/18/18.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/11/11.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/1_destroy/1_destroy.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/25/25_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/22/22_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/21/21.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/25/25.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/29/29_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/5/5.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/23/23_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/25/25.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/6/6_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/30/30_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/28/28_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/9/9.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/10/10.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/4/4_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/20/20_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/19/19_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/11/11_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/8/8.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/13/13_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/22/22_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/9/9_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/15/15.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/18/18_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/16/16_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/26/26_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/28/28_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/26/26.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/2/2_tiled_floor_1_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/6/6_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/24/24_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/26/26.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/28/28.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/23/23.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/1_destroy/1_destroy.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/29/29.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/3/3.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/16/16_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/13/13.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/17/17_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/7/7_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/3/3_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/26/26_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/13/13_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/7/7_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/12/12.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/22/22.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/12/12_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/17/17.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/1_destroy/1_destroy_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/10/10_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/29/29_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/15/15.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/10/10.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/4/4.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/26/26_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/9/9.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/15/15_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/5/5.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/11/11_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/30/30.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/22/22.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/AddressBuildUpGoal_Scene_03.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/6/6_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/1_destroy/1_destroy_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/7/7.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/24/24_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/11/11.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/4/4.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/28/28.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/8/8_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/14/14_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/15/15.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/13/13.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/28/28_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/13/13_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/13/13.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/21/21.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Decors/18/18_SkeletonData.asset
+Dependencies:
+- D:/Unity/m1/Assets/AssetBundles/Android/common

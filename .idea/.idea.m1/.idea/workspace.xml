@@ -1,0 +1,879 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a588eb3e-1c71-41cf-bfbf-576deb004cb9" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.m1/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.m1/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Infinity Code/Ultimate Editor Enhancer Settings/SceneHistory.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Plugins/Infinity Code/Ultimate Editor Enhancer Settings/SceneHistory.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/de/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/de/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/de/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/de/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/de/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/de/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/en/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/en/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/en/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/en/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/en/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/en/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/es/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/es/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/es/email.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/es/email.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/es/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/es/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/es/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/es/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/fr/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/fr/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/fr/email.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/fr/email.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/fr/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/fr/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/fr/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/fr/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/id/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/id/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/id/email.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/id/email.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/id/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/id/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/id/notification.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/id/notification.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/id/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/id/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/it/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/it/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/it/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/it/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/it/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/it/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ja/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ja/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ja/email.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ja/email.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ja/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ja/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ja/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ja/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ko/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ko/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ko/email.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ko/email.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ko/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ko/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ko/notification.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ko/notification.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ko/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ko/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/nl/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/nl/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/nl/email.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/nl/email.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/nl/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/nl/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/nl/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/nl/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pl/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pl/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pl/email.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pl/email.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pl/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pl/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pl/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pl/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pt/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pt/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pt/email.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pt/email.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pt/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pt/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pt/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/pt/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ru/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ru/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ru/email.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ru/email.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ru/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ru/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ru/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/ru/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/th/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/th/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/th/email.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/th/email.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/th/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/th/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/th/notification.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/th/notification.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/th/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/th/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/tr/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/tr/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/tr/email.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/tr/email.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/tr/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/tr/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/tr/notification.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/tr/notification.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/tr/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/tr/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/vi/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/vi/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/vi/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/vi/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/vi/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/vi/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/zhcn/common.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/zhcn/common.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/zhcn/email.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/zhcn/email.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/zhcn/item.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/zhcn/item.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/zhcn/notification.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/zhcn/notification.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/zhcn/tutorial.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Core/Localize/LocalizationData/zhcn/tutorial.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Item/Core/ItemRoleBase.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Item/Core/ItemRoleBase.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/UI/ItemInfo/Resources/ItemGrill.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/UI/ItemInfo/Resources/ItemGrill.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Resources/Collection/GamePlay/ItemMerge.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Resources/Collection/GamePlay/ItemMerge.asset" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DpaMonitoringSettings">
+    <option name="firstShow" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="mock:///Immediate Window" root0="FORCE_HIGHLIGHTING" />
+    <setting file="mock:///Immediate Window" root0="FORCE_HIGHLIGHTING" />
+    <setting file="mock:///Immediate Window" root0="FORCE_HIGHLIGHTING" />
+    <setting file="mock:///Immediate Window" root0="FORCE_HIGHLIGHTING" />
+    <setting file="mock:///Immediate Window" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/59bd7c40c082431db25e1e728ab6278946ae00/b4/05ce572a/ExceptionDispatchInfo.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/7b8172fcdd864e17924794813da717121f5e00/94/accd1f4c/Object.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Core/DesignPattern/Factory/DataPlayer.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Core/Modules/DataConfig/DataManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Core/Modules/UIModule/ScreenDontDestroyController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Core/Modules/UIModule/UIManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Editor/PSDImporter.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Editor/SpritePickerPopup.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/AssetBundles/AssetBundleAsset.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/Event/ButtonGateEventBase.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/Event/ButtonGateEventRaceBase.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/Event/EventDataModel.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/Event/EventMergeBase.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/Event/EventMergeTimeCollection.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/Event/EventSpawnButtonController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/Event/UIPrivewEventMergeBase.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/PlayerDataManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Account/Scripts/Controller/PlayerDataEvent.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Account/Scripts/Supabase/Controller/SupabaseGetDataUser.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Account/Scripts/Supabase/Data/PlayerAccountDataModel.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ChefsBook/Scripts/Controller/ButtonSelectTypeChefsBook.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ChefsBook/Scripts/Controller/ChefBookEventName.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ChefsBook/Scripts/Controller/ChefsBookController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ChefsBook/Scripts/Controller/ChefsBookManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ChefsBook/Scripts/Controller/ChefsStateType.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ChefsBook/Scripts/Controller/ItemChefsBook.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ChefsBook/Scripts/Controller/ListItemChefsBook.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ConfirmExpandItem/Scripts/Controller/ScreenConfirmExpandItemController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/DiscountGemRaw/Scripts/Data/DiscountGemRawCollection.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/DiscountGemRaw/Scripts/Data/DiscountGemRawData.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/DiscountGemRaw/Scripts/Data/PlayerDiscountGemRawData.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/DiscountGemRaw/Scripts/DiscountGemRawEvent.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/DiscountGemRaw/Scripts/ScreenDiscountGemRawController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GameCheat/Scripts/GameCheatController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Gameplay/GameplayController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Gameplay/InfoItem.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Gameplay/ObjectActiveByGamePlay.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Gameplay/OrderController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Gameplay/OrderEvent.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Interfaces/IGridData.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Item/Core.meta" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Item/Generator/ItemRoleGenerator.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Item/Services/ItemPresentationService.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Order/OrderTemplate.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/GameplayEvent.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Info/BubbleItemInfo.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Data/Item/ItemWildCardCollection.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Data/ItemInfoCheckUnlockItemCollection.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/HappinessExpress/Scripts/Data/HappinessData.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/HappinessExpress/Scripts/Data/HappinessExpressModel.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/HomeScene/Scripts/Controller/ButtonTestNoti.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/HomeScene/Scripts/Controller/HomeSceneEvent.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Inventory/Scripts/Controller/InventoryEvent.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ItemInfo/Scripts/Controller/ItemCookInfo.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ItemInfo/Scripts/Controller/PrefabsPlus.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ItemInfo/Scripts/Controller/PrefabsSpeedBoost.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ItemInfo/Scripts/Controller/ScreenItemInfoEvent.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/NewEquipment/Scripts/Controller/ButtonItemNewEquipment.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/OpenZoneBuildUpGoal/Scripts/Controller/BuildUpGoalNotif.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/OpenZoneBuildUpGoal/Scripts/Data/BuildUpGoal/BuildUpGoalManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/OpenZoneBuildUpGoal/Scripts/Data/BuildUpGoal/CameraDrag2D.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/OpenZoneBuildUpGoal/Scripts/Data/BuildUpGoal/PlayerBuildUpGoalDataManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/OpenningPack/Scripts/Data/OpenningPackModel.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/PetalPlateParty/Scritpts/Controller/ItemBlockPetalPlateParty.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/PetalPlateParty/Scritpts/Controller/PetalPlatePartyFactory.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/PetalPlateParty/Scritpts/Controller/ScreenPetalPlatePartyController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/PetalPlateParty/Scritpts/Data/PetalPlatePartyCollection.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/PetalPlateParty/Scritpts/Data/PetalPlatePartyData.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/PiggyBank/Scripts/Controller/PiggyBankTimeLogic.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Rating/Scripts/Data/RatingService.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/SaveFound/Scripts/Controller/ScreenSaveFoundController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/ScreenMaskChangeScene/Scripts/ScreenMaskChangeSceneController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/SpeedFeastRace/Scripts/Controller/CandidateDataSpeedFeastRace.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/SpeedFeastRace/Scripts/Controller/HandleRewardSpeedFeastRace.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/SpeedFeastRace/Scripts/Controller/ScreenSpeedFeastRaceController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/SpeedFeastRace/Scripts/Controller/SpeedFeastRaceService.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/SpeedFeastRace/Scripts/Data/SpeedFeastRaceData.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/StarterPack/Scripts/Controller/StarterPackService.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutBubbleController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutChargingController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutChefsBookController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutClickInfoNewEquipmentController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutGameMergeF1011Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome10Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome12Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome14Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome16Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome17Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome18Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome19Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome1Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome22Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome27Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome28Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome29Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome2Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome30Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome34Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome35Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome36Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome37Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome38Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome39Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome3Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome41Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome42Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome43Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome44Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome46Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome47Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome49Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome4Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome50Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome5Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutHome7Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutItemToolG10013Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutItemToolJ10033Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutItemToolJ10033_1011Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutMergeItemToolJ10033Controller.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Controller/TutUnlockLevelPassController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut10_1.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut10_2.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut11_1.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut11_2.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut12_2.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut13_1.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut14_1.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut3_7.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut4_1.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut5_1.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut5_2.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut5_3.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut5_4.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut7_1.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut7_2.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut9_0.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut9_1.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut9_2.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut9_3.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut9_4.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut9_5.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/TutClickInfoNewEquipment.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/TutGameDoneOrder2021.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/TutGameDoneOrderF1011.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/TutItemToolJ10033_1011.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/TutShopDailyGift.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/TutShopGetDailyGift.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/TutUnlockLevelPass.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut10_2View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut12_1View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut13_1View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut1_2View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut2_1View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut2_3View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut2_4View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut3_1View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut3_5View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut3_6View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut3_7View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut4_1View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut5_1View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut5_3View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut5_4View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut7_1View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut9_0View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut9_1View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/Tut9_3View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutChargingView.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutClickInfoNewEquipmentView.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutGameMergeD2021View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutGameMergeF1011View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutGaneDoneOrderD2021View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutHome17View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutHome22View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutHome23View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutHome24View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutHome27View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutHome29View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutHome30View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutHome31View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutHome32View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutHome38View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutItemToolG10013View.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutUnlockLevelPassView.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/VideoBonuses/Scripts/Controller/VideoBonusesEvent.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/WatchRateItemGen/Scripts/Controller/ScreenWatchRateItemGenController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.coplaydev.unity-mcp@55fe1a1db72a/Editor/Tools/Vfx/ManageVFX.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.cysharp.unitask@23c388847bcb/Runtime/CompilerServices/AsyncUniTaskVoidMethodBuilder.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.cysharp.unitask@23c388847bcb/Runtime/CompilerServices/StateMachineRunner.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.cysharp.unitask@23c388847bcb/Runtime/Internal/ContinuationQueue.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.cysharp.unitask@23c388847bcb/Runtime/UniTask.WhenAll.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.cysharp.unitask@23c388847bcb/Runtime/UniTaskExtensions.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.cysharp.unitask@23c388847bcb/Runtime/UniTaskScheduler.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.addressables@d929cbc70804/Runtime/AddressablesImpl.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.addressables@d929cbc70804/Runtime/ResourceManager/Util/MonoBehaviourCallbackHooks.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.services.levelplay@a07b7070b29b/Runtime/Api/LevelPlayRewardedAd.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@e375ff18e90f/Runtime/UGUI/EventSystem/ExecuteEvents.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@e375ff18e90f/Runtime/UGUI/EventSystem/UIBehaviour.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@e375ff18e90f/Runtime/UGUI/UI/Core/Button.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@e375ff18e90f/Runtime/UGUI/UI/Core/Image.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@e375ff18e90f/Runtime/UGUI/UI/Core/Layout/GridLayoutGroup.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@e375ff18e90f/Runtime/UGUI/UI/Core/Layout/LayoutRebuilder.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@e375ff18e90f/Runtime/UGUI/UI/Core/ScrollRect.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@e375ff18e90f/Runtime/UGUI/UI/Core/Text.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.uiextensions@35b9985bf238/Runtime/Scripts/Layout/RadialLayout.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.visualscripting@6279e2b7c485/Runtime/VisualScripting.Core/Cloning/Cloning.cs" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <McpServerCommand sourceId="UserConfigurationSource">
+      <option name="allowedToolsNames" />
+      <option name="enabled" value="true" />
+      <option name="name" value="" />
+      <option name="programPath" value="" />
+      <option name="arguments" value="" />
+      <option name="workingDirectory" value="" />
+      <envs />
+    </McpServerCommand>
+    <McpServerCommand sourceId="UserConfigurationSource">
+      <option name="allowedToolsNames" />
+      <option name="enabled" value="true" />
+      <option name="name" value="" />
+      <option name="programPath" value="" />
+      <option name="arguments" value="" />
+      <option name="workingDirectory" value="" />
+      <envs />
+    </McpServerCommand>
+  </component>
+  <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="31ZsH93tUiSrFnQHSC4FmNSHorK" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Attach to Unity Editor.Attach to Unity Editor.executor&quot;: &quot;Debug&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;XThreadsFramesViewSplitterKey&quot;: &quot;0.44596133&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;develop&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;junie.allowlist&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
+    <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
+      <option name="EXE_PATH" value="D:\Unity\6000.2.6f2\Editor\Unity.exe" />
+      <option name="PROGRAM_PARAMETERS" value="-projectPath D:\Unity\m1 -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="D:\Unity\m1" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="USE_EXTERNAL_CONSOLE" value="0" />
+      <option name="ENV_FILE_PATHS" value="" />
+      <option name="REDIRECT_INPUT_PATH" value="" />
+      <option name="PTY_MODE" value="Auto" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Unit Tests (batch mode)" type="RunUnityExe" factoryName="Unity Executable">
+      <option name="EXE_PATH" value="D:\Unity\6000.2.6f2\Editor\Unity.exe" />
+      <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath D:\Unity\m1 -testResults Logs/results.xml -logFile Logs/Editor.log -testPlatform EditMode -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="D:\Unity\m1" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="USE_EXTERNAL_CONSOLE" value="0" />
+      <option name="ENV_FILE_PATHS" value="" />
+      <option name="REDIRECT_INPUT_PATH" value="" />
+      <option name="PTY_MODE" value="Auto" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Attach to Unity Editor &amp; Play" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="UNITY_ATTACH_AND_PLAY" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost">
+      <option name="allowRunningInParallel" value="false" />
+      <option name="listenPortForConnections" value="false" />
+      <option name="pid" />
+      <option name="projectPathOnTarget" />
+      <option name="runtimes">
+        <list />
+      </option>
+      <option name="selectedOptions">
+        <list />
+      </option>
+      <option name="useMixedMode" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost">
+      <option name="allowRunningInParallel" value="false" />
+      <option name="listenPortForConnections" value="false" />
+      <option name="pid" />
+      <option name="projectPathOnTarget" />
+      <option name="runtimes">
+        <list />
+      </option>
+      <option name="selectedOptions">
+        <list />
+      </option>
+      <option name="useMixedMode" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Attach to" type="UnityDevicePlayer" factoryName="UnityAttachToDevicePlayer">
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a588eb3e-1c71-41cf-bfbf-576deb004cb9" name="Changes" comment="" />
+      <created>1755742841062</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755742841062</updated>
+      <workItem from="1755742842998" duration="77000" />
+      <workItem from="1755742932176" duration="18899000" />
+      <workItem from="1755829891116" duration="24194000" />
+      <workItem from="1756088556214" duration="20618000" />
+      <workItem from="1756178511951" duration="331000" />
+      <workItem from="1756178903539" duration="3640000" />
+      <workItem from="1756196053691" duration="8256000" />
+      <workItem from="1756261216580" duration="4822000" />
+      <workItem from="1756267044153" duration="14568000" />
+      <workItem from="1756348144155" duration="6596000" />
+      <workItem from="1756434592966" duration="702000" />
+      <workItem from="1756437216099" duration="19153000" />
+      <workItem from="1756872252913" duration="3819000" />
+      <workItem from="1756881567903" duration="13901000" />
+      <workItem from="1756952803466" duration="3074000" />
+      <workItem from="1756967512402" duration="15141000" />
+      <workItem from="1757039861305" duration="59000" />
+      <workItem from="1757039996409" duration="19158000" />
+      <workItem from="1757241933636" duration="6036000" />
+      <workItem from="1757333155597" duration="5103000" />
+      <workItem from="1757399856676" duration="7741000" />
+      <workItem from="1757407890316" duration="4974000" />
+      <workItem from="1757470746161" duration="13597000" />
+      <workItem from="1757556998970" duration="11856000" />
+      <workItem from="1757577326975" duration="10820000" />
+      <workItem from="1757644052689" duration="851000" />
+      <workItem from="1757903209006" duration="286000" />
+      <workItem from="1757903507861" duration="21394000" />
+      <workItem from="1758075624913" duration="19833000" />
+      <workItem from="1758177836170" duration="7862000" />
+      <workItem from="1758248261716" duration="14822000" />
+      <workItem from="1758352990721" duration="13396000" />
+      <workItem from="1758434845950" duration="18826000" />
+      <workItem from="1758507822095" duration="10326000" />
+      <workItem from="1758687570420" duration="7129000" />
+      <workItem from="1758701276888" duration="12752000" />
+      <workItem from="1758768082094" duration="828000" />
+      <workItem from="1758769020959" duration="6096000" />
+      <workItem from="1758775593667" duration="5034000" />
+      <workItem from="1758785869331" duration="15721000" />
+      <workItem from="1758852821192" duration="3278000" />
+      <workItem from="1758857706986" duration="22861000" />
+      <workItem from="1758961869626" duration="3287000" />
+      <workItem from="1759050884327" duration="9523000" />
+      <workItem from="1759112377936" duration="2449000" />
+      <workItem from="1759115119688" duration="3251000" />
+      <workItem from="1759215388179" duration="7789000" />
+      <workItem from="1759285892594" duration="21342000" />
+      <workItem from="1759313881018" duration="2586000" />
+      <workItem from="1759373854692" duration="19805000" />
+      <workItem from="1759400801562" duration="2737000" />
+      <workItem from="1759458102027" duration="13840000" />
+      <workItem from="1759718519271" duration="208000" />
+      <workItem from="1759718745922" duration="5389000" />
+      <workItem from="1759724403522" duration="5954000" />
+      <workItem from="1759737968236" duration="10240000" />
+      <workItem from="1759808236980" duration="2371000" />
+      <workItem from="1759891065088" duration="20005000" />
+      <workItem from="1759976360640" duration="4859000" />
+      <workItem from="1759995219222" duration="93000" />
+      <workItem from="1759995326693" duration="4850000" />
+      <workItem from="1760000618971" duration="10721000" />
+      <workItem from="1760065195716" duration="1557000" />
+      <workItem from="1760068143414" duration="324000" />
+      <workItem from="1760260746605" duration="6000" />
+      <workItem from="1760260803524" duration="3102000" />
+      <workItem from="1760322786378" duration="1030000" />
+      <workItem from="1760329385410" duration="7870000" />
+      <workItem from="1760343771584" duration="8471000" />
+      <workItem from="1760409023057" duration="6695000" />
+      <workItem from="1760495039598" duration="11421000" />
+      <workItem from="1760516621071" duration="619000" />
+      <workItem from="1760608185287" duration="12440000" />
+      <workItem from="1760674949927" duration="228000" />
+      <workItem from="1760676938797" duration="14895000" />
+      <workItem from="1761013056270" duration="11129000" />
+      <workItem from="1761032039006" duration="51000" />
+      <workItem from="1761032165763" duration="8117000" />
+      <workItem from="1761042906107" duration="680000" />
+      <workItem from="1761100345590" duration="10292000" />
+      <workItem from="1761118150588" duration="14204000" />
+      <workItem from="1761188470859" duration="4851000" />
+      <workItem from="1761274179459" duration="538000" />
+      <workItem from="1761274742587" duration="38000" />
+      <workItem from="1761274852866" duration="2929000" />
+      <workItem from="1761277988717" duration="1280000" />
+      <workItem from="1761281947317" duration="182000" />
+      <workItem from="1761288615579" duration="7541000" />
+      <workItem from="1761296224862" duration="489000" />
+      <workItem from="1761296754343" duration="592000" />
+      <workItem from="1761536145944" duration="3288000" />
+      <workItem from="1761557871614" duration="1001000" />
+      <workItem from="1761572961822" duration="4924000" />
+      <workItem from="1761615549958" duration="2043000" />
+      <workItem from="1761623121419" duration="4755000" />
+      <workItem from="1761634557634" duration="7953000" />
+      <workItem from="1761642766956" duration="4646000" />
+      <workItem from="1761652140222" duration="2065000" />
+      <workItem from="1761730139900" duration="70000" />
+      <workItem from="1761730247157" duration="6186000" />
+      <workItem from="1761738308050" duration="1991000" />
+      <workItem from="1761790148142" duration="10943000" />
+      <workItem from="1761806881249" duration="12275000" />
+      <workItem from="1761822482873" duration="3230000" />
+      <workItem from="1761826940956" duration="788000" />
+      <workItem from="1761836015803" duration="2369000" />
+      <workItem from="1761877864345" duration="7925000" />
+      <workItem from="1761892775277" duration="9742000" />
+      <workItem from="1761903506584" duration="6507000" />
+      <workItem from="1762136823833" duration="1012000" />
+      <workItem from="1762140068136" duration="4438000" />
+      <workItem from="1762152042179" duration="621000" />
+      <workItem from="1762155146107" duration="8346000" />
+      <workItem from="1762179818148" duration="3773000" />
+      <workItem from="1762222780722" duration="3467000" />
+      <workItem from="1762226397625" duration="4301000" />
+      <workItem from="1762231105698" duration="82000" />
+      <workItem from="1762231219298" duration="53000" />
+      <workItem from="1762231551951" duration="20356000" />
+      <workItem from="1762261566403" duration="5428000" />
+      <workItem from="1762309157720" duration="2060000" />
+      <workItem from="1762312779316" duration="2791000" />
+      <workItem from="1762318218410" duration="1745000" />
+      <workItem from="1762324568507" duration="9231000" />
+      <workItem from="1762353447802" duration="844000" />
+      <workItem from="1762427314881" duration="420000" />
+      <workItem from="1762440439849" duration="1824000" />
+      <workItem from="1762483542278" duration="3092000" />
+      <workItem from="1762487485729" duration="1746000" />
+      <workItem from="1762519581943" duration="1065000" />
+      <workItem from="1762741065851" duration="345000" />
+      <workItem from="1762762731663" duration="2193000" />
+      <workItem from="1762765599952" duration="12610000" />
+      <workItem from="1762780940957" duration="1840000" />
+      <workItem from="1762832088068" duration="14580000" />
+      <workItem from="1762850826562" duration="1682000" />
+      <workItem from="1762920960794" duration="309000" />
+      <workItem from="1763037931382" duration="649000" />
+      <workItem from="1763087030274" duration="2473000" />
+      <workItem from="1763108387124" duration="4974000" />
+      <workItem from="1763450181914" duration="1599000" />
+      <workItem from="1763556077097" duration="4179000" />
+      <workItem from="1763692028906" duration="23731000" />
+      <workItem from="1763883267094" duration="2061000" />
+      <workItem from="1764052796419" duration="3788000" />
+      <workItem from="1764058808379" duration="175000" />
+      <workItem from="1764059889916" duration="1225000" />
+      <workItem from="1764066764723" duration="1672000" />
+      <workItem from="1764124432094" duration="2857000" />
+      <workItem from="1764128117529" duration="86000" />
+      <workItem from="1764128463044" duration="2700000" />
+      <workItem from="1764232242350" duration="2626000" />
+      <workItem from="1764240802066" duration="1623000" />
+      <workItem from="1764298356378" duration="5968000" />
+      <workItem from="1764311486864" duration="6613000" />
+      <workItem from="1764318972046" duration="96000" />
+      <workItem from="1764557168699" duration="11136000" />
+      <workItem from="1764575286897" duration="6314000" />
+      <workItem from="1764582039377" duration="6213000" />
+      <workItem from="1764590440657" duration="167000" />
+      <workItem from="1764590683778" duration="1181000" />
+      <workItem from="1764592004062" duration="216000" />
+      <workItem from="1764592463677" duration="86000" />
+      <workItem from="1764592622462" duration="275000" />
+      <workItem from="1764592953684" duration="27000" />
+      <workItem from="1764669277160" duration="759000" />
+      <workItem from="1764728358779" duration="4126000" />
+      <workItem from="1764815089551" duration="12962000" />
+      <workItem from="1764840657763" duration="2619000" />
+      <workItem from="1764916393313" duration="3285000" />
+      <workItem from="1765098017921" duration="2684000" />
+      <workItem from="1765178033031" duration="240000" />
+      <workItem from="1765179249675" duration="777000" />
+      <workItem from="1765181405897" duration="7033000" />
+      <workItem from="1765195224514" duration="13888000" />
+      <workItem from="1765335556427" duration="2190000" />
+      <workItem from="1765426344432" duration="1570000" />
+      <workItem from="1765428468841" duration="24000" />
+      <workItem from="1765428665113" duration="3703000" />
+      <workItem from="1765447010555" duration="233000" />
+      <workItem from="1765448417233" duration="681000" />
+      <workItem from="1765507063709" duration="100000" />
+      <workItem from="1765507241020" duration="1787000" />
+      <workItem from="1765509123594" duration="50000" />
+      <workItem from="1765509318233" duration="7365000" />
+      <workItem from="1765525838677" duration="41000" />
+      <workItem from="1765525903192" duration="3464000" />
+      <workItem from="1765614173887" duration="1905000" />
+      <workItem from="1765624118870" duration="2508000" />
+      <workItem from="1765631135578" duration="1320000" />
+      <workItem from="1765703592164" duration="6350000" />
+      <workItem from="1765938134772" duration="66000" />
+      <workItem from="1765938228173" duration="3093000" />
+      <workItem from="1765975591413" duration="2655000" />
+      <workItem from="1766025863229" duration="1640000" />
+      <workItem from="1766028295806" duration="19821000" />
+      <workItem from="1766116682011" duration="160000" />
+      <workItem from="1766116866563" duration="3249000" />
+      <workItem from="1766376642328" duration="11595000" />
+      <workItem from="1766398502099" duration="4208000" />
+      <workItem from="1766457823962" duration="1446000" />
+      <workItem from="1766460855751" duration="3726000" />
+      <workItem from="1766472598265" duration="2235000" />
+      <workItem from="1766476982461" duration="875000" />
+      <workItem from="1766479835329" duration="2033000" />
+      <workItem from="1766485852258" duration="2123000" />
+      <workItem from="1766559834692" duration="17420000" />
+      <workItem from="1766629631499" duration="8097000" />
+      <workItem from="1766720443226" duration="1842000" />
+      <workItem from="1766992504600" duration="277000" />
+      <workItem from="1766998440191" duration="2951000" />
+      <workItem from="1767067572349" duration="5011000" />
+      <workItem from="1767151192184" duration="2004000" />
+      <workItem from="1767325135952" duration="3778000" />
+      <workItem from="1767614956773" duration="1511000" />
+      <workItem from="1767683821783" duration="2541000" />
+      <workItem from="1767687536782" duration="3059000" />
+      <workItem from="1767692512071" duration="1467000" />
+      <workItem from="1767694398069" duration="1875000" />
+      <workItem from="1767769778274" duration="6266000" />
+      <workItem from="1767838553926" duration="6767000" />
+      <workItem from="1767857132055" duration="328000" />
+      <workItem from="1767927076500" duration="2181000" />
+      <workItem from="1768191740872" duration="14605000" />
+      <workItem from="1768301326056" duration="3641000" />
+      <workItem from="1768359202245" duration="777000" />
+      <workItem from="1768398742557" duration="3101000" />
+      <workItem from="1768443509752" duration="2420000" />
+      <workItem from="1768530905870" duration="1567000" />
+      <workItem from="1768536261537" duration="20036000" />
+      <workItem from="1768638423480" duration="21010000" />
+      <workItem from="1768805311713" duration="17157000" />
+      <workItem from="1768971613543" duration="50939000" />
+      <workItem from="1770286495363" duration="6835000" />
+      <workItem from="1770343908091" duration="3879000" />
+      <workItem from="1770366692180" duration="3100000" />
+      <workItem from="1770642677364" duration="2928000" />
+      <workItem from="1770696553296" duration="2901000" />
+      <workItem from="1770778190843" duration="2836000" />
+      <workItem from="1771605406326" duration="3334000" />
+      <workItem from="1771921643563" duration="1693000" />
+      <workItem from="1772076603272" duration="5373000" />
+      <workItem from="1772166071777" duration="5840000" />
+      <workItem from="1772436325241" duration="907000" />
+      <workItem from="1772524691146" duration="4652000" />
+      <workItem from="1772590481774" duration="2412000" />
+      <workItem from="1772593659753" duration="3759000" />
+      <workItem from="1772701024061" duration="2854000" />
+      <workItem from="1772782315049" duration="8200000" />
+      <workItem from="1772954564396" duration="1115000" />
+      <workItem from="1773026386380" duration="1689000" />
+      <workItem from="1773200083949" duration="13788000" />
+      <workItem from="1773576936584" duration="8453000" />
+      <workItem from="1773887984309" duration="884000" />
+      <workItem from="1773889032286" duration="1373000" />
+      <workItem from="1773890531016" duration="18108000" />
+      <workItem from="1774288418726" duration="3746000" />
+      <workItem from="1774336018094" duration="8834000" />
+      <workItem from="1774404509504" duration="11075000" />
+      <workItem from="1774442869164" duration="2616000" />
+      <workItem from="1774513667847" duration="13664000" />
+      <workItem from="1774600325160" duration="11081000" />
+      <workItem from="1774851699910" duration="3408000" />
+      <workItem from="1774860823717" duration="594000" />
+      <workItem from="1774863531324" duration="2319000" />
+      <workItem from="1774928729340" duration="1954000" />
+      <workItem from="1774939568127" duration="2911000" />
+      <workItem from="1775127756235" duration="1291000" />
+      <workItem from="1775234450692" duration="3891000" />
+      <workItem from="1775490881746" duration="3296000" />
+      <workItem from="1775546818552" duration="7328000" />
+      <workItem from="1775555963540" duration="719000" />
+      <workItem from="1775619850175" duration="8007000" />
+      <workItem from="1775639644236" duration="908000" />
+      <workItem from="1775652996460" duration="7093000" />
+      <workItem from="1775665719531" duration="2978000" />
+      <workItem from="1775903412445" duration="19690000" />
+      <workItem from="1776072226134" duration="3013000" />
+      <workItem from="1776136268445" duration="4118000" />
+      <workItem from="1776222067248" duration="1638000" />
+      <workItem from="1776308085351" duration="17032000" />
+      <workItem from="1776745283196" duration="902000" />
+      <workItem from="1776753307041" duration="2720000" />
+      <workItem from="1776911071441" duration="711000" />
+      <workItem from="1776912244815" duration="1691000" />
+      <workItem from="1778053270008" duration="1340000" />
+      <workItem from="1778156623915" duration="17869000" />
+      <workItem from="1778323313155" duration="7363000" />
+      <workItem from="1778387432289" duration="613000" />
+      <workItem from="1778484915325" duration="4094000" />
+      <workItem from="1778513142113" duration="2169000" />
+      <workItem from="1778576193556" duration="1892000" />
+      <workItem from="1778646780766" duration="2741000" />
+      <workItem from="1778669131173" duration="781000" />
+      <workItem from="1778726342584" duration="346000" />
+      <workItem from="1778755190241" duration="968000" />
+      <workItem from="1778771499087" duration="636000" />
+      <workItem from="1779247561340" duration="349000" />
+      <workItem from="1779335052808" duration="376000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnitTestsCoverage.Settings">
+    <option name="coveragePercentColumnWidth" value="75" />
+    <option name="sortOrder" value="DESCENDING" />
+    <option name="sortedColumn" value="1" />
+    <option name="symbolColumnWidth" value="75" />
+    <coverage-tree-state>
+      <expand>
+        <path>
+          <item name="rootNode" type="c53c71d1:RiderDotCoverCoverageTreeModel$RootNode" />
+          <item name="Total 0% 149990/149990" type="8b8fad3a:RiderDotCoverCoverageTreeNode" />
+        </path>
+      </expand>
+      <select />
+    </coverage-tree-state>
+  </component>
+  <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
+  <component name="UnityProjectConfiguration" hasMinimizedUI="true" />
+  <component name="UnityProjectDiscoverer">
+    <option name="hasUnityReference" value="true" />
+    <option name="unityProject" value="true" />
+    <option name="unityProjectFolder" value="true" />
+  </component>
+  <component name="UnityUnitTestConfiguration" currentTestLauncher="Both" />
+  <component name="UnknownFeatures">
+    <option featureType="dependencySupport" implementationName="dotnet:NSubstitute" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Controller/Order/OrderTemplate.cs</url>
+          <line>200</line>
+          <properties documentPath="D:\Fork\m1\Assets\_Project\Features\_Gameplay\Controller\Order\OrderTemplate.cs" containingFunctionPresentation="Method 'Claim'" />
+          <option name="timeStamp" value="149" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Item/ItemService.cs</url>
+          <line>331</line>
+          <properties documentPath="D:\Unity\m1\Assets\_Project\Features\UI\GamePlay\Scripts\Controller\Controller\Item\ItemService.cs" containingFunctionPresentation="Method 'SwapItems'" />
+          <option name="timeStamp" value="402" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Item/ItemService.cs</url>
+          <line>325</line>
+          <properties documentPath="D:\Unity\m1\Assets\_Project\Features\UI\GamePlay\Scripts\Controller\Controller\Item\ItemService.cs" containingFunctionPresentation="Method 'SwapItems'" />
+          <option name="timeStamp" value="403" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Scripts/Controller/Controller/Item/ItemService.cs</url>
+          <line>155</line>
+          <properties documentPath="D:\Unity\m1\Assets\_Project\Features\UI\GamePlay\Scripts\Controller\Controller\Item\ItemService.cs" containingFunctionPresentation="Method 'ExpandItemToMultiple'" />
+          <option name="timeStamp" value="492" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/Systems/PurchaseManager.cs</url>
+          <line>74</line>
+          <properties documentPath="D:\Unity\m1\Assets\_Project\Features\Systems\PurchaseManager.cs" containingFunctionPresentation="Method 'PurchaseOffline'">
+            <startOffsets>
+              <option value="2766" />
+            </startOffsets>
+            <endOffsets>
+              <option value="2815" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="666" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/BattlePass/Scripts/Controller/BattlePassItemPreviewController.cs</url>
+          <line>84</line>
+          <properties documentPath="D:\UnityProject\m1\Assets\_Project\Features\UI\BattlePass\Scripts\Controller\BattlePassItemPreviewController.cs" containingFunctionPresentation="Method 'SetupRewardIcons'" />
+          <option name="timeStamp" value="731" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/Systems/AssetBundles/AssetBundleManager.cs</url>
+          <line>250</line>
+          <properties documentPath="C:\Users\Admin\UnityProject\m1\Assets\_Project\Features\Systems\AssetBundles\AssetBundleManager.cs" containingFunctionPresentation="Method 'GetAssetFromBundle'" />
+          <option name="timeStamp" value="736" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/Shop/Store/Scripts/Data/PlayerShop.cs</url>
+          <line>449</line>
+          <properties documentPath="C:\Users\Admin\UnityProject\m1\Assets\_Project\Features\UI\Shop\Store\Scripts\Data\PlayerShop.cs" containingFunctionPresentation="Method 'GetResourceDailyDealsPack'" />
+          <option name="timeStamp" value="747" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Visual/ArtAsset/Resources/Reward_Shop_View/RewardsShopView.cs</url>
+          <line>43</line>
+          <properties documentPath="C:\Users\Admin\UnityProject\m1\Assets\_Project\Visual\ArtAsset\Resources\Reward_Shop_View\RewardsShopView.cs" containingFunctionPresentation="Method 'InitOrUpdateView'" />
+          <option name="timeStamp" value="748" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut9_1.cs</url>
+          <line>27</line>
+          <properties documentPath="D:\Unity\m1\Assets\_Project\Features\UI\Tutorials\Scripts\Data\Tut9_1.cs" containingFunctionPresentation="Method 'Execute'" />
+          <option name="timeStamp" value="752" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/Data/Tut9_2.cs</url>
+          <line>25</line>
+          <properties documentPath="D:\Unity\m1\Assets\_Project\Features\UI\Tutorials\Scripts\Data\Tut9_2.cs" containingFunctionPresentation="Method 'Execute'" />
+          <option name="timeStamp" value="753" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/BuyCurrency/Scripts/Controller/BuyCurrencyController.cs</url>
+          <line>103</line>
+          <properties documentPath="D:\Unity\m1\Assets\_Project\Features\UI\BuyCurrency\Scripts\Controller\BuyCurrencyController.cs" containingFunctionPresentation="Method 'LoadData'" />
+          <option name="timeStamp" value="758" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/BuyCurrency/Scripts/Controller/BuyCurrencyController.cs</url>
+          <line>122</line>
+          <properties documentPath="D:\Unity\m1\Assets\_Project\Features\UI\BuyCurrency\Scripts\Controller\BuyCurrencyController.cs" containingFunctionPresentation="Method 'UpdateUI'" />
+          <option name="timeStamp" value="759" />
+        </line-breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.NullReferenceException" breakIfHandledByUserCode="true" breakIfUnhandled="false" isInternal="false" displayValue="NullReferenceException" namespaceName="System">
+            <option name="internal" value="false" />
+          </properties>
+          <option name="timeStamp" value="499" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+    <pin-to-top-manager>
+      <pinned-members>
+        <PinnedItemInfo parentTag="Type#SlotBoardData" memberName="Position" />
+        <PinnedItemInfo parentTag="Type#PlayerGameplayData" memberName="SlotStates" />
+        <PinnedItemInfo parentTag="Type#System.Collections.Generic.KeyValuePair`2" memberName="Value" />
+        <PinnedItemInfo parentTag="Type#ItemMerge" memberName="levelItem" />
+        <PinnedItemInfo parentTag="Type#RateType" memberName="rateType" />
+        <PinnedItemInfo parentTag="Type#RateType" memberName="items" />
+        <PinnedItemInfo parentTag="Type#DataPlayerBaseGeneric`1" memberName="dataBase" />
+      </pinned-members>
+    </pin-to-top-manager>
+    <watches-manager>
+      <configuration name="UNITY_DEBUG_RUN_CONFIGURATION">
+        <watch expression="type" />
+      </configuration>
+    </watches-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

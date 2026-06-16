@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.6f2
+CRC: 1973343924
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 76885b5e933b2e21bb2c880868e59f16
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 4caec809ea790faab4d7e02cb15a3432
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: f7e5070d4a5d01d20ed3e590c6439f3a
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 687078895
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/_Project/Features/UI/NotEnoughCurrency/not_enough_currency.spriteatlas
+Dependencies: []

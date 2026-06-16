@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: notification
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - noti_energy_title
+    - noti_energy_content
+    - noti_new_day_title
+    - noti_new_day_content
+    - noti_lunch_title
+    - noti_lunch_content
+    - noti_dinner_title
+    - noti_dinner_content
+    - noti_recall3_title
+    - noti_recall3_content
+    - noti_recall7_title
+    - noti_recall7_content
+    - noti_starter_pack_title
+    - noti_starter_pack_content
+    - noti_special_pack_title
+    - noti_special_pack_content
+    - noti_piggy_bank_title
+    - noti_piggy_bank_content
+    - noti_tool_done_title
+    - noti_tool_done_content
+    values:
+    - Die Energie ist voll
+    - Deine Energie ist wieder voll da. Packen wir's an!
+    - Ein neuer Tag ist angebrochen
+    - "Ein neuer Tag ist angebrochen. Zeit, das Restaurant zu \xF6ffnen!"
+    - Unser Kunde wartet.
+    - Die Kunden sind sehr hungrig und warten darauf, dass wir ihnen das Mittagessen
+      servieren. Los geht's!
+    - Was sollen wir heute Abend machen?
+    - "Lasst uns die Nachtschicht beginnen und die hungrigen M\xE4gen f\xFCllen!"
+    - Der Kunde wartet noch auf Sie.
+    - "Zur\xFCck ins Restaurant! Die Kunden brauchen dich, und wir brauchen dich
+      auch!"
+    - Bitte kommen Sie wieder!
+    - Das Restaurant kann ohne Sie nicht funktionieren. Bitte kommen Sie wieder.
+    - "Das Angebot l\xE4uft demn\xE4chst ab."
+    - Sichern Sie sich diese Angebote schnell, bevor sie in 15 Minuten ablaufen!
+    - Die Chance schwindet.
+    - Lassen Sie sich diese tollen Angebote nicht entgehen! Letzte Chance, nur noch
+      15 Minuten!
+    - Piggy ist im Begriff zu verschwinden.
+    - "Die Sch\xE4tze im Sparschwein sind bald vergriffen. Schnapp sie dir schnell,
+      solange sie noch zum Schn\xE4ppchenpreis erh\xE4ltlich sind!"
+    - Das Gericht ist fertig.
+    - Das Gericht ist servierfertig. Probieren Sie es doch mal!

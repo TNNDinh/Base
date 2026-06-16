@@ -1,0 +1,16 @@
+43.png
+size:2332,1948
+filter:Linear,Linear
+pma:true
+Hue/Saturation 5
+bounds:2,2,1944,967
+offsets:68,63,2071,1031
+rotate:90
+Layer 1
+bounds:971,186,1760,857
+offsets:1,2,1762,861
+rotate:90
+Layer 78 copy 3
+bounds:1830,34,1912,497
+offsets:5,89,1922,590
+rotate:90

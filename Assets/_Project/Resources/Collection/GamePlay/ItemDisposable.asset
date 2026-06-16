@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8eceb4178639e2d41bee02ad92a7f9f8, type: 3}
+  m_Name: ItemDisposable
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDisposableCollection
+  dataGroup:
+  - id: 00122052
+    gemToDone:
+      resType: 0
+      resId: 0
+      resNumber: 0
+      customValue: []
+    timeTool: 0
+  - id: 001202
+    gemToDone:
+      resType: 0
+      resId: 0
+      resNumber: 0
+      customValue: []
+    timeTool: 0
+  ItemDisposableCache:
+    keys:
+    - 00122052
+    - 001202
+    values:
+    - id: 00122052
+      gemToDone:
+        resType: 0
+        resId: 0
+        resNumber: 0
+        customValue: []
+      timeTool: 0
+    - id: 001202
+      gemToDone:
+        resType: 0
+        resId: 0
+        resNumber: 0
+        customValue: []
+      timeTool: 0

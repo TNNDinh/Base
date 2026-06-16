@@ -1,0 +1,44 @@
+15.png
+size:759,1640
+filter:Linear,Linear
+pma:true
+condiment caddy_back
+bounds:630,1323,139,118
+offsets:1,1,142,120
+rotate:90
+condiment caddy_front
+bounds:630,1181,140,92
+offsets:1,1,142,94
+rotate:90
+food_cart
+bounds:2,917,626,721
+offsets:2,1,636,723
+food_cart_shadow
+bounds:2,2,752,324
+offsets:1,1,759,328
+glow
+bounds:2,328,587,587
+offsets:50,50,687,687
+sauce
+bounds:591,360,26,79
+offsets:1,1,28,81
+rotate:90
+sauce2
+bounds:672,360,26,79
+offsets:1,1,28,81
+rotate:90
+side rack
+bounds:630,1464,174,127
+offsets:1,1,176,129
+rotate:90
+side rack2
+bounds:591,738,177,162
+offsets:1,1,180,164
+rotate:90
+side rack_shadpw
+bounds:591,388,348,119
+offsets:9,2,365,141
+rotate:90
+star1
+bounds:630,1072,85,107
+offsets:21,11,128,128

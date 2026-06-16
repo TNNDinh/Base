@@ -1,0 +1,460 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: common
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - piggy_bank_des
+    - battle_pass_pack
+    - buy_booster
+    - remove_ads_bundle
+    - golden_bundle
+    - platinum_bundle
+    - diamond_bundle
+    - value
+    - remove_ads
+    - active
+    - unlock_feature
+    - spin_1x
+    - spin_10x
+    - add_one_spin_extra
+    - receive
+    - lucky_spin_minute
+    - battle_pass_bonus_exp
+    - online_reward_des
+    - claim_all
+    - rating_5_star
+    - rating_below_5_star
+    - rating_content_google
+    - rating_late
+    - lucky_spin_fill
+    - coming_soon
+    - bonus_silver_key
+    - bonus_silver_key_content
+    - home
+    - shop
+    - unlock_booster
+    - setting
+    - noads_content
+    - got_it
+    - require_reach_stage
+    - rating_thanks
+    - not_enough_resource
+    - tap_to_play
+    - chain_pack
+    - lucky_spin_x2
+    - claim
+    - level
+    - win_streak_bonus
+    - settings
+    - replay
+    - exit
+    - rate_us
+    - battle_royale_level_require
+    - levels
+    - players
+    - reward
+    - fail_pack
+    - continue_with
+    - avatar
+    - avatar_select
+    - frame
+    - decs_no_ads_1
+    - decs_no_ads_2
+    - decs_no_ads_3
+    - battle_pass_free
+    - vibrate
+    - sound
+    - music
+    - version
+    - bonus
+    - currency_11
+    - currency_1
+    - battle_pass_desc
+    - accept_button
+    - battle_pass_info
+    - unlock_new_feature
+    - unlock_new_features
+    - battle_royale_win_note
+    - chain_pack_desc
+    - no_ads
+    - new_feature
+    - warning_lost_streak
+    - warning_lost_streak_and_fail_event
+    - lost_streak
+    - you_win
+    - reward_share
+    - cancel_button
+    - piggy_bank
+    - bonus_reward
+    - claim_previous_first
+    - internet_please
+    - require_internet_title
+    - purchase_fail
+    - rating_content_apple
+    - daily_reward_cooldown
+    - noti_daily_reward_title
+    - noti_daily_reward_content
+    - noti_next_day
+    - noti_next_day_content
+    - remove_ads_purchased
+    - cannot_spin
+    - piggy_bank_need_min_points
+    - booster_offer
+    - infinite_heart
+    - task
+    - renovation_task
+    - star_chest
+    - renovationtask
+    - done
+    - close
+    - locked
+    - check_its_infor
+    - inventory
+    - days
+    - daily_gift
+    - desc_daily_gift
+    - ok
+    - mystery_gift
+    - new_equipment
+    - confirm
+    - more_energy
+    - new_items
+    - lv
+    - rating
+    - and
+    - can_produce
+    - obtained_from
+    - no
+    - des_sell_rare_item
+    - do_not_have_empty_slot
+    - daily_deals
+    - language
+    - notification
+    - manage_account
+    - term_of_use
+    - privacy_policy
+    - support
+    - email
+    - change_name_success
+    - edit_name
+    - congratulations
+    - yes
+    - cancel
+    - how_to_make
+    - tap_to_continue
+    - order_mania
+    - order_mania_des
+    - contains
+    - view
+    - left
+    - store
+    - tap_to_claim
+    - merge_with_extra_fun
+    - purchase_succesful
+    - play
+    - get_more_currency
+    - refreshes_in
+    - free
+    - current_name
+    - enter_your_name
+    - should_be
+    - change
+    - sort_tut_tittle
+    - sort_tut_des_1
+    - sort_tut_des_2
+    - sort_tut_des_3
+    - video_bonuses
+    - level_pass
+    - activate
+    - unlock
+    - sort_tut_item_tool_tittle
+    - sort_tut_item_tool_des_1
+    - sort_tut_item_tool_des_2
+    - sort_tut_item_tool_des_3
+    - ads_not_ready
+    - not_enough
+    - not_enough_des
+    - enjoy_the_benefits
+    - remove
+    - renew
+    - how_to_play
+    - save_found
+    - save_found_des
+    - device_save
+    - online_save
+    - des_confirm_account
+    - des_confirm_data_server
+    - go
+    - video_bonuses_des
+    - get_all_without_ads
+    - best_offer
+    - backup_data_warning_title
+    - backup_data_warning
+    - login_restore_confirm
+    - title_confirm_sell_item
+    - confirm_remove_bubble
+    - renovation_completed_des
+    - start_now
+    - skip
+    - login_syncing_data
+    - login_sync_data_done
+    - login_sync_data_fail
+    - use_it_to_produce
+    - downloading
+    - have_chest_cooling_down
+    - new
+    - loading
+    - new_restaurants
+    - go_to_store
+    - need_to_upgrade
+    - name_cannot_empty
+    - energy_pack_desc
+    - tool_cook_cannot_add_self
+    - charging
+    - full_inventory
+    - id_copied
+    - level_up
+    - piggy_bank_des_2
+    - congratulations!
+    - des_expand_item
+    values:
+    - "Skarbonka pe\u0142na! Kup teraz i oszcz\u0119d\u017A na diamentach!"
+    - "Przepustka na kaw\u0119"
+    - Kup Booster
+    - "Usu\u0144 pakiet reklam"
+    - "Z\u0142oty Pakiet"
+    - Pakiet Platynowy
+    - Pakiet diamentowy
+    - "{0}% warto\u015Bci"
+    - "Usu\u0144 reklamy"
+    - Aktywny
+    - "Odblokuj funkcj\u0119"
+    - "Obr\xF3t x1"
+    - "Obr\xF3t x1"
+    - "Dodaj 1 dodatkowy obr\xF3t"
+    - "Odbiera\u0107"
+    - '{0} minut'
+    - bonusowy PD Coffee Pass
+    - "B\u0105d\u017A online i odbieraj nagrody!"
+    - "Zdob\u0105d\u017A wszystko"
+    - "Wska\u017Anik"
+    - Nie teraz
+    - "Podoba Ci si\u0119 ta gra? Zostaw nam recenzj\u0119."
+    - "Kliknij, aby zamkn\u0105\u0107"
+    - Natychmiastowe roszczenie
+    - "Ju\u017C wkr\xF3tce"
+    - "Bonusowe z\u0142oto"
+    - "Od poziomu 30 otrzymasz <color=#ffdf46>100</color> z\u0142ota za ka\u017Cdym
+      razem, gdy awansujesz na wy\u017Cszy poziom"
+    - Dom
+    - Sklep
+    - Odblokuj wzmacniacz
+    - Ustawienia
+    - "Usu\u0144 obowi\u0105zkowe reklamy i banery reklamowe"
+    - "Zrozumia\u0142em"
+    - "Osi\u0105gnij etap {0}"
+    - "Dzi\u0119kuj\u0119 za ocen\u0119"
+    - "Za ma\u0142o zasob\xF3w"
+    - "Dotknij, aby odtworzy\u0107"
+    - "Pakiety \u0142a\u0144cuchowe"
+    - "Podw\xF3jny pakiet nagr\xF3d"
+    - Prawo
+    - Poziom {0}
+    - "{0}% z\u0142ota"
+    - Ustawienia
+    - "Powt\xF3rna rozgrywka"
+    - "Wyj\u015Bcie"
+    - "Oce\u0144 nas"
+    - "Uko\u0144cz {0} poziom\xF3w!"
+    - Poziom
+    - Gracze
+    - Nagroda
+    - Pakiet zaopatrzenia
+    - Kontynuuj z
+    - Awatara
+    - Wybierz awatar
+    - Rama
+    - "Usu\u0144 obowi\u0105zkowe reklamy"
+    - "Usu\u0144 dolne banery reklamowe"
+    - Zachowaj opcjonalne reklamy w zamian za nagrody
+    - "Bezp\u0142atny"
+    - "Wibrowa\u0107"
+    - "D\u017Awi\u0119k"
+    - Muzyka
+    - wersja
+    - Premia
+    - Nieograniczone serca
+    - "Z\u0142oto"
+    - "Ulepszaj sw\xF3j Coffee Pass, wykonuj\u0105c codzienne zadania i odkryj bogactwo
+      niesamowitych nagr\xF3d!"
+    - "Potwierdza\u0107"
+    - "Ulepszaj sw\xF3j Coffee Pass, wykonuj\u0105c codzienne zadania i odkryj bogactwo
+      niesamowitych nagr\xF3d!"
+    - Odblokuj po {0} poziomie!
+    - Odblokuj po {0} poziomach!
+    - "Dzielisz si\u0119 nagrod\u0105 z {0} innymi zwyci\u0119zcami!"
+    - "Otw\xF3rz skarb, aby otrzyma\u0107 wiele darmowych nagr\xF3d"
+    - Brak reklam
+    - Nowa funkcja
+    - "Stracisz <color=#6B3D29>{0}%</color> bonusu z\u0142ota!"
+    - "Nie zdob\u0119dziesz Z\u0142otego Pucharu!"
+    - "Passa pora\u017Cek"
+    - Wygrywasz
+    - "Dzielisz si\u0119 nagrod\u0105 z {0} innymi zwyci\u0119zcami!"
+    - "Anulowa\u0107"
+    - Skarbonka
+    - Bonus {0}%
+    - Poprzedni pierwszy
+    - "Prosz\u0119 o po\u0142\u0105czenie z internetem"
+    - Brak Internetu!
+    - Zakup nieudany!
+    - "Je\u015Bli podoba Ci si\u0119 gra, daj nam 5 gwiazdek!"
+    - "Poczekaj na ostygni\u0119cie"
+    - '#VALUE!'
+    - '#VALUE!'
+    - '#VALUE!'
+    - '#VALUE!'
+    - Sukces zakupu
+    - "Nie mo\u017Cna si\u0119 kr\u0119ci\u0107"
+    - "Suma bie\u017C\u0105ca musi by\u0107 wi\u0119ksza ni\u017C 0"
+    - Oferta Booster
+    - "Niesko\u0144czony"
+    - Zadanie
+    - Zadanie remontowe
+    - Skrzynia Gwiazdkowa
+    - Remontujmy!
+    - "Zako\u0144czony"
+    - "Zamkn\u0105\u0107"
+    - "Zamkni\u0119ty"
+    - "Kliknij element, aby sprawdzi\u0107 informacje na jego temat."
+    - Spis
+    - "Dzie\u0144 {0}"
+    - Codzienny prezent
+    - "Loguj si\u0119 ka\u017Cdego dnia, aby rozpakowa\u0107 prezent!"
+    - OK
+    - Tajemniczy prezent!
+    - "Nowy sprz\u0119t!"
+    - "Potwierdza\u0107"
+    - "Wi\u0119cej energii?"
+    - Nowy przedmiot!
+    - Poziom
+    - Ocena
+    - I
+    - 'Generuje:'
+    - 'Wygenerowano przez:'
+    - NIE
+    - "To rzadki okaz! Naprawd\u0119 chcesz go sprzeda\u0107?"
+    - "Pe\u0142na tablica!"
+    - Dania dnia
+    - "J\u0119zyk"
+    - Powiadomienie
+    - "Zarz\u0105dzaj kontem"
+    - "Warunki u\u017Cytkowania"
+    - "Polityka prywatno\u015Bci"
+    - Wsparcie
+    - E-mail
+    - "Nazwa zosta\u0142a pomy\u015Blnie zmieniona!"
+    - "Edytuj nazw\u0119"
+    - "Ch\xFAc m\u1EEBng"
+    - Tak
+    - "Anulowa\u0107"
+    - Przewodnik po tworzeniu
+    - "Kliknij, aby kontynuowa\u0107"
+    - Kuchnia Clary
+    - "Obs\u0142u\u017C jak najwi\u0119cej klient\xF3w, aby zdoby\u0107 wspania\u0142e
+      nagrody!"
+    - Zawiera
+    - "Pogl\u0105d"
+    - lewy
+    - Sklep
+    - "Dotknij, aby odebra\u0107"
+    - "Po\u0142\u0105cz z dodatkow\u0105 zabaw\u0105!"
+    - "Zakup\\nPomy\u015Blny!"
+    - "GRA\u0106"
+    - "Tutaj znajdziesz wi\u0119cej energii."
+    - "Od\u015Bwie\u017Ca si\u0119 za:"
+    - "Bezp\u0142atny"
+    - 'Obecna nazwa: {0}'
+    - "Wpisz swoje imi\u0119..."
+    - "3-20 znak\xF3w, bez znak\xF3w specjalnych"
+    - Zmiana
+    - "Jak gra\u0107"
+    - "U\u017Cyj energii, aby zebra\u0107 diamenty."
+    - "Zbierz co najmniej 132 diamenty, aby otworzy\u0107 skarbonk\u0119."
+    - "Zbieraj diamenty, aby skorzysta\u0107 z wi\u0119kszych rabat\xF3w!"
+    - BONUSY WIDEO
+    - PRZEPUSTKA POZIOMU
+    - "Aktywowa\u0107"
+    - "Odblokowa\u0107"
+    - Kroki gotowania
+    - "Przeci\u0105gnij sk\u0142adniki do odpowiedniego urz\u0105dzenia."
+    - "Kliknij przycisk, aby rozpocz\u0105\u0107 gotowanie."
+    - "Po zako\u0144czeniu gotowania ponownie stuknij w urz\u0105dzenie, aby zebra\u0107
+      produkt."
+    - "Reklamy nie s\u0105 gotowe!"
+    - "Za ma\u0142o z\u0142ota"
+    - "Potrzebujesz wi\u0119cej z\u0142ota, aby kontynuowa\u0107. Zrealizuj teraz
+      kilka zam\xF3wie\u0144!"
+    - "Ciesz si\u0119 korzy\u015Bciami"
+    - "usun\u0105\u0107"
+    - "Odnowi\u0107"
+    - "Jak gra\u0107"
+    - Zapisz znalezione dane
+    - "Znaleziono wiele plik\xF3w zapisu. Z kt\xF3rym chcesz kontynuowa\u0107?"
+    - "Zapisz urz\u0105dzenie"
+    - Zapisz online
+    - "Czy na pewno chcesz kontynuowa\u0107 z tym starym zapisem? Tej czynno\u015Bci
+      nie mo\u017Cna cofn\u0105\u0107!"
+    - "Czy chcesz potwierdzi\u0107 zast\u0105pienie post\u0119p\xF3w w chmurze zapisem
+      z urz\u0105dzenia? Tego nie da si\u0119 cofn\u0105\u0107!"
+    - "I\u015A\u0106"
+    - "Obejrzyj film i zdob\u0105d\u017A darmowe nagrody!"
+    - "Zdob\u0105d\u017A wszystko bez reklam!"
+    - NAJLEPSZA OFERTA
+    - "OSTRZE\u017BENIE"
+    - "Dane konta s\u0105 synchronizowane z innymi urz\u0105dzeniami w {0}. Wyjd\u017A
+      z gry i upewnij si\u0119, \u017Ce wylogowa\u0142e\u015B si\u0119 z innych urz\u0105dze\u0144
+      przed zalogowaniem si\u0119 tutaj, aby unikn\u0105\u0107 utraty danych. Nie
+      obs\u0142ugujemy odzyskiwania konta, je\u015Bli celowo u\u017Cywasz wielu urz\u0105dze\u0144
+      jednocze\u015Bnie. Czy chcesz wyj\u015B\u0107?"
+    - "Czy chcesz si\u0119 zalogowa\u0107 i odzyska\u0107 dane z chmury?"
+    - "Potwierdza\u0107"
+    - "Zamierzasz usun\u0105\u0107 element z ba\u0144ki. Tej czynno\u015Bci nie mo\u017Cna
+      cofn\u0105\u0107!"
+    - "Remont zako\u0144czony!"
+    - Zacznij teraz!
+    - "pomin\u0105\u0107"
+    - Synchronizacja danych...
+    - "Synchronizacja danych przebieg\u0142a pomy\u015Blnie!"
+    - "Synchronizacja danych nie powiod\u0142a si\u0119!"
+    - "U\u017Cyj go do produkcji"
+    - "\u015Aci\u0105ganie"
+    - "Skrzynia ju\u017C si\u0119 otwiera."
+    - Nowy
+    - "Za\u0142adunek..."
+    - Nowe restauracje
+    - "Id\u017A do sklepu"
+    - "Trzeba dokona\u0107 aktualizacji"
+    - "Nazwa nie mo\u017Ce by\u0107 pusta"
+    - "Zdob\u0105d\u017A wi\u0119cej energii i diament\xF3w!"
+    - "Zanim po\u0142\u0105czymy, doko\u0144czmy gotowanie!"
+    - "\u0141adowanie"
+    - "Zapasy s\u0105 pe\u0142ne"
+    - Skopiowano identyfikator
+    - "Podnie\u015B\u0107 do w\u0142a\u015Bciwego poziomu"
+    - "Zbieraj diamenty za pomoc\u0105 energii. Zaoszcz\u0119d\u017A co najmniej
+      {0} diament\xF3w, aby otworzy\u0107 skarbonk\u0119 w okazyjnej cenie!"
+    - Gratulacje!
+    - "Nikt nie zam\xF3wi\u0142 \u017Cadnego produktu, kt\xF3ry otrzymasz w ten spos\xF3b.
+      Czy na pewno chcesz mimo to klikn\u0105\u0107?"

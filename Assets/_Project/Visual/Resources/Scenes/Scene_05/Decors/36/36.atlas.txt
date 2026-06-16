@@ -1,0 +1,7 @@
+36.png
+size:356,212
+filter:Linear,Linear
+pma:true
+mat
+bounds:2,2,351,207
+offsets:1,1,353,209

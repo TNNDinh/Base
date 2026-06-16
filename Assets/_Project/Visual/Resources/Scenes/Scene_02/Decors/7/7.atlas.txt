@@ -1,0 +1,27 @@
+7.png
+size:708,591
+filter:Linear,Linear
+pma:true
+barrier
+bounds:591,232,58,152
+offsets:2,10,61,163
+barrier2
+bounds:591,78,58,152
+offsets:2,10,61,163
+barrier2_shadow copy
+bounds:651,112,132,50
+offsets:2,2,135,54
+rotate:90
+barrier_shadow
+bounds:651,246,138,55
+offsets:2,2,150,59
+rotate:90
+cord
+bounds:591,386,94,75
+rotate:90
+glow
+bounds:2,2,587,587
+offsets:50,50,687,687
+star1
+bounds:591,482,85,107
+offsets:21,11,128,128

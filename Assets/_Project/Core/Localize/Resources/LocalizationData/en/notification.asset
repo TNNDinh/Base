@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: notification
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - noti_energy_title
+    - noti_energy_content
+    - noti_new_day_title
+    - noti_new_day_content
+    - noti_lunch_title
+    - noti_lunch_content
+    - noti_dinner_title
+    - noti_dinner_content
+    - noti_recall3_title
+    - noti_recall3_content
+    - noti_recall7_title
+    - noti_recall7_content
+    - noti_starter_pack_title
+    - noti_starter_pack_content
+    - noti_special_pack_title
+    - noti_special_pack_content
+    - noti_piggy_bank_title
+    - noti_piggy_bank_content
+    - noti_tool_done_title
+    - noti_tool_done_content
+    values:
+    - Energy is full
+    - Your energy has fully recovered. Let's get to work!
+    - New day has come
+    - A new day has arrived. Time to open the restaurant!
+    - Our customer is waiting
+    - The customers are very hungry and waiting for us to serve them lunch. Let's
+      get started!
+    - What should we do tonight?
+    - Let's start the night shift and serve those hungry stomachs!
+    - Customer is still waiting for you
+    - Let's get back to the restaurant! The customers need you, and we need you too!
+    - Please come back!
+    - The restaurant cannot operate without you. Please come back.
+    - Offer is about to expire.
+    - Grab these deals quickly before the offer expires in 15 minutes!
+    - The opportunity is slipping away.
+    - Don't miss out on these great deals. Last chance, only 15 minutes left!
+    - Piggy is about to vanish.
+    - The gems in Piggy Bank are about to expire. Grab them quickly while they're
+      still available at a great price!
+    - The dish is ready.
+    - The dish is ready to be served. Please check it out!

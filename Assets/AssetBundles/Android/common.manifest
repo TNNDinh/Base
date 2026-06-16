@@ -1,0 +1,425 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.6f2
+CRC: 830407281
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 1e91b830bfc0311053893f6cb81dcab0
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: f45fb7e334310e2f21ac9966a960c041
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 29486b193f1a5904692f0839266ca7ad
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 49
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8c049b49a1b191141aafd0927d63601d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0848bff101191904ead4bb831f7084db, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 650431e5bf56052489d661fcbf33e5c3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fa9bb3a1cfec8f147914398262e06c95, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 71c1514a6bd24e1e882cebbe1904ce04, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f1b3b4b945939a54ea0b23d3396115fb, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 223
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.FaceInfo_Legacy
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.FontAssetCreationSettings
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.KerningTable
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_Character
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_FontFeatureTable
+- AssemblyName: Unity.TextMeshPro
+  ClassName: TMPro.TMP_FontWeightPair
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.RectOffset
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.FaceInfo
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.Glyph
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.GlyphMetrics
+- AssemblyName: UnityEngine.TextCoreFontEngineModule
+  ClassName: UnityEngine.TextCore.GlyphRect
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.AnimationTriggers
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.ColorBlock
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.FontData
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Navigation
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Slider/SliderEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.SpriteState
+- AssemblyName: spine-unity
+  ClassName: Spine.Unity.BlendModeMaterials
+Assets:
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/5.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/elip_yellow.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/PictoIcon_Shop_1.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Shader & Materials/UIAdditive.shader
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/sd_btn_rec_2.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/ScreenBattleAnim/popup_setting.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Re_Popup.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Button03_White_Gradient.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_rec_blue.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/fx_star_yellow.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/unlock_feature.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/megOrder.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/battle_result_star_container.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/LilitaOne-Regular Outline 54 SDF
+  Atlas.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Pictoicon_Detail.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Label_Tail_White_Border.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Icon_V.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Pictoicon_Close.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Label_Tail_White_Bg.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/9Slice/Bt_Blue1.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Cat/cat.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_big_rec_green.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/table.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_money_bar_slider.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/SkeletonGraphicDefault.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Re_Book.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Screw/Default.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/Icon_!.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_big_label_orange.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/fx_glow_small.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Loading/splash_Load_Brown.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/2.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/tmp/btn_rec_blue_rim.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Inside_popup.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Re_In_NewEqu.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/Re_tap.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/button_flat_press_sky.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/GachaPanel/gacha_panel_name.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/popup_out_copy.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Screw/Screw Animator.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_01.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/ScreenOverviewCanvas/E_04.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/9Slice/Bt_blue_icon.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Upgrade/UpgradeAnim.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/popup_shadow.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Loading/load_shadow.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Materials/_mat_add_ui.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_03_sec_right.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/BossChest/BossChest.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Icon/Iocn_shop.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Text Spawner/spawner_txt_anim.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/LilitaOne-Regular SDF.asset
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Button_Round03_Dark.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Cat/cat_Atlas.asset
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/confetti.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/el_avatar.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Shader & Materials/UIMultiple.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/CardFrame01_Glow.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Loading/load_green.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Screw/Unscrew.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/package_spine/Spine-Skeleton.shader
+- Assets/_Project/Visual/ArtAsset/UI/Common/package_spine/Spine-SkeletonGraphic-Screen.shader
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/BossChest/open.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Booster/Booster_04_claw.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Audios/click_button_01-24.wav
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Re_F.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Icon_Hat_Chef.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/4.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/divider_home.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/GachaPanel/gacha_panel_name.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/package_spine/Spine-SkeletonGraphic.shader
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/battle_result_star_container_init.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_money_bar.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/PictoIcon_Gear.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/block_pack_jump.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/_mat_add_intensity.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_07.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/ScreenBattleAnim/intro.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_06_intro.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/package_spine/Spine-SkeletonGraphic-Additive.shader
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_00.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/PopUp_Daily.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/ItemIcon_Gem_Diamond_Purple.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/Resources/NotoSans/NotoSans_Condensed-Bold
+  SDF.asset
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/ad_icon.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_base_outline_noTransparent.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/CardFrame02_Glow.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_00_intro.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Loading/splash_Load_Green.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/line_blue.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Image_Light.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/PictoIcon_Refresh_1.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/9Slice/Bt_green_play.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/Line.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/BannerFrame00_04~06_Bg.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/CardFrame03_Glow.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/1.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/7.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/SD_Iocn_quit.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/package_spine/Spine-SkeletonGraphic-Multiply.shader
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/10.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/package_spine/AtlasAsset Icon.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_00.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/confetti_AB.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_rec_yellow.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/icon_close.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Notification/NotificationDot.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/Re_BG.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_base_noOutline.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/PictoIcon_Plus_1.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/fx_circle_glow01.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/9.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Paper.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Re_F_Green.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_08.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/LD_Chef_Ye.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Booster/Booster_02.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_06.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Slider_Icon02_Badge1.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Notification/DotNoti.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_03.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/SD_nameplate.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_home_enable.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_02_intro.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/Resources/TiltWarp2-Num-ExtraOrder.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Pictoicon_Like.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Rectangle 1.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/ItemFrame01_Demo_Red.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Text Spawner/text_spawner.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_01_intro.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_base_outline.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Loading_green.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_big_rec_blue_empty.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/9Slice/btn_cir_green_1.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/ScreenBattleAnim/outtro.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/SD_Re_tap.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/PoetsenOne-Regular1.ttf
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Slider_Basic01_Bg.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_base.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/ScreenOverviewCanvas/TextLoadingScreen.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Icon_+.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/Resources/NotoSans/NotoSans_Thai.ttf
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Screw/Unscrew Straight.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/11.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Icon/icon_main_menu_piggy_bank.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_09.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/button_sub.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_09.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/PoetsenOne-Regular.ttf
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/Resources/PoetsenOne-Regular.ttf
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Glow_Circle02.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/_mat_add.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/ItemIcon_Video.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Prefabs/ads_tag.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/box_mania_gold.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Re_Ye_Small.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/fx_flare_1.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/Pictoicon_Shop_1.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/InGame/Health.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/El_icon_.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/9Slice/Bt_Green.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Title_Ribbon04_White1.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/line_avartar.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_home_disable.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_02.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/Resources/TiltWarp2-Num-Spawn.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_base_noOutline_shadow.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_circle_red.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_09_intro.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/PictoIcon_Merge.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/glow1.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Re_White.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/SkeletonGraphicMultiply.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/8.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/BossChest/boss_chest_new.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Screen_ItemInfo/ImageSelect.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/glow4.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/9Slice/btn_circle_blue.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_04_intro.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/glow2.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_04.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Icon_Check.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/TMP_SDF-Mobile.shader
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/fx_circle_line_blue.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Screw/Screw In.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/ScreenOverviewCanvas/TextTraveling.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/ScreenOverviewCanvas/E04moveLoadingScreen.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Re_Out.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/fx_star_1.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Cat/cat.atlas.txt
+- Assets/_Project/Visual/ArtAsset/UI/Common/Cat/cat_SkeletonData.asset
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Re_Inside2.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/6.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/Sen-ExtraBold.ttf
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/Iocn_star4_off.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_03.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/3.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/Resources/TiltWarp2.ttf
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_rec_green.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Text Spawner/spawner_txt_template.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_base_outline_noHighlight_white.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_08_intro.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/0.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Re_Ye_Out.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Materials/grab2_ADD.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Layer 885.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Shader & Materials/UIAB.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/font.ttf
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_07_intro.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/LilitaOne-Regular Outline 54 SDF.asset
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_06_sec_div.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Book.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/ProfileFrame_Circle275_Inner.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/Decor.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Icon/icon_daily_reward.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_08.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Shader & Materials/UIAdditive.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Slider_Basic04_Fill_Green_3.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/UI_Fx_Light.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/Icon_().psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_03_intro.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Re_frame.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Screw/Screw In Straight.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/package_spine/SkeletonDataAsset Icon.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/9Slice/Bt_Yellow.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/9Slice/Bt_Gray.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/button_normal_hover_sky.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_glow.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/12.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Cat/cat_Material.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/fx_star_s_blurry_yellow.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Cat/cat.skel.bytes
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/popup_title_blue.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_03_sec_left.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/9Slice/Bt_Red.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Notification/NotificationArrowUp.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Loading_blue.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/tmp/Bt_Rec_Red.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_bot.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Notification/arrowUp.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Resources/Currencies/6.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_circle_green_64.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/popup_title_orange.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/9Slice/btn_long_purple.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Text Spawner/spawner_txt.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/ellip_green.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Slider_Icon02_Badge2.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Label_Coner01_White.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/button_flat_hover_sky.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Booster/Booster_01.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/fx_star_s_blurry_white.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_levelCorner.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/food_cloche_siv-001.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Booster/Booster_03.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/popup_in.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/PictoIcon_Info_4.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Upgrade/UpgradeFx.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/Resources/TiltWarp2-Num-PaperLayer.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Re_bule_In.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Shader & Materials/MobileAdditive.shader
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_06.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/ScreenOverviewCanvas/TextGroup.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/button_normal_press_sky.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/9Slice/Bt_blue_task.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Prefabs/Slider_Basic01_White.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_03_label.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/package_spine/SkeletonGraphicScreen.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/package_spine/SkeletonGraphicAdditive.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/Re_into.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/Re_Popup.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/CardFrame03_Gradient.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Pictoicon_Gem_Rhombus.Png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_home_bg.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/Resources/TiltWarp2-Num-Freeze.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/battle_result_star_container_loop.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/ads_tag.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/InGame/ItemDrop.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/fx_circle_blur.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/Resources/NotoSans/NotoSans_Normal.ttf
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Booster/Booster_04.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Screw/Unscrew PU.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_04.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Audios/sfx_button_select_1.mp3
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/LilitaOne-Regular Outline 54 SDF
+  Atlas1.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Loading/load_brown.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_02.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/UI/unlock_feature.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_01.controller
+- Assets/_Project/Visual/ArtAsset/UI/Common/Fonts/Sen_Line_s_Black SDF.asset
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/fill.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/glow5.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/icon_tick.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/BossChest/boss_chest_open.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Screen_ItemInfo/ImageSelect.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/fx_star_white.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/UI_Fx_Light1.mat
+- Assets/_Project/Visual/ArtAsset/UI/Common/Buttons/9Slice/Bt_Blue.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/Icon_star4.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/btn_circle_bg.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/ads_tag_blue.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Re_Talk.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Layer.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_06_blank.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Popup/9Slice/Re_Inside1.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/ItemFrame02_Demo_Navy.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Loading.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Animation/Box/box_07.anim
+- Assets/_Project/Visual/ArtAsset/UI/Common/Other/generator_star.psd
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/Slider_Basic01_Fill_White.png
+- Assets/_Project/Visual/ArtAsset/UI/Common/Rac/frame_03_sec_mid.psd
+Dependencies: []

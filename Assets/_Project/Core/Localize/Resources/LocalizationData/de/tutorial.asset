@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - tut_1
+    - tut_2
+    - tut_3
+    - tut_4
+    - tut_5
+    - tut_6
+    - tut_7
+    - tut_8
+    - tut_9
+    - tut_10
+    - tut_11
+    - tut_13
+    - tut_14
+    - tut_17
+    - tut_19
+    - tut_20
+    - tut_30
+    - tut_31
+    - tut_33
+    - tut_34
+    - tut_37
+    - tut_38
+    - tut_39
+    - tut_42
+    - tut_69
+    - tut_76
+    - tut_77
+    - tut_79
+    - tut_83
+    - tut_85
+    - tut_86
+    - tut_87
+    - tut_expand_f1015
+    - tuttes1
+    - tuttes2
+    - tut_drag_item_1010_to_tool
+    - tut_select_bubble
+    - tut_explode_bubble
+    - tut_booster_plus
+    - tut_shop_get_daily_gift
+    - tut_unlock_level_pass
+    - screentut11_2
+    - tut_click_card_tool
+    values:
+    - "Sch\xF6n, Sie kennenzulernen! Ich bin Clara. Kommen Sie mit in unsere sch\xF6ne
+      K\xFCche!"
+    - "Lasst uns diese unordentliche K\xFCche aufr\xE4umen. <color=#09bc00>Zieht
+      passende</color> Elemente zusammen, um sie <color=#09bc00>zu vereinigen</color>!"
+    - "Weiter so! Was ist der n\xE4chste Level-Gegenstand?"
+    - "\xD6ffne die Boxen! F\xFCge den verpackten Artikel zusammen, um die darin
+      enthaltenen Zutaten freizusetzen."
+    - "Ein neuer Generator! Damit k\xF6nnen wir <color=#09bc00>Kaffeebohnen</color>
+      gewinnen."
+    - "Tippe auf den Generator, um die Zutaten f\xFCr deine erste Bestellung zu erhalten!"
+    - Perfekt! Aber wir brauchen mehr Coffee Bean, oder? Noch einen Zapfhahn, bitte!
+    - "Ziehen Sie die Elemente per Drag & Drop zusammen, um Ihre erste Bestellung
+      abzuschlie\xDFen!"
+    - Fantastisch! Tippe auf die Bestellung, um den Kunden zu bedienen und dein Gold
+      zu kassieren!
+    - "Gut gemacht! F\xFCge weiterhin passende Artikel zusammen, um die Bestellungen
+      abzuschlie\xDFen!"
+    - Bestellung fertig! Tippen Sie, um den Kunden zu bedienen!
+    - Das Geld ist da! Lasst uns putzen und dekorieren, damit es fantastisch aussieht!
+    - "Zeit zum Aufr\xE4umen! Fangen wir hier an!"
+    - "Gro\xDFartig! Noch ein Generator! Lasst sie uns f\xFCr ein Upgrade zusammenf\xFChren!"
+    - "Wir haben einen neuen Auftrag! Tippe mal, um zu sehen, wie wir ihn ausf\xFChren
+      k\xF6nnen."
+    - So erhalten Sie die Zutaten!
+    - "Puh! Wir haben so viele Bestellungen abgearbeitet. Lasst uns zur\xFCck ins
+      Restaurant gehen!"
+    - "Dieses umwerfende Schild wird unser Caf\xE9 zu einem echten Hingucker machen!"
+    - Super gemacht! Wir haben ein neues Level erreicht! Tippe hier, um deine Belohnungen
+      zu sehen!
+    - Tippen Sie hier und sichern Sie sich Ihre Belohnung!
+    - Hier sind deine Belohnungen! Tippe, um sie auf das Spielfeld zu legen und sie
+      zu einem brandneuen Generator zu verschmelzen!
+    - "Schau mal, noch ein Generator! Er macht <color=#09bc00>Fr\xFCchte</color>
+      und <color=#09bc00>Zucker und S\xFC\xDFigkeiten</color>."
+    - "Tippen Sie auf den Getr\xE4nkegenerator, um unserem Kunden frisches Wasser
+      zu servieren!"
+    - Wow! <color=#09bc00>Serve Mania</color> ist da. Bedienen Sie unsere Kunden
+      und sichern Sie sich besondere Belohnungen!
+    - Du hast keine Energie mehr! Tippe hier, um mehr zu erhalten.
+    - Ein Kunde hat gerade Saft bestellt! Tippe hier, um zu sehen, wie man ihn zubereitet.
+    - Ein Kunde hat gerade Marmelade bestellt! Tippen Sie hier, um zu sehen, wie
+      man sie zubereitet.
+    - Tippe hier, um zu sehen, wie es geht.
+    - "Hier sehen Sie alle im Ger\xE4t enthaltenen Komponenten. Dr\xFCcken Sie \u201EStart\u201C,
+      um es zu aktivieren!"
+    - "Mit einem <color=#09bc00>Kochboost</color> l\xE4sst sich die Garzeit verk\xFCrzen.
+      Diesmal ist er kostenlos!"
+    - "Die Blaubeermarmelade ist fertig. Tippe auf die K\xFCchentheke, um sie abzuholen."
+    - "Der Generator wird gerade aufgeladen. Keine Sorge, Sie k\xF6nnen hier tippen,
+      um die Wartezeit zu \xFCberspringen!"
+    - Tippe auf die Milchflasche, um eine Glasflasche zu erhalten!
+    - Tippe auf die Kakaobohnen, um <color=#09bc00>Kakaopulver</color> zu erhalten!
+    - "Tippen Sie hier, um zu sehen, wie Sie die Ger\xE4te benutzen!"
+    - "Gib die Blaubeeren in die K\xFCchentheke, um Blaubeermarmelade herzustellen!"
+    - Oh, schau mal! Da ist eine Zutat in der Blase eingeschlossen.
+    - Sie sind <color=#09bc00>zeitlich begrenzt</color>! <color=#09bc00>Sichern Sie
+      sie sich mit Diamanten, bevor sie verschwinden. Diesmal ist es kostenlos!
+    - "Ziehen Sie diesen Booster auf den Generator und f\xFCgen Sie Zapfstellen hinzu."
+    - "Schauen Sie t\xE4glich im Shop vorbei, um die Tagesangebote und Ihr Gratisgeschenk
+      zu sichern!"
+    - Schalte den Level-Pass frei und sichere dir noch mehr Belohnungen!
+    - Tippe auf die Geschenkboxen, um deine Belohnungen zu erhalten!
+    - Tippe hier, um dir einen Platz am Chef-Tresen zu sichern.

@@ -1,0 +1,42 @@
+17.png
+size:2704,2564
+filter:Linear,Linear
+pma:true
+Layer 1
+bounds:2231,45,189,110
+offsets:2,1,192,112
+rotate:90
+Layer 2
+bounds:2343,47,187,111
+offsets:2,1,190,113
+rotate:90
+Layer 3
+bounds:2456,126,190,108
+offsets:1,1,192,110
+Layer 4
+bounds:1891,46,188,112
+offsets:1,1,190,114
+rotate:90
+Layer 48 copy 6
+bounds:1373,2,402,232
+offsets:1,1,404,234
+Layer 5
+bounds:2119,43,191,110
+offsets:1,1,193,112
+rotate:90
+Layer 6
+bounds:1777,44,190,112
+offsets:1,1,192,114
+rotate:90
+Layer 7
+bounds:2005,46,188,112
+offsets:2,1,191,114
+rotate:90
+floor_2
+bounds:1373,236,2324,1328
+offsets:1,1,2326,1330
+rotate:90
+floor_3
+bounds:2,49,2511,1369
+offsets:1,1,2513,1371
+rotate:90

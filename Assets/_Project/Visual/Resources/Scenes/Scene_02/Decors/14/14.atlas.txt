@@ -1,0 +1,17 @@
+14.png
+size:801,1016
+filter:Linear,Linear
+pma:true
+carpet_1
+bounds:2,2,747,423
+carpet_2
+bounds:591,647,367,208
+offsets:1,1,369,210
+rotate:90
+glow
+bounds:2,427,587,587
+offsets:50,50,687,687
+star1
+bounds:591,560,85,107
+offsets:21,11,128,128
+rotate:90

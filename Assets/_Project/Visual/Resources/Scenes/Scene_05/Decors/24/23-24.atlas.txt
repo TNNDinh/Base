@@ -1,0 +1,17 @@
+23-24.png
+size:760,328
+filter:Linear,Linear
+pma:true
+chair_red_3
+bounds:531,102,224,221
+offsets:2,1,231,223
+chair_red_4
+bounds:293,45,236,278
+offsets:3,4,245,283
+menu_standee copy 2
+bounds:531,2,98,121
+offsets:1,1,105,123
+rotate:90
+table_round
+bounds:2,22,289,301
+offsets:1,5,295,307

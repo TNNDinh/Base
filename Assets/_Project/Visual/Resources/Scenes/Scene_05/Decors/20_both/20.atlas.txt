@@ -1,0 +1,10 @@
+20.png
+size:3288,3008
+filter:Linear,Linear
+pma:true
+wall_3
+bounds:2,1422,3282,1584
+offsets:1,1,3284,1586
+wall_3_base
+bounds:2,2,3195,1418
+offsets:6,6,3206,1430

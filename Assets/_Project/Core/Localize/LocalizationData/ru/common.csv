@@ -1,0 +1,242 @@
+key~value
+piggy_bank_des~Копилка полна! Купите сейчас и получите большую скидку на бриллианты!
+battle_pass_pack~Кофе Пасс
+buy_booster~Купить бустер
+remove_ads_bundle~Пакет «Удалить рекламу»
+golden_bundle~Золотой пакет
+platinum_bundle~Платиновый пакет
+diamond_bundle~Бриллиантовый пакет
+value~{0}% значение
+remove_ads~Удалить рекламу
+active~Активный
+unlock_feature~Функция разблокировки
+spin_1x~Вращение x1
+spin_10x~Вращение x1
+add_one_spin_extra~Добавить 1 дополнительное вращение
+receive~Получать
+lucky_spin_minute~{0} минут
+battle_pass_bonus_exp~бонусный Coffee Pass XP
+online_reward_des~Получайте награды онлайн!
+claim_all~Заявить все
+rating_5_star~Ставка
+rating_below_5_star~Не сейчас
+rating_content_google~Вам понравилась эта игра? Пожалуйста, оставьте свой отзыв.
+rating_late~Нажмите, чтобы закрыть
+lucky_spin_fill~Мгновенная заявка
+coming_soon~Вскоре
+bonus_silver_key~Бонусное золото
+bonus_silver_key_content~Начиная с 30-го уровня вы будете получать <color=#ffdf46>100</color> золота за каждый новый уровень.
+home~Дом
+shop~Магазин
+unlock_booster~Усилитель разблокировки
+setting~Настройки
+noads_content~Удалить обязательную рекламу и баннерную рекламу
+got_it~Понятно
+require_reach_stage~Достичь стадии {0}
+rating_thanks~Спасибо за оценку
+not_enough_resource~Недостаточно ресурсов
+tap_to_play~Нажмите, чтобы воспроизвести
+chain_pack~Цепные пакеты
+lucky_spin_x2~Пакет двойных наград
+claim~Требовать
+level~Уровень {0}
+win_streak_bonus~{0}% Золото
+settings~Настройки
+replay~Повторить
+exit~Выход
+rate_us~Оцените нас
+battle_royale_level_require~Пройдите {0} уровней!
+levels~Уровень
+players~Игроки
+reward~Награда
+fail_pack~Пакет снабжения
+continue_with~Продолжить с
+avatar~Аватар
+avatar_select~Выберите аватар
+frame~Рамка
+decs_no_ads_1~Удалить обязательную рекламу
+decs_no_ads_2~Удалить нижние баннеры
+decs_no_ads_3~Сохраните необязательную рекламу в качестве вознаграждения
+battle_pass_free~Бесплатно
+vibrate~Вибрация
+sound~Звук
+music~Музыка
+version~версия
+bonus~Бонус
+currency_11~Неограниченное количество сердец
+currency_1~Золото
+battle_pass_desc~Повышайте уровень своего Coffee Pass, выполняя ежедневные задания, и откройте для себя множество потрясающих наград!
+accept_button~Подтверждать
+battle_pass_info~Повышайте уровень своего Coffee Pass, выполняя ежедневные задания, и откройте для себя множество потрясающих наград!
+unlock_new_feature~Разблокируется после {0} уровня!
+unlock_new_features~Разблокируется после {0} уровня!
+battle_royale_win_note~Вы делите награду с {0} другими победителями!
+chain_pack_desc~Откройте сокровищницу, чтобы получить множество бесплатных наград
+no_ads~Без рекламы
+new_feature~Новая функция
+warning_lost_streak~Вы потеряете <color=#6B3D29>{0}%</color> золотого бонуса!
+warning_lost_streak_and_fail_event~Ты провалишь Золотой кубок!
+lost_streak~Потерянная полоса
+you_win~Ты выиграл
+reward_share~Вы делите награду с {0} другими победителями!
+cancel_button~Отмена
+piggy_bank~Копилка
+bonus_reward~Бонус {0}%
+claim_previous_first~Сначала предыдущее утверждение
+internet_please~Подключите интернет пожалуйста
+require_internet_title~Нет Интернета!
+required_internet~
+noti_energy_title~
+noti_energy_content~
+booster_pack_title~
+energy_is_max~
+heart_refill~
+continue~
+double_reward_desc~
+get_plus_1~
+refill~
+dailyreward~
+battle_pass~
+watch_ads_claim_reward~
+nothing_to_claim~
+claim_now~
+copy_to_clipboard~
+activated~
+purchased~
+information~
+quit_game_confirm~
+total_reward~
+remove_ads_pack~
+purchase_fail~Покупка провалилась!
+rating_content_apple~Пожалуйста, поставьте нам 5 звезд, если вам нравится игра!
+daily_reward_cooldown~Дождитесь охлаждения
+noti_daily_reward_title~#VALUE!
+noti_daily_reward_content~#VALUE!
+noti_next_day~#VALUE!
+noti_next_day_content~#VALUE!
+remove_ads_purchased~Покупка успешна
+cannot_spin~Не может вращаться
+piggy_bank_need_min_points~Текущая сумма должна быть больше 0
+booster_offer~Дополнительное предложение
+infinite_heart~Бесконечный
+task~Задача
+renovation_task~Задача по ремонту
+star_chest~Звездный сундук
+renovationtask~Давайте отремонтируем!
+done~Завершенный
+close~Закрывать
+locked~Заблокировано
+check_its_infor~Нажмите на элемент, чтобы проверить информацию о нем.
+inventory~Инвентарь
+days~День {0}
+daily_gift~Ежедневный подарок
+desc_daily_gift~Заходите в систему каждый день, чтобы распаковать подарок!
+ok~Хорошо
+mystery_gift~Таинственный подарок!
+new_equipment~Новое оборудование!
+new_generator~
+confirm~Подтверждать
+more_energy~Больше энергии?
+new_items~Новый товар!
+lv~Ур.
+rating~Рейтинг
+and~и
+can_produce~Генерирует:
+obtained_from~Сгенерировано:
+no~Нет
+des_sell_rare_item~Это редкая находка! Вы действительно хотите её продать?
+do_not_have_empty_slot~Доска заполнена!
+daily_deals~Ежедневные специальные предложения
+language~Язык
+notification~Уведомление
+manage_account~Управление учетной записью
+term_of_use~Срок использования
+privacy_policy~политика конфиденциальности
+support~Поддерживать
+email~Электронная почта
+change_name_success~Имя успешно изменено!
+edit_name~Изменить имя
+congratulations~Chúc mừng
+yes~Да
+cancel~Отмена
+how_to_make~Руководство по изготовлению
+tap_to_continue~Нажмите, чтобы продолжить
+order_mania~Кухня Клары
+order_mania_des~Обслужите как можно больше клиентов и получите отличные награды!
+contains~Содержит
+view~Вид
+left~левый
+store~Магазин
+tap_to_claim~Нажмите, чтобы получить
+merge_with_extra_fun~Объединитесь с дополнительным весельем!
+purchase_succesful~Покупка\nУспешно!
+play~ИГРАТЬ
+get_more_currency~Получите больше энергии здесь.
+refreshes_in~Обновится через:
+free~Бесплатно
+current_name~Текущее имя: {0}
+enter_your_name~Введите свое имя...
+should_be~3-20 символов, без специальных символов.
+change~Изменять
+daily_rewards~
+sort_tut_tittle~Как играть
+sort_tut_des_1~Используйте энергию для сбора алмазов.
+sort_tut_des_2~Сохраните не менее 132 алмазов, чтобы открыть копилку.
+sort_tut_des_3~Продолжайте собирать бриллианты, чтобы получить большую скидку!
+video_bonuses~ВИДЕОБОНУСЫ
+level_pass~УРОВЕНЬ ПРОХОДА
+activate~Активировать
+unlock~Разблокировать
+sort_tut_item_tool_tittle~Этапы приготовления
+sort_tut_item_tool_des_1~Перетащите ингредиенты в нужный прибор.
+sort_tut_item_tool_des_2~Нажмите кнопку, чтобы начать приготовление.
+sort_tut_item_tool_des_3~После завершения приготовления еще раз постучите по прибору, чтобы собрать продукт.
+ads_not_ready~Реклама не готова!
+not_enough~Недостаточно золота
+not_enough_des~Вам нужно больше золота, чтобы продолжить. Выполните несколько заказов прямо сейчас!
+enjoy_the_benefits~Наслаждайтесь преимуществами
+remove~удалять
+renew~Обновить
+how_to_play~Как играть
+save_found~Сохранить найденные данные
+save_found_des~Найдено несколько файлов сохранения. С какого из них вы хотите продолжить?
+device_save~Сохранить устройство
+online_save~Онлайн-сохранение
+des_confirm_account~Вы уверены, что хотите продолжить с этим старым сохранением? Это действие не может быть отменено!
+des_confirm_data_server~Подтвердите замену вашего облачного прогресса сохранением на устройстве? Это невозможно отменить!
+go~ИДТИ
+video_bonuses_des~Посмотрите видео и получите бесплатные награды!
+get_all_without_ads~Получите все без рекламы!
+best_offer~ЛУЧШЕЕ ПРЕДЛОЖЕНИЕ
+backup_data_warning_title~ПРЕДУПРЕЖДЕНИЕ
+backup_data_warning~Данные учетной записи синхронизируются с другими устройствами в {0}. Пожалуйста, выйдите из игры и убедитесь, что вы вышли из других устройств, прежде чем входить сюда, чтобы избежать потери данных. Мы не поддерживаем восстановление учетной записи, если вы намеренно используете несколько устройств одновременно. Вы хотите выйти из игры?
+login_restore_confirm~Вы хотите войти в систему и восстановить данные из облака?
+title_confirm_sell_item~Подтверждать
+confirm_remove_bubble~Вы собираетесь удалить элемент «пузырь». Это действие необратимо!
+renovation_completed_des~Ремонт завершен!
+start_now~Начните прямо сейчас!
+skip~пропускать
+login_syncing_data~Синхронизация данных...
+login_sync_data_done~Синхронизация данных прошла успешно!
+login_sync_data_fail~Синхронизация данных не удалась!
+use_it_to_produce~Используйте его для производства
+fortunecookie_1~
+fortunecookie_2~
+fortunecookie_3~
+downloading~Загрузка
+have_chest_cooling_down~Сундук уже открывается.
+new~Новый
+loading~Загрузка...
+new_restaurants~Новые рестораны
+go_to_store~Перейти в магазин
+need_to_upgrade~Необходимо обновить
+name_cannot_empty~Имя не может быть пустым
+energy_pack_desc~Получите больше энергии и алмазов!
+tool_cook_cannot_add_self~Давайте закончим готовить, прежде чем объединяться!
+charging~Зарядка
+full_inventory~Запасы товара исчерпаны.
+id_copied~Удостоверение личности скопировано.
+level_up~Повышение уровня
+piggy_bank_des_2~Используйте энергию, чтобы собрать алмазы. Накопите не менее {0} алмазов, чтобы открыть копилку по выгодной цене!
+congratulations!~Поздравляем!
+des_expand_item~Никто не заказывал ни одного товара, который вы получите. Вы уверены, что хотите на него нажать?

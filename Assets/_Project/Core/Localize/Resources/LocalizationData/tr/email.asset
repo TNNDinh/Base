@@ -1,0 +1,222 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: email
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - mail_title
+    - mail_title_general
+    - mail_system
+    - mail_day_ago
+    - mail_expired
+    - mail_cannot_delete
+    - mail_cannot_claim
+    - mail_delete
+    - mail_delete_confirm
+    - mail_empty
+    - mail_banned_title
+    - mail_banned_content
+    - mail_welcome_title
+    - mail_welcome_content
+    - mail_wait_refresh
+    - mail_wait_cannot_refresh
+    - mail_updated
+    - mail_title_temp_1
+    - mail_title_temp_2
+    - mail_title_temp_3
+    - mail_title_temp_4
+    - mail_title_temp_5
+    - mail_title_temp_6
+    - mail_title_temp_7
+    - mail_title_temp_8
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - mail_content_temp_1
+    - mail_content_temp_2
+    - mail_content_temp_3
+    - mail_content_temp_4
+    - mail_content_temp_5
+    - mail_content_temp_6
+    - mail_content_temp_7
+    - mail_content_temp_8
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - mail_travel_ranking_reward_title
+    - mail_travel_ranking_reward_content_1
+    - mail_travel_ranking_reward_content_2
+    - mail_travel_ranking_reward_content_3
+    - mail_travel_ranking_reward_content_4
+    - mail_travel_ranking_reward_content_5
+    - mail_travel_ranking_reward_content_6
+    - mail_travel_ranking_reward_content_7
+    - mail_travel_ranking_reward_content_8
+    - mail_travel_ranking_reward_content_9
+    - mail_travel_ranking_reward_content_10
+    - mail_travel_ranking_reward_content_11
+    - mail_travel_ranking_reward_content_21
+    - title_mail_open_arena
+    - title_mail_close_arena
+    - title_mail_open_dungeon
+    - title_mail_close_dungeon
+    - title_mail_open_travel
+    - title_mail_close_travel
+    - title_mail_open_adventure
+    - title_mail_close_adventure
+    - title_mail_open_luckydraw
+    - title_mail_close_luckydraw
+    - content_mail_open_arena
+    - content_mail_close_arena
+    - content_mail_open_dungeon
+    - content_mail_close_dungeon
+    - content_mail_open_travel
+    - content_mail_close_travel
+    - content_mail_open_adventure
+    - content_mail_close_adventure
+    - content_mail_open_luckydraw
+    - content_mail_close_luckydraw
+    values:
+    - Gelen Kutusu
+    - Son Kurtulan
+    - Sistem
+    - "{0} g\xFCn \xF6nce"
+    - "{0} g\xFCn sonra sona erdi"
+    - Silinemiyor
+    - "\u0130ddiada bulunamam"
+    - "E-postay\u0131 sil"
+    - Silmek mi istiyorsunuz?
+    - "Bo\u015F"
+    - "Hesap yasakland\u0131"
+    - "Sistem, davran\u0131\u015F\u0131n\u0131z\u0131n hile/hile oldu\u011Funu tespit
+      etti, e\u011Fer"
+    - "Son Kurtulan'a Ho\u015F Geldiniz"
+    - "Umar\u0131m oyunla keyifli anlar ge\xE7irirsiniz, haydi ba\u015Flayal\u0131m...!"
+    - "{0} i\xE7in bekleyin"
+    - "E-postalar y\xFCkleniyor...!"
+    - "E-postalar g\xFCncellendi."
+    - "\xDCcretsiz Deneme S\xFCr\xFCm\xFC (Reklams\u0131z)"
+    - Macera Sona Erdi!
+    - "\xC7ekili\u015F Ba\u015Flad\u0131!"
+    - "Bak\u0131m tazminat\u0131 e-postas\u0131!"
+    - "Yeni kahraman \u015Fimdi \xE7\u0131kt\u0131!!!"
+    - "Bu haftaki seyahat etkinli\u011Fi resmen ba\u015Flad\u0131!"
+    - "Arena'n\u0131n yeni sezonu ba\u015Flad\u0131!"
+    - "Yeni oyun s\xFCr\xFCm\xFC i\xE7in hediye kodu!"
+    - "posta_ba\u015Fl\u0131\u011F\u0131_ge\xE7ici_9"
+    - "posta_ba\u015Fl\u0131\u011F\u0131_ge\xE7ici_10"
+    - "Kahraman,\\nL\xFCtfen bizden bu reklams\u0131z deneme paketini al\u0131n.
+      Bu paketle harika bir deneyim ya\u015Faman\u0131z\u0131 umuyoruz."
+    - "Kahraman\u0131m,\\nUmar\u0131m iyisinizdir. Heyecan dolu maceram\u0131z\u0131n
+      resmen sona erdi\u011Fini sizinle payla\u015Fmak istedim!\\n\\nSayg\u0131lar\u0131mla."
+    - "\xC7ekili\u015F ba\u015Flad\u0131! Yeni bir kahraman kazanma \u015Fans\u0131
+      i\xE7in kat\u0131l\u0131n!\\n\\nSayg\u0131lar\u0131mla."
+    - "Kahraman,\\nBak\u0131m \xE7al\u0131\u015Fmalar\u0131 nedeniyle verdi\u011Fimiz
+      rahats\u0131zl\u0131ktan dolay\u0131 \xF6z\xFCr dileriz. L\xFCtfen bu \xF6d\xFCl\xFC
+      telafi olarak kabul edin."
+    - "\u015Eehre yeni bir kahraman geliyor! Onlar\u0131 deneme ve heyecan\u0131
+      ilk elden ya\u015Fama f\u0131rsat\u0131n\u0131 ka\xE7\u0131rmay\u0131n!\\n\\nSayg\u0131lar\u0131mla."
+    - "Hero,\\nUmar\u0131m iyisinizdir. Seyahat etkinli\u011Fimizin resmen sona erdi\u011Fini
+      size bildirmek istedim!\\n\\nSayg\u0131lar\u0131mla."
+    - "Hero,\\nUmar\u0131m iyisindir. Arena sezonumuzun resmen sona erdi\u011Fini
+      bildirmek istedim!\\n\\nSayg\u0131lar\u0131mla."
+    - "Yeni g\xFCncelleme haz\u0131r, size hediye kodu g\xF6nderiyoruz, iyi e\u011Flenceler:
+      <color=yellow>{0}</color>"
+    - "posta_i\xE7erik_ge\xE7ici_9"
+    - "posta_i\xE7erik_ge\xE7ici_10"
+    - "Seyahat s\u0131ralamas\u0131 \xF6d\xFCl\xFC"
+    - "Tebrikler! Seyahat s\u0131ralamas\u0131nda <color=#ffdf46>1. s\u0131raya</color>
+      ula\u015Fman\u0131z\u0131n nihai \xF6d\xFCl\xFC bu. Etkinli\u011Fimize kat\u0131ld\u0131\u011F\u0131n\u0131z
+      i\xE7in te\u015Fekk\xFCr ederiz; deneyimden keyif ald\u0131\u011F\u0131n\u0131z\u0131
+      umuyoruz."
+    - "Tebrikler! Seyahat s\u0131ralamas\u0131nda <color=#ffdf46>\u0130LK 2</color>ye
+      ula\u015Fman\u0131z\u0131n nihai \xF6d\xFCl\xFC bu. Etkinli\u011Fimize kat\u0131ld\u0131\u011F\u0131n\u0131z
+      i\xE7in te\u015Fekk\xFCr ederiz; deneyimden keyif ald\u0131\u011F\u0131n\u0131z\u0131
+      umuyoruz."
+    - "Tebrikler! Seyahat s\u0131ralamas\u0131nda <color=#ffdf46>\u0130LK 3</color>
+      aras\u0131na girmenizin nihai \xF6d\xFCl\xFC bu. Etkinli\u011Fimize kat\u0131ld\u0131\u011F\u0131n\u0131z
+      i\xE7in te\u015Fekk\xFCr ederiz; deneyimden keyif ald\u0131\u011F\u0131n\u0131z\u0131
+      umuyoruz."
+    - "Tebrikler! Seyahat s\u0131ralamas\u0131nda <color=#ffdf46>\u0130LK 4</color>
+      aras\u0131na girmenizin nihai \xF6d\xFCl\xFC bu. Etkinli\u011Fimize kat\u0131ld\u0131\u011F\u0131n\u0131z
+      i\xE7in te\u015Fekk\xFCr ederiz; deneyimden keyif ald\u0131\u011F\u0131n\u0131z\u0131
+      umuyoruz."
+    - "Tebrikler! Seyahat s\u0131ralamas\u0131nda <color=#ffdf46>\u0130LK 5</color>
+      aras\u0131na girmenizin nihai \xF6d\xFCl\xFC bu. Etkinli\u011Fimize kat\u0131ld\u0131\u011F\u0131n\u0131z
+      i\xE7in te\u015Fekk\xFCr ederiz; deneyimden keyif ald\u0131\u011F\u0131n\u0131z\u0131
+      umuyoruz."
+    - "Tebrikler! Seyahat s\u0131ralamas\u0131nda <color=#ffdf46>\u0130LK 6</color>
+      aras\u0131na girmenizin nihai \xF6d\xFCl\xFC bu. Etkinli\u011Fimize kat\u0131ld\u0131\u011F\u0131n\u0131z
+      i\xE7in te\u015Fekk\xFCr ederiz; deneyimden keyif ald\u0131\u011F\u0131n\u0131z\u0131
+      umuyoruz."
+    - "Tebrikler! Seyahat s\u0131ralamas\u0131nda <color=#ffdf46>\u0130LK 7</color>
+      aras\u0131na girmenizin nihai \xF6d\xFCl\xFC bu. Etkinli\u011Fimize kat\u0131ld\u0131\u011F\u0131n\u0131z
+      i\xE7in te\u015Fekk\xFCr ederiz; deneyimden keyif ald\u0131\u011F\u0131n\u0131z\u0131
+      umuyoruz."
+    - "Tebrikler! Seyahat s\u0131ralamas\u0131nda <color=#ffdf46>\u0130LK 8</color>
+      aras\u0131na girmenizin nihai \xF6d\xFCl\xFC bu. Etkinli\u011Fimize kat\u0131ld\u0131\u011F\u0131n\u0131z
+      i\xE7in te\u015Fekk\xFCr ederiz; deneyimden keyif ald\u0131\u011F\u0131n\u0131z\u0131
+      umuyoruz."
+    - "Tebrikler! Seyahat s\u0131ralamas\u0131nda <color=#ffdf46>\u0130LK 9</color>
+      aras\u0131na girmenizin nihai \xF6d\xFCl\xFC bu. Etkinli\u011Fimize kat\u0131ld\u0131\u011F\u0131n\u0131z
+      i\xE7in te\u015Fekk\xFCr ederiz; deneyimden keyif ald\u0131\u011F\u0131n\u0131z\u0131
+      umuyoruz."
+    - "Tebrikler! Seyahat s\u0131ralamas\u0131nda <color=#ffdf46>\u0130LK 10</color>
+      aras\u0131na girmenizin son \xF6d\xFCl\xFC bu. Etkinli\u011Fimize kat\u0131ld\u0131\u011F\u0131n\u0131z
+      i\xE7in te\u015Fekk\xFCr ederiz; deneyimden keyif ald\u0131\u011F\u0131n\u0131z\u0131
+      umuyoruz."
+    - "Tebrikler! Seyahat s\u0131ralamas\u0131nda <color=#ffdf46>\u0130LK 11</color>
+      aras\u0131na girmenizin nihai \xF6d\xFCl\xFC bu. Etkinli\u011Fimize kat\u0131ld\u0131\u011F\u0131n\u0131z
+      i\xE7in te\u015Fekk\xFCr ederiz; deneyimden keyif ald\u0131\u011F\u0131n\u0131z\u0131
+      umuyoruz."
+    - "Tebrikler! Seyahat s\u0131ralamas\u0131nda <color=#ffdf46>\u0130LK 21</color>
+      aras\u0131na girmenizin nihai \xF6d\xFCl\xFC bu. Etkinli\u011Fimize kat\u0131ld\u0131\u011F\u0131n\u0131z
+      i\xE7in te\u015Fekk\xFCr ederiz; deneyimden keyif ald\u0131\u011F\u0131n\u0131z\u0131
+      umuyoruz."
+    - "Yeni Arena sezonu resmen ba\u015Flad\u0131!"
+    - "Arena yak\u0131nda kapanacak."
+    - "Yeni Dungeon sezonu resmen ba\u015Flad\u0131!"
+    - "Zindan sezonu neredeyse sona eriyor, kat\u0131lmay\u0131 unutmay\u0131n."
+    - "Yeni Seyahat etkinli\u011Fi ba\u015Flad\u0131!"
+    - "Seyahat yak\u0131nda sona erecek!"
+    - "Yeni Macera Sezonu resmen ba\u015Flad\u0131!"
+    - "Bu sezonki macera yak\u0131nda sona erecek!"
+    - "Yeni \xC7ekili\u015F Ba\u015Flad\u0131!"
+    - "\xC7ekili\u015F i\xE7in geri say\u0131m neredeyse sona erdi!"
+    - "Merhaba Kahraman,\\nArena'n\u0131n yeni sezonu a\xE7\u0131ld\u0131, g\xFCc\xFCn\xFCz\xFC
+      art\u0131rmak i\xE7in kat\u0131lmay\u0131 unutmay\u0131n.\\n\\nSayg\u0131lar\u0131mla."
+    - "Merhaba Kahraman,\\nUmar\u0131m iyisinizdir! Mevcut Arena sezonunun yak\u0131nda
+      sona erece\u011Fini hat\u0131rlatmak istedim. T\xFCm \xF6d\xFClleri alma \u015Fans\u0131n\u0131z\u0131
+      ka\xE7\u0131rmay\u0131n.\\n\\nSayg\u0131lar\u0131mla."
+    - "Merhaba Kahraman,\\nSevgili kahraman\u0131m\u0131z, g\xFCnayd\u0131n. Mevcut
+      Zindan sezonunun a\xE7\u0131ld\u0131\u011F\u0131n\u0131 bildirmek istedik.
+      Sava\u015Fa kat\u0131l\u0131n ve bolca kaynak toplay\u0131n!\\n\\nSayg\u0131lar\u0131m\u0131zla."
+    - "Merhaba Kahraman,\\nUmar\u0131m iyisinizdir! Mevcut Zindan sezonunun yak\u0131nda
+      sona erece\u011Fini bildirmek istedim. Sezon bitmeden \xF6d\xFCllerinizi almay\u0131
+      unutmay\u0131n.\\n\\nSayg\u0131lar\u0131mla."
+    - "Merhaba Kahraman,\\nG\xFCnayd\u0131n sevgili kahraman\u0131m\u0131z! Yeni
+      seyahat sezonunun a\xE7\u0131ld\u0131\u011F\u0131n\u0131 bildirmek istedik.
+      Maceraya kat\u0131l\u0131n ve bir\xE7ok \xF6d\xFCl kazanma \u015Fans\u0131n\u0131
+      yakalay\u0131n. Bol \u015Fans dileriz!\\n\\nSayg\u0131lar\u0131m\u0131zla."
+    - "Merhaba Kahraman,\\nSeyahat etkinli\u011Finin yak\u0131nda sona erece\u011Fini
+      bildirmek istedik. Zirveye ula\u015Fma \u015Fans\u0131n\u0131z\u0131 ka\xE7\u0131rmay\u0131n!\\n\\nSayg\u0131lar\u0131m\u0131zla."
+    - "Merhaba Kahraman,\\nSevgili kahraman\u0131m\u0131z, harika bir g\xFCn ge\xE7irmenizi
+      dileriz! Yeni macera ba\u015Flad\u0131. Yolculu\u011Fa kat\u0131l\u0131n ve
+      yeni kahramanlar\u0131 kurtar\u0131n. Bol \u015Fans dileriz.\\n\\nSayg\u0131lar\u0131m\u0131zla."
+    - "Merhaba Kahraman,\\nBu sezonki maceran\u0131n yak\u0131nda sona erece\u011Fini
+      bildirmek istedik. Yeni bir kahraman\u0131 kurtarma ve ona sahip olma \u015Fans\u0131n\u0131z\u0131
+      ka\xE7\u0131rmay\u0131n!\\n\\nSayg\u0131lar\u0131m\u0131zla."
+    - "Merhaba Kahraman,\\n\u0130yi g\xFCnler! Yeni \u015Eans \xC7ekili\u015Fi ba\u015Flad\u0131.
+      Macerada kurtaramad\u0131\u011F\u0131n\u0131z kahramanlar\u0131 kazanma \u015Fans\u0131
+      i\xE7in hemen kat\u0131l\u0131n. Bol \u015Fans!\\n\\nSayg\u0131lar\u0131mla."
+    - "Merhaba Kahraman,\\n\u015Eans \xC7ekili\u015Finin yak\u0131nda sona erece\u011Fini
+      bildirmek istedik. Yeni bir kahraman kazanma \u015Fans\u0131n\u0131z\u0131
+      ka\xE7\u0131rmay\u0131n. Bol \u015Fanslar dileriz!\\n\\nSayg\u0131lar\u0131m\u0131zla"

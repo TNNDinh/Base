@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: notification
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - noti_energy_title
+    - noti_energy_content
+    - noti_new_day_title
+    - noti_new_day_content
+    - noti_lunch_title
+    - noti_lunch_content
+    - noti_dinner_title
+    - noti_dinner_content
+    - noti_recall3_title
+    - noti_recall3_content
+    - noti_recall7_title
+    - noti_recall7_content
+    - noti_starter_pack_title
+    - noti_starter_pack_content
+    - noti_special_pack_title
+    - noti_special_pack_content
+    - noti_piggy_bank_title
+    - noti_piggy_bank_content
+    - noti_tool_done_title
+    - noti_tool_done_content
+    values:
+    - "N\u0103ng l\u01B0\u1EE3ng \u0111\xE3 \u0111\u1EA7y"
+    - "B\u1EA1n \u0111\xE3 h\u1ED3i ph\u1EE5c ho\xE0n to\xE0n s\u1EE9c l\u1EF1c.
+      B\u1EAFt tay v\xE0o vi\u1EC7c th\xF4i!"
+    - "Ng\xE0y m\u1EDBi \u0111\xE3 \u0111\u1EBFn"
+    - "M\u1ED9t ng\xE0y m\u1EDBi \u0111\xE3 \u0111\u1EBFn. \u0110\xE3 \u0111\u1EBFn
+      l\xFAc m\u1EDF c\u1EEDa nh\xE0 h\xE0ng!"
+    - "Kh\xE1ch h\xE0ng c\u1EE7a ch\xFAng t\xF4i \u0111ang ch\u1EDD"
+    - "Kh\xE1ch h\xE0ng \u0111ang r\u1EA5t \u0111\xF3i v\xE0 ch\u1EDD ch\xFAng t\xF4i
+      ph\u1EE5c v\u1EE5 b\u1EEFa tr\u01B0a. B\u1EAFt \u0111\u1EA7u th\xF4i!"
+    - "T\u1ED1i nay ch\xFAng ta n\xEAn l\xE0m g\xEC?"
+    - "H\xE3y b\u1EAFt \u0111\u1EA7u ca \u0111\xEAm v\xE0 ph\u1EE5c v\u1EE5 nh\u1EEFng
+      chi\u1EBFc b\u1EE5ng \u0111\xF3i!"
+    - "Kh\xE1ch h\xE0ng v\u1EABn \u0111ang \u0111\u1EE3i b\u1EA1n."
+    - "Ch\xFAng ta h\xE3y quay l\u1EA1i nh\xE0 h\xE0ng n\xE0o! Kh\xE1ch h\xE0ng c\u1EA7n
+      b\u1EA1n, v\xE0 ch\xFAng t\xF4i c\u0169ng c\u1EA7n b\u1EA1n!"
+    - "H\xE3y quay l\u1EA1i nh\xE9!"
+    - "Nh\xE0 h\xE0ng kh\xF4ng th\u1EC3 ho\u1EA1t \u0111\u1ED9ng n\u1EBFu thi\u1EBFu
+      b\u1EA1n. Mong b\u1EA1n quay l\u1EA1i."
+    - "\u01AFu \u0111\xE3i s\u1EAFp h\u1EBFt h\u1EA1n."
+    - "Nhanh tay ch\u1EDBp l\u1EA5y nh\u1EEFng \u01B0u \u0111\xE3i n\xE0y tr\u01B0\u1EDBc
+      khi ch\u01B0\u01A1ng tr\xECnh khuy\u1EBFn m\xE3i k\u1EBFt th\xFAc sau 15 ph\xFAt
+      n\u1EEFa!"
+    - "C\u01A1 h\u1ED9i \u0111ang v\u1EE5t m\u1EA5t."
+    - "\u0110\u1EEBng b\u1ECF l\u1EE1 nh\u1EEFng \u01B0u \u0111\xE3i tuy\u1EC7t v\u1EDDi
+      n\xE0y. C\u01A1 h\u1ED9i cu\u1ED1i c\xF9ng, ch\u1EC9 c\xF2n 15 ph\xFAt n\u1EEFa!"
+    - "Ch\xFA heo con s\u1EAFp bi\u1EBFn m\u1EA5t r\u1ED3i."
+    - "Nh\u1EEFng vi\xEAn ng\u1ECDc qu\xFD trong Heo Ti\u1EBFt Ki\u1EC7m s\u1EAFp
+      h\u1EBFt h\u1EA1n r\u1ED3i. H\xE3y nhanh tay l\u1EA5y ch\xFAng tr\u01B0\u1EDBc
+      khi h\u1EBFt h\u1EA1n v\u1EDBi gi\xE1 t\u1ED1t!"
+    - "M\xF3n \u0103n \u0111\xE3 s\u1EB5n s\xE0ng."
+    - "M\xF3n \u0103n \u0111\xE3 s\u1EB5n s\xE0ng \u0111\u1EC3 ph\u1EE5c v\u1EE5.
+      M\u1EDDi qu\xFD kh\xE1ch th\u01B0\u1EDFng th\u1EE9c!"

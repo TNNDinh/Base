@@ -1,0 +1,15 @@
+48.png
+size:1119,700
+filter:Linear,Linear
+pma:true
+glow
+bounds:2,111,587,587
+offsets:50,50,687,687
+picnic_table
+bounds:591,322,526,376
+picnic_table_shadow
+bounds:591,2,526,318
+offsets:2,2,531,322
+star1
+bounds:2,2,85,107
+offsets:21,11,128,128

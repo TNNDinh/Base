@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - tut_1
+    - tut_2
+    - tut_3
+    - tut_4
+    - tut_5
+    - tut_6
+    - tut_7
+    - tut_8
+    - tut_9
+    - tut_10
+    - tut_11
+    - tut_13
+    - tut_14
+    - tut_17
+    - tut_19
+    - tut_20
+    - tut_30
+    - tut_31
+    - tut_33
+    - tut_34
+    - tut_37
+    - tut_38
+    - tut_39
+    - tut_42
+    - tut_69
+    - tut_76
+    - tut_77
+    - tut_79
+    - tut_83
+    - tut_85
+    - tut_86
+    - tut_87
+    - tut_expand_f1015
+    - tuttes1
+    - tuttes2
+    - tut_drag_item_1010_to_tool
+    - tut_select_bubble
+    - tut_explode_bubble
+    - tut_booster_plus
+    - tut_shop_get_daily_gift
+    - tut_unlock_level_pass
+    - screentut11_2
+    - tut_click_card_tool
+    values:
+    - "Prazer em conhec\xEA-lo(a)! Sou Clara. Vamos dar uma olhada na nossa linda
+      cozinha!"
+    - "Vamos arrumar esta cozinha bagun\xE7ada. Arraste os itens correspondentes
+      para uni-los!"
+    - "Continue combinando! Qual \xE9 o pr\xF3ximo item de n\xEDvel?"
+    - <color=#09bc00>Destranque as caixas</color>! Combine o <color=#09bc00>item
+      embalado</color> para liberar os ingredientes dentro.
+    - "Um novo gerador! Podemos obter <color=#09bc00>Gr\xE3os de Caf\xE9</color>
+      dele."
+    - <color=#09bc00>Toque</color> no gerador para obter os ingredientes do seu primeiro
+      pedido!
+    - Perfeito! Mas precisamos de mais Coffee Bean, certo? Mais uma torneira, por
+      favor!
+    - Arraste e junte-os para finalizar seu primeiro pedido!
+    - "Incr\xEDvel! <color=#09bc00>Toque no pedido</color> para atender o cliente
+      e coletar seu <color=#09bc00>ouro</color>!"
+    - Muito bem! Continue combinando itens correspondentes para concluir esses pedidos!
+    - "O pedido est\xE1 pronto! Toque para atender o cliente!"
+    - "O dinheiro est\xE1 pronto! Vamos limpar e decorar o lugar para deix\xE1-lo
+      incr\xEDvel!"
+    - "Hora de arrumar tudo! Vamos come\xE7ar por aqui!"
+    - "\xD3timo! Mais um gerador! Vamos combin\xE1-los para uma melhoria!"
+    - "Temos um novo pedido! Vamos tocar para ver como podemos atend\xEA-lo."
+    - "Eis como voc\xEA pode obter os ingredientes!"
+    - Ufa! Terminamos tantos pedidos. Vamos voltar para o restaurante!
+    - "Esta placa deslumbrante dar\xE1 um toque especial ao nosso caf\xE9!"
+    - "\xD3timo trabalho! N\xF3s <color=#09bc00>subimos de n\xEDvel</color>! Toque
+      aqui para ver suas recompensas!"
+    - <color=#09bc00>Toque</color> e <color=#09bc00>resgate</color> sua recompensa!
+    - "Aqui est\xE3o suas recompensas! Toque para coloc\xE1-las no tabuleiro e combin\xE1-las
+      em um novo gerador!"
+    - "Olha, outro gerador! Ele produz <color=#09bc00>Frutas</color> e <color=#09bc00>A\xE7\xFAcar
+      e Doces</color>."
+    - "Toque no gerador de bebidas para servir \xE1gua fresca ao nosso cliente!"
+    - Uau! <color=#09bc00>Serve Mania</color> chegou. Vamos atender nossos clientes
+      para ganhar recompensas especiais!
+    - "Voc\xEA est\xE1 sem energia! Toque aqui para obter mais."
+    - "Um cliente acabou de pedir um suco! Toque aqui para ver como prepar\xE1-lo."
+    - "Um cliente acabou de encomendar geleia! Toque aqui para ver como prepar\xE1-la."
+    - Toque aqui para ver como fazer.
+    - "Voc\xEA pode ver todos os itens dentro do equipamento aqui. Pressione 'Iniciar'
+      para ativ\xE1-lo!"
+    - "Usar um <color=#09bc00>Acelerador de Cozimento</color> pode reduzir o tempo
+      de cozimento. Desta vez, \xE9 gr\xE1tis!"
+    - "A geleia de mirtilo est\xE1 pronta. Toque no balc\xE3o do chef para colet\xE1-la."
+    - "O gerador est\xE1 <color=#09bc00>recarregando</color>. N\xE3o se preocupe,
+      voc\xEA pode tocar aqui para <color=#09bc00>pular a espera</color>!"
+    - Toque na garrafa de leite para receber <color=#09bc00>uma garrafa de vidro</color>!
+    - "Toque nos gr\xE3os de cacau para obter <color=#09bc00>Cacau em p\xF3</color>!"
+    - Toque aqui para ver como usar o equipamento!
+    - Coloque o mirtilo na bancada do chef para fazer geleia de mirtilo!
+    - "Olha s\xF3! Tem um ingrediente preso dentro da bolha."
+    - "Eles s\xE3o por tempo limitado! Use diamantes para resgat\xE1-los antes que
+      desapare\xE7am. Desta vez \xE9 gr\xE1tis!"
+    - "Arraste este refor\xE7o at\xE9 o gerador e adicione conex\xF5es a ele."
+    - Visite a loja diariamente para conferir as ofertas do dia e ganhar um brinde!
+    - "Desbloqueie o Passe de N\xEDvel para obter ainda mais recompensas!"
+    - Toque nas caixas de presente para resgatar suas recompensas!
+    - "Toque aqui para reservar um espa\xE7o no balc\xE3o do Chef."

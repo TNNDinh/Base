@@ -1,0 +1,22 @@
+13.png
+size:816,592
+filter:Linear,Linear
+pma:true
+exhaust pipe
+bounds:591,320,203,269
+offsets:1,1,205,271
+exhaust pipe2
+bounds:591,320,203,269
+offsets:1,1,205,271
+glow
+bounds:2,2,587,587
+offsets:50,50,687,687
+shadow
+bounds:591,25,136,293
+offsets:5,10,150,306
+shadow2
+bounds:591,25,136,293
+offsets:5,10,150,306
+star1
+bounds:729,211,85,107
+offsets:21,11,128,128

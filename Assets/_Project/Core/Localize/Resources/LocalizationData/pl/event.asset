@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: event
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - start
+    - new_round_speed_feast
+    - speed_feast_race_title
+    - speed_feast_desc
+    - speed_feast_desc_2
+    - order
+    - speed_feast_softtut_title
+    - sort_tut_speed_feast_des_1
+    - sort_tut_speed_feast_des_2
+    - sort_tut_speed_feast_des_3
+    values:
+    - Start!
+    - "Dost\u0119pna jest nowa runda!"
+    - "Uczta Pr\u0119dko\u015Bci"
+    - "\u015Acigaj si\u0119 z najszybsz\u0105 dostaw\u0105\\nRealizuj zam\xF3wienia
+      i odbieraj niesamowite nagrody!"
+    - "Z\u0142\xF3\u017C {0} zam\xF3wienie przed innymi, aby wygra\u0107 niesamowit\u0105
+      nagrod\u0119!"
+    - "\u015Awi\u0119cenia"
+    - "Jak gra\u0107"
+    - "Wykonuj zam\xF3wienia, aby zbiera\u0107 \u017Cetony."
+    - "Zbieraj \u017Cetony, aby wspina\u0107 si\u0119 w rankingu."
+    - "Uko\u0144cz wszystkie rundy, aby wygra\u0107 niesamowite nagrody!"

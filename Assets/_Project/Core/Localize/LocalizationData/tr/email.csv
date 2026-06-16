@@ -1,0 +1,71 @@
+key~value
+mail_title~Gelen Kutusu
+mail_title_general~Son Kurtulan
+mail_system~Sistem
+mail_day_ago~{0} gün önce
+mail_expired~{0} gün sonra sona erdi
+mail_cannot_delete~Silinemiyor
+mail_cannot_claim~İddiada bulunamam
+mail_delete~E-postayı sil
+mail_delete_confirm~Silmek mi istiyorsunuz?
+mail_empty~Boş
+mail_banned_title~Hesap yasaklandı
+mail_banned_content~Sistem, davranışınızın hile/hile olduğunu tespit etti, eğer
+mail_welcome_title~Son Kurtulan'a Hoş Geldiniz
+mail_welcome_content~Umarım oyunla keyifli anlar geçirirsiniz, haydi başlayalım...!
+mail_wait_refresh~{0} için bekleyin
+mail_wait_cannot_refresh~E-postalar yükleniyor...!
+mail_updated~E-postalar güncellendi.
+mail_title_temp_1~Ücretsiz Deneme Sürümü (Reklamsız)
+mail_title_temp_2~Macera Sona Erdi!
+mail_title_temp_3~Çekiliş Başladı!
+mail_title_temp_4~Bakım tazminatı e-postası!
+mail_title_temp_5~Yeni kahraman şimdi çıktı!!!
+mail_title_temp_6~Bu haftaki seyahat etkinliği resmen başladı!
+mail_title_temp_7~Arena'nın yeni sezonu başladı!
+mail_title_temp_8~Yeni oyun sürümü için hediye kodu!
+mail_title_temp_9~posta_başlığı_geçici_9
+mail_title_temp_10~posta_başlığı_geçici_10
+mail_content_temp_1~Kahraman,\nLütfen bizden bu reklamsız deneme paketini alın. Bu paketle harika bir deneyim yaşamanızı umuyoruz.
+mail_content_temp_2~Kahramanım,\nUmarım iyisinizdir. Heyecan dolu maceramızın resmen sona erdiğini sizinle paylaşmak istedim!\n\nSaygılarımla.
+mail_content_temp_3~Çekiliş başladı! Yeni bir kahraman kazanma şansı için katılın!\n\nSaygılarımla.
+mail_content_temp_4~Kahraman,\nBakım çalışmaları nedeniyle verdiğimiz rahatsızlıktan dolayı özür dileriz. Lütfen bu ödülü telafi olarak kabul edin.
+mail_content_temp_5~Şehre yeni bir kahraman geliyor! Onları deneme ve heyecanı ilk elden yaşama fırsatını kaçırmayın!\n\nSaygılarımla.
+mail_content_temp_6~Hero,\nUmarım iyisinizdir. Seyahat etkinliğimizin resmen sona erdiğini size bildirmek istedim!\n\nSaygılarımla.
+mail_content_temp_7~Hero,\nUmarım iyisindir. Arena sezonumuzun resmen sona erdiğini bildirmek istedim!\n\nSaygılarımla.
+mail_content_temp_8~Yeni güncelleme hazır, size hediye kodu gönderiyoruz, iyi eğlenceler: <color=yellow>{0}</color>
+mail_content_temp_9~posta_içerik_geçici_9
+mail_content_temp_10~posta_içerik_geçici_10
+mail_travel_ranking_reward_title~Seyahat sıralaması ödülü
+mail_travel_ranking_reward_content_1~Tebrikler! Seyahat sıralamasında <color=#ffdf46>1. sıraya</color> ulaşmanızın nihai ödülü bu. Etkinliğimize katıldığınız için teşekkür ederiz; deneyimden keyif aldığınızı umuyoruz.
+mail_travel_ranking_reward_content_2~Tebrikler! Seyahat sıralamasında <color=#ffdf46>İLK 2</color>ye ulaşmanızın nihai ödülü bu. Etkinliğimize katıldığınız için teşekkür ederiz; deneyimden keyif aldığınızı umuyoruz.
+mail_travel_ranking_reward_content_3~Tebrikler! Seyahat sıralamasında <color=#ffdf46>İLK 3</color> arasına girmenizin nihai ödülü bu. Etkinliğimize katıldığınız için teşekkür ederiz; deneyimden keyif aldığınızı umuyoruz.
+mail_travel_ranking_reward_content_4~Tebrikler! Seyahat sıralamasında <color=#ffdf46>İLK 4</color> arasına girmenizin nihai ödülü bu. Etkinliğimize katıldığınız için teşekkür ederiz; deneyimden keyif aldığınızı umuyoruz.
+mail_travel_ranking_reward_content_5~Tebrikler! Seyahat sıralamasında <color=#ffdf46>İLK 5</color> arasına girmenizin nihai ödülü bu. Etkinliğimize katıldığınız için teşekkür ederiz; deneyimden keyif aldığınızı umuyoruz.
+mail_travel_ranking_reward_content_6~Tebrikler! Seyahat sıralamasında <color=#ffdf46>İLK 6</color> arasına girmenizin nihai ödülü bu. Etkinliğimize katıldığınız için teşekkür ederiz; deneyimden keyif aldığınızı umuyoruz.
+mail_travel_ranking_reward_content_7~Tebrikler! Seyahat sıralamasında <color=#ffdf46>İLK 7</color> arasına girmenizin nihai ödülü bu. Etkinliğimize katıldığınız için teşekkür ederiz; deneyimden keyif aldığınızı umuyoruz.
+mail_travel_ranking_reward_content_8~Tebrikler! Seyahat sıralamasında <color=#ffdf46>İLK 8</color> arasına girmenizin nihai ödülü bu. Etkinliğimize katıldığınız için teşekkür ederiz; deneyimden keyif aldığınızı umuyoruz.
+mail_travel_ranking_reward_content_9~Tebrikler! Seyahat sıralamasında <color=#ffdf46>İLK 9</color> arasına girmenizin nihai ödülü bu. Etkinliğimize katıldığınız için teşekkür ederiz; deneyimden keyif aldığınızı umuyoruz.
+mail_travel_ranking_reward_content_10~Tebrikler! Seyahat sıralamasında <color=#ffdf46>İLK 10</color> arasına girmenizin son ödülü bu. Etkinliğimize katıldığınız için teşekkür ederiz; deneyimden keyif aldığınızı umuyoruz.
+mail_travel_ranking_reward_content_11~Tebrikler! Seyahat sıralamasında <color=#ffdf46>İLK 11</color> arasına girmenizin nihai ödülü bu. Etkinliğimize katıldığınız için teşekkür ederiz; deneyimden keyif aldığınızı umuyoruz.
+mail_travel_ranking_reward_content_21~Tebrikler! Seyahat sıralamasında <color=#ffdf46>İLK 21</color> arasına girmenizin nihai ödülü bu. Etkinliğimize katıldığınız için teşekkür ederiz; deneyimden keyif aldığınızı umuyoruz.
+title_mail_open_arena~Yeni Arena sezonu resmen başladı!
+title_mail_close_arena~Arena yakında kapanacak.
+title_mail_open_dungeon~Yeni Dungeon sezonu resmen başladı!
+title_mail_close_dungeon~Zindan sezonu neredeyse sona eriyor, katılmayı unutmayın.
+title_mail_open_travel~Yeni Seyahat etkinliği başladı!
+title_mail_close_travel~Seyahat yakında sona erecek!
+title_mail_open_adventure~Yeni Macera Sezonu resmen başladı!
+title_mail_close_adventure~Bu sezonki macera yakında sona erecek!
+title_mail_open_luckydraw~Yeni Çekiliş Başladı!
+title_mail_close_luckydraw~Çekiliş için geri sayım neredeyse sona erdi!
+content_mail_open_arena~Merhaba Kahraman,\nArena'nın yeni sezonu açıldı, gücünüzü artırmak için katılmayı unutmayın.\n\nSaygılarımla.
+content_mail_close_arena~Merhaba Kahraman,\nUmarım iyisinizdir! Mevcut Arena sezonunun yakında sona ereceğini hatırlatmak istedim. Tüm ödülleri alma şansınızı kaçırmayın.\n\nSaygılarımla.
+content_mail_open_dungeon~Merhaba Kahraman,\nSevgili kahramanımız, günaydın. Mevcut Zindan sezonunun açıldığını bildirmek istedik. Savaşa katılın ve bolca kaynak toplayın!\n\nSaygılarımızla.
+content_mail_close_dungeon~Merhaba Kahraman,\nUmarım iyisinizdir! Mevcut Zindan sezonunun yakında sona ereceğini bildirmek istedim. Sezon bitmeden ödüllerinizi almayı unutmayın.\n\nSaygılarımla.
+content_mail_open_travel~Merhaba Kahraman,\nGünaydın sevgili kahramanımız! Yeni seyahat sezonunun açıldığını bildirmek istedik. Maceraya katılın ve birçok ödül kazanma şansını yakalayın. Bol şans dileriz!\n\nSaygılarımızla.
+content_mail_close_travel~Merhaba Kahraman,\nSeyahat etkinliğinin yakında sona ereceğini bildirmek istedik. Zirveye ulaşma şansınızı kaçırmayın!\n\nSaygılarımızla.
+content_mail_open_adventure~Merhaba Kahraman,\nSevgili kahramanımız, harika bir gün geçirmenizi dileriz! Yeni macera başladı. Yolculuğa katılın ve yeni kahramanları kurtarın. Bol şans dileriz.\n\nSaygılarımızla.
+content_mail_close_adventure~Merhaba Kahraman,\nBu sezonki maceranın yakında sona ereceğini bildirmek istedik. Yeni bir kahramanı kurtarma ve ona sahip olma şansınızı kaçırmayın!\n\nSaygılarımızla.
+content_mail_open_luckydraw~Merhaba Kahraman,\nİyi günler! Yeni Şans Çekilişi başladı. Macerada kurtaramadığınız kahramanları kazanma şansı için hemen katılın. Bol şans!\n\nSaygılarımla.
+content_mail_close_luckydraw~Merhaba Kahraman,\nŞans Çekilişinin yakında sona ereceğini bildirmek istedik. Yeni bir kahraman kazanma şansınızı kaçırmayın. Bol şanslar dileriz!\n\nSaygılarımızla

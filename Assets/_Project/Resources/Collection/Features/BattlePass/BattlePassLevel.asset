@@ -1,0 +1,2203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b19d04a65d4644bd8f04b4a7a309c9a2, type: 3}
+  m_Name: BattlePassLevel
+  m_EditorClassIdentifier: 
+  dataGroups:
+    maxLevelBattlePass: 40
+    details:
+    - level: 1
+      exp: 80
+    - level: 2
+      exp: 80
+    - level: 3
+      exp: 80
+    - level: 4
+      exp: 80
+    - level: 5
+      exp: 80
+    - level: 6
+      exp: 80
+    - level: 7
+      exp: 80
+    - level: 8
+      exp: 80
+    - level: 9
+      exp: 80
+    - level: 10
+      exp: 80
+    - level: 11
+      exp: 80
+    - level: 12
+      exp: 80
+    - level: 13
+      exp: 80
+    - level: 14
+      exp: 80
+    - level: 15
+      exp: 80
+    - level: 16
+      exp: 80
+    - level: 17
+      exp: 80
+    - level: 18
+      exp: 80
+    - level: 19
+      exp: 80
+    - level: 20
+      exp: 80
+    - level: 21
+      exp: 80
+    - level: 22
+      exp: 80
+    - level: 23
+      exp: 80
+    - level: 24
+      exp: 80
+    - level: 25
+      exp: 80
+    - level: 26
+      exp: 80
+    - level: 27
+      exp: 80
+    - level: 28
+      exp: 80
+    - level: 29
+      exp: 80
+    - level: 30
+      exp: 80
+    - level: 31
+      exp: 80
+    - level: 32
+      exp: 80
+    - level: 33
+      exp: 80
+    - level: 34
+      exp: 80
+    - level: 35
+      exp: 80
+    - level: 36
+      exp: 80
+    - level: 37
+      exp: 80
+    - level: 38
+      exp: 80
+    - level: 39
+      exp: 80
+    - level: 40
+      exp: 80
+    - level: 41
+      exp: 80
+    - level: 42
+      exp: 80
+    - level: 43
+      exp: 80
+    - level: 44
+      exp: 80
+    - level: 45
+      exp: 80
+    - level: 46
+      exp: 80
+    - level: 47
+      exp: 80
+    - level: 48
+      exp: 80
+    - level: 49
+      exp: 80
+    - level: 50
+      exp: 80
+    - level: 51
+      exp: 80
+    - level: 52
+      exp: 80
+    - level: 53
+      exp: 80
+    - level: 54
+      exp: 80
+    - level: 55
+      exp: 80
+    - level: 56
+      exp: 80
+    - level: 57
+      exp: 80
+    - level: 58
+      exp: 80
+    - level: 59
+      exp: 80
+    - level: 60
+      exp: 80
+    - level: 61
+      exp: 80
+    - level: 62
+      exp: 80
+    - level: 63
+      exp: 80
+    - level: 64
+      exp: 80
+    - level: 65
+      exp: 80
+    - level: 66
+      exp: 80
+    - level: 67
+      exp: 80
+    - level: 68
+      exp: 80
+    - level: 69
+      exp: 80
+    - level: 70
+      exp: 80
+    - level: 71
+      exp: 80
+    - level: 72
+      exp: 80
+    - level: 73
+      exp: 80
+    - level: 74
+      exp: 80
+    - level: 75
+      exp: 80
+    - level: 76
+      exp: 80
+    - level: 77
+      exp: 80
+    - level: 78
+      exp: 80
+    - level: 79
+      exp: 80
+    - level: 80
+      exp: 80
+    - level: 81
+      exp: 80
+    - level: 82
+      exp: 80
+    - level: 83
+      exp: 80
+    - level: 84
+      exp: 80
+    - level: 85
+      exp: 80
+    - level: 86
+      exp: 80
+    - level: 87
+      exp: 80
+    - level: 88
+      exp: 80
+    - level: 89
+      exp: 80
+    - level: 90
+      exp: 80
+    - level: 91
+      exp: 80
+    - level: 92
+      exp: 80
+    - level: 93
+      exp: 80
+    - level: 94
+      exp: 80
+    - level: 95
+      exp: 80
+    - level: 96
+      exp: 80
+    - level: 97
+      exp: 80
+    - level: 98
+      exp: 80
+    - level: 99
+      exp: 80
+    - level: 100
+      exp: 80
+    - level: 101
+      exp: 80
+    - level: 102
+      exp: 80
+    - level: 103
+      exp: 80
+    - level: 104
+      exp: 80
+    - level: 105
+      exp: 80
+    - level: 106
+      exp: 80
+    - level: 107
+      exp: 80
+    - level: 108
+      exp: 80
+    - level: 109
+      exp: 80
+    - level: 110
+      exp: 80
+    - level: 111
+      exp: 80
+    - level: 112
+      exp: 80
+    - level: 113
+      exp: 80
+    - level: 114
+      exp: 80
+    - level: 115
+      exp: 80
+    - level: 116
+      exp: 80
+    - level: 117
+      exp: 80
+    - level: 118
+      exp: 80
+    - level: 119
+      exp: 80
+    - level: 120
+      exp: 80
+    - level: 121
+      exp: 80
+    - level: 122
+      exp: 80
+    - level: 123
+      exp: 80
+    - level: 124
+      exp: 80
+    - level: 125
+      exp: 80
+    - level: 126
+      exp: 80
+    - level: 127
+      exp: 80
+    - level: 128
+      exp: 80
+    - level: 129
+      exp: 80
+    - level: 130
+      exp: 80
+    - level: 131
+      exp: 80
+    - level: 132
+      exp: 80
+    - level: 133
+      exp: 80
+    - level: 134
+      exp: 80
+    - level: 135
+      exp: 80
+    - level: 136
+      exp: 80
+    - level: 137
+      exp: 80
+    - level: 138
+      exp: 80
+    - level: 139
+      exp: 80
+    - level: 140
+      exp: 80
+    - level: 141
+      exp: 80
+    - level: 142
+      exp: 80
+    - level: 143
+      exp: 80
+    - level: 144
+      exp: 80
+    - level: 145
+      exp: 80
+    - level: 146
+      exp: 80
+    - level: 147
+      exp: 80
+    - level: 148
+      exp: 80
+    - level: 149
+      exp: 80
+    - level: 150
+      exp: 80
+    - level: 151
+      exp: 80
+    - level: 152
+      exp: 80
+    - level: 153
+      exp: 80
+    - level: 154
+      exp: 80
+    - level: 155
+      exp: 80
+    - level: 156
+      exp: 80
+    - level: 157
+      exp: 80
+    - level: 158
+      exp: 80
+    - level: 159
+      exp: 80
+    - level: 160
+      exp: 80
+    - level: 161
+      exp: 80
+    - level: 162
+      exp: 80
+    - level: 163
+      exp: 80
+    - level: 164
+      exp: 80
+    - level: 165
+      exp: 80
+    - level: 166
+      exp: 80
+    - level: 167
+      exp: 80
+    - level: 168
+      exp: 80
+    - level: 169
+      exp: 80
+    - level: 170
+      exp: 80
+    - level: 171
+      exp: 80
+    - level: 172
+      exp: 80
+    - level: 173
+      exp: 80
+    - level: 174
+      exp: 80
+    - level: 175
+      exp: 80
+    - level: 176
+      exp: 80
+    - level: 177
+      exp: 80
+    - level: 178
+      exp: 80
+    - level: 179
+      exp: 80
+    - level: 180
+      exp: 80
+    - level: 181
+      exp: 80
+    - level: 182
+      exp: 80
+    - level: 183
+      exp: 80
+    - level: 184
+      exp: 80
+    - level: 185
+      exp: 80
+    - level: 186
+      exp: 80
+    - level: 187
+      exp: 80
+    - level: 188
+      exp: 80
+    - level: 189
+      exp: 80
+    - level: 190
+      exp: 80
+    - level: 191
+      exp: 80
+    - level: 192
+      exp: 80
+    - level: 193
+      exp: 80
+    - level: 194
+      exp: 80
+    - level: 195
+      exp: 80
+    - level: 196
+      exp: 80
+    - level: 197
+      exp: 80
+    - level: 198
+      exp: 80
+    - level: 199
+      exp: 80
+    - level: 200
+      exp: 80
+    - level: 201
+      exp: 80
+    - level: 202
+      exp: 80
+    - level: 203
+      exp: 80
+    - level: 204
+      exp: 80
+    - level: 205
+      exp: 80
+    - level: 206
+      exp: 80
+    - level: 207
+      exp: 80
+    - level: 208
+      exp: 80
+    - level: 209
+      exp: 80
+    - level: 210
+      exp: 80
+    - level: 211
+      exp: 80
+    - level: 212
+      exp: 80
+    - level: 213
+      exp: 80
+    - level: 214
+      exp: 80
+    - level: 215
+      exp: 80
+    - level: 216
+      exp: 80
+    - level: 217
+      exp: 80
+    - level: 218
+      exp: 80
+    - level: 219
+      exp: 80
+    - level: 220
+      exp: 80
+    - level: 221
+      exp: 80
+    - level: 222
+      exp: 80
+    - level: 223
+      exp: 80
+    - level: 224
+      exp: 80
+    - level: 225
+      exp: 80
+    - level: 226
+      exp: 80
+    - level: 227
+      exp: 80
+    - level: 228
+      exp: 80
+    - level: 229
+      exp: 80
+    - level: 230
+      exp: 80
+    - level: 231
+      exp: 80
+    - level: 232
+      exp: 80
+    - level: 233
+      exp: 80
+    - level: 234
+      exp: 80
+    - level: 235
+      exp: 80
+    - level: 236
+      exp: 80
+    - level: 237
+      exp: 80
+    - level: 238
+      exp: 80
+    - level: 239
+      exp: 80
+    - level: 240
+      exp: 80
+    - level: 241
+      exp: 80
+    - level: 242
+      exp: 80
+    - level: 243
+      exp: 80
+    - level: 244
+      exp: 80
+    - level: 245
+      exp: 80
+    - level: 246
+      exp: 80
+    - level: 247
+      exp: 80
+    - level: 248
+      exp: 80
+    - level: 249
+      exp: 80
+    - level: 250
+      exp: 80
+    - level: 251
+      exp: 80
+    - level: 252
+      exp: 80
+    - level: 253
+      exp: 80
+    - level: 254
+      exp: 80
+    - level: 255
+      exp: 80
+    - level: 256
+      exp: 80
+    - level: 257
+      exp: 80
+    - level: 258
+      exp: 80
+    - level: 259
+      exp: 80
+    - level: 260
+      exp: 80
+    - level: 261
+      exp: 80
+    - level: 262
+      exp: 80
+    - level: 263
+      exp: 80
+    - level: 264
+      exp: 80
+    - level: 265
+      exp: 80
+    - level: 266
+      exp: 80
+    - level: 267
+      exp: 80
+    - level: 268
+      exp: 80
+    - level: 269
+      exp: 80
+    - level: 270
+      exp: 80
+    - level: 271
+      exp: 80
+    - level: 272
+      exp: 80
+    - level: 273
+      exp: 80
+    - level: 274
+      exp: 80
+    - level: 275
+      exp: 80
+    - level: 276
+      exp: 80
+    - level: 277
+      exp: 80
+    - level: 278
+      exp: 80
+    - level: 279
+      exp: 80
+    - level: 280
+      exp: 80
+    - level: 281
+      exp: 80
+    - level: 282
+      exp: 80
+    - level: 283
+      exp: 80
+    - level: 284
+      exp: 80
+    - level: 285
+      exp: 80
+    - level: 286
+      exp: 80
+    - level: 287
+      exp: 80
+    - level: 288
+      exp: 80
+    - level: 289
+      exp: 80
+    - level: 290
+      exp: 80
+    - level: 291
+      exp: 80
+    - level: 292
+      exp: 80
+    - level: 293
+      exp: 80
+    - level: 294
+      exp: 80
+    - level: 295
+      exp: 80
+    - level: 296
+      exp: 80
+    - level: 297
+      exp: 80
+    - level: 298
+      exp: 80
+    - level: 299
+      exp: 80
+    - level: 300
+      exp: 80
+    - level: 301
+      exp: 80
+    - level: 302
+      exp: 80
+    - level: 303
+      exp: 80
+    - level: 304
+      exp: 80
+    - level: 305
+      exp: 80
+    - level: 306
+      exp: 80
+    - level: 307
+      exp: 80
+    - level: 308
+      exp: 80
+    - level: 309
+      exp: 80
+    - level: 310
+      exp: 80
+    - level: 311
+      exp: 80
+    - level: 312
+      exp: 80
+    - level: 313
+      exp: 80
+    - level: 314
+      exp: 80
+    - level: 315
+      exp: 80
+    - level: 316
+      exp: 80
+    - level: 317
+      exp: 80
+    - level: 318
+      exp: 80
+    - level: 319
+      exp: 80
+    - level: 320
+      exp: 80
+    - level: 321
+      exp: 80
+    - level: 322
+      exp: 80
+    - level: 323
+      exp: 80
+    - level: 324
+      exp: 80
+    - level: 325
+      exp: 80
+    - level: 326
+      exp: 80
+    - level: 327
+      exp: 80
+    - level: 328
+      exp: 80
+    - level: 329
+      exp: 80
+    - level: 330
+      exp: 80
+    - level: 331
+      exp: 80
+    - level: 332
+      exp: 80
+    - level: 333
+      exp: 80
+    - level: 334
+      exp: 80
+    - level: 335
+      exp: 80
+    - level: 336
+      exp: 80
+    - level: 337
+      exp: 80
+    - level: 338
+      exp: 80
+    - level: 339
+      exp: 80
+    - level: 340
+      exp: 80
+    - level: 341
+      exp: 80
+    - level: 342
+      exp: 80
+    - level: 343
+      exp: 80
+    - level: 344
+      exp: 80
+    - level: 345
+      exp: 80
+    - level: 346
+      exp: 80
+    - level: 347
+      exp: 80
+    - level: 348
+      exp: 80
+    - level: 349
+      exp: 80
+    - level: 350
+      exp: 80
+    - level: 351
+      exp: 80
+    - level: 352
+      exp: 80
+    - level: 353
+      exp: 80
+    - level: 354
+      exp: 80
+    - level: 355
+      exp: 80
+    - level: 356
+      exp: 80
+    - level: 357
+      exp: 80
+    - level: 358
+      exp: 80
+    - level: 359
+      exp: 80
+    - level: 360
+      exp: 80
+    - level: 361
+      exp: 80
+    - level: 362
+      exp: 80
+    - level: 363
+      exp: 80
+    - level: 364
+      exp: 80
+    - level: 365
+      exp: 80
+    - level: 366
+      exp: 80
+    - level: 367
+      exp: 80
+    - level: 368
+      exp: 80
+    - level: 369
+      exp: 80
+    - level: 370
+      exp: 80
+    - level: 371
+      exp: 80
+    - level: 372
+      exp: 80
+    - level: 373
+      exp: 80
+    - level: 374
+      exp: 80
+    - level: 375
+      exp: 80
+    - level: 376
+      exp: 80
+    - level: 377
+      exp: 80
+    - level: 378
+      exp: 80
+    - level: 379
+      exp: 80
+    - level: 380
+      exp: 80
+    - level: 381
+      exp: 80
+    - level: 382
+      exp: 80
+    - level: 383
+      exp: 80
+    - level: 384
+      exp: 80
+    - level: 385
+      exp: 80
+    - level: 386
+      exp: 80
+    - level: 387
+      exp: 80
+    - level: 388
+      exp: 80
+    - level: 389
+      exp: 80
+    - level: 390
+      exp: 80
+    - level: 391
+      exp: 80
+    - level: 392
+      exp: 80
+    - level: 393
+      exp: 80
+    - level: 394
+      exp: 80
+    - level: 395
+      exp: 80
+    - level: 396
+      exp: 80
+    - level: 397
+      exp: 80
+    - level: 398
+      exp: 80
+    - level: 399
+      exp: 80
+    - level: 400
+      exp: 80
+    - level: 401
+      exp: 80
+    - level: 402
+      exp: 80
+    - level: 403
+      exp: 80
+    - level: 404
+      exp: 80
+    - level: 405
+      exp: 80
+    - level: 406
+      exp: 80
+    - level: 407
+      exp: 80
+    - level: 408
+      exp: 80
+    - level: 409
+      exp: 80
+    - level: 410
+      exp: 80
+    - level: 411
+      exp: 80
+    - level: 412
+      exp: 80
+    - level: 413
+      exp: 80
+    - level: 414
+      exp: 80
+    - level: 415
+      exp: 80
+    - level: 416
+      exp: 80
+    - level: 417
+      exp: 80
+    - level: 418
+      exp: 80
+    - level: 419
+      exp: 80
+    - level: 420
+      exp: 80
+    - level: 421
+      exp: 80
+    - level: 422
+      exp: 80
+    - level: 423
+      exp: 80
+    - level: 424
+      exp: 80
+    - level: 425
+      exp: 80
+    - level: 426
+      exp: 80
+    - level: 427
+      exp: 80
+    - level: 428
+      exp: 80
+    - level: 429
+      exp: 80
+    - level: 430
+      exp: 80
+    - level: 431
+      exp: 80
+    - level: 432
+      exp: 80
+    - level: 433
+      exp: 80
+    - level: 434
+      exp: 80
+    - level: 435
+      exp: 80
+    - level: 436
+      exp: 80
+    - level: 437
+      exp: 80
+    - level: 438
+      exp: 80
+    - level: 439
+      exp: 80
+    - level: 440
+      exp: 80
+    - level: 441
+      exp: 80
+    - level: 442
+      exp: 80
+    - level: 443
+      exp: 80
+    - level: 444
+      exp: 80
+    - level: 445
+      exp: 80
+    - level: 446
+      exp: 80
+    - level: 447
+      exp: 80
+    - level: 448
+      exp: 80
+    - level: 449
+      exp: 80
+    - level: 450
+      exp: 80
+    - level: 451
+      exp: 80
+    - level: 452
+      exp: 80
+    - level: 453
+      exp: 80
+    - level: 454
+      exp: 80
+    - level: 455
+      exp: 80
+    - level: 456
+      exp: 80
+    - level: 457
+      exp: 80
+    - level: 458
+      exp: 80
+    - level: 459
+      exp: 80
+    - level: 460
+      exp: 80
+    - level: 461
+      exp: 80
+    - level: 462
+      exp: 80
+    - level: 463
+      exp: 80
+    - level: 464
+      exp: 80
+    - level: 465
+      exp: 80
+    - level: 466
+      exp: 80
+    - level: 467
+      exp: 80
+    - level: 468
+      exp: 80
+    - level: 469
+      exp: 80
+    - level: 470
+      exp: 80
+    - level: 471
+      exp: 80
+    - level: 472
+      exp: 80
+    - level: 473
+      exp: 80
+    - level: 474
+      exp: 80
+    - level: 475
+      exp: 80
+    - level: 476
+      exp: 80
+    - level: 477
+      exp: 80
+    - level: 478
+      exp: 80
+    - level: 479
+      exp: 80
+    - level: 480
+      exp: 80
+    - level: 481
+      exp: 80
+    - level: 482
+      exp: 80
+    - level: 483
+      exp: 80
+    - level: 484
+      exp: 80
+    - level: 485
+      exp: 80
+    - level: 486
+      exp: 80
+    - level: 487
+      exp: 80
+    - level: 488
+      exp: 80
+    - level: 489
+      exp: 80
+    - level: 490
+      exp: 80
+    - level: 491
+      exp: 80
+    - level: 492
+      exp: 80
+    - level: 493
+      exp: 80
+    - level: 494
+      exp: 80
+    - level: 495
+      exp: 80
+    - level: 496
+      exp: 80
+    - level: 497
+      exp: 80
+    - level: 498
+      exp: 80
+    - level: 499
+      exp: 80
+    - level: 500
+      exp: 80
+    - level: 501
+      exp: 80
+    - level: 502
+      exp: 80
+    - level: 503
+      exp: 80
+    - level: 504
+      exp: 80
+    - level: 505
+      exp: 80
+    - level: 506
+      exp: 80
+    - level: 507
+      exp: 80
+    - level: 508
+      exp: 80
+    - level: 509
+      exp: 80
+    - level: 510
+      exp: 80
+    - level: 511
+      exp: 80
+    - level: 512
+      exp: 80
+    - level: 513
+      exp: 80
+    - level: 514
+      exp: 80
+    - level: 515
+      exp: 80
+    - level: 516
+      exp: 80
+    - level: 517
+      exp: 80
+    - level: 518
+      exp: 80
+    - level: 519
+      exp: 80
+    - level: 520
+      exp: 80
+    - level: 521
+      exp: 80
+    - level: 522
+      exp: 80
+    - level: 523
+      exp: 80
+    - level: 524
+      exp: 80
+    - level: 525
+      exp: 80
+    - level: 526
+      exp: 80
+    - level: 527
+      exp: 80
+    - level: 528
+      exp: 80
+    - level: 529
+      exp: 80
+    - level: 530
+      exp: 80
+    - level: 531
+      exp: 80
+    - level: 532
+      exp: 80
+    - level: 533
+      exp: 80
+    - level: 534
+      exp: 80
+    - level: 535
+      exp: 80
+    - level: 536
+      exp: 80
+    - level: 537
+      exp: 80
+    - level: 538
+      exp: 80
+    - level: 539
+      exp: 80
+    - level: 540
+      exp: 80
+    - level: 541
+      exp: 80
+    - level: 542
+      exp: 80
+    - level: 543
+      exp: 80
+    - level: 544
+      exp: 80
+    - level: 545
+      exp: 80
+    - level: 546
+      exp: 80
+    - level: 547
+      exp: 80
+    - level: 548
+      exp: 80
+    - level: 549
+      exp: 80
+    - level: 550
+      exp: 80
+    - level: 551
+      exp: 80
+    - level: 552
+      exp: 80
+    - level: 553
+      exp: 80
+    - level: 554
+      exp: 80
+    - level: 555
+      exp: 80
+    - level: 556
+      exp: 80
+    - level: 557
+      exp: 80
+    - level: 558
+      exp: 80
+    - level: 559
+      exp: 80
+    - level: 560
+      exp: 80
+    - level: 561
+      exp: 80
+    - level: 562
+      exp: 80
+    - level: 563
+      exp: 80
+    - level: 564
+      exp: 80
+    - level: 565
+      exp: 80
+    - level: 566
+      exp: 80
+    - level: 567
+      exp: 80
+    - level: 568
+      exp: 80
+    - level: 569
+      exp: 80
+    - level: 570
+      exp: 80
+    - level: 571
+      exp: 80
+    - level: 572
+      exp: 80
+    - level: 573
+      exp: 80
+    - level: 574
+      exp: 80
+    - level: 575
+      exp: 80
+    - level: 576
+      exp: 80
+    - level: 577
+      exp: 80
+    - level: 578
+      exp: 80
+    - level: 579
+      exp: 80
+    - level: 580
+      exp: 80
+    - level: 581
+      exp: 80
+    - level: 582
+      exp: 80
+    - level: 583
+      exp: 80
+    - level: 584
+      exp: 80
+    - level: 585
+      exp: 80
+    - level: 586
+      exp: 80
+    - level: 587
+      exp: 80
+    - level: 588
+      exp: 80
+    - level: 589
+      exp: 80
+    - level: 590
+      exp: 80
+    - level: 591
+      exp: 80
+    - level: 592
+      exp: 80
+    - level: 593
+      exp: 80
+    - level: 594
+      exp: 80
+    - level: 595
+      exp: 80
+    - level: 596
+      exp: 80
+    - level: 597
+      exp: 80
+    - level: 598
+      exp: 80
+    - level: 599
+      exp: 80
+    - level: 600
+      exp: 80
+    - level: 601
+      exp: 80
+    - level: 602
+      exp: 80
+    - level: 603
+      exp: 80
+    - level: 604
+      exp: 80
+    - level: 605
+      exp: 80
+    - level: 606
+      exp: 80
+    - level: 607
+      exp: 80
+    - level: 608
+      exp: 80
+    - level: 609
+      exp: 80
+    - level: 610
+      exp: 80
+    - level: 611
+      exp: 80
+    - level: 612
+      exp: 80
+    - level: 613
+      exp: 80
+    - level: 614
+      exp: 80
+    - level: 615
+      exp: 80
+    - level: 616
+      exp: 80
+    - level: 617
+      exp: 80
+    - level: 618
+      exp: 80
+    - level: 619
+      exp: 80
+    - level: 620
+      exp: 80
+    - level: 621
+      exp: 80
+    - level: 622
+      exp: 80
+    - level: 623
+      exp: 80
+    - level: 624
+      exp: 80
+    - level: 625
+      exp: 80
+    - level: 626
+      exp: 80
+    - level: 627
+      exp: 80
+    - level: 628
+      exp: 80
+    - level: 629
+      exp: 80
+    - level: 630
+      exp: 80
+    - level: 631
+      exp: 80
+    - level: 632
+      exp: 80
+    - level: 633
+      exp: 80
+    - level: 634
+      exp: 80
+    - level: 635
+      exp: 80
+    - level: 636
+      exp: 80
+    - level: 637
+      exp: 80
+    - level: 638
+      exp: 80
+    - level: 639
+      exp: 80
+    - level: 640
+      exp: 80
+    - level: 641
+      exp: 80
+    - level: 642
+      exp: 80
+    - level: 643
+      exp: 80
+    - level: 644
+      exp: 80
+    - level: 645
+      exp: 80
+    - level: 646
+      exp: 80
+    - level: 647
+      exp: 80
+    - level: 648
+      exp: 80
+    - level: 649
+      exp: 80
+    - level: 650
+      exp: 80
+    - level: 651
+      exp: 80
+    - level: 652
+      exp: 80
+    - level: 653
+      exp: 80
+    - level: 654
+      exp: 80
+    - level: 655
+      exp: 80
+    - level: 656
+      exp: 80
+    - level: 657
+      exp: 80
+    - level: 658
+      exp: 80
+    - level: 659
+      exp: 80
+    - level: 660
+      exp: 80
+    - level: 661
+      exp: 80
+    - level: 662
+      exp: 80
+    - level: 663
+      exp: 80
+    - level: 664
+      exp: 80
+    - level: 665
+      exp: 80
+    - level: 666
+      exp: 80
+    - level: 667
+      exp: 80
+    - level: 668
+      exp: 80
+    - level: 669
+      exp: 80
+    - level: 670
+      exp: 80
+    - level: 671
+      exp: 80
+    - level: 672
+      exp: 80
+    - level: 673
+      exp: 80
+    - level: 674
+      exp: 80
+    - level: 675
+      exp: 80
+    - level: 676
+      exp: 80
+    - level: 677
+      exp: 80
+    - level: 678
+      exp: 80
+    - level: 679
+      exp: 80
+    - level: 680
+      exp: 80
+    - level: 681
+      exp: 80
+    - level: 682
+      exp: 80
+    - level: 683
+      exp: 80
+    - level: 684
+      exp: 80
+    - level: 685
+      exp: 80
+    - level: 686
+      exp: 80
+    - level: 687
+      exp: 80
+    - level: 688
+      exp: 80
+    - level: 689
+      exp: 80
+    - level: 690
+      exp: 80
+    - level: 691
+      exp: 80
+    - level: 692
+      exp: 80
+    - level: 693
+      exp: 80
+    - level: 694
+      exp: 80
+    - level: 695
+      exp: 80
+    - level: 696
+      exp: 80
+    - level: 697
+      exp: 80
+    - level: 698
+      exp: 80
+    - level: 699
+      exp: 80
+    - level: 700
+      exp: 80
+    - level: 701
+      exp: 80
+    - level: 702
+      exp: 80
+    - level: 703
+      exp: 80
+    - level: 704
+      exp: 80
+    - level: 705
+      exp: 80
+    - level: 706
+      exp: 80
+    - level: 707
+      exp: 80
+    - level: 708
+      exp: 80
+    - level: 709
+      exp: 80
+    - level: 710
+      exp: 80
+    - level: 711
+      exp: 80
+    - level: 712
+      exp: 80
+    - level: 713
+      exp: 80
+    - level: 714
+      exp: 80
+    - level: 715
+      exp: 80
+    - level: 716
+      exp: 80
+    - level: 717
+      exp: 80
+    - level: 718
+      exp: 80
+    - level: 719
+      exp: 80
+    - level: 720
+      exp: 80
+    - level: 721
+      exp: 80
+    - level: 722
+      exp: 80
+    - level: 723
+      exp: 80
+    - level: 724
+      exp: 80
+    - level: 725
+      exp: 80
+    - level: 726
+      exp: 80
+    - level: 727
+      exp: 80
+    - level: 728
+      exp: 80
+    - level: 729
+      exp: 80
+    - level: 730
+      exp: 80
+    - level: 731
+      exp: 80
+    - level: 732
+      exp: 80
+    - level: 733
+      exp: 80
+    - level: 734
+      exp: 80
+    - level: 735
+      exp: 80
+    - level: 736
+      exp: 80
+    - level: 737
+      exp: 80
+    - level: 738
+      exp: 80
+    - level: 739
+      exp: 80
+    - level: 740
+      exp: 80
+    - level: 741
+      exp: 80
+    - level: 742
+      exp: 80
+    - level: 743
+      exp: 80
+    - level: 744
+      exp: 80
+    - level: 745
+      exp: 80
+    - level: 746
+      exp: 80
+    - level: 747
+      exp: 80
+    - level: 748
+      exp: 80
+    - level: 749
+      exp: 80
+    - level: 750
+      exp: 80
+    - level: 751
+      exp: 80
+    - level: 752
+      exp: 80
+    - level: 753
+      exp: 80
+    - level: 754
+      exp: 80
+    - level: 755
+      exp: 80
+    - level: 756
+      exp: 80
+    - level: 757
+      exp: 80
+    - level: 758
+      exp: 80
+    - level: 759
+      exp: 80
+    - level: 760
+      exp: 80
+    - level: 761
+      exp: 80
+    - level: 762
+      exp: 80
+    - level: 763
+      exp: 80
+    - level: 764
+      exp: 80
+    - level: 765
+      exp: 80
+    - level: 766
+      exp: 80
+    - level: 767
+      exp: 80
+    - level: 768
+      exp: 80
+    - level: 769
+      exp: 80
+    - level: 770
+      exp: 80
+    - level: 771
+      exp: 80
+    - level: 772
+      exp: 80
+    - level: 773
+      exp: 80
+    - level: 774
+      exp: 80
+    - level: 775
+      exp: 80
+    - level: 776
+      exp: 80
+    - level: 777
+      exp: 80
+    - level: 778
+      exp: 80
+    - level: 779
+      exp: 80
+    - level: 780
+      exp: 80
+    - level: 781
+      exp: 80
+    - level: 782
+      exp: 80
+    - level: 783
+      exp: 80
+    - level: 784
+      exp: 80
+    - level: 785
+      exp: 80
+    - level: 786
+      exp: 80
+    - level: 787
+      exp: 80
+    - level: 788
+      exp: 80
+    - level: 789
+      exp: 80
+    - level: 790
+      exp: 80
+    - level: 791
+      exp: 80
+    - level: 792
+      exp: 80
+    - level: 793
+      exp: 80
+    - level: 794
+      exp: 80
+    - level: 795
+      exp: 80
+    - level: 796
+      exp: 80
+    - level: 797
+      exp: 80
+    - level: 798
+      exp: 80
+    - level: 799
+      exp: 80
+    - level: 800
+      exp: 80
+    - level: 801
+      exp: 80
+    - level: 802
+      exp: 80
+    - level: 803
+      exp: 80
+    - level: 804
+      exp: 80
+    - level: 805
+      exp: 80
+    - level: 806
+      exp: 80
+    - level: 807
+      exp: 80
+    - level: 808
+      exp: 80
+    - level: 809
+      exp: 80
+    - level: 810
+      exp: 80
+    - level: 811
+      exp: 80
+    - level: 812
+      exp: 80
+    - level: 813
+      exp: 80
+    - level: 814
+      exp: 80
+    - level: 815
+      exp: 80
+    - level: 816
+      exp: 80
+    - level: 817
+      exp: 80
+    - level: 818
+      exp: 80
+    - level: 819
+      exp: 80
+    - level: 820
+      exp: 80
+    - level: 821
+      exp: 80
+    - level: 822
+      exp: 80
+    - level: 823
+      exp: 80
+    - level: 824
+      exp: 80
+    - level: 825
+      exp: 80
+    - level: 826
+      exp: 80
+    - level: 827
+      exp: 80
+    - level: 828
+      exp: 80
+    - level: 829
+      exp: 80
+    - level: 830
+      exp: 80
+    - level: 831
+      exp: 80
+    - level: 832
+      exp: 80
+    - level: 833
+      exp: 80
+    - level: 834
+      exp: 80
+    - level: 835
+      exp: 80
+    - level: 836
+      exp: 80
+    - level: 837
+      exp: 80
+    - level: 838
+      exp: 80
+    - level: 839
+      exp: 80
+    - level: 840
+      exp: 80
+    - level: 841
+      exp: 80
+    - level: 842
+      exp: 80
+    - level: 843
+      exp: 80
+    - level: 844
+      exp: 80
+    - level: 845
+      exp: 80
+    - level: 846
+      exp: 80
+    - level: 847
+      exp: 80
+    - level: 848
+      exp: 80
+    - level: 849
+      exp: 80
+    - level: 850
+      exp: 80
+    - level: 851
+      exp: 80
+    - level: 852
+      exp: 80
+    - level: 853
+      exp: 80
+    - level: 854
+      exp: 80
+    - level: 855
+      exp: 80
+    - level: 856
+      exp: 80
+    - level: 857
+      exp: 80
+    - level: 858
+      exp: 80
+    - level: 859
+      exp: 80
+    - level: 860
+      exp: 80
+    - level: 861
+      exp: 80
+    - level: 862
+      exp: 80
+    - level: 863
+      exp: 80
+    - level: 864
+      exp: 80
+    - level: 865
+      exp: 80
+    - level: 866
+      exp: 80
+    - level: 867
+      exp: 80
+    - level: 868
+      exp: 80
+    - level: 869
+      exp: 80
+    - level: 870
+      exp: 80
+    - level: 871
+      exp: 80
+    - level: 872
+      exp: 80
+    - level: 873
+      exp: 80
+    - level: 874
+      exp: 80
+    - level: 875
+      exp: 80
+    - level: 876
+      exp: 80
+    - level: 877
+      exp: 80
+    - level: 878
+      exp: 80
+    - level: 879
+      exp: 80
+    - level: 880
+      exp: 80
+    - level: 881
+      exp: 80
+    - level: 882
+      exp: 80
+    - level: 883
+      exp: 80
+    - level: 884
+      exp: 80
+    - level: 885
+      exp: 80
+    - level: 886
+      exp: 80
+    - level: 887
+      exp: 80
+    - level: 888
+      exp: 80
+    - level: 889
+      exp: 80
+    - level: 890
+      exp: 80
+    - level: 891
+      exp: 80
+    - level: 892
+      exp: 80
+    - level: 893
+      exp: 80
+    - level: 894
+      exp: 80
+    - level: 895
+      exp: 80
+    - level: 896
+      exp: 80
+    - level: 897
+      exp: 80
+    - level: 898
+      exp: 80
+    - level: 899
+      exp: 80
+    - level: 900
+      exp: 80
+    - level: 901
+      exp: 80
+    - level: 902
+      exp: 80
+    - level: 903
+      exp: 80
+    - level: 904
+      exp: 80
+    - level: 905
+      exp: 80
+    - level: 906
+      exp: 80
+    - level: 907
+      exp: 80
+    - level: 908
+      exp: 80
+    - level: 909
+      exp: 80
+    - level: 910
+      exp: 80
+    - level: 911
+      exp: 80
+    - level: 912
+      exp: 80
+    - level: 913
+      exp: 80
+    - level: 914
+      exp: 80
+    - level: 915
+      exp: 80
+    - level: 916
+      exp: 80
+    - level: 917
+      exp: 80
+    - level: 918
+      exp: 80
+    - level: 919
+      exp: 80
+    - level: 920
+      exp: 80
+    - level: 921
+      exp: 80
+    - level: 922
+      exp: 80
+    - level: 923
+      exp: 80
+    - level: 924
+      exp: 80
+    - level: 925
+      exp: 80
+    - level: 926
+      exp: 80
+    - level: 927
+      exp: 80
+    - level: 928
+      exp: 80
+    - level: 929
+      exp: 80
+    - level: 930
+      exp: 80
+    - level: 931
+      exp: 80
+    - level: 932
+      exp: 80
+    - level: 933
+      exp: 80
+    - level: 934
+      exp: 80
+    - level: 935
+      exp: 80
+    - level: 936
+      exp: 80
+    - level: 937
+      exp: 80
+    - level: 938
+      exp: 80
+    - level: 939
+      exp: 80
+    - level: 940
+      exp: 80
+    - level: 941
+      exp: 80
+    - level: 942
+      exp: 80
+    - level: 943
+      exp: 80
+    - level: 944
+      exp: 80
+    - level: 945
+      exp: 80
+    - level: 946
+      exp: 80
+    - level: 947
+      exp: 80
+    - level: 948
+      exp: 80
+    - level: 949
+      exp: 80
+    - level: 950
+      exp: 80
+    - level: 951
+      exp: 80
+    - level: 952
+      exp: 80
+    - level: 953
+      exp: 80
+    - level: 954
+      exp: 80
+    - level: 955
+      exp: 80
+    - level: 956
+      exp: 80
+    - level: 957
+      exp: 80
+    - level: 958
+      exp: 80
+    - level: 959
+      exp: 80
+    - level: 960
+      exp: 80
+    - level: 961
+      exp: 80
+    - level: 962
+      exp: 80
+    - level: 963
+      exp: 80
+    - level: 964
+      exp: 80
+    - level: 965
+      exp: 80
+    - level: 966
+      exp: 80
+    - level: 967
+      exp: 80
+    - level: 968
+      exp: 80
+    - level: 969
+      exp: 80
+    - level: 970
+      exp: 80
+    - level: 971
+      exp: 80
+    - level: 972
+      exp: 80
+    - level: 973
+      exp: 80
+    - level: 974
+      exp: 80
+    - level: 975
+      exp: 80
+    - level: 976
+      exp: 80
+    - level: 977
+      exp: 80
+    - level: 978
+      exp: 80
+    - level: 979
+      exp: 80
+    - level: 980
+      exp: 80
+    - level: 981
+      exp: 80
+    - level: 982
+      exp: 80
+    - level: 983
+      exp: 80
+    - level: 984
+      exp: 80
+    - level: 985
+      exp: 80
+    - level: 986
+      exp: 80
+    - level: 987
+      exp: 80
+    - level: 988
+      exp: 80
+    - level: 989
+      exp: 80
+    - level: 990
+      exp: 80
+    - level: 991
+      exp: 80
+    - level: 992
+      exp: 80
+    - level: 993
+      exp: 80
+    - level: 994
+      exp: 80
+    - level: 995
+      exp: 80
+    - level: 996
+      exp: 80
+    - level: 997
+      exp: 80
+    - level: 998
+      exp: 80
+    - level: 999
+      exp: 80
+    - level: 1000
+      exp: 80
+    - level: 1001
+      exp: 80
+    - level: 1002
+      exp: 80
+    - level: 1003
+      exp: 80
+    - level: 1004
+      exp: 80
+    - level: 1005
+      exp: 80
+    - level: 1006
+      exp: 80
+    - level: 1007
+      exp: 80
+    - level: 1008
+      exp: 80
+    - level: 1009
+      exp: 80
+    - level: 1010
+      exp: 80
+    - level: 1011
+      exp: 80
+    - level: 1012
+      exp: 80
+    - level: 1013
+      exp: 80
+    - level: 1014
+      exp: 80
+    - level: 1015
+      exp: 80
+    - level: 1016
+      exp: 80
+    - level: 1017
+      exp: 80
+    - level: 1018
+      exp: 80
+    - level: 1019
+      exp: 80
+    - level: 1020
+      exp: 80
+    - level: 1021
+      exp: 80
+    - level: 1022
+      exp: 80
+    - level: 1023
+      exp: 80
+    - level: 1024
+      exp: 80
+    - level: 1025
+      exp: 80
+    - level: 1026
+      exp: 80
+    - level: 1027
+      exp: 80
+    - level: 1028
+      exp: 80
+    - level: 1029
+      exp: 80
+    - level: 1030
+      exp: 80
+    - level: 1031
+      exp: 80
+    - level: 1032
+      exp: 80
+    - level: 1033
+      exp: 80
+    - level: 1034
+      exp: 80
+    - level: 1035
+      exp: 80
+    - level: 1036
+      exp: 80
+    - level: 1037
+      exp: 80
+    - level: 1038
+      exp: 80
+    - level: 1039
+      exp: 80
+    - level: 1040
+      exp: 80
+    - level: 1041
+      exp: 80
+    - level: 1042
+      exp: 80
+    - level: 1043
+      exp: 80
+    - level: 1044
+      exp: 80
+    - level: 1045
+      exp: 80
+    - level: 1046
+      exp: 80
+    - level: 1047
+      exp: 80
+    - level: 1048
+      exp: 80
+    - level: 1049
+      exp: 80
+    - level: 1050
+      exp: 80
+    - level: 1051
+      exp: 80
+    - level: 1052
+      exp: 80
+    - level: 1053
+      exp: 80
+    - level: 1054
+      exp: 80
+    - level: 1055
+      exp: 80
+    - level: 1056
+      exp: 80
+    - level: 1057
+      exp: 80
+    - level: 1058
+      exp: 80
+    - level: 1059
+      exp: 80
+    - level: 1060
+      exp: 80
+    - level: 1061
+      exp: 80
+    - level: 1062
+      exp: 80
+    - level: 1063
+      exp: 80
+    - level: 1064
+      exp: 80
+    - level: 1065
+      exp: 80
+    - level: 1066
+      exp: 80
+    - level: 1067
+      exp: 80
+    - level: 1068
+      exp: 80
+    - level: 1069
+      exp: 80
+    - level: 1070
+      exp: 80
+    - level: 1071
+      exp: 80
+    - level: 1072
+      exp: 80
+    - level: 1073
+      exp: 80
+    - level: 1074
+      exp: 80
+    - level: 1075
+      exp: 80
+    - level: 1076
+      exp: 80
+    - level: 1077
+      exp: 80
+    - level: 1078
+      exp: 80
+    - level: 1079
+      exp: 80
+    - level: 1080
+      exp: 80
+    - level: 1081
+      exp: 80
+    - level: 1082
+      exp: 80
+    - level: 1083
+      exp: 80
+    - level: 1084
+      exp: 80
+    - level: 1085
+      exp: 80
+    - level: 1086
+      exp: 80
+    - level: 1087
+      exp: 80
+    - level: 1088
+      exp: 80
+    - level: 1089
+      exp: 80
+    - level: 1090
+      exp: 80
+    - level: 1091
+      exp: 80
+    - level: 1092
+      exp: 80
+    - level: 1093
+      exp: 80

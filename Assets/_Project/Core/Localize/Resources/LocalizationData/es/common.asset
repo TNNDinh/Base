@@ -1,0 +1,510 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: common
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - piggy_bank_des
+    - battle_pass_pack
+    - buy_booster
+    - remove_ads_bundle
+    - golden_bundle
+    - platinum_bundle
+    - diamond_bundle
+    - value
+    - remove_ads
+    - active
+    - unlock_feature
+    - spin_1x
+    - spin_10x
+    - add_one_spin_extra
+    - receive
+    - lucky_spin_minute
+    - battle_pass_bonus_exp
+    - online_reward_des
+    - claim_all
+    - rating_5_star
+    - rating_below_5_star
+    - rating_content_google
+    - rating_late
+    - lucky_spin_fill
+    - coming_soon
+    - bonus_silver_key
+    - bonus_silver_key_content
+    - home
+    - shop
+    - unlock_booster
+    - setting
+    - noads_content
+    - got_it
+    - require_reach_stage
+    - rating_thanks
+    - not_enough_resource
+    - tap_to_play
+    - chain_pack
+    - lucky_spin_x2
+    - claim
+    - level
+    - win_streak_bonus
+    - settings
+    - replay
+    - exit
+    - rate_us
+    - battle_royale_level_require
+    - levels
+    - players
+    - reward
+    - fail_pack
+    - continue_with
+    - avatar
+    - avatar_select
+    - frame
+    - decs_no_ads_1
+    - decs_no_ads_2
+    - decs_no_ads_3
+    - battle_pass_free
+    - vibrate
+    - sound
+    - music
+    - version
+    - bonus
+    - currency_11
+    - currency_1
+    - battle_pass_desc
+    - accept_button
+    - battle_pass_info
+    - unlock_new_feature
+    - unlock_new_features
+    - battle_royale_win_note
+    - chain_pack_desc
+    - no_ads
+    - new_feature
+    - warning_lost_streak
+    - warning_lost_streak_and_fail_event
+    - lost_streak
+    - you_win
+    - reward_share
+    - cancel_button
+    - piggy_bank
+    - bonus_reward
+    - claim_previous_first
+    - internet_please
+    - require_internet_title
+    - required_internet
+    - noti_energy_title
+    - noti_energy_content
+    - booster_pack_title
+    - energy_is_max
+    - heart_refill
+    - continue
+    - double_reward_desc
+    - get_plus_1
+    - refill
+    - dailyreward
+    - battle_pass
+    - watch_ads_claim_reward
+    - nothing_to_claim
+    - claim_now
+    - copy_to_clipboard
+    - activated
+    - purchased
+    - information
+    - quit_game_confirm
+    - total_reward
+    - remove_ads_pack
+    - purchase_fail
+    - rating_content_apple
+    - daily_reward_cooldown
+    - noti_daily_reward_title
+    - noti_daily_reward_content
+    - noti_next_day
+    - noti_next_day_content
+    - remove_ads_purchased
+    - cannot_spin
+    - piggy_bank_need_min_points
+    - booster_offer
+    - infinite_heart
+    - task
+    - renovation_task
+    - star_chest
+    - renovationtask
+    - done
+    - close
+    - locked
+    - check_its_infor
+    - inventory
+    - days
+    - daily_gift
+    - desc_daily_gift
+    - ok
+    - mystery_gift
+    - new_equipment
+    - new_generator
+    - confirm
+    - more_energy
+    - new_items
+    - lv
+    - rating
+    - and
+    - can_produce
+    - obtained_from
+    - no
+    - des_sell_rare_item
+    - do_not_have_empty_slot
+    - daily_deals
+    - language
+    - notification
+    - manage_account
+    - term_of_use
+    - privacy_policy
+    - support
+    - email
+    - change_name_success
+    - edit_name
+    - congratulations
+    - yes
+    - cancel
+    - how_to_make
+    - tap_to_continue
+    - order_mania
+    - order_mania_des
+    - contains
+    - view
+    - left
+    - store
+    - tap_to_claim
+    - merge_with_extra_fun
+    - purchase_succesful
+    - play
+    - get_more_currency
+    - refreshes_in
+    - free
+    - current_name
+    - enter_your_name
+    - should_be
+    - change
+    - daily_rewards
+    - sort_tut_tittle
+    - sort_tut_des_1
+    - sort_tut_des_2
+    - sort_tut_des_3
+    - video_bonuses
+    - level_pass
+    - activate
+    - unlock
+    - sort_tut_item_tool_tittle
+    - sort_tut_item_tool_des_1
+    - sort_tut_item_tool_des_2
+    - sort_tut_item_tool_des_3
+    - ads_not_ready
+    - not_enough
+    - not_enough_des
+    - enjoy_the_benefits
+    - remove
+    - renew
+    - how_to_play
+    - save_found
+    - save_found_des
+    - device_save
+    - online_save
+    - des_confirm_account
+    - des_confirm_data_server
+    - go
+    - video_bonuses_des
+    - get_all_without_ads
+    - best_offer
+    - backup_data_warning_title
+    - backup_data_warning
+    - login_restore_confirm
+    - title_confirm_sell_item
+    - confirm_remove_bubble
+    - renovation_completed_des
+    - start_now
+    - skip
+    - login_syncing_data
+    - login_sync_data_done
+    - login_sync_data_fail
+    - use_it_to_produce
+    - fortunecookie_1
+    - fortunecookie_2
+    - fortunecookie_3
+    - downloading
+    - have_chest_cooling_down
+    - new
+    - loading
+    - new_restaurants
+    - go_to_store
+    - need_to_upgrade
+    - name_cannot_empty
+    - energy_pack_desc
+    - tool_cook_cannot_add_self
+    - charging
+    - full_inventory
+    - id_copied
+    - level_up
+    - piggy_bank_des_2
+    - congratulations!
+    - des_expand_item
+    values:
+    - "\xA1Alcanc\xEDa llena! \xA1Compra ahora y ahorra en diamantes!"
+    - "Pase de caf\xE9"
+    - Comprar Booster
+    - Eliminar paquete de anuncios
+    - Paquete dorado
+    - Paquete Platino
+    - Paquete de diamantes
+    - '{0}% valor'
+    - Eliminar anuncios
+    - Activo
+    - "Funci\xF3n de desbloqueo"
+    - Girar x1
+    - Girar x1
+    - "A\xF1ade 1 giro extra."
+    - Recibir
+    - '{0} minutos'
+    - experiencia adicional de Coffee Pass
+    - "\xA1Con\xE9ctate para recibir recompensas!"
+    - Reclamar todo
+    - Tasa
+    - Ahora no
+    - "\xBFTe gusta este juego? D\xE9janos tu opini\xF3n."
+    - Toca para cerrar
+    - "Reclamaci\xF3n instant\xE1nea"
+    - Muy pronto
+    - oro extra
+    - "A partir del nivel 30, recibir\xE1s <color=#ffdf46>100</color> de oro cada
+      vez que subas de nivel."
+    - Hogar
+    - Comercio
+    - Desbloquea el potenciador.
+    - Ajustes
+    - Eliminar anuncios obligatorios y banners publicitarios
+    - Entiendo
+    - Alcanza la etapa {0}
+    - "Gracias por su valoraci\xF3n."
+    - Recursos insuficientes
+    - Toca para jugar
+    - Paquetes de cadenas
+    - Paquete de doble recompensa
+    - Afirmar
+    - Nivel {0}
+    - '{0}% Oro'
+    - Ajustes
+    - "Repetici\xF3n"
+    - Salida
+    - "\xA1Val\xF3ranos!"
+    - "\xA1Completa {0} niveles!"
+    - Nivel
+    - Jugadores
+    - Premio
+    - Paquete de suministros
+    - "Contin\xFAa con"
+    - Avatar
+    - Seleccionar avatar
+    - Marco
+    - Eliminar anuncios obligatorios
+    - Eliminar anuncios del banner inferior
+    - "Mant\xE9n los anuncios opcionales para obtener recompensas"
+    - Gratis
+    - Vibrar
+    - Sonido
+    - "M\xFAsica"
+    - "versi\xF3n"
+    - Prima
+    - Corazones ilimitados
+    - Oro
+    - "\xA1Sube de nivel tu Pase de Caf\xE9 completando las misiones diarias y descubre
+      un sinf\xEDn de incre\xEDbles recompensas!"
+    - Confirmar
+    - "\xA1Sube de nivel tu Pase de Caf\xE9 completando las misiones diarias y descubre
+      un sinf\xEDn de incre\xEDbles recompensas!"
+    - "\xA1Desbloquea despu\xE9s del nivel {0}!"
+    - "\xA1Desbloquea despu\xE9s de {0} niveles!"
+    - "\xA1Compartes el premio con otros {0} ganadores!"
+    - Abre el tesoro para recibir muchas recompensas gratis.
+    - Sin anuncios
+    - "Nueva funci\xF3n"
+    - "\xA1Perder\xE1s el bono de oro del <color=#6B3D29>{0}%</color>!"
+    - "\xA1Fracasar\xE1s en la Copa de Oro!"
+    - Racha perdida
+    - "\xA1Has ganado!"
+    - "\xA1Compartes el premio con otros {0} ganadores!"
+    - Cancelar
+    - Hucha
+    - "Bonificaci\xF3n {0}%"
+    - Reclamar primero anterior
+    - "Con\xE9ctate a internet, por favor."
+    - "\xA1Sin internet!"
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - "\xA1Compra fallida!"
+    - "\xA1Por favor, danos 5 estrellas si est\xE1s disfrutando del juego!"
+    - "Espera a que se enfr\xEDe"
+    - '#VALUE!'
+    - '#VALUE!'
+    - '#VALUE!'
+    - '#VALUE!'
+    - "\xC9xito en la compra"
+    - No puede girar
+    - El total acumulado debe ser mayor que 0.
+    - Oferta de refuerzo
+    - Infinito
+    - Tarea
+    - "Tarea de renovaci\xF3n"
+    - Cofre de estrellas
+    - "\xA1Renovemos!"
+    - Terminado
+    - Cerca
+    - Bloqueado
+    - "Toca un elemento para consultar su informaci\xF3n."
+    - Inventario
+    - "D\xEDa {0}"
+    - Regalo diario
+    - "\xA1Inicia sesi\xF3n todos los d\xEDas para descubrir un regalo!"
+    - De acuerdo
+    - "\xA1Regalo sorpresa!"
+    - "\xA1Equipamiento nuevo!"
+    - 
+    - Confirmar
+    - "\xBFM\xE1s energ\xEDa?"
+    - "\xA1Art\xEDculo nuevo!"
+    - Nivel.
+    - "Clasificaci\xF3n"
+    - y
+    - 'Genera:'
+    - 'Generado por:'
+    - No
+    - "\xA1Qu\xE9 hallazgo tan raro! \xBFDe verdad quieres venderlo?"
+    - "\xA1Tablero lleno!"
+    - "Especiales del d\xEDa"
+    - Idioma
+    - "Notificaci\xF3n"
+    - Gestionar cuenta
+    - Condiciones de uso
+    - "pol\xEDtica de privacidad"
+    - Apoyo
+    - "Correo electr\xF3nico"
+    - "\xA1Nombre cambiado con \xE9xito!"
+    - Editar nombre
+    - "Ch\xFAc m\u1EEBng"
+    - "S\xED"
+    - Cancelar
+    - "Gu\xEDa de elaboraci\xF3n"
+    - Toca para continuar
+    - La cocina de Clara
+    - "\xA1Atiende a tantos clientes como puedas para obtener grandes recompensas!"
+    - Contiene
+    - Vista
+    - izquierda
+    - Almacenar
+    - Toca para reclamar
+    - "\xA1Fusiona con diversi\xF3n extra!"
+    - "\xA1Compra realizada con \xE9xito!"
+    - JUGAR
+    - "Obt\xE9n m\xE1s energ\xEDa aqu\xED."
+    - 'Se actualiza en:'
+    - Gratis
+    - 'Nombre actual: {0}'
+    - Introduce tu nombre...
+    - De 3 a 20 caracteres, sin caracteres especiales.
+    - Cambiar
+    - 
+    - "C\xF3mo jugar"
+    - "Utilice energ\xEDa para recolectar diamantes."
+    - "Ahorra al menos 132 diamantes para abrir la alcanc\xEDa."
+    - "\xA1Sigue recolectando diamantes para disfrutar de un mayor descuento!"
+    - VIDEOS BONUS
+    - PASE DE NIVEL
+    - Activar
+    - Descubrir
+    - "Pasos de cocci\xF3n"
+    - "Arrastre los ingredientes al electrodom\xE9stico correcto."
+    - "Toque el bot\xF3n para comenzar a cocinar."
+    - Al terminar de cocinar, golpee nuevamente el aparato para recoger el producto.
+    - "\xA1Anuncios no listos!"
+    - No hay suficientes oros
+    - "Necesitas m\xE1s oro para continuar. \xA1Completa algunos pedidos ahora!"
+    - Disfruta de los beneficios
+    - eliminar
+    - Renovar
+    - "C\xF3mo jugar"
+    - Guardar datos encontrados
+    - "Se encontraron varios archivos guardados. \xBFCon cu\xE1l te gustar\xEDa continuar?"
+    - Dispositivo guardado
+    - "Guardar en l\xEDnea"
+    - "\xBFSeguro que quieres continuar con esta partida guardada? \xA1Esta acci\xF3n
+      no se puede deshacer!"
+    - "\xBFQuieres confirmar que quieres reemplazar tu progreso en la nube con el
+      guardado de tu dispositivo? \xA1Esto no se puede revertir!"
+    - IR
+    - "\xA1Mira el video para obtener recompensas gratis!"
+    - "\xA1Cons\xEDguelo todo sin anuncios!"
+    - MEJOR OFERTA
+    - ADVERTENCIA
+    - "Los datos de la cuenta se est\xE1n sincronizando con otros dispositivos en
+      {0}. Salga del juego y aseg\xFArese de cerrar sesi\xF3n en los dem\xE1s dispositivos
+      antes de iniciar sesi\xF3n aqu\xED para evitar la p\xE9rdida de datos. No ofrecemos
+      soporte para la recuperaci\xF3n de cuentas si utiliza varios dispositivos simult\xE1neamente.
+      \xBFDesea salir?"
+    - "\xBFDesea iniciar sesi\xF3n y restaurar datos desde la nube?"
+    - Confirmar
+    - "Vas a eliminar el objeto burbuja. \xA1Esta acci\xF3n no se puede deshacer!"
+    - "\xA1Renovaci\xF3n terminada!"
+    - "\xA1Empieza ahora!"
+    - saltar
+    - "Sincronizaci\xF3n de datos..."
+    - "\xA1Sincronizaci\xF3n de datos exitosa!"
+    - "\xA1La sincronizaci\xF3n de datos fall\xF3!"
+    - "\xDAselo para producir"
+    - 
+    - 
+    - 
+    - Descargando
+    - "Ya se est\xE1 abriendo un cofre."
+    - Nuevo
+    - Cargando...
+    - Nuevos restaurantes
+    - Ir a la tienda
+    - Necesito actualizar
+    - "El nombre no puede estar vac\xEDo."
+    - "\xA1Consigue m\xE1s energ\xEDa y diamantes!"
+    - "\xA1Terminemos de cocinar antes de fusionar!"
+    - Carga
+    - "El inventario est\xE1 completo."
+    - "Copia de identificaci\xF3n"
+    - Elevar a mismo nivel
+    - "Usa energ\xEDa para recolectar diamantes. \xA1Ahorra al menos {0} diamantes
+      para abrir la alcanc\xEDa a un precio de ganga!"
+    - "\xA1Felicidades!"
+    - "Nadie ha pedido ning\xFAn art\xEDculo que vayas a recibir aqu\xED. \xBFSeguro
+      que quieres pulsar sobre \xE9l?"

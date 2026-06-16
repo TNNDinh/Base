@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe544a05ec3f1af4e84957b0ab7f905d, type: 3}
+  m_Name: DailyReward
+  m_EditorClassIdentifier: 
+  dataGroups:
+  - order: 1
+    reward:
+      resType: 1
+      resId: 2
+      resNumber: 5
+      customValue: []
+  - order: 2
+    reward:
+      resType: 1
+      resId: 3
+      resNumber: 20
+      customValue: []
+  - order: 3
+    reward:
+      resType: 1
+      resId: 6
+      resNumber: 50
+      customValue: []
+  - order: 4
+    reward:
+      resType: 1
+      resId: 1
+      resNumber: 15
+      customValue: []
+  - order: 5
+    reward:
+      resType: 1
+      resId: 6
+      resNumber: 50
+      customValue: []
+  - order: 6
+    reward:
+      resType: 1
+      resId: 3
+      resNumber: 50
+      customValue: []
+  - order: 7
+    reward:
+      resType: 2
+      resId: 6005
+      resNumber: 1
+      customValue:
+      - 600501

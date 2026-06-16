@@ -1,0 +1,25 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+*.bundle filter=lfs diff=lfs merge=lfs -text
+*.so filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/Scenes/Scene_0/Scene_01.psd filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/Scenes/Scene_1/Scene_02.psd filter=lfs diff=lfs merge=lfs -text
+"Assets/_Project/Visual/ArtAsset/UI/SplashScreen/splash_loading.psd" filter=lfs diff=lfs merge=lfs -text
+Assets/_ProjectVisual/Resources/Scenes/Scene_01/Scene_01.psd filter=lfs diff=lfs merge=lfs -text
+Assets/_ProjectVisual/Resources/Scenes/Scene_02/Scene_02.psd filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/Resources/Scenes/Scene_01/Scene_01.psd filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/Resources/Scenes/Scene_02/Scene_02.psd filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/Resources/Scenes/Scene_03/Scene_03.psd filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/Resources/Scenes/Scene_04/Scene_04.psd filter=lfs diff=lfs merge=lfs -text
+Assets/Bundles/Android/gameplay filter=lfs diff=lfs merge=lfs -text
+Assets/StreamingAssets/gameplay filter=lfs diff=lfs merge=lfs -text
+AssetBundles/Android/gameplay filter=lfs diff=lfs merge=lfs -text
+Assets/AssetBundles/Android/gameplay/** filter=lfs diff=lfs merge=lfs -text
+Assets/AssetBundles/Android/gameplay filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Scene_01.psd filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/prefab_scenes/Scenes/Scene_02/Scene_02.psd filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/prefab_scenes/Scenes/Scene_03/Scene_03.psd filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/Prefabs/Scenes/Scene_01/Scene_01.psd filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/Prefabs/Scenes/Scene_02/Scene_02.psd filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/Prefabs/Scenes/Scene_04/Scene_04.psd filter=lfs diff=lfs merge=lfs -text
+Assets/_Project/Visual/ArtAsset/UI/SplashScreen/splash_loading.psd filter=lfs diff=lfs merge=lfs -text

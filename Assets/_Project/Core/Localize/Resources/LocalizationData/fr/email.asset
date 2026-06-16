@@ -1,0 +1,220 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: email
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - mail_title
+    - mail_title_general
+    - mail_system
+    - mail_day_ago
+    - mail_expired
+    - mail_cannot_delete
+    - mail_cannot_claim
+    - mail_delete
+    - mail_delete_confirm
+    - mail_empty
+    - mail_banned_title
+    - mail_banned_content
+    - mail_welcome_title
+    - mail_welcome_content
+    - mail_wait_refresh
+    - mail_wait_cannot_refresh
+    - mail_updated
+    - mail_title_temp_1
+    - mail_title_temp_2
+    - mail_title_temp_3
+    - mail_title_temp_4
+    - mail_title_temp_5
+    - mail_title_temp_6
+    - mail_title_temp_7
+    - mail_title_temp_8
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - mail_content_temp_1
+    - mail_content_temp_2
+    - mail_content_temp_3
+    - mail_content_temp_4
+    - mail_content_temp_5
+    - mail_content_temp_6
+    - mail_content_temp_7
+    - mail_content_temp_8
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - mail_travel_ranking_reward_title
+    - mail_travel_ranking_reward_content_1
+    - mail_travel_ranking_reward_content_2
+    - mail_travel_ranking_reward_content_3
+    - mail_travel_ranking_reward_content_4
+    - mail_travel_ranking_reward_content_5
+    - mail_travel_ranking_reward_content_6
+    - mail_travel_ranking_reward_content_7
+    - mail_travel_ranking_reward_content_8
+    - mail_travel_ranking_reward_content_9
+    - mail_travel_ranking_reward_content_10
+    - mail_travel_ranking_reward_content_11
+    - mail_travel_ranking_reward_content_21
+    - title_mail_open_arena
+    - title_mail_close_arena
+    - title_mail_open_dungeon
+    - title_mail_close_dungeon
+    - title_mail_open_travel
+    - title_mail_close_travel
+    - title_mail_open_adventure
+    - title_mail_close_adventure
+    - title_mail_open_luckydraw
+    - title_mail_close_luckydraw
+    - content_mail_open_arena
+    - content_mail_close_arena
+    - content_mail_open_dungeon
+    - content_mail_close_dungeon
+    - content_mail_open_travel
+    - content_mail_close_travel
+    - content_mail_open_adventure
+    - content_mail_close_adventure
+    - content_mail_open_luckydraw
+    - content_mail_close_luckydraw
+    values:
+    - "Bo\xEEte de r\xE9ception"
+    - Le dernier survivant
+    - "Syst\xE8me"
+    - il y a {0} jour(s)
+    - "Expir\xE9 dans {0} jour(s)"
+    - Impossible de supprimer
+    - "Impossible de r\xE9clamer"
+    - Supprimer le courrier
+    - Voulez-vous supprimer ?
+    - Vide
+    - Compte banni
+    - "Le syst\xE8me a d\xE9tect\xE9 que votre comportement est du piratage/de la
+      triche, si vous"
+    - Bienvenue dans The Last Survivor
+    - "J'esp\xE8re que vous passerez des moments de d\xE9tente avec ce jeu, c'est
+      parti...!"
+    - Attendez {0}
+    - "Le courrier est en cours de chargement\u2026 !"
+    - "La messagerie est mise \xE0 jour"
+    - "Essai gratuit sans publicit\xE9"
+    - "L'aventure est termin\xE9e !"
+    - "Le tirage au sort a commenc\xE9 !"
+    - Courriel de compensation de maintenance !
+    - "Le nouveau h\xE9ros est enfin disponible !!!"
+    - "L'\xE9v\xE9nement voyage de cette semaine a officiellement commenc\xE9 !"
+    - "La nouvelle saison de l'Arena a commenc\xE9 !"
+    - Code cadeau pour la nouvelle version du jeu !
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - "H\xE9ros,\\n\\nVeuillez profiter de notre offre d'essai sans publicit\xE9.
+      Nous esp\xE9rons que vous appr\xE9cierez pleinement cette exp\xE9rience."
+    - "Cher h\xE9ros,\\n\\nJ'esp\xE8re que tu vas bien. Je voulais t'annoncer que
+      notre aventure palpitante est officiellement termin\xE9e !\\n\\nBien cordialement."
+    - "Le tirage au sort est ouvert ! Tentez votre chance et gagnez un nouveau h\xE9ros
+      !\\n\\nCordialement."
+    - "H\xE9ros,\\n\\nNous regrettons tout inconv\xE9nient caus\xE9 par la maintenance.
+      Veuillez accepter cette r\xE9compense en guise de compensation."
+    - "Un nouveau h\xE9ros d\xE9barque en ville ! Ne manquez pas l'occasion de l'essayer
+      et de vivre l'aventure par vous-m\xEAme !\\n\\nCordialement."
+    - "H\xE9ros,\\n\\nJ'esp\xE8re que tu vas bien. Je voulais t'informer que notre
+      voyage est officiellement termin\xE9 !\\n\\nBien cordialement."
+    - "H\xE9ros,\\n\\nJ'esp\xE8re que tu vas bien. Je voulais t'informer que notre
+      saison en ar\xE8ne est officiellement termin\xE9e !\\n\\nBien cordialement."
+    - "Une nouvelle mise \xE0 jour est disponible, nous vous envoyons un code cadeau,
+      amusez-vous bien\_: <color=yellow>{0}</color>"
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - "R\xE9compense de classement de voyage"
+    - "F\xE9licitations\_! Voici votre r\xE9compense finale pour avoir atteint la
+      premi\xE8re place du classement des voyageurs. Merci d'avoir particip\xE9 \xE0
+      notre \xE9v\xE9nement\_; nous esp\xE9rons que vous avez appr\xE9ci\xE9 l'exp\xE9rience."
+    - "F\xE9licitations\_! Voici votre r\xE9compense finale pour avoir atteint la
+      <color=#ffdf46>TOP 2</color> du classement des voyages. Merci d'avoir particip\xE9
+      \xE0 notre \xE9v\xE9nement\_; nous esp\xE9rons que vous avez appr\xE9ci\xE9
+      l'exp\xE9rience."
+    - "F\xE9licitations\_! Voici votre r\xE9compense finale pour avoir atteint le
+      <color=#ffdf46>TOP 3</color> du classement des voyages. Merci d'avoir particip\xE9
+      \xE0 notre \xE9v\xE9nement\_; nous esp\xE9rons que vous avez appr\xE9ci\xE9
+      l'exp\xE9rience."
+    - "F\xE9licitations\_! Voici votre r\xE9compense finale pour avoir atteint le
+      <color=#ffdf46>TOP 4</color> du classement des voyages. Merci d'avoir particip\xE9
+      \xE0 notre \xE9v\xE9nement\_; nous esp\xE9rons que vous avez appr\xE9ci\xE9
+      l'exp\xE9rience."
+    - "F\xE9licitations\_! Voici votre r\xE9compense finale pour avoir atteint le
+      <color=#ffdf46>TOP 5</color> du classement des voyages. Merci d'avoir particip\xE9
+      \xE0 notre \xE9v\xE9nement\_; nous esp\xE9rons que vous avez appr\xE9ci\xE9
+      l'exp\xE9rience."
+    - "F\xE9licitations\_! Voici votre r\xE9compense finale pour avoir atteint le
+      <color=#ffdf46>TOP 6</color> du classement des voyages. Merci d'avoir particip\xE9
+      \xE0 notre \xE9v\xE9nement\_; nous esp\xE9rons que vous avez appr\xE9ci\xE9
+      l'exp\xE9rience."
+    - "F\xE9licitations\_! Voici votre r\xE9compense finale pour avoir atteint le
+      <color=#ffdf46>TOP 7</color> du classement des voyages. Merci d'avoir particip\xE9
+      \xE0 notre \xE9v\xE9nement\_; nous esp\xE9rons que vous avez appr\xE9ci\xE9
+      l'exp\xE9rience."
+    - "F\xE9licitations\_! Voici votre r\xE9compense finale pour avoir atteint le
+      <color=#ffdf46>TOP 8</color> du classement des voyages. Merci d'avoir particip\xE9
+      \xE0 notre \xE9v\xE9nement\_; nous esp\xE9rons que vous avez appr\xE9ci\xE9
+      l'exp\xE9rience."
+    - "F\xE9licitations\_! Voici votre r\xE9compense finale pour avoir atteint le
+      <color=#ffdf46>TOP 9</color> du classement des voyages. Merci d'avoir particip\xE9
+      \xE0 notre \xE9v\xE9nement\_; nous esp\xE9rons que vous avez appr\xE9ci\xE9
+      l'exp\xE9rience."
+    - "F\xE9licitations\_! Voici votre r\xE9compense finale pour avoir atteint le
+      <color=#ffdf46>TOP 10</color> du classement des voyages. Merci d'avoir particip\xE9
+      \xE0 notre \xE9v\xE9nement\_; nous esp\xE9rons que vous avez appr\xE9ci\xE9
+      l'exp\xE9rience."
+    - "F\xE9licitations\_! Voici votre r\xE9compense finale pour avoir atteint le
+      <color=#ffdf46>TOP 11</color> du classement des voyages. Merci d'avoir particip\xE9
+      \xE0 notre \xE9v\xE9nement\_; nous esp\xE9rons que vous avez appr\xE9ci\xE9
+      l'exp\xE9rience."
+    - "F\xE9licitations\_! Voici votre r\xE9compense finale pour avoir atteint le
+      <color=#ffdf46>TOP 21</color> du classement des voyages. Merci d'avoir particip\xE9
+      \xE0 notre \xE9v\xE9nement\_; nous esp\xE9rons que vous avez appr\xE9ci\xE9
+      l'exp\xE9rience."
+    - "La nouvelle saison en ar\xE9na a officiellement commenc\xE9 !"
+    - "L'Arena va bient\xF4t se terminer."
+    - "La nouvelle saison des donjons a officiellement commenc\xE9 !"
+    - "La saison des donjons touche \xE0 sa fin, assurez-vous de nous rejoindre !"
+    - "Le nouvel \xE9v\xE9nement Voyage est maintenant en ligne !"
+    - "Le voyage touche bient\xF4t \xE0 sa fin !"
+    - "La nouvelle saison des aventures a officiellement commenc\xE9 !"
+    - "L'aventure de cette saison touche bient\xF4t \xE0 sa fin !"
+    - "Le nouveau tirage au sort a commenc\xE9 !"
+    - "Le compte \xE0 rebours pour le tirage au sort est presque termin\xE9 !"
+    - "Salut H\xE9ros,\\n\\nLa nouvelle saison de l'Ar\xE8ne est ouverte\_! Rejoignez-nous
+      pour am\xE9liorer votre forge.\\n\\nCordialement."
+    - "Salut H\xE9ros,\\n\\nJ'esp\xE8re que tu vas bien ! Je voulais te rappeler
+      que la saison actuelle de l'Ar\xE8ne se termine bient\xF4t. Ne rate pas l'occasion
+      de r\xE9cup\xE9rer toutes les r\xE9compenses.\\n\\nCordialement."
+    - "Salut H\xE9ros,\\n\\nBonjour, notre cher h\xE9ros. Nous voulions t'informer
+      que la saison des donjons est d\xE9sormais ouverte. Rejoins le combat et amasse
+      des tonnes de ressources !\\n\\nCordialement."
+    - "Salut H\xE9ros,\\n\\nJ'esp\xE8re que tu vas bien ! Je voulais t'informer que
+      la saison des donjons touche bient\xF4t \xE0 sa fin. N'oublie pas de r\xE9cup\xE9rer
+      tes r\xE9compenses avant la fin de la saison.\\n\\nCordialement."
+    - "Bonjour H\xE9ros,\\n\\nBonjour, cher h\xE9ros ! Nous voulions vous informer
+      que la nouvelle saison de voyage est ouverte. Rejoignez l'aventure et tentez
+      de gagner de nombreuses r\xE9compenses. Bonne chance !\\n\\nBien cordialement."
+    - "Salut H\xE9ros,\\n\\nNous voulions t'informer que cet \xE9v\xE9nement de voyage
+      se termine bient\xF4t. Ne rate pas ta chance d'atteindre le sommet !\\n\\nCordialement."
+    - "Bonjour H\xE9ros,\\n\\nNous te souhaitons une excellente journ\xE9e, notre
+      cher h\xE9ros ! La nouvelle aventure est disponible. Rejoins-nous et sauve
+      de nouveaux h\xE9ros. Bonne chance !\\n\\nBien cordialement."
+    - "Salut H\xE9ros,\\n\\nNous voulions t'informer que l'aventure de cette saison
+      touche bient\xF4t \xE0 sa fin. Ne rate pas ta chance de sauver et d'adopter
+      un nouveau h\xE9ros !\\n\\nBien cordialement."
+    - "Salut H\xE9ros,\\n\\nBonjour ! Le nouveau tirage au sort est arriv\xE9. Participez
+      d\xE8s maintenant pour tenter de recruter de nouveaux h\xE9ros si vous n'avez
+      pas pu les secourir lors de votre aventure. Bonne chance !\\n\\nCordialement."
+    - "Salut H\xE9ros,\\n\\nNous voulions t'informer que le tirage au sort se termine
+      bient\xF4t. Ne rate pas ta chance de d\xE9ployer un nouveau h\xE9ros. Bonne
+      chance\_!\\n\\nCordialement"

@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: shop
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - battle_pass_package
+    - chain_package
+    - golden_cup
+    - lucky_spin
+    - daily_free_rewards
+    - piggy_bank_package
+    - bundle
+    - coin
+    - remove_ads_purchased
+    - daily_deals
+    - daily_deals_2
+    - shop
+    - gem
+    - store
+    - nice_boost
+    - supply_chests
+    - silver_weekly_pass
+    - golden_weekly_pass
+    - video_bonus
+    - weekly_pass
+    - weekly_pass_des_0
+    - weekly_pass_des_1
+    - weekly_pass_des_2
+    - weekly_pass_des_3
+    - weekly_pass_des_4
+    - level_pass
+    - level_pass_desc
+    - daily_rewards
+    - instant_rewards
+    - first_purchase
+    - standard_diamond
+    - luxurious
+    - last_chance
+    - des_piggy_bank_confirm
+    - soft_tut_piggy_bank_1
+    - soft_tut_piggy_bank_2
+    - soft_tut_piggy_bank_3
+    - energy_pack
+    - enjoy_the_benefits
+    - energy_trilogy
+    - energy_trilogy_des
+    - best_value
+    - buying_opportunity
+    - happiness_express_desc
+    - happiness_express_title
+    - openning_pack_title
+    - big_flash_sale
+    - diamond_discount_offer
+    - touch_to_scratch
+    - sold_out
+    - percent_discount
+    - energy_pack_desc
+    - value
+    values:
+    - "Przepustka na kaw\u0119"
+    - Bonusy wideo
+    - "Z\u0142oty Puchar"
+    - "Szcz\u0119\u015Bliwy obr\xF3t"
+    - Darmowe nagrody
+    - Skarbonka
+    - Pakiet
+    - Moneta
+    - Sukces zakupu
+    - Dania dnia
+    - "Gor\u0105ce okazje"
+    - Sklep
+    - Klejnot
+    - Sklep
+    - "\u0141adny wzrost"
+    - Skrzynie z zaopatrzeniem
+    - Karnet tygodniowy Silver
+    - "Z\u0142oty Karnet Tygodniowy"
+    - "Zdob\u0105d\u017A wszystko bez reklam!"
+    - Bilet tygodniowy
+    - "1. Zyskaj MAX-ow\u0105 energi\u0119."
+    - "2. Zwi\u0119ksz odzysk energii."
+    - "3. Zdob\u0105d\u017A darmowe diamenty ka\u017Cdego dnia dzi\u0119ki wa\u017Cnemu
+      Karnetowi Tygodniowemu."
+    - 4. Odbierz diamenty zaraz po zakupie Karnetu Tygodniowego.
+    - "5. Karnety tygodniowe Silver i Golden mo\u017Cna kupi\u0107 jednocze\u015Bnie."
+    - Przepustka poziomowa
+    - "Odblokuj, aby zdoby\u0107 wi\u0119cej nagr\xF3d!"
+    - Codzienne nagrody
+    - Natychmiastowe nagrody
+    - Oferta pierwszego zakupu
+    - Standardowa oferta diamentowa
+    - Luksusowa oferta
+    - Ostatnia szansa
+    - "Czy na pewno chcesz zrezygnowa\u0107 z tej oferty? To twoja ostatnia szansa!\u201D"
+    - "U\u017Cyj energii, aby zebra\u0107 diamenty."
+    - "Zaoszcz\u0119d\u017A co najmniej {0} diament\xF3w,\\naby otworzy\u0107 skarbonk\u0119."
+    - "Zbieraj diamenty, aby skorzysta\u0107 z wi\u0119kszych rabat\xF3w!"
+    - Pakiet energetyczny
+    - "Ciesz si\u0119 korzy\u015Bciami"
+    - Trylogia energetyczna
+    - "Wybierz pakiet energetyczny, aby zwi\u0119kszy\u0107 wra\u017Cenia z gry!"
+    - "Najlepszy stosunek jako\u015Bci do ceny"
+    - "Mo\u017Cliwo\u015B\u0107 zakupu"
+    - "W\u0142a\u015Bnie dotar\u0142a ekspresowa przesy\u0142ka! Rozpakujmy j\u0105."
+    - "Ekspres rado\u015Bci"
+    - "Pakiet otwieraj\u0105cy"
+    - "Wielka wyprzeda\u017C b\u0142yskawiczna"
+    - Oferta rabatowa na diamenty
+    - "Dotknij, aby zarysowa\u0107"
+    - Wyprzedane
+    - "{0}% wi\u0119cej"
+    - "Zdob\u0105d\u017A wi\u0119cej energii i diament\xF3w!"
+    - "{0}x Warto\u015B\u0107"

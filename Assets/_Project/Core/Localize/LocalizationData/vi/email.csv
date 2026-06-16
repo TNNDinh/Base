@@ -1,0 +1,71 @@
+key~value
+mail_title~Hòm thư
+mail_title_general~The Last Survivor
+mail_system~Hệ thống
+mail_day_ago~{0} ngày trước
+mail_expired~Hết hạn sau {0} ngày
+mail_cannot_delete~Không thể xoá
+mail_cannot_claim~Không thể nhận
+mail_delete~Xoá thư
+mail_delete_confirm~Xác nhận xoá thư này?
+mail_empty~Chưa có thư
+mail_banned_title~Khoá tài khoản
+mail_banned_content~Hệ thống phát hiện tài khoản của bạn có hành vi gian lận, hãy liên hệ bộ phận hỗ trợ khách hàng nếu bạn cho rằng hệ thống phát hiện sai
+mail_welcome_title~Chào mừng gia nhập
+mail_welcome_content~Hy vọng bạn sẽ có những giây phút thư giãn với trò chơi, tiến lên nào...!
+mail_wait_refresh~Chờ sau {0}
+mail_wait_cannot_refresh~Đang làm mới hòm thư...!
+mail_updated~Hòm thư đã được cập nhật
+mail_title_temp_1~Thử nghiệm miễn phí không quảng cáo!
+mail_title_temp_2~Thám Hiểm đã kết thúc!
+mail_title_temp_3~Rút thăm trúng thưởng!
+mail_title_temp_4~Bồi thường bảo trì!
+mail_title_temp_5~Anh hùng mới đã xuất hiện!!!
+mail_title_temp_6~Sự kiện ngao du trong tuần này đã chính thức bắt đầu!
+mail_title_temp_7~Mùa giải mới của Đấu Trường đã bắt đầu!
+mail_title_temp_8~Mã quà tặng cho bản cập nhật mới!
+mail_title_temp_9~mail_title_temp_9
+mail_title_temp_10~mail_title_temp_10
+mail_content_temp_1~Hỡi anh hùng,\nChúng tôi gửi tặng bạn gói thử nghiệm không quảng cáo miễn phí. Hi vọng bạn sẽ có thời gian tuyệt vời với gói mua này.\n\nTrân Trọng.
+mail_content_temp_2~Hỡi anh hùng,\nChúng tôi muốn thông báo với bạn rằng chế độ thám hiểm mùa này của chúng ta đã chính thức kết thúc. Hãy cùng chờ đón anh hùng mới.\n\nTrân Trọng.
+mail_content_temp_3~Sự kiện rút thăm trúng thưởng hiện đã bắt đầu, tham gia ngay để có cơ hội nhận anh hùng!
+mail_content_temp_4~Hỡi anh hùng,\nChúng tôi xin lỗi vì thời gian bảo trì vừa rồi. Hãy nhận phần thưởng này nhé!
+mail_content_temp_5~Anh hùng mới đã đến! Đừng bỏ lỡ cơ hội, trải nghiệm ngay thôi.\n\nTrân trọng.
+mail_content_temp_6~Hỡi anh hùng,\nHy vọng bạn đang khỏe mạnh. Tôi muốn thông báo rằng sự kiện ngao du của chúng ta đã chính thức kết thúc!\n\nTrân trọng.
+mail_content_temp_7~Hỡi anh hùng,\nChúng tôi muốn thông báo với bạn rằng mùa giải Arena của chúng ta đã chính thức kết thúc! Hi vọng bạn đã gặt hái được nhiều phần thưởng\n\nTrân Trọng.
+mail_content_temp_8~Bản cập nhật mới đã sẵn sàng, chúng tôi gửi cho bạn mã quà tặng, chúc bạn chơi game vui vẻ: <color=yellow>{0}</color>
+mail_content_temp_9~mail_content_temp_9
+mail_content_temp_10~mail_content_temp_10
+mail_travel_ranking_reward_title~Quà xếp hạng ngao du
+mail_travel_ranking_reward_content_1~Xin chúc mừng bạn đã đạt <color=#ffdf46>TOP 1</color>, đây là phần thưởng của bạn trên bảng xếp hạng ngao du. Cảm ơn bạn đã tham gia sự kiện của chúng tôi, hy vọng bạn đã có trải nghiệm thú vị.
+mail_travel_ranking_reward_content_2~Xin chúc mừng bạn đã đạt <color=#ffdf46>TOP 2</color>, đây là phần thưởng của bạn trên bảng xếp hạng ngao du. Cảm ơn bạn đã tham gia sự kiện của chúng tôi, hy vọng bạn đã có trải nghiệm thú vị.
+mail_travel_ranking_reward_content_3~Xin chúc mừng bạn đã đạt <color=#ffdf46>TOP 3</color>, đây là phần thưởng của bạn trên bảng xếp hạng ngao du. Cảm ơn bạn đã tham gia sự kiện của chúng tôi, hy vọng bạn đã có trải nghiệm thú vị.
+mail_travel_ranking_reward_content_4~Xin chúc mừng bạn đã đạt <color=#ffdf46>TOP 4</color>, đây là phần thưởng của bạn trên bảng xếp hạng ngao du. Cảm ơn bạn đã tham gia sự kiện của chúng tôi, hy vọng bạn đã có trải nghiệm thú vị.
+mail_travel_ranking_reward_content_5~Xin chúc mừng bạn đã đạt <color=#ffdf46>TOP 5</color>, đây là phần thưởng của bạn trên bảng xếp hạng ngao du. Cảm ơn bạn đã tham gia sự kiện của chúng tôi, hy vọng bạn đã có trải nghiệm thú vị.
+mail_travel_ranking_reward_content_6~Xin chúc mừng bạn đã đạt <color=#ffdf46>TOP 6</color>, đây là phần thưởng của bạn trên bảng xếp hạng ngao du. Cảm ơn bạn đã tham gia sự kiện của chúng tôi, hy vọng bạn đã có trải nghiệm thú vị.
+mail_travel_ranking_reward_content_7~Xin chúc mừng bạn đã đạt <color=#ffdf46>TOP 7</color>, đây là phần thưởng của bạn trên bảng xếp hạng ngao du. Cảm ơn bạn đã tham gia sự kiện của chúng tôi, hy vọng bạn đã có trải nghiệm thú vị.
+mail_travel_ranking_reward_content_8~Xin chúc mừng bạn đã đạt <color=#ffdf46>TOP 8</color>, đây là phần thưởng của bạn trên bảng xếp hạng ngao du. Cảm ơn bạn đã tham gia sự kiện của chúng tôi, hy vọng bạn đã có trải nghiệm thú vị.
+mail_travel_ranking_reward_content_9~Xin chúc mừng bạn đã đạt <color=#ffdf46>TOP 9</color>, đây là phần thưởng của bạn trên bảng xếp hạng ngao du. Cảm ơn bạn đã tham gia sự kiện của chúng tôi, hy vọng bạn đã có trải nghiệm thú vị.
+mail_travel_ranking_reward_content_10~Xin chúc mừng bạn đã đạt <color=#ffdf46>TOP 10</color>, đây là phần thưởng của bạn trên bảng xếp hạng ngao du. Cảm ơn bạn đã tham gia sự kiện của chúng tôi, hy vọng bạn đã có trải nghiệm thú vị.
+mail_travel_ranking_reward_content_11~Xin chúc mừng bạn đã đạt <color=#ffdf46>TOP 11 - 20</color>, đây là phần thưởng của bạn trên bảng xếp hạng ngao du. Cảm ơn bạn đã tham gia sự kiện của chúng tôi, hy vọng bạn đã có trải nghiệm thú vị.
+mail_travel_ranking_reward_content_21~Xin chúc mừng bạn đã đạt <color=#ffdf46>TOP 21 - 50</color>, đây là phần thưởng của bạn trên bảng xếp hạng ngao du. Cảm ơn bạn đã tham gia sự kiện của chúng tôi, hy vọng bạn đã có trải nghiệm thú vị.
+title_mail_open_arena~Mùa giải mới của Đấu Trường đã chính thức bắt đầu!
+title_mail_close_arena~Arena sắp kết thúc rồi! Nhanh tay lên thôi!
+title_mail_open_dungeon~Mùa giải mới của Hầm Ngục đã chính thức bắt đầu!
+title_mail_close_dungeon~Hầm Ngục sắp kết thúc, nhớ tham gia để nhận quà nhé!
+title_mail_open_travel~Sự kiện Ngao Du mới đã chính thức bắt đầu!!!
+title_mail_close_travel~Sự kiện Ngao Du sắp đến hồi kết thúc!
+title_mail_open_adventure~Mùa Giải Thám Hiểm mới đã chính thức bắt đầu!!!
+title_mail_close_adventure~Mùa giải thám hiểm sắp đến hồi kết!
+title_mail_open_luckydraw~Sự kiện rút thăm trúng thưởng mới đã bắt đầu
+title_mail_close_luckydraw~Sự kiện rút thăm trúng thưởng sắp kết thúc.
+content_mail_open_arena~Chào Anh hùng,\nMùa giải Arena mới đã bắt đầu! Hãy tham gia ngay để cường hóa vũ khí.\n\nTrân trọng.
+content_mail_close_arena~Hỡi Anh hùng,\nMùa giải Arena hiện tại sắp kết thúc. Đừng bỏ lỡ cơ hội nhận tất cả phần thưởng quý giá\n\nTrân trọng.
+content_mail_open_dungeon~Hỡi Anh hùng,\nChúc một ngày tốt lành, anh hùng đáng mến của chúng tôi. Mùa giải Dungeon hiện tại đã mở, hãy tham gia chiến đấu và thu thập vô số tài nguyên để nâng cấp sức mạnh thôi!\n\nTrân trọng.
+content_mail_close_dungeon~Hỡi Anh hùng,\nMùa giải Hầm Ngục hiện tại sắp kết thúc. Đừng quên nhận phần thưởng trước khi mùa giải kết thúc.\n\nTrân trọng.
+content_mail_open_travel~Hỡi Anh hùng,\nChúc một ngày tốt lành, anh hùng đáng mến của chúng tôi! Chúng tôi muốn thông báo rằng mùa giải Ngao Du mới đã bắt đầu. Hãy tham gia hành trình và có cơ hội nhận vô số phần thưởng. Chúc bạn may mắn trên hành trình Ngao Du\n\nTrân trọng
+content_mail_close_travel~Hỡi anh hùng,\nHy vọng bạn vẫn khỏe! Sự kiện ngao du của chúng ta sắp kết thúc. Đừng bỏ lỡ cơ hội vươn lên dẫn đầu nhé!\n\nTrân trọng.
+content_mail_open_adventure~Hỡi Anh hùng,\nAnh hùng đáng kính của chúng tôi! Mùa giải Adventure mới đã bắt đầu. Hãy tham gia hành trình và cứu những anh hùng mới nhé. Chúc bạn thật nhiều may mắn!\n\nTrân trọng.
+content_mail_close_adventure~Hỡi Anh hùng,\nChúng tôi muốn thông báo rằng mùa giải Adventure này sắp kết thúc. Đừng bỏ lỡ cơ hội giải cứu và sở hữu anh hùng mới!\n\nTrân trọng
+content_mail_open_luckydraw~Hỡi Anh hùng,\nSự kiện rút thăm trúng thưởng mới đã đến. Hãy tham gia ngay để có cơ hội nhận những anh hùng mới nếu bạn chưa kịp giải cứu họ trong chế độ thám hiểm. Chúc bạn nhiều may mắn!\n\nTrân trọng.
+content_mail_close_luckydraw~Chào Anh hùng,\nChúng tôi muốn thông báo rằng sự kiện rút thăm trúng thưởng sắp kết thúc. Đừng bỏ lỡ cơ hội nhận những anh hùng mới. Chúc bạn thật nhiều may mắn!\n\nTrân trọng

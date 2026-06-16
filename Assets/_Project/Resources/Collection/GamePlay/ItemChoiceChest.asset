@@ -1,0 +1,192 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e64087fcbf0ecee4895ce2c487281f48, type: 3}
+  m_Name: ItemChoiceChest
+  m_EditorClassIdentifier: 
+  datagroup:
+  - id: 601101
+    resourcesChoice:
+    - resType: 2
+      resId: 1
+      resNumber: 1
+      customValue:
+      - 700102
+    - resType: 2
+      resId: 2
+      resNumber: 1
+      customValue:
+      - 700202
+    - resType: 2
+      resId: 3
+      resNumber: 1
+      customValue:
+      - 700402
+    - resType: 2
+      resId: 4
+      resNumber: 1
+      customValue:
+      - 700701
+    - resType: 2
+      resId: 5
+      resNumber: 1
+      customValue:
+      - 700801
+    - resType: 2
+      resId: 8
+      resNumber: 1
+      customValue:
+      - 700502
+    - resType: 2
+      resId: 9
+      resNumber: 1
+      customValue:
+      - 700602
+    - resType: 2
+      resId: 10
+      resNumber: 1
+      customValue:
+      - 700702
+    - resType: 2
+      resId: 11
+      resNumber: 1
+      customValue:
+      - 700604
+    - resType: 2
+      resId: 15
+      resNumber: 1
+      customValue:
+      - 700902
+    - resType: 2
+      resId: 16
+      resNumber: 1
+      customValue:
+      - 701002
+    - resType: 2
+      resId: 18
+      resNumber: 1
+      customValue:
+      - 701102
+    - resType: 2
+      resId: 19
+      resNumber: 1
+      customValue:
+      - 701202
+    - resType: 2
+      resId: 21
+      resNumber: 1
+      customValue:
+      - 701302
+    - resType: 2
+      resId: 22
+      resNumber: 1
+      customValue:
+      - 701402
+    manyChoices: 3
+  - id: 60145101
+    resourcesChoice:
+    - resType: 2
+      resId: 1
+      resNumber: 1
+      customValue:
+      - 1011
+    manyChoices: 3
+  ItemChoiceChestCache:
+    keys:
+    - 601101
+    - 60145101
+    values:
+    - id: 601101
+      resourcesChoice:
+      - resType: 2
+        resId: 1
+        resNumber: 1
+        customValue:
+        - 700102
+      - resType: 2
+        resId: 2
+        resNumber: 1
+        customValue:
+        - 700202
+      - resType: 2
+        resId: 3
+        resNumber: 1
+        customValue:
+        - 700402
+      - resType: 2
+        resId: 4
+        resNumber: 1
+        customValue:
+        - 700701
+      - resType: 2
+        resId: 5
+        resNumber: 1
+        customValue:
+        - 700801
+      - resType: 2
+        resId: 8
+        resNumber: 1
+        customValue:
+        - 700502
+      - resType: 2
+        resId: 9
+        resNumber: 1
+        customValue:
+        - 700602
+      - resType: 2
+        resId: 10
+        resNumber: 1
+        customValue:
+        - 700702
+      - resType: 2
+        resId: 11
+        resNumber: 1
+        customValue:
+        - 700604
+      - resType: 2
+        resId: 15
+        resNumber: 1
+        customValue:
+        - 700902
+      - resType: 2
+        resId: 16
+        resNumber: 1
+        customValue:
+        - 701002
+      - resType: 2
+        resId: 18
+        resNumber: 1
+        customValue:
+        - 701102
+      - resType: 2
+        resId: 19
+        resNumber: 1
+        customValue:
+        - 701202
+      - resType: 2
+        resId: 21
+        resNumber: 1
+        customValue:
+        - 701302
+      - resType: 2
+        resId: 22
+        resNumber: 1
+        customValue:
+        - 701402
+      manyChoices: 3
+    - id: 60145101
+      resourcesChoice:
+      - resType: 2
+        resId: 1
+        resNumber: 1
+        customValue:
+        - 1011
+      manyChoices: 3

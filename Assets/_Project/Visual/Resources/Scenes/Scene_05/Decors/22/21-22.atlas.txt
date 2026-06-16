@@ -1,0 +1,30 @@
+21-22.png
+size:524,552
+filter:Linear,Linear
+pma:true
+chair_red_1 copy
+bounds:298,26,250,213
+offsets:2,3,259,217
+rotate:90
+chair_red_1
+bounds:298,26,250,213
+offsets:2,3,259,217
+rotate:90
+chair_red_2 copy
+bounds:298,278,223,270
+offsets:2,2,231,274
+chair_red_2
+bounds:298,278,223,270
+offsets:2,2,231,274
+menu_standee
+bounds:2,2,98,121
+offsets:1,1,105,123
+rotate:90
+rectangle_table
+bounds:2,102,446,294
+offsets:1,2,451,297
+rotate:90
+sauce copy
+bounds:125,20,80,82
+offsets:1,1,89,84
+rotate:90

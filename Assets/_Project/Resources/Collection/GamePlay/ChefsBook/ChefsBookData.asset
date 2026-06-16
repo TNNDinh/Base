@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 150d62d53218e204c8d01eea47c496d4, type: 3}
+  m_Name: ChefsBookData
+  m_EditorClassIdentifier: 
+  dataGroup:
+  - chefsType: 0
+    itemTypes:
+    - itemType: 1001
+    - itemType: 7001
+    - itemType: 7002
+    - itemType: 7003
+    - itemType: 7004
+    - itemType: 1002
+    - itemType: 7005
+    - itemType: 7006
+    - itemType: 7007
+    - itemType: 7008
+    - itemType: 1004
+    - itemType: 7011
+    - itemType: 7012
+  - chefsType: 1
+    itemTypes:
+    - itemType: 2004
+    - itemType: 2003
+    - itemType: 2002
+    - itemType: 2001
+  - chefsType: 2
+    itemTypes:
+    - itemType: 3001
+    - itemType: 3002
+    - itemType: 3003
+  - chefsType: 3
+    itemTypes:
+    - itemType: 4001
+    - itemType: 4002
+    - itemType: 4003
+    - itemType: 4004
+    - itemType: 4005
+    - itemType: 4006
+    - itemType: 4007

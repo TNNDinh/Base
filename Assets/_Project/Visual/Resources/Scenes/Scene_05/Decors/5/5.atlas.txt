@@ -1,0 +1,7 @@
+5.png
+size:380,372
+filter:Linear,Linear
+pma:true
+kitchen_cabinets_2
+bounds:2,2,376,368
+offsets:37,13,433,409

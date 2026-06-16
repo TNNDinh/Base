@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - tut_1
+    - tut_2
+    - tut_3
+    - tut_4
+    - tut_5
+    - tut_6
+    - tut_7
+    - tut_8
+    - tut_9
+    - tut_10
+    - tut_11
+    - tut_13
+    - tut_14
+    - tut_17
+    - tut_19
+    - tut_20
+    - tut_30
+    - tut_31
+    - tut_33
+    - tut_34
+    - tut_37
+    - tut_38
+    - tut_39
+    - tut_42
+    - tut_69
+    - tut_76
+    - tut_77
+    - tut_79
+    - tut_83
+    - tut_85
+    - tut_86
+    - tut_87
+    - tut_expand_f1015
+    - tuttes1
+    - tuttes2
+    - tut_drag_item_1010_to_tool
+    - tut_select_bubble
+    - tut_explode_bubble
+    - tut_booster_plus
+    - tut_shop_get_daily_gift
+    - tut_unlock_level_pass
+    - screentut11_2
+    - tut_click_card_tool
+    values:
+    - Senang bertemu denganmu! Saya Clara. Mari kita lihat dapur kami yang cantik
+      ini!
+    - Mari kita bereskan dapur yang berantakan ini. Seret item yang cocok untuk menggabungkannya!
+    - Teruslah mencocokkan! Apa item level selanjutnya?
+    - Buka kotaknya! Gabungkan barang yang dikemas untuk mengeluarkan isinya.
+    - Generator baru! Kita bisa mendapatkan Biji Kopi darinya.
+    - Ketuk generator untuk mendapatkan bahan-bahan untuk pesanan pertama Anda!
+    - "Sempurna! Tapi kita butuh lebih banyak Coffee Bean, kan? Satu keran lagi,
+      \u043F\u043E\u0436\u0430\u043B\u0443\u0439\u0441\u0442\u0430!"
+    - Seret dan gabungkan untuk menyelesaikan pesanan pertama Anda!
+    - Luar biasa! Ketuk pesanan untuk melayani pelanggan dan kumpulkan emas Anda!
+    - Bagus sekali! Terus gabungkan item yang cocok untuk menyelesaikan pesanan tersebut!
+    - Pesanan sudah siap! Ketuk untuk melayani pelanggan!
+    - Uangnya sudah siap! Ayo kita bersihkan dan hias tempat ini agar terlihat menakjubkan!
+    - Saatnya membersihkan! Mari kita mulai dari tempat ini!
+    - Bagus! Generator lain lagi! Mari kita gabungkan untuk peningkatan!
+    - Kami mendapat pesanan baru! Mari kita ketuk untuk melihat bagaimana kita bisa
+      membuatnya.
+    - Berikut cara mendapatkan bahan-bahannya!
+    - Fiuh! Kita sudah menyelesaikan begitu banyak pesanan. Mari kita kembali ke
+      restoran!
+    - Papan nama yang menakjubkan ini akan membuat kafe kami benar-benar menonjol!
+    - Kerja bagus! Kita naik level! Ketuk di sini untuk melihat hadiahmu!
+    - Ketuk dan klaim hadiah Anda!
+    - Ini dia hadiahmu! Ketuk untuk meletakkannya di papan dan gabungkan menjadi
+      generator baru!
+    - Lihat, ada generator lain! Generator ini menghasilkan <color=#09bc00>Buah</color>
+      dan <color=#09bc00>Gula dan Permen</color>.
+    - Ketuk generator air minum untuk menyajikan air segar kepada pelanggan kami!
+    - Wow! <color=#09bc00>Serve Mania</color> telah tiba. Mari layani pelanggan kita
+      untuk mendapatkan hadiah spesial!
+    - Energi Anda habis! Ketuk di sini untuk mendapatkan lebih banyak.
+    - Seorang pelanggan baru saja memesan jus! Ketuk di sini untuk melihat cara membuatnya.
+    - Seorang pelanggan baru saja memesan selai! Ketuk di sini untuk melihat cara
+      membuatnya.
+    - Ketuk di sini untuk melihat cara membuatnya.
+    - Anda dapat melihat semua item di dalam peralatan di sini. Tekan 'Mulai' untuk
+      mengaktifkannya!
+    - Gunakan <color=#09bc00>Peningkatan Memasak</color> dapat mempersingkat waktu
+      memasak. Gratis kali ini!
+    - Selai blueberry sudah siap. Ketuk Meja Koki untuk mengambilnya.
+    - Generator sedang <color=#09bc00>mengisi daya</color>. Jangan khawatir, Anda
+      bisa mengetuk di sini untuk <color=#09bc00>melewati waktu tunggu</color>!
+    - Ketuk Botol Susu untuk mendapatkan Botol Kaca!
+    - Ketuk Biji Kakao untuk mendapatkan Bubuk Kakao!
+    - Ketuk di sini untuk melihat cara menggunakan peralatannya!
+    - Masukkan blueberry ke dalam Chef Counter untuk membuat selai blueberry!
+    - Oh, lihat! Ada bahan yang terperangkap di dalam gelembung itu.
+    - Ini <color=#09bc00>terbatas waktu</color>! <color=#09bc00>Gunakan berlian</color>
+      untuk mengklaimnya sebelum hilang. Gratis kali ini!
+    - Seret booster ini ke generator dan tambahkan keran padanya.
+    - Kunjungi toko setiap hari untuk penawaran harian dan hadiah gratis Anda!
+    - Buka Level Pass untuk mendapatkan lebih banyak hadiah!
+    - Ketuk kotak hadiah untuk mengklaim hadiah Anda!
+    - Ketuk di sini untuk mengklaim sebagian dari meja koki.

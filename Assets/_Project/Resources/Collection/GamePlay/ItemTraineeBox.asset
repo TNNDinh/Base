@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 170de590cdb70044e9b84c95116f1034, type: 3}
+  m_Name: ItemTraineeBox
+  m_EditorClassIdentifier: Assembly-CSharp::ItemTraineeBoxCollection
+  dataGroup:
+  - id: 601301
+    manyGenerator: 3
+    timeUnlock: 300
+    itemBoxRates:
+    - itemChildId: 100101
+      rate: 1
+    - itemChildId: 100201
+      rate: 1
+    - itemChildId: 100301
+      rate: 1
+    - itemChildId: 100401
+      rate: 1
+    - itemChildId: 100501
+      rate: 1
+    - itemChildId: 300101
+      rate: 1
+    - itemChildId: 300102
+      rate: 1
+  - id: 54601301
+    manyGenerator: 3
+    timeUnlock: 300
+    itemBoxRates:
+    - itemChildId: 100101
+      rate: 1
+  ItemTraineeBoxCache:
+    keys:
+    - 601301
+    - 54601301
+    values:
+    - id: 601301
+      manyGenerator: 3
+      timeUnlock: 300
+      itemBoxRates:
+      - itemChildId: 100101
+        rate: 1
+      - itemChildId: 100201
+        rate: 1
+      - itemChildId: 100301
+        rate: 1
+      - itemChildId: 100401
+        rate: 1
+      - itemChildId: 100501
+        rate: 1
+      - itemChildId: 300101
+        rate: 1
+      - itemChildId: 300102
+        rate: 1
+    - id: 54601301
+      manyGenerator: 3
+      timeUnlock: 300
+      itemBoxRates:
+      - itemChildId: 100101
+        rate: 1

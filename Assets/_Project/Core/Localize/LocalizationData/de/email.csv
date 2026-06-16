@@ -1,0 +1,71 @@
+key~value
+mail_title~Posteingang
+mail_title_general~Der letzte Überlebende
+mail_system~System
+mail_day_ago~{0} Tage zuvor
+mail_expired~Abgelaufen in {0} Tagen
+mail_cannot_delete~Kann nicht gelöscht werden
+mail_cannot_claim~Kann nicht geltend machen
+mail_delete~E-Mail löschen
+mail_delete_confirm~Möchten Sie löschen?
+mail_empty~Leer
+mail_banned_title~Konto gesperrt
+mail_banned_content~Das System hat festgestellt, dass Ihr Verhalten als Hacking/Cheaten einzustufen ist. Wenn Sie
+mail_welcome_title~Willkommen bei The Last Survivor
+mail_welcome_content~Ich hoffe, du hast entspannende Momente mit dem Spiel, los geht's...!
+mail_wait_refresh~Warte auf {0}
+mail_wait_cannot_refresh~Die E-Mail wird geladen...!
+mail_updated~E-Mails werden aktualisiert
+mail_title_temp_1~Kostenlose Testversion, keine Werbung
+mail_title_temp_2~Das Abenteuer ist zu Ende!
+mail_title_temp_3~Die Ziehung hat begonnen!
+mail_title_temp_4~E-Mail zur Wartungsentschädigung!
+mail_title_temp_5~Der neue Held ist jetzt da!!!
+mail_title_temp_6~Die Reiseveranstaltung dieser Woche hat offiziell begonnen!
+mail_title_temp_7~Die neue Saison der Arena hat jetzt begonnen!
+mail_title_temp_8~Gutscheincode für die neue Spielversion!
+mail_title_temp_9~mail_title_temp_9
+mail_title_temp_10~mail_title_temp_10
+mail_content_temp_1~Hallo, bitte testen Sie unser werbefreies Probepaket. Wir wünschen Ihnen viel Freude damit.
+mail_content_temp_2~Held,\nich hoffe, es geht dir gut. Ich wollte dir mitteilen, dass unser aufregendes Abenteuer nun offiziell zu Ende ist!\n\nHerzliche Grüße
+mail_content_temp_3~Die Verlosung ist eröffnet! Mach mit und gewinne einen neuen Helden!\n\nViele Grüße
+mail_content_temp_4~Held,\nwir bedauern die durch die Wartungsarbeiten entstandenen Unannehmlichkeiten. Bitte nehmen Sie diese Belohnung als Entschädigung an.
+mail_content_temp_5~Ein neuer Held kommt in die Stadt! Verpasse nicht die Gelegenheit, ihn auszuprobieren und die Begeisterung selbst zu erleben!\n\nMit freundlichen Grüßen
+mail_content_temp_6~Hallo, ich hoffe, es geht dir gut. Ich wollte dich darüber informieren, dass unsere Reiseveranstaltung nun offiziell beendet ist!\n\nViele Grüße
+mail_content_temp_7~Held, ich hoffe, es geht dir gut. Ich wollte dir nur kurz Bescheid geben, dass unsere Arena-Saison offiziell beendet ist!\n\nViele Grüße
+mail_content_temp_8~Das neue Update ist da! Wir senden dir einen Geschenkcode. Viel Spaß beim Spielen! <color=yellow>{0}</color>
+mail_content_temp_9~mail_content_temp_9
+mail_content_temp_10~mail_content_temp_10
+mail_travel_ranking_reward_title~Reise-Ranking-Auszeichnung
+mail_travel_ranking_reward_content_1~Herzlichen Glückwunsch! Dies ist Ihre Belohnung für das Erreichen des ersten Platzes in der Reise-Rangliste. Vielen Dank für Ihre Teilnahme an unserem Event; wir hoffen, Sie hatten viel Spaß.
+mail_travel_ranking_reward_content_2~Herzlichen Glückwunsch! Dies ist Ihre Belohnung für das Erreichen der <color=#ffdf46>TOP 2</color> der Reise-Rangliste. Vielen Dank für Ihre Teilnahme an unserer Veranstaltung; wir hoffen, Sie hatten viel Spaß.
+mail_travel_ranking_reward_content_3~Herzlichen Glückwunsch! Dies ist Ihre Belohnung für das Erreichen der <color=#ffdf46>TOP 3</color> der Reise-Rangliste. Vielen Dank für Ihre Teilnahme an unserer Veranstaltung; wir hoffen, Sie hatten viel Spaß.
+mail_travel_ranking_reward_content_4~Herzlichen Glückwunsch! Dies ist Ihre Belohnung für das Erreichen der <color=#ffdf46>TOP 4</color> der Reise-Rangliste. Vielen Dank für Ihre Teilnahme an unserer Veranstaltung; wir hoffen, Sie hatten viel Spaß.
+mail_travel_ranking_reward_content_5~Herzlichen Glückwunsch! Dies ist Ihre Belohnung für das Erreichen der <color=#ffdf46>TOP 5</color> der Reise-Rangliste. Vielen Dank für Ihre Teilnahme an unserer Veranstaltung; wir hoffen, Sie hatten viel Spaß.
+mail_travel_ranking_reward_content_6~Herzlichen Glückwunsch! Dies ist Ihre Belohnung für das Erreichen der <color=#ffdf46>TOP 6</color> der Reise-Rangliste. Vielen Dank für Ihre Teilnahme an unserer Veranstaltung; wir hoffen, Sie hatten viel Spaß.
+mail_travel_ranking_reward_content_7~Herzlichen Glückwunsch! Dies ist Ihre Belohnung für das Erreichen der <color=#ffdf46>TOP 7</color> der Reise-Rangliste. Vielen Dank für Ihre Teilnahme an unserem Event; wir hoffen, Sie hatten viel Spaß.
+mail_travel_ranking_reward_content_8~Herzlichen Glückwunsch! Dies ist Ihre Belohnung für das Erreichen der <color=#ffdf46>TOP 8</color> der Reise-Rangliste. Vielen Dank für Ihre Teilnahme an unserem Event; wir hoffen, Sie hatten viel Spaß.
+mail_travel_ranking_reward_content_9~Herzlichen Glückwunsch! Dies ist Ihre Belohnung für das Erreichen der <color=#ffdf46>TOP 9</color> der Reise-Rangliste. Vielen Dank für Ihre Teilnahme an unserer Veranstaltung; wir hoffen, Sie hatten viel Spaß.
+mail_travel_ranking_reward_content_10~Herzlichen Glückwunsch! Dies ist Ihre Belohnung für das Erreichen der <color=#ffdf46>TOP 10</color> der Reise-Rangliste. Vielen Dank für Ihre Teilnahme an unserer Veranstaltung; wir hoffen, Sie hatten viel Spaß.
+mail_travel_ranking_reward_content_11~Herzlichen Glückwunsch! Dies ist Ihre Belohnung für das Erreichen der <color=#ffdf46>TOP 11</color> der Reise-Rangliste. Vielen Dank für Ihre Teilnahme an unserer Veranstaltung; wir hoffen, Sie hatten viel Spaß.
+mail_travel_ranking_reward_content_21~Herzlichen Glückwunsch! Dies ist Ihre Belohnung für das Erreichen der <color=#ffdf46>TOP 21</color> der Reise-Rangliste. Vielen Dank für Ihre Teilnahme an unserer Veranstaltung; wir hoffen, Sie hatten viel Spaß.
+title_mail_open_arena~Die neue Arena-Saison hat offiziell begonnen!
+title_mail_close_arena~Die Arena schließt bald.
+title_mail_open_dungeon~Die neue Dungeon-Saison hat offiziell begonnen!
+title_mail_close_dungeon~Die Dungeon-Saison neigt sich dem Ende zu, also unbedingt mitmachen!
+title_mail_open_travel~Das neue Reiseevent ist jetzt live!
+title_mail_close_travel~Die Reise neigt sich bald dem Ende zu!
+title_mail_open_adventure~Die neue Abenteuersaison hat offiziell begonnen!
+title_mail_close_adventure~Das Abenteuer dieser Saison neigt sich bald dem Ende zu!
+title_mail_open_luckydraw~Die neue Glücksziehung hat begonnen!
+title_mail_close_luckydraw~Der Countdown für die Verlosung ist fast vorbei!
+content_mail_open_arena~Hallo Held, die neue Arena-Saison ist eröffnet! Mach mit und verbessere deine Schmiede!\n\nViele Grüße
+content_mail_close_arena~Hallo Held, ich hoffe, es geht dir gut! Ich wollte dich nur daran erinnern, dass die aktuelle Arena-Saison bald endet. Verpasse nicht deine Chance, dir alle Belohnungen zu sichern.\n\nViele Grüße
+content_mail_open_dungeon~Hallo Held,\nGudday, unser geliebter Held. Wir möchten dich darüber informieren, dass die aktuelle Dungeon-Saison eröffnet ist. Stürze dich in den Kampf und sammle jede Menge Ressourcen!\n\nViele Grüße
+content_mail_close_dungeon~Hallo Held, ich hoffe, es geht dir gut! Ich wollte dich darüber informieren, dass die aktuelle Dungeon-Saison bald endet. Vergiss nicht, deine Belohnungen abzuholen, bevor die Saison vorbei ist.\n\nViele Grüße
+content_mail_open_travel~Hallo Held,\nGuten Tag, lieber Held! Wir möchten dich darüber informieren, dass die neue Reisesaison eröffnet ist. Stürze dich ins Abenteuer und sichere dir die Chance auf tolle Belohnungen. Wir wünschen dir viel Glück!\n\nHerzliche Grüße
+content_mail_close_travel~Hallo Held,\nwir wollten dich darüber informieren, dass die Reiseaktion bald endet. Verpasse nicht deine Chance, ganz oben mitzuspielen!\n\nViele Grüße
+content_mail_open_adventure~Hallo Held,\nwir wünschen dir einen wunderschönen Tag! Das neue Abenteuer ist jetzt live. Nimm an der Reise teil und rette neue Helden. Wir wünschen dir viel Glück!\n\nHerzliche Grüße
+content_mail_close_adventure~Hallo Held,\nwir möchten dich darüber informieren, dass das Abenteuer dieser Saison bald endet. Verpasse nicht deine Chance, einen neuen Helden zu retten und ihn dir zu sichern!\n\nViele Grüße
+content_mail_open_luckydraw~Hallo Held,\nguten Tag! Die neue Glücksziehung ist da. Mach jetzt mit und sichere dir die Chance auf neue Helden, falls du sie im Abenteuer nicht retten konntest. Viel Glück!\n\nBeste Grüße
+content_mail_close_luckydraw~Hallo Held,\nWir möchten dich darüber informieren, dass die Glücksziehung bald endet. Verpasse nicht deine Chance, einen neuen Helden zu erhalten. Viel Glück!\n\nBeste Grüße

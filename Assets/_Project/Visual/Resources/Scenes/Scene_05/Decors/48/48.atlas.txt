@@ -1,0 +1,7 @@
+48.png
+size:412,328
+filter:Linear,Linear
+pma:true
+Group 1
+bounds:2,2,408,321
+offsets:1,1,410,323

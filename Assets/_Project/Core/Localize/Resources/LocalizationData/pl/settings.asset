@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: settings
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - vietnamese
+    - english
+    - chinesesimplified
+    - korean
+    - japanese
+    - portuguese
+    - german
+    - thai
+    - italian
+    - spanish
+    - indonesian
+    - russian
+    - french
+    - dutch
+    - turkish
+    - polish
+    - later_button
+    - submit_button
+    - language_button
+    - noti_button
+    - login_google_button
+    - login_apple_button
+    - rate_us_button
+    - support_button
+    - select_language
+    - settings
+    - stats
+    - evolutions
+    - continue
+    - give_up
+    - noti_energy_title
+    - noti_energy_content
+    - skip_coin_rush
+    - setting_show_damage
+    - setting_music
+    - setting_sfx
+    - setting_save_mode
+    - setting_vibration
+    - setting_noti
+    - setting_noti_total
+    - setting_noti_energy
+    - setting_noti_daily_reward
+    - setting_noti_streak
+    - setting_noti_quest
+    - setting_noti_guild
+    - setting_noti_dungeon
+    - setting_noti_adventure
+    - show_damage
+    values:
+    - "Ti\u1EBFng Vi\u1EC7t"
+    - English
+    - "\u4E2D\u56FD\u4EBA"
+    - "\uD55C\uAD6D\uC778"
+    - "\u65E5\u672C\u8A9E"
+    - "Portugu\xEAs Brasileiro"
+    - Deutsch
+    - "\u0E41\u0E1A\u0E1A\u0E44\u0E17\u0E22"
+    - Italiano
+    - "Espa\xF1ol"
+    - Indonesia
+    - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+    - "Fran\xE7ais"
+    - Nederlands
+    - "T\xFCrk\xE7e"
+    - Polski
+    - "P\xF3\u017Aniej"
+    - "Sk\u0142ada\u0107"
+    - "J\u0119zyk"
+    - Powiadomienie
+    - "Zaloguj si\u0119 za pomoc\u0105 Google"
+    - Kirjaudu Applella
+    - "Oce\u0144 nas"
+    - Wsparcie
+    - "Wybierz J\u0119zyk"
+    - Ustawienia
+    - Statystyki
+    - Ewolucje
+    - "Kontynuowa\u0107"
+    - "Podda\u0107 si\u0119"
+    - "Pe\u0142na energia"
+    - "Kontynuuj swoj\u0105 bitw\u0119"
+    - "Pomin\u0105\u0107"
+    - "Poka\u017C uszkodzenia"
+    - Muzyka
+    - "Efekty d\u017Awi\u0119kowe"
+    - "Tryb oszcz\u0119dzania"
+    - Wibracja
+    - Ustawienia
+    - Powiadomienie Wszystko
+    - Powiadomienie o energii
+    - "Bezp\u0142atne powiadomienie o nagrodzie"
+    - Powiadomienie o serii logowania
+    - Powiadomienie o zadaniu
+    - Powiadomienie Gildii
+    - Powiadomienie o lochach
+    - Powiadomienie o przygodzie
+    - "Poka\u017C obra\u017Cenia"

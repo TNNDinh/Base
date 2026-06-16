@@ -1,0 +1,499 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: common
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - piggy_bank_des
+    - battle_pass_pack
+    - buy_booster
+    - remove_ads_bundle
+    - golden_bundle
+    - platinum_bundle
+    - diamond_bundle
+    - value
+    - remove_ads
+    - active
+    - unlock_feature
+    - spin_1x
+    - spin_10x
+    - add_one_spin_extra
+    - receive
+    - lucky_spin_minute
+    - battle_pass_bonus_exp
+    - online_reward_des
+    - claim_all
+    - rating_5_star
+    - rating_below_5_star
+    - rating_content_google
+    - rating_late
+    - lucky_spin_fill
+    - coming_soon
+    - bonus_silver_key
+    - bonus_silver_key_content
+    - home
+    - shop
+    - unlock_booster
+    - setting
+    - noads_content
+    - got_it
+    - require_reach_stage
+    - rating_thanks
+    - not_enough_resource
+    - tap_to_play
+    - chain_pack
+    - lucky_spin_x2
+    - claim
+    - level
+    - win_streak_bonus
+    - settings
+    - replay
+    - exit
+    - rate_us
+    - battle_royale_level_require
+    - levels
+    - players
+    - reward
+    - fail_pack
+    - continue_with
+    - avatar
+    - avatar_select
+    - frame
+    - decs_no_ads_1
+    - decs_no_ads_2
+    - decs_no_ads_3
+    - battle_pass_free
+    - vibrate
+    - sound
+    - music
+    - version
+    - bonus
+    - currency_11
+    - currency_1
+    - battle_pass_desc
+    - accept_button
+    - battle_pass_info
+    - unlock_new_feature
+    - unlock_new_features
+    - battle_royale_win_note
+    - chain_pack_desc
+    - no_ads
+    - new_feature
+    - warning_lost_streak
+    - warning_lost_streak_and_fail_event
+    - lost_streak
+    - you_win
+    - reward_share
+    - cancel_button
+    - piggy_bank
+    - bonus_reward
+    - claim_previous_first
+    - internet_please
+    - require_internet_title
+    - required_internet
+    - noti_energy_title
+    - noti_energy_content
+    - booster_pack_title
+    - energy_is_max
+    - heart_refill
+    - continue
+    - double_reward_desc
+    - get_plus_1
+    - refill
+    - dailyreward
+    - battle_pass
+    - watch_ads_claim_reward
+    - nothing_to_claim
+    - claim_now
+    - copy_to_clipboard
+    - activated
+    - purchased
+    - information
+    - quit_game_confirm
+    - total_reward
+    - remove_ads_pack
+    - purchase_fail
+    - rating_content_apple
+    - daily_reward_cooldown
+    - noti_daily_reward_title
+    - noti_daily_reward_content
+    - noti_next_day
+    - noti_next_day_content
+    - remove_ads_purchased
+    - cannot_spin
+    - piggy_bank_need_min_points
+    - booster_offer
+    - infinite_heart
+    - task
+    - renovation_task
+    - star_chest
+    - renovationtask
+    - done
+    - close
+    - locked
+    - check_its_infor
+    - inventory
+    - days
+    - daily_gift
+    - desc_daily_gift
+    - ok
+    - mystery_gift
+    - new_equipment
+    - new_generator
+    - confirm
+    - more_energy
+    - new_items
+    - lv
+    - rating
+    - and
+    - can_produce
+    - obtained_from
+    - no
+    - des_sell_rare_item
+    - do_not_have_empty_slot
+    - daily_deals
+    - language
+    - notification
+    - manage_account
+    - term_of_use
+    - privacy_policy
+    - support
+    - email
+    - change_name_success
+    - edit_name
+    - congratulations
+    - yes
+    - cancel
+    - how_to_make
+    - tap_to_continue
+    - order_mania
+    - order_mania_des
+    - contains
+    - view
+    - left
+    - store
+    - tap_to_claim
+    - merge_with_extra_fun
+    - purchase_succesful
+    - play
+    - get_more_currency
+    - refreshes_in
+    - free
+    - current_name
+    - enter_your_name
+    - should_be
+    - change
+    - daily_rewards
+    - sort_tut_tittle
+    - sort_tut_des_1
+    - sort_tut_des_2
+    - sort_tut_des_3
+    - video_bonuses
+    - level_pass
+    - activate
+    - unlock
+    - sort_tut_item_tool_tittle
+    - sort_tut_item_tool_des_1
+    - sort_tut_item_tool_des_2
+    - sort_tut_item_tool_des_3
+    - ads_not_ready
+    - not_enough
+    - not_enough_des
+    - enjoy_the_benefits
+    - remove
+    - renew
+    - how_to_play
+    - save_found
+    - save_found_des
+    - device_save
+    - online_save
+    - des_confirm_account
+    - des_confirm_data_server
+    - go
+    - video_bonuses_des
+    - get_all_without_ads
+    - best_offer
+    - backup_data_warning_title
+    - backup_data_warning
+    - login_restore_confirm
+    - title_confirm_sell_item
+    - confirm_remove_bubble
+    - renovation_completed_des
+    - start_now
+    - skip
+    - login_syncing_data
+    - login_sync_data_done
+    - login_sync_data_fail
+    - use_it_to_produce
+    - fortunecookie_1
+    - fortunecookie_2
+    - fortunecookie_3
+    - downloading
+    - have_chest_cooling_down
+    - new
+    - loading
+    - new_restaurants
+    - go_to_store
+    - need_to_upgrade
+    - name_cannot_empty
+    - energy_pack_desc
+    - tool_cook_cannot_add_self
+    - charging
+    - full_inventory
+    - id_copied
+    - level_up
+    - piggy_bank_des_2
+    - congratulations!
+    - des_expand_item
+    values:
+    - "\u5B58\u94B1\u7F50\u6EE1\u4E86\uFF01\u73B0\u5728\u8D2D\u4E70\u94BB\u77F3\uFF0C\u7ACB\u7701\u4E00\u5927\u7B14\u94B1\uFF01"
+    - "\u5496\u5561\u901A\u884C\u8BC1"
+    - "\u8D2D\u4E70\u5F3A\u5316\u5242"
+    - "\u79FB\u9664\u5E7F\u544A\u6346\u7ED1\u5305"
+    - "\u91D1\u675F"
+    - "\u767D\u91D1\u5957\u88C5"
+    - "\u94BB\u77F3\u793C\u5305"
+    - "{0}% \u503C"
+    - "\u79FB\u9664\u5E7F\u544A"
+    - "\u79EF\u6781\u7684"
+    - "\u89E3\u9501\u529F\u80FD"
+    - "\u65CB\u8F6C x1"
+    - "\u65CB\u8F6C x1"
+    - "\u989D\u5916\u589E\u52A0 1 \u6B21\u65CB\u8F6C"
+    - "\u6536\u5230"
+    - "{0} \u5206\u949F"
+    - "\u989D\u5916\u5496\u5561\u901A\u884C\u8BC1\u7ECF\u9A8C\u503C"
+    - "\u5728\u7EBF\u9886\u53D6\u5956\u52B1\uFF01"
+    - "\u5168\u90E8\u9886\u53D6"
+    - "\u901F\u5EA6"
+    - "\u73B0\u5728\u4E0D\u8981"
+    - "\u4F60\u559C\u6B22\u8FD9\u6B3E\u6E38\u620F\u5417\uFF1F\u8BF7\u7ED9\u6211\u4EEC\u7559\u4E0B\u8BC4\u4EF7\u3002"
+    - "\u70B9\u51FB\u5173\u95ED"
+    - "\u7ACB\u5373\u9886\u53D6"
+    - "\u5373\u5C06\u63A8\u51FA"
+    - "\u5956\u52B1\u91D1\u5E01"
+    - "\u4ECE30\u7EA7\u5F00\u59CB\uFF0C\u6BCF\u6B21\u5347\u7EA7\u4F60\u90FD\u4F1A\u83B7\u5F97100\u91D1\u5E01\u3002"
+    - "\u5BB6"
+    - "\u5E97\u94FA"
+    - "\u89E3\u9501\u5F3A\u5316\u9053\u5177"
+    - "\u8BBE\u7F6E"
+    - "\u79FB\u9664\u5F3A\u5236\u6027\u5E7F\u544A\u548C\u6A2A\u5E45\u5E7F\u544A"
+    - "\u77E5\u9053\u4E86"
+    - "\u8FBE\u5230\u9636\u6BB5 {0}"
+    - "\u611F\u8C22\u60A8\u7684\u8BC4\u5206"
+    - "\u8D44\u6E90\u4E0D\u8DB3"
+    - "\u70B9\u51FB\u64AD\u653E"
+    - "\u94FE\u5305"
+    - "\u53CC\u500D\u5956\u52B1\u5305"
+    - "\u5BA3\u79F0"
+    - "\u7EA7\u522B {0}"
+    - "{0}% \u9EC4\u91D1"
+    - "\u8BBE\u7F6E"
+    - "\u91CD\u64AD"
+    - "\u51FA\u53E3"
+    - "\u7ED9\u6211\u4EEC\u8BC4\u5206"
+    - "\u5B8C\u6210 {0} \u4E2A\u5173\u5361\uFF01"
+    - "\u7B49\u7EA7"
+    - "\u7403\u5458"
+    - "\u62A5\u916C"
+    - "\u4F9B\u5E94\u5305"
+    - "\u7EE7\u7EED"
+    - "\u963F\u51E1\u8FBE"
+    - "\u9009\u62E9\u5934\u50CF"
+    - "\u6846\u67B6"
+    - "\u79FB\u9664\u5F3A\u5236\u6027\u5E7F\u544A"
+    - "\u79FB\u9664\u5E95\u90E8\u6A2A\u5E45\u5E7F\u544A"
+    - "\u4FDD\u7559\u53EF\u9009\u5E7F\u544A\u4EE5\u63D0\u4F9B\u5956\u52B1\u3002"
+    - "\u81EA\u7531\u7684"
+    - "\u98A4\u52A8"
+    - "\u58F0\u97F3"
+    - "\u97F3\u4E50"
+    - "\u7248\u672C"
+    - "\u5956\u91D1"
+    - "\u65E0\u9650\u7684\u5FC3"
+    - "\u91D1\u5B50"
+    - "\u5B8C\u6210\u6BCF\u65E5\u4EFB\u52A1\u5373\u53EF\u63D0\u5347\u5496\u5561\u901A\u884C\u8BC1\u7B49\u7EA7\uFF0C\u5E76\u53D1\u73B0\u524D\u65B9\u4E30\u539A\u7684\u5956\u52B1\uFF01"
+    - "\u786E\u8BA4"
+    - "\u5B8C\u6210\u6BCF\u65E5\u4EFB\u52A1\u5373\u53EF\u63D0\u5347\u5496\u5561\u901A\u884C\u8BC1\u7B49\u7EA7\uFF0C\u5E76\u53D1\u73B0\u524D\u65B9\u4E30\u539A\u7684\u5956\u52B1\uFF01"
+    - "\u8FBE\u5230{0}\u7EA7\u540E\u89E3\u9501\uFF01"
+    - "\u8FBE\u5230{0}\u7EA7\u540E\u89E3\u9501\uFF01"
+    - "\u60A8\u5C06\u4E0E {0} \u4F4D\u5176\u4ED6\u83B7\u5956\u8005\u5206\u4EAB\u5956\u52B1\uFF01"
+    - "\u6253\u5F00\u5B9D\u7BB1\uFF0C\u5373\u53EF\u83B7\u5F97\u4F17\u591A\u514D\u8D39\u5956\u52B1\u3002"
+    - "\u65E0\u5E7F\u544A"
+    - "\u65B0\u529F\u80FD"
+    - "\u60A8\u5C06\u5931\u53BB <color=#6B3D29>{0}%</color> \u91D1\u5E01\u5956\u52B1\uFF01"
+    - "\u4F60\u80AF\u5B9A\u65E0\u6CD5\u8D62\u5F97\u91D1\u676F\uFF01"
+    - "\u8FDE\u8D25"
+    - "\u4F60\u8D62\u4E86"
+    - "\u60A8\u5C06\u4E0E {0} \u4F4D\u5176\u4ED6\u83B7\u5956\u8005\u5206\u4EAB\u5956\u52B1\uFF01"
+    - "\u53D6\u6D88"
+    - "\u5C0F\u732A\u5B58\u94B1\u7F50"
+    - "\u5956\u52B1 {0}%"
+    - "\u8BA4\u9886\u4E0A\u4E00\u4E2A"
+    - "\u8BF7\u8FDE\u63A5\u4E92\u8054\u7F51"
+    - "\u6CA1\u6709\u7F51\u7EDC\uFF01"
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - "\u8D2D\u4E70\u5931\u8D25\uFF01"
+    - "\u5982\u679C\u60A8\u559C\u6B22\u8FD9\u6B3E\u6E38\u620F\uFF0C\u8BF7\u7ED9\u6211\u4EEC\u4E94\u661F\u597D\u8BC4\uFF01"
+    - "\u7B49\u5F85\u51B7\u5374"
+    - '#VALUE!'
+    - '#VALUE!'
+    - '#VALUE!'
+    - '#VALUE!'
+    - "\u8D2D\u4E70\u6210\u529F"
+    - "\u65E0\u6CD5\u65CB\u8F6C"
+    - "\u7D2F\u8BA1\u603B\u6570\u5FC5\u987B\u5927\u4E8E 0"
+    - "\u589E\u503C\u4F18\u60E0"
+    - "\u65E0\u9650"
+    - "\u4EFB\u52A1"
+    - "\u7FFB\u65B0\u4EFB\u52A1"
+    - "\u661F\u5B9D\u7BB1"
+    - "\u8BA9\u6211\u4EEC\u5F00\u59CB\u7FFB\u65B0\u5427\uFF01"
+    - "\u5B8C\u5168\u7684"
+    - "\u5173\u95ED"
+    - "\u5DF2\u9501\u5B9A"
+    - "\u70B9\u51FB\u9879\u76EE\u5373\u53EF\u67E5\u770B\u5176\u4FE1\u606F\u3002"
+    - "\u5B58\u8D27"
+    - "\u7B2C{0}\u5929"
+    - "\u6BCF\u65E5\u793C\u7269"
+    - "\u6BCF\u5929\u767B\u5F55\u5373\u53EF\u62C6\u793C\u7269\uFF01"
+    - "\u597D\u7684"
+    - "\u795E\u79D8\u793C\u7269\uFF01"
+    - "\u65B0\u8BBE\u5907\uFF01"
+    - 
+    - "\u786E\u8BA4"
+    - "\u66F4\u591A\u80FD\u91CF\uFF1F"
+    - "\u65B0\u54C1\uFF01"
+    - "\u7B49\u7EA7"
+    - "\u7B49\u7EA7"
+    - "\u548C"
+    - "\u751F\u6210\uFF1A"
+    - "\u751F\u6210\u8005\uFF1A"
+    - "\u4E0D"
+    - "\u8FD9\u53EF\u662F\u96BE\u5F97\u4E00\u89C1\u7684\u5B9D\u8D1D\uFF01\u4F60\u771F\u7684\u60F3\u5356\u6389\u5B83\u5417\uFF1F"
+    - "\u8463\u4E8B\u4F1A\u5DF2\u6EE1\uFF01"
+    - "\u6BCF\u65E5\u7279\u4EF7"
+    - "\u8BED\u8A00"
+    - "\u901A\u77E5"
+    - "\u7BA1\u7406\u8D26\u6237"
+    - "\u4F7F\u7528\u6761\u6B3E"
+    - "\u9690\u79C1\u653F\u7B56"
+    - "\u652F\u6301"
+    - "\u7535\u5B50\u90AE\u4EF6"
+    - "\u59D3\u540D\u66F4\u6539\u6210\u529F\uFF01"
+    - "\u7F16\u8F91\u540D\u79F0"
+    - "Ch\xFAc m\u1EEBng"
+    - "\u662F\u7684"
+    - "\u53D6\u6D88"
+    - "\u5236\u4F5C\u6307\u5357"
+    - "\u70B9\u51FB\u7EE7\u7EED"
+    - "\u514B\u62C9\u62C9\u7684\u53A8\u623F"
+    - "\u5C3D\u53EF\u80FD\u591A\u5730\u670D\u52A1\u987E\u5BA2\uFF0C\u5373\u53EF\u83B7\u5F97\u4E30\u539A\u5956\u52B1\uFF01"
+    - "\u5305\u542B"
+    - "\u770B\u6CD5"
+    - "\u5DE6\u8FB9"
+    - "\u5E97\u94FA"
+    - "\u70B9\u51FB\u9886\u53D6"
+    - "\u878D\u5408\u66F4\u591A\u4E50\u8DA3\uFF01"
+    - "\u8D2D\u4E70\u6210\u529F\uFF01\\n\\n\u8D2D\u4E70\u6210\u529F\uFF01"
+    - "\u73A9"
+    - "\u5728\u8FD9\u91CC\u83B7\u53D6\u66F4\u591A\u80FD\u91CF\u3002"
+    - "\u5237\u65B0\u65F6\u95F4\uFF1A"
+    - "\u81EA\u7531\u7684"
+    - "\u5F53\u524D\u540D\u79F0\uFF1A{0}"
+    - "\u8BF7\u8F93\u5165\u60A8\u7684\u59D3\u540D\u2026\u2026"
+    - "3-20 \u4E2A\u5B57\u7B26\uFF0C\u4E0D\u542B\u7279\u6B8A\u5B57\u7B26"
+    - "\u6539\u53D8"
+    - 
+    - "\u73A9\u6CD5"
+    - "\u5229\u7528\u80FD\u6E90\u91C7\u96C6\u94BB\u77F3\u3002"
+    - "\u81F3\u5C11\u6512\u591F132\u9897\u94BB\u77F3\u624D\u80FD\u6253\u5F00\u5B58\u94B1\u7F50\u3002"
+    - "\u6301\u7EED\u6536\u96C6\u94BB\u77F3\uFF0C\u5373\u53EF\u4EAB\u53D7\u66F4\u5927\u6298\u6263\uFF01"
+    - "\u89C6\u9891\u5956\u52B1"
+    - "\u7B49\u7EA7\u901A\u884C\u8BC1"
+    - "\u6FC0\u6D3B"
+    - "\u5F00\u9501"
+    - "\u70F9\u996A\u6B65\u9AA4"
+    - "\u628A\u98DF\u6750\u62D6\u5230\u6B63\u786E\u7684\u53A8\u5177\u91CC\u3002"
+    - "\u70B9\u51FB\u6309\u94AE\u5F00\u59CB\u70F9\u996A\u3002"
+    - "\u70F9\u996A\u5B8C\u6210\u540E\uFF0C\u518D\u6B21\u8F7B\u6572\u8BBE\u5907\u5373\u53EF\u6536\u96C6\u98DF\u7269\u3002"
+    - "\u5E7F\u544A\u5C1A\u672A\u51C6\u5907\u5C31\u7EEA\uFF01"
+    - "\u9EC4\u91D1\u4E0D\u8DB3"
+    - "\u4F60\u9700\u8981\u66F4\u591A\u91D1\u5E01\u624D\u80FD\u7EE7\u7EED\u3002\u73B0\u5728\u5C31\u5B8C\u6210\u4E00\u4E9B\u8BA2\u5355\u5427\uFF01"
+    - "\u4EAB\u53D7\u8FD9\u4E9B\u597D\u5904"
+    - "\u6D88\u9664"
+    - "\u66F4\u65B0"
+    - "\u5982\u4F55\u73A9"
+    - "\u5DF2\u627E\u5230\u4FDD\u5B58\u6570\u636E"
+    - "\u7CFB\u7EDF\u627E\u5230\u591A\u4E2A\u5B58\u6863\u6587\u4EF6\u3002\u60A8\u60F3\u7EE7\u7EED\u4F7F\u7528\u54EA\u4E2A\u5B58\u6863\u6587\u4EF6\uFF1F"
+    - "\u8BBE\u5907\u4FDD\u5B58"
+    - "\u5728\u7EBF\u8282\u7701"
+    - "\u60A8\u786E\u5B9A\u8981\u7EE7\u7EED\u4F7F\u7528\u6B64\u65E7\u5B58\u6863\u5417\uFF1F\u6B64\u64CD\u4F5C\u65E0\u6CD5\u64A4\u9500\uFF01"
+    - "\u786E\u8BA4\u5C06\u4E91\u7AEF\u8FDB\u5EA6\u66FF\u6362\u4E3A\u8BBE\u5907\u4FDD\u5B58\u8FDB\u5EA6\u5417\uFF1F\u6B64\u64CD\u4F5C\u65E0\u6CD5\u64A4\u9500\uFF01"
+    - "\u53BB"
+    - "\u89C2\u770B\u89C6\u9891\u5373\u53EF\u83B7\u5F97\u514D\u8D39\u5956\u52B1\uFF01"
+    - "\u65E0\u5E7F\u544A\u7545\u4EAB\u6240\u6709\u5185\u5BB9\uFF01"
+    - "\u6700\u4F73\u4F18\u60E0"
+    - "\u8B66\u544A"
+    - "\u8D26\u53F7\u6570\u636E\u6B63\u5728 {0} \u540C\u6B65\u5230\u5176\u4ED6\u8BBE\u5907\u3002\u8BF7\u9000\u51FA\u6E38\u620F\uFF0C\u5E76\u786E\u4FDD\u5728\u5176\u4ED6\u8BBE\u5907\u4E0A\u767B\u51FA\u8D26\u53F7\u540E\u518D\u767B\u5F55\u6B64\u8BBE\u5907\uFF0C\u4EE5\u514D\u6570\u636E\u4E22\u5931\u3002\u5982\u679C\u60A8\u6545\u610F\u540C\u65F6\u4F7F\u7528\u591A\u4E2A\u8BBE\u5907\uFF0C\u6211\u4EEC\u5C06\u4E0D\u652F\u6301\u8D26\u53F7\u6062\u590D\u3002\u60A8\u8981\u9000\u51FA\u5417\uFF1F"
+    - "\u60A8\u60F3\u767B\u5F55\u5E76\u4ECE\u4E91\u7AEF\u6062\u590D\u6570\u636E\u5417\uFF1F"
+    - "\u786E\u8BA4"
+    - "\u60A8\u5373\u5C06\u79FB\u9664\u6C14\u6CE1\u7269\u54C1\u3002\u6B64\u64CD\u4F5C\u65E0\u6CD5\u64A4\u9500\uFF01"
+    - "\u88C5\u4FEE\u5DE5\u7A0B\u7AE3\u5DE5\uFF01"
+    - "\u7ACB\u5373\u5F00\u59CB\uFF01"
+    - "\u8DF3\u8FC7"
+    - "\u6570\u636E\u540C\u6B65\u4E2D\u2026\u2026"
+    - "\u6570\u636E\u540C\u6B65\u6210\u529F\uFF01"
+    - "\u6570\u636E\u540C\u6B65\u5931\u8D25\uFF01"
+    - "\u7528\u5B83\u6765\u751F\u4EA7"
+    - 
+    - 
+    - 
+    - "\u4E0B\u8F7D"
+    - "\u4E00\u4E2A\u7BB1\u5B50\u5DF2\u7ECF\u6253\u5F00\u4E86\u3002"
+    - "\u65B0\u7684"
+    - "\u52A0\u8F7D\u4E2D..."
+    - "\u65B0\u9910\u5385"
+    - "\u524D\u5F80\u5546\u5E97"
+    - "\u9700\u8981\u5347\u7EA7"
+    - "\u540D\u79F0\u4E0D\u80FD\u4E3A\u7A7A"
+    - "\u83B7\u53D6\u66F4\u591A\u80FD\u91CF\u548C\u94BB\u77F3\uFF01"
+    - "\u54B1\u4EEC\u5148\u628A\u83DC\u505A\u597D\u518D\u5408\u5E76\u5427\uFF01"
+    - "\u6536\u8D39"
+    - "\u5E93\u5B58\u5DF2\u6EE1"
+    - "\u8EAB\u4EFD\u8BC1\u590D\u5370\u4EF6"
+    - "\u5347\u7EA7"
+    - "\u6D88\u8017\u80FD\u91CF\u6765\u6536\u96C6\u94BB\u77F3\u3002\u81F3\u5C11\u79EF\u6512{0}\u9897\u94BB\u77F3\u5373\u53EF\u4EE5\u8D85\u4F4E\u4EF7\u683C\u6253\u5F00\u5B58\u94B1\u7F50\uFF01"
+    - "\u606D\u559C\uFF01"
+    - "\u76EE\u524D\u8FD8\u6CA1\u6709\u4EBA\u8BA2\u8D2D\u8FC7\u4F60\u5C06\u4ECE\u4E2D\u83B7\u5F97\u7684\u4EFB\u4F55\u5546\u54C1\u3002\u4F60\u786E\u5B9A\u8FD8\u662F\u8981\u70B9\u51FB\u5B83\u5417\uFF1F"

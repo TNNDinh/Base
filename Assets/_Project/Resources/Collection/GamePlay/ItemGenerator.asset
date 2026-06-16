@@ -1,0 +1,1603 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aff22ecef7ffed542bc0ab3ff0ed7ab4, type: 3}
+  m_Name: ItemGenerator
+  m_EditorClassIdentifier: 
+  dataGroup:
+  - id: 100204
+    rateTypes:
+    - itemType: 7005
+      rateType: 70
+      items:
+      - itemId: 700501
+        rate: 75
+    - itemType: 7006
+      rateType: 30
+      items:
+      - itemId: 700601
+        rate: 25
+    costEnergy: 1
+    minCount: 8
+    maxCount: 24
+    deductRate: 0
+    timeCooldown: 7200
+    gemToMin: 17
+  - id: 100205
+    rateTypes:
+    - itemType: 7005
+      rateType: 70
+      items:
+      - itemId: 700501
+        rate: 50
+      - itemId: 700502
+        rate: 30
+    - itemType: 7006
+      rateType: 30
+      items:
+      - itemId: 700601
+        rate: 20
+    costEnergy: 1
+    minCount: 10
+    maxCount: 30
+    deductRate: 0
+    timeCooldown: 5900
+    gemToMin: 26
+  - id: 100206
+    rateTypes:
+    - itemType: 7005
+      rateType: 70
+      items:
+      - itemId: 700501
+        rate: 45
+      - itemId: 700502
+        rate: 20
+      - itemId: 700503
+        rate: 10
+    - itemType: 7006
+      rateType: 30
+      items:
+      - itemId: 700601
+        rate: 25
+    costEnergy: 1
+    minCount: 12
+    maxCount: 36
+    deductRate: 0
+    timeCooldown: 4821
+    gemToMin: 30
+  - id: 100207
+    rateTypes:
+    - itemType: 7005
+      rateType: 70
+      items:
+      - itemId: 700501
+        rate: 40
+      - itemId: 700502
+        rate: 22.5
+      - itemId: 700503
+        rate: 12.5
+    - itemType: 7006
+      rateType: 30
+      items:
+      - itemId: 700601
+        rate: 25
+    costEnergy: 1
+    minCount: 14
+    maxCount: 42
+    deductRate: 0
+    timeCooldown: 3992
+    gemToMin: 39
+  - id: 100208
+    rateTypes:
+    - itemType: 7005
+      rateType: 65
+      items:
+      - itemId: 700501
+        rate: 35
+      - itemId: 700502
+        rate: 25
+      - itemId: 700503
+        rate: 15
+    - itemType: 7006
+      rateType: 35
+      items:
+      - itemId: 700601
+        rate: 25
+    costEnergy: 1
+    minCount: 16
+    maxCount: 162
+    deductRate: 0
+    timeCooldown: 3480
+    gemToMin: 50
+  - id: 100209
+    rateTypes:
+    - itemType: 7005
+      rateType: 65
+      items:
+      - itemId: 700501
+        rate: 48.14
+      - itemId: 700502
+        rate: 15.76
+      - itemId: 700503
+        rate: 11.1
+    - itemType: 7006
+      rateType: 35
+      items:
+      - itemId: 700601
+        rate: 25
+    costEnergy: 1
+    minCount: 18
+    maxCount: 182
+    deductRate: 0
+    timeCooldown: 2697
+    gemToMin: 73
+  - id: 100210
+    rateTypes:
+    - itemType: 7005
+      rateType: 65
+      items:
+      - itemId: 700501
+        rate: 50
+      - itemId: 700502
+        rate: 15
+      - itemId: 700503
+        rate: 10
+    - itemType: 7006
+      rateType: 35
+      items:
+      - itemId: 700601
+        rate: 25
+    costEnergy: 1
+    minCount: 20
+    maxCount: 205
+    deductRate: 0
+    timeCooldown: 2571
+    gemToMin: 86
+  - id: 100104
+    rateTypes:
+    - itemType: 7001
+      rateType: 65
+      items:
+      - itemId: 700101
+        rate: 70.7
+    - itemType: 7002
+      rateType: 15
+      items:
+      - itemId: 700201
+        rate: 12.5
+    - itemType: 7003
+      rateType: 20
+      items:
+      - itemId: 700301
+        rate: 16.8
+    costEnergy: 1
+    minCount: 8
+    maxCount: 24
+    deductRate: 0
+    timeCooldown: 3619
+    gemToMin: 11
+  - id: 100105
+    rateTypes:
+    - itemType: 7001
+      rateType: 65
+      items:
+      - itemId: 700101
+        rate: 36.7
+      - itemId: 700102
+        rate: 30
+    - itemType: 7002
+      rateType: 15
+      items:
+      - itemId: 700201
+        rate: 16.7
+    - itemType: 7003
+      rateType: 25
+      items:
+      - itemId: 700301
+        rate: 16.6
+    costEnergy: 1
+    minCount: 10
+    maxCount: 30
+    deductRate: 0
+    timeCooldown: 2965
+    gemToMin: 15
+  - id: 100106
+    rateTypes:
+    - itemType: 7001
+      rateType: 65
+      items:
+      - itemId: 700101
+        rate: 41.7
+      - itemId: 700102
+        rate: 25
+      - itemId: 700103
+        rate: 5.6
+    - itemType: 7002
+      rateType: 15
+      items:
+      - itemId: 700201
+        rate: 13.9
+    - itemType: 7003
+      rateType: 25
+      items:
+      - itemId: 700301
+        rate: 13.9
+    costEnergy: 1
+    minCount: 12
+    maxCount: 36
+    deductRate: 0
+    timeCooldown: 2438
+    gemToMin: 20
+  - id: 100107
+    rateTypes:
+    - itemType: 7001
+      rateType: 65
+      items:
+      - itemId: 700101
+        rate: 45.2
+      - itemId: 700102
+        rate: 16.7
+      - itemId: 700103
+        rate: 7.1
+    - itemType: 7002
+      rateType: 15
+      items:
+      - itemId: 700201
+        rate: 16.7
+    - itemType: 7003
+      rateType: 25
+      items:
+      - itemId: 700301
+        rate: 14.3
+    costEnergy: 1
+    minCount: 14
+    maxCount: 42
+    deductRate: 0
+    timeCooldown: 2006
+    gemToMin: 25
+  - id: 100108
+    rateTypes:
+    - itemType: 7001
+      rateType: 65
+      items:
+      - itemId: 700101
+        rate: 45.2
+      - itemId: 700102
+        rate: 16.7
+      - itemId: 700103
+        rate: 7.1
+    - itemType: 7002
+      rateType: 15
+      items:
+      - itemId: 700201
+        rate: 16.7
+    - itemType: 7003
+      rateType: 25
+      items:
+      - itemId: 700301
+        rate: 14.3
+    costEnergy: 1
+    minCount: 16
+    maxCount: 161
+    deductRate: 0
+    timeCooldown: 1749
+    gemToMin: 33
+  - id: 100109
+    rateTypes:
+    - itemType: 7001
+      rateType: 65
+      items:
+      - itemId: 700101
+        rate: 45.2
+      - itemId: 700102
+        rate: 16.7
+      - itemId: 700103
+        rate: 7.1
+    - itemType: 7002
+      rateType: 15
+      items:
+      - itemId: 700201
+        rate: 16.7
+    - itemType: 7003
+      rateType: 25
+      items:
+      - itemId: 700301
+        rate: 14.3
+    costEnergy: 1
+    minCount: 18
+    maxCount: 182
+    deductRate: 0
+    timeCooldown: 1355
+    gemToMin: 47
+  - id: 100110
+    rateTypes:
+    - itemType: 7001
+      rateType: 65
+      items:
+      - itemId: 700101
+        rate: 45.2
+      - itemId: 700102
+        rate: 16.7
+      - itemId: 700103
+        rate: 7.1
+    - itemType: 7002
+      rateType: 15
+      items:
+      - itemId: 700201
+        rate: 16.7
+    - itemType: 7003
+      rateType: 25
+      items:
+      - itemId: 700301
+        rate: 14.3
+    costEnergy: 1
+    minCount: 20
+    maxCount: 205
+    deductRate: 0
+    timeCooldown: 1292
+    gemToMin: 56
+  - id: 100304
+    rateTypes:
+    - itemType: 7009
+      rateType: 75
+      items:
+      - itemId: 700901
+        rate: 75
+    - itemType: 7010
+      rateType: 25
+      items:
+      - itemId: 701001
+        rate: 25
+    costEnergy: 1
+    minCount: 8
+    maxCount: 24
+    deductRate: 0
+    timeCooldown: 3608
+    gemToMin: 10
+  - id: 100305
+    rateTypes:
+    - itemType: 7009
+      rateType: 76.7
+      items:
+      - itemId: 700901
+        rate: 46.7
+      - itemId: 700902
+        rate: 30
+    - itemType: 7010
+      rateType: 23.3
+      items:
+      - itemId: 701001
+        rate: 23.3
+    costEnergy: 1
+    minCount: 10
+    maxCount: 30
+    deductRate: 0
+    timeCooldown: 2956
+    gemToMin: 14
+  - id: 100306
+    rateTypes:
+    - itemType: 7009
+      rateType: 65.7
+      items:
+      - itemId: 700901
+        rate: 52
+      - itemId: 700902
+        rate: 20.5
+      - itemId: 700903
+        rate: 4.1
+    - itemType: 7010
+      rateType: 34.3
+      items:
+      - itemId: 701001
+        rate: 23.4
+    costEnergy: 1
+    minCount: 12
+    maxCount: 73
+    deductRate: 0
+    timeCooldown: 2431
+    gemToMin: 18
+  - id: 100307
+    rateTypes:
+    - itemType: 7009
+      rateType: 66
+      items:
+      - itemId: 700901
+        rate: 50
+      - itemId: 700902
+        rate: 20.5
+      - itemId: 700903
+        rate: 6.1
+    - itemType: 7010
+      rateType: 34
+      items:
+      - itemId: 701001
+        rate: 23.4
+    costEnergy: 1
+    minCount: 14
+    maxCount: 145
+    deductRate: 0
+    timeCooldown: 2000
+    gemToMin: 23
+  - id: 100308
+    rateTypes:
+    - itemType: 7009
+      rateType: 66.3
+      items:
+      - itemId: 700901
+        rate: 50
+      - itemId: 700902
+        rate: 20.5
+      - itemId: 700903
+        rate: 6.1
+    - itemType: 7010
+      rateType: 33.7
+      items:
+      - itemId: 701001
+        rate: 23.4
+    costEnergy: 1
+    minCount: 16
+    maxCount: 166
+    deductRate: 0
+    timeCooldown: 1744
+    gemToMin: 30
+  - id: 100309
+    rateTypes:
+    - itemType: 7009
+      rateType: 65.1
+      items:
+      - itemId: 700901
+        rate: 50
+      - itemId: 700902
+        rate: 20.5
+      - itemId: 700903
+        rate: 6.1
+    - itemType: 7010
+      rateType: 34.9
+      items:
+      - itemId: 701001
+        rate: 23.4
+    costEnergy: 1
+    minCount: 18
+    maxCount: 188
+    deductRate: 0
+    timeCooldown: 1351
+    gemToMin: 43
+  - id: 100310
+    rateTypes:
+    - itemType: 7009
+      rateType: 65.5
+      items:
+      - itemId: 700901
+        rate: 50
+      - itemId: 700902
+        rate: 20.5
+      - itemId: 700903
+        rate: 6.1
+    - itemType: 7010
+      rateType: 34.5
+      items:
+      - itemId: 701001
+        rate: 23.4
+    costEnergy: 1
+    minCount: 20
+    maxCount: 212
+    deductRate: 0
+    timeCooldown: 1288
+    gemToMin: 51
+  - id: 100404
+    rateTypes:
+    - itemType: 7011
+      rateType: 73.4
+      items:
+      - itemId: 701101
+        rate: 73.4
+    - itemType: 7012
+      rateType: 26.6
+      items:
+      - itemId: 701201
+        rate: 26.6
+    costEnergy: 1
+    minCount: 8
+    maxCount: 20
+    deductRate: 0
+    timeCooldown: 7200
+    gemToMin: 17
+  - id: 100405
+    rateTypes:
+    - itemType: 7011
+      rateType: 78.5
+      items:
+      - itemId: 701101
+        rate: 42.9
+      - itemId: 701102
+        rate: 35.7
+    - itemType: 7012
+      rateType: 21.5
+      items:
+      - itemId: 701201
+        rate: 21.4
+    costEnergy: 1
+    minCount: 10
+    maxCount: 28
+    deductRate: 0
+    timeCooldown: 5900
+    gemToMin: 23
+  - id: 100406
+    rateTypes:
+    - itemType: 7011
+      rateType: 75
+      items:
+      - itemId: 701101
+        rate: 47.2
+      - itemId: 701102
+        rate: 19.4
+      - itemId: 701103
+        rate: 8.3
+    - itemType: 7012
+      rateType: 25
+      items:
+      - itemId: 701201
+        rate: 25
+    costEnergy: 1
+    minCount: 12
+    maxCount: 36
+    deductRate: 0
+    timeCooldown: 4851
+    gemToMin: 30
+  - id: 100407
+    rateTypes:
+    - itemType: 7011
+      rateType: 75.2
+      items:
+      - itemId: 701101
+        rate: 50.3
+      - itemId: 701102
+        rate: 16.6
+      - itemId: 701103
+        rate: 8.3
+    - itemType: 7012
+      rateType: 24.8
+      items:
+      - itemId: 701201
+        rate: 24.8
+    costEnergy: 1
+    minCount: 14
+    maxCount: 145
+    deductRate: 0
+    timeCooldown: 3992
+    gemToMin: 39
+  - id: 100408
+    rateTypes:
+    - itemType: 7011
+      rateType: 75
+      items:
+      - itemId: 701101
+        rate: 50.3
+      - itemId: 701102
+        rate: 16.6
+      - itemId: 701103
+        rate: 8.3
+    - itemType: 7012
+      rateType: 25
+      items:
+      - itemId: 701201
+        rate: 24.8
+    costEnergy: 1
+    minCount: 16
+    maxCount: 166
+    deductRate: 0
+    timeCooldown: 3480
+    gemToMin: 50
+  - id: 100409
+    rateTypes:
+    - itemType: 7011
+      rateType: 75.2
+      items:
+      - itemId: 701101
+        rate: 50.3
+      - itemId: 701102
+        rate: 16.6
+      - itemId: 701103
+        rate: 8.3
+    - itemType: 7012
+      rateType: 24.8
+      items:
+      - itemId: 701201
+        rate: 24.8
+    costEnergy: 1
+    minCount: 18
+    maxCount: 188
+    deductRate: 0
+    timeCooldown: 2697
+    gemToMin: 73
+  - id: 100410
+    rateTypes:
+    - itemType: 7011
+      rateType: 75
+      items:
+      - itemId: 701101
+        rate: 50.3
+      - itemId: 701102
+        rate: 16.6
+      - itemId: 701103
+        rate: 8.3
+    - itemType: 7012
+      rateType: 25
+      items:
+      - itemId: 701201
+        rate: 24.8
+    costEnergy: 1
+    minCount: 20
+    maxCount: 212
+    deductRate: 0
+    timeCooldown: 1949
+    gemToMin: 86
+  - id: 100504
+    rateTypes:
+    - itemType: 7013
+      rateType: 55.6
+      items:
+      - itemId: 701301
+        rate: 55.6
+    - itemType: 7014
+      rateType: 44.4
+      items:
+      - itemId: 701401
+        rate: 44.4
+    costEnergy: 1
+    minCount: 6
+    maxCount: 18
+    deductRate: 0
+    timeCooldown: 3628
+    gemToMin: 13
+  - id: 100505
+    rateTypes:
+    - itemType: 7013
+      rateType: 53.8
+      items:
+      - itemId: 701301
+        rate: 42.3
+      - itemId: 701302
+        rate: 11.5
+    - itemType: 7014
+      rateType: 46.2
+      items:
+      - itemId: 701401
+        rate: 46.2
+    costEnergy: 1
+    minCount: 8
+    maxCount: 26
+    deductRate: 0
+    timeCooldown: 2973
+    gemToMin: 18
+  - id: 100506
+    rateTypes:
+    - itemType: 7013
+      rateType: 55.9
+      items:
+      - itemId: 701301
+        rate: 41.2
+      - itemId: 701302
+        rate: 10.3
+      - itemId: 701303
+        rate: 4.4
+    - itemType: 7014
+      rateType: 44.1
+      items:
+      - itemId: 701401
+        rate: 44.1
+    costEnergy: 1
+    minCount: 10
+    maxCount: 33
+    deductRate: 0
+    timeCooldown: 2445
+    gemToMin: 23
+  - id: 100507
+    rateTypes:
+    - itemType: 7013
+      rateType: 55.5
+      items:
+      - itemId: 701301
+        rate: 35.4
+      - itemId: 701302
+        rate: 15.5
+      - itemId: 701303
+        rate: 4.5
+    - itemType: 7014
+      rateType: 44.5
+      items:
+      - itemId: 701401
+        rate: 44.6
+    costEnergy: 1
+    minCount: 12
+    maxCount: 110
+    deductRate: 0
+    timeCooldown: 2011
+    gemToMin: 30
+  - id: 100508
+    rateTypes:
+    - itemType: 7013
+      rateType: 55.6
+      items:
+      - itemId: 701301
+        rate: 30.6
+      - itemId: 701302
+        rate: 19.4
+      - itemId: 701303
+        rate: 5.6
+    - itemType: 7014
+      rateType: 44.4
+      items:
+      - itemId: 701401
+        rate: 44.4
+    costEnergy: 1
+    minCount: 14
+    maxCount: 144
+    deductRate: 0
+    timeCooldown: 1754
+    gemToMin: 38
+  - id: 100509
+    rateTypes:
+    - itemType: 7013
+      rateType: 55.6
+      items:
+      - itemId: 701301
+        rate: 30.6
+      - itemId: 701302
+        rate: 19.4
+      - itemId: 701303
+        rate: 5.6
+    - itemType: 7014
+      rateType: 44.4
+      items:
+      - itemId: 701401
+        rate: 44.4
+    costEnergy: 1
+    minCount: 16
+    maxCount: 165
+    deductRate: 0
+    timeCooldown: 1359
+    gemToMin: 56
+  - id: 100510
+    rateTypes:
+    - itemType: 7013
+      rateType: 55.7
+      items:
+      - itemId: 701301
+        rate: 30.6
+      - itemId: 701302
+        rate: 19.4
+      - itemId: 701303
+        rate: 5.6
+    - itemType: 7014
+      rateType: 44.3
+      items:
+      - itemId: 701401
+        rate: 44.4
+    costEnergy: 1
+    minCount: 18
+    maxCount: 186
+    deductRate: 0
+    timeCooldown: 1296
+    gemToMin: 66
+  ItemGeneratorCache:
+    keys:
+    - 100204
+    - 100205
+    - 100206
+    - 100207
+    - 100208
+    - 100209
+    - 100210
+    - 100104
+    - 100105
+    - 100106
+    - 100107
+    - 100108
+    - 100109
+    - 100110
+    - 100304
+    - 100305
+    - 100306
+    - 100307
+    - 100308
+    - 100309
+    - 100310
+    - 100404
+    - 100405
+    - 100406
+    - 100407
+    - 100408
+    - 100409
+    - 100410
+    - 100504
+    - 100505
+    - 100506
+    - 100507
+    - 100508
+    - 100509
+    - 100510
+    values:
+    - id: 100204
+      rateTypes:
+      - itemType: 7005
+        rateType: 70
+        items:
+        - itemId: 700501
+          rate: 75
+      - itemType: 7006
+        rateType: 30
+        items:
+        - itemId: 700601
+          rate: 25
+      costEnergy: 1
+      minCount: 8
+      maxCount: 24
+      deductRate: 0
+      timeCooldown: 7200
+      gemToMin: 17
+    - id: 100205
+      rateTypes:
+      - itemType: 7005
+        rateType: 70
+        items:
+        - itemId: 700501
+          rate: 50
+        - itemId: 700502
+          rate: 30
+      - itemType: 7006
+        rateType: 30
+        items:
+        - itemId: 700601
+          rate: 20
+      costEnergy: 1
+      minCount: 10
+      maxCount: 30
+      deductRate: 0
+      timeCooldown: 5900
+      gemToMin: 26
+    - id: 100206
+      rateTypes:
+      - itemType: 7005
+        rateType: 70
+        items:
+        - itemId: 700501
+          rate: 45
+        - itemId: 700502
+          rate: 20
+        - itemId: 700503
+          rate: 10
+      - itemType: 7006
+        rateType: 30
+        items:
+        - itemId: 700601
+          rate: 25
+      costEnergy: 1
+      minCount: 12
+      maxCount: 36
+      deductRate: 0
+      timeCooldown: 4821
+      gemToMin: 30
+    - id: 100207
+      rateTypes:
+      - itemType: 7005
+        rateType: 70
+        items:
+        - itemId: 700501
+          rate: 40
+        - itemId: 700502
+          rate: 22.5
+        - itemId: 700503
+          rate: 12.5
+      - itemType: 7006
+        rateType: 30
+        items:
+        - itemId: 700601
+          rate: 25
+      costEnergy: 1
+      minCount: 14
+      maxCount: 42
+      deductRate: 0
+      timeCooldown: 3992
+      gemToMin: 39
+    - id: 100208
+      rateTypes:
+      - itemType: 7005
+        rateType: 65
+        items:
+        - itemId: 700501
+          rate: 35
+        - itemId: 700502
+          rate: 25
+        - itemId: 700503
+          rate: 15
+      - itemType: 7006
+        rateType: 35
+        items:
+        - itemId: 700601
+          rate: 25
+      costEnergy: 1
+      minCount: 16
+      maxCount: 162
+      deductRate: 0
+      timeCooldown: 3480
+      gemToMin: 50
+    - id: 100209
+      rateTypes:
+      - itemType: 7005
+        rateType: 65
+        items:
+        - itemId: 700501
+          rate: 48.14
+        - itemId: 700502
+          rate: 15.76
+        - itemId: 700503
+          rate: 11.1
+      - itemType: 7006
+        rateType: 35
+        items:
+        - itemId: 700601
+          rate: 25
+      costEnergy: 1
+      minCount: 18
+      maxCount: 182
+      deductRate: 0
+      timeCooldown: 2697
+      gemToMin: 73
+    - id: 100210
+      rateTypes:
+      - itemType: 7005
+        rateType: 65
+        items:
+        - itemId: 700501
+          rate: 50
+        - itemId: 700502
+          rate: 15
+        - itemId: 700503
+          rate: 10
+      - itemType: 7006
+        rateType: 35
+        items:
+        - itemId: 700601
+          rate: 25
+      costEnergy: 1
+      minCount: 20
+      maxCount: 205
+      deductRate: 0
+      timeCooldown: 2571
+      gemToMin: 86
+    - id: 100104
+      rateTypes:
+      - itemType: 7001
+        rateType: 65
+        items:
+        - itemId: 700101
+          rate: 70.7
+      - itemType: 7002
+        rateType: 15
+        items:
+        - itemId: 700201
+          rate: 12.5
+      - itemType: 7003
+        rateType: 20
+        items:
+        - itemId: 700301
+          rate: 16.8
+      costEnergy: 1
+      minCount: 8
+      maxCount: 24
+      deductRate: 0
+      timeCooldown: 3619
+      gemToMin: 11
+    - id: 100105
+      rateTypes:
+      - itemType: 7001
+        rateType: 65
+        items:
+        - itemId: 700101
+          rate: 36.7
+        - itemId: 700102
+          rate: 30
+      - itemType: 7002
+        rateType: 15
+        items:
+        - itemId: 700201
+          rate: 16.7
+      - itemType: 7003
+        rateType: 25
+        items:
+        - itemId: 700301
+          rate: 16.6
+      costEnergy: 1
+      minCount: 10
+      maxCount: 30
+      deductRate: 0
+      timeCooldown: 2965
+      gemToMin: 15
+    - id: 100106
+      rateTypes:
+      - itemType: 7001
+        rateType: 65
+        items:
+        - itemId: 700101
+          rate: 41.7
+        - itemId: 700102
+          rate: 25
+        - itemId: 700103
+          rate: 5.6
+      - itemType: 7002
+        rateType: 15
+        items:
+        - itemId: 700201
+          rate: 13.9
+      - itemType: 7003
+        rateType: 25
+        items:
+        - itemId: 700301
+          rate: 13.9
+      costEnergy: 1
+      minCount: 12
+      maxCount: 36
+      deductRate: 0
+      timeCooldown: 2438
+      gemToMin: 20
+    - id: 100107
+      rateTypes:
+      - itemType: 7001
+        rateType: 65
+        items:
+        - itemId: 700101
+          rate: 45.2
+        - itemId: 700102
+          rate: 16.7
+        - itemId: 700103
+          rate: 7.1
+      - itemType: 7002
+        rateType: 15
+        items:
+        - itemId: 700201
+          rate: 16.7
+      - itemType: 7003
+        rateType: 25
+        items:
+        - itemId: 700301
+          rate: 14.3
+      costEnergy: 1
+      minCount: 14
+      maxCount: 42
+      deductRate: 0
+      timeCooldown: 2006
+      gemToMin: 25
+    - id: 100108
+      rateTypes:
+      - itemType: 7001
+        rateType: 65
+        items:
+        - itemId: 700101
+          rate: 45.2
+        - itemId: 700102
+          rate: 16.7
+        - itemId: 700103
+          rate: 7.1
+      - itemType: 7002
+        rateType: 15
+        items:
+        - itemId: 700201
+          rate: 16.7
+      - itemType: 7003
+        rateType: 25
+        items:
+        - itemId: 700301
+          rate: 14.3
+      costEnergy: 1
+      minCount: 16
+      maxCount: 161
+      deductRate: 0
+      timeCooldown: 1749
+      gemToMin: 33
+    - id: 100109
+      rateTypes:
+      - itemType: 7001
+        rateType: 65
+        items:
+        - itemId: 700101
+          rate: 45.2
+        - itemId: 700102
+          rate: 16.7
+        - itemId: 700103
+          rate: 7.1
+      - itemType: 7002
+        rateType: 15
+        items:
+        - itemId: 700201
+          rate: 16.7
+      - itemType: 7003
+        rateType: 25
+        items:
+        - itemId: 700301
+          rate: 14.3
+      costEnergy: 1
+      minCount: 18
+      maxCount: 182
+      deductRate: 0
+      timeCooldown: 1355
+      gemToMin: 47
+    - id: 100110
+      rateTypes:
+      - itemType: 7001
+        rateType: 65
+        items:
+        - itemId: 700101
+          rate: 45.2
+        - itemId: 700102
+          rate: 16.7
+        - itemId: 700103
+          rate: 7.1
+      - itemType: 7002
+        rateType: 15
+        items:
+        - itemId: 700201
+          rate: 16.7
+      - itemType: 7003
+        rateType: 25
+        items:
+        - itemId: 700301
+          rate: 14.3
+      costEnergy: 1
+      minCount: 20
+      maxCount: 205
+      deductRate: 0
+      timeCooldown: 1292
+      gemToMin: 56
+    - id: 100304
+      rateTypes:
+      - itemType: 7009
+        rateType: 75
+        items:
+        - itemId: 700901
+          rate: 75
+      - itemType: 7010
+        rateType: 25
+        items:
+        - itemId: 701001
+          rate: 25
+      costEnergy: 1
+      minCount: 8
+      maxCount: 24
+      deductRate: 0
+      timeCooldown: 3608
+      gemToMin: 10
+    - id: 100305
+      rateTypes:
+      - itemType: 7009
+        rateType: 76.7
+        items:
+        - itemId: 700901
+          rate: 46.7
+        - itemId: 700902
+          rate: 30
+      - itemType: 7010
+        rateType: 23.3
+        items:
+        - itemId: 701001
+          rate: 23.3
+      costEnergy: 1
+      minCount: 10
+      maxCount: 30
+      deductRate: 0
+      timeCooldown: 2956
+      gemToMin: 14
+    - id: 100306
+      rateTypes:
+      - itemType: 7009
+        rateType: 65.7
+        items:
+        - itemId: 700901
+          rate: 52
+        - itemId: 700902
+          rate: 20.5
+        - itemId: 700903
+          rate: 4.1
+      - itemType: 7010
+        rateType: 34.3
+        items:
+        - itemId: 701001
+          rate: 23.4
+      costEnergy: 1
+      minCount: 12
+      maxCount: 73
+      deductRate: 0
+      timeCooldown: 2431
+      gemToMin: 18
+    - id: 100307
+      rateTypes:
+      - itemType: 7009
+        rateType: 66
+        items:
+        - itemId: 700901
+          rate: 50
+        - itemId: 700902
+          rate: 20.5
+        - itemId: 700903
+          rate: 6.1
+      - itemType: 7010
+        rateType: 34
+        items:
+        - itemId: 701001
+          rate: 23.4
+      costEnergy: 1
+      minCount: 14
+      maxCount: 145
+      deductRate: 0
+      timeCooldown: 2000
+      gemToMin: 23
+    - id: 100308
+      rateTypes:
+      - itemType: 7009
+        rateType: 66.3
+        items:
+        - itemId: 700901
+          rate: 50
+        - itemId: 700902
+          rate: 20.5
+        - itemId: 700903
+          rate: 6.1
+      - itemType: 7010
+        rateType: 33.7
+        items:
+        - itemId: 701001
+          rate: 23.4
+      costEnergy: 1
+      minCount: 16
+      maxCount: 166
+      deductRate: 0
+      timeCooldown: 1744
+      gemToMin: 30
+    - id: 100309
+      rateTypes:
+      - itemType: 7009
+        rateType: 65.1
+        items:
+        - itemId: 700901
+          rate: 50
+        - itemId: 700902
+          rate: 20.5
+        - itemId: 700903
+          rate: 6.1
+      - itemType: 7010
+        rateType: 34.9
+        items:
+        - itemId: 701001
+          rate: 23.4
+      costEnergy: 1
+      minCount: 18
+      maxCount: 188
+      deductRate: 0
+      timeCooldown: 1351
+      gemToMin: 43
+    - id: 100310
+      rateTypes:
+      - itemType: 7009
+        rateType: 65.5
+        items:
+        - itemId: 700901
+          rate: 50
+        - itemId: 700902
+          rate: 20.5
+        - itemId: 700903
+          rate: 6.1
+      - itemType: 7010
+        rateType: 34.5
+        items:
+        - itemId: 701001
+          rate: 23.4
+      costEnergy: 1
+      minCount: 20
+      maxCount: 212
+      deductRate: 0
+      timeCooldown: 1288
+      gemToMin: 51
+    - id: 100404
+      rateTypes:
+      - itemType: 7011
+        rateType: 73.4
+        items:
+        - itemId: 701101
+          rate: 73.4
+      - itemType: 7012
+        rateType: 26.6
+        items:
+        - itemId: 701201
+          rate: 26.6
+      costEnergy: 1
+      minCount: 8
+      maxCount: 20
+      deductRate: 0
+      timeCooldown: 7200
+      gemToMin: 17
+    - id: 100405
+      rateTypes:
+      - itemType: 7011
+        rateType: 78.5
+        items:
+        - itemId: 701101
+          rate: 42.9
+        - itemId: 701102
+          rate: 35.7
+      - itemType: 7012
+        rateType: 21.5
+        items:
+        - itemId: 701201
+          rate: 21.4
+      costEnergy: 1
+      minCount: 10
+      maxCount: 28
+      deductRate: 0
+      timeCooldown: 5900
+      gemToMin: 23
+    - id: 100406
+      rateTypes:
+      - itemType: 7011
+        rateType: 75
+        items:
+        - itemId: 701101
+          rate: 47.2
+        - itemId: 701102
+          rate: 19.4
+        - itemId: 701103
+          rate: 8.3
+      - itemType: 7012
+        rateType: 25
+        items:
+        - itemId: 701201
+          rate: 25
+      costEnergy: 1
+      minCount: 12
+      maxCount: 36
+      deductRate: 0
+      timeCooldown: 4851
+      gemToMin: 30
+    - id: 100407
+      rateTypes:
+      - itemType: 7011
+        rateType: 75.2
+        items:
+        - itemId: 701101
+          rate: 50.3
+        - itemId: 701102
+          rate: 16.6
+        - itemId: 701103
+          rate: 8.3
+      - itemType: 7012
+        rateType: 24.8
+        items:
+        - itemId: 701201
+          rate: 24.8
+      costEnergy: 1
+      minCount: 14
+      maxCount: 145
+      deductRate: 0
+      timeCooldown: 3992
+      gemToMin: 39
+    - id: 100408
+      rateTypes:
+      - itemType: 7011
+        rateType: 75
+        items:
+        - itemId: 701101
+          rate: 50.3
+        - itemId: 701102
+          rate: 16.6
+        - itemId: 701103
+          rate: 8.3
+      - itemType: 7012
+        rateType: 25
+        items:
+        - itemId: 701201
+          rate: 24.8
+      costEnergy: 1
+      minCount: 16
+      maxCount: 166
+      deductRate: 0
+      timeCooldown: 3480
+      gemToMin: 50
+    - id: 100409
+      rateTypes:
+      - itemType: 7011
+        rateType: 75.2
+        items:
+        - itemId: 701101
+          rate: 50.3
+        - itemId: 701102
+          rate: 16.6
+        - itemId: 701103
+          rate: 8.3
+      - itemType: 7012
+        rateType: 24.8
+        items:
+        - itemId: 701201
+          rate: 24.8
+      costEnergy: 1
+      minCount: 18
+      maxCount: 188
+      deductRate: 0
+      timeCooldown: 2697
+      gemToMin: 73
+    - id: 100410
+      rateTypes:
+      - itemType: 7011
+        rateType: 75
+        items:
+        - itemId: 701101
+          rate: 50.3
+        - itemId: 701102
+          rate: 16.6
+        - itemId: 701103
+          rate: 8.3
+      - itemType: 7012
+        rateType: 25
+        items:
+        - itemId: 701201
+          rate: 24.8
+      costEnergy: 1
+      minCount: 20
+      maxCount: 212
+      deductRate: 0
+      timeCooldown: 1949
+      gemToMin: 86
+    - id: 100504
+      rateTypes:
+      - itemType: 7013
+        rateType: 55.6
+        items:
+        - itemId: 701301
+          rate: 55.6
+      - itemType: 7014
+        rateType: 44.4
+        items:
+        - itemId: 701401
+          rate: 44.4
+      costEnergy: 1
+      minCount: 6
+      maxCount: 18
+      deductRate: 0
+      timeCooldown: 3628
+      gemToMin: 13
+    - id: 100505
+      rateTypes:
+      - itemType: 7013
+        rateType: 53.8
+        items:
+        - itemId: 701301
+          rate: 42.3
+        - itemId: 701302
+          rate: 11.5
+      - itemType: 7014
+        rateType: 46.2
+        items:
+        - itemId: 701401
+          rate: 46.2
+      costEnergy: 1
+      minCount: 8
+      maxCount: 26
+      deductRate: 0
+      timeCooldown: 2973
+      gemToMin: 18
+    - id: 100506
+      rateTypes:
+      - itemType: 7013
+        rateType: 55.9
+        items:
+        - itemId: 701301
+          rate: 41.2
+        - itemId: 701302
+          rate: 10.3
+        - itemId: 701303
+          rate: 4.4
+      - itemType: 7014
+        rateType: 44.1
+        items:
+        - itemId: 701401
+          rate: 44.1
+      costEnergy: 1
+      minCount: 10
+      maxCount: 33
+      deductRate: 0
+      timeCooldown: 2445
+      gemToMin: 23
+    - id: 100507
+      rateTypes:
+      - itemType: 7013
+        rateType: 55.5
+        items:
+        - itemId: 701301
+          rate: 35.4
+        - itemId: 701302
+          rate: 15.5
+        - itemId: 701303
+          rate: 4.5
+      - itemType: 7014
+        rateType: 44.5
+        items:
+        - itemId: 701401
+          rate: 44.6
+      costEnergy: 1
+      minCount: 12
+      maxCount: 110
+      deductRate: 0
+      timeCooldown: 2011
+      gemToMin: 30
+    - id: 100508
+      rateTypes:
+      - itemType: 7013
+        rateType: 55.6
+        items:
+        - itemId: 701301
+          rate: 30.6
+        - itemId: 701302
+          rate: 19.4
+        - itemId: 701303
+          rate: 5.6
+      - itemType: 7014
+        rateType: 44.4
+        items:
+        - itemId: 701401
+          rate: 44.4
+      costEnergy: 1
+      minCount: 14
+      maxCount: 144
+      deductRate: 0
+      timeCooldown: 1754
+      gemToMin: 38
+    - id: 100509
+      rateTypes:
+      - itemType: 7013
+        rateType: 55.6
+        items:
+        - itemId: 701301
+          rate: 30.6
+        - itemId: 701302
+          rate: 19.4
+        - itemId: 701303
+          rate: 5.6
+      - itemType: 7014
+        rateType: 44.4
+        items:
+        - itemId: 701401
+          rate: 44.4
+      costEnergy: 1
+      minCount: 16
+      maxCount: 165
+      deductRate: 0
+      timeCooldown: 1359
+      gemToMin: 56
+    - id: 100510
+      rateTypes:
+      - itemType: 7013
+        rateType: 55.7
+        items:
+        - itemId: 701301
+          rate: 30.6
+        - itemId: 701302
+          rate: 19.4
+        - itemId: 701303
+          rate: 5.6
+      - itemType: 7014
+        rateType: 44.3
+        items:
+        - itemId: 701401
+          rate: 44.4
+      costEnergy: 1
+      minCount: 18
+      maxCount: 186
+      deductRate: 0
+      timeCooldown: 1296
+      gemToMin: 66

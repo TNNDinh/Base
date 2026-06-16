@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1aec4ee202dd37478e08cff5fc219b6, type: 3}
+  m_Name: ItemAssistantsChest
+  m_EditorClassIdentifier: Assembly-CSharp::ItemAssistantsChestCollection
+  dataGroup:
+  - id: 600401
+    manyGenerator: 8
+    timeUnlock: 300
+    itemBoxRates:
+    - itemChildId: 100101
+      rate: 4
+    - itemChildId: 100201
+      rate: 4
+    - itemChildId: 100301
+      rate: 4
+    - itemChildId: 100401
+      rate: 4
+    - itemChildId: 100501
+      rate: 4
+    - itemChildId: 100601
+      rate: 4
+    - itemChildId: 100701
+      rate: 4
+    - itemChildId: 200101
+      rate: 5
+    - itemChildId: 200201
+      rate: 4
+    - itemChildId: 200301
+      rate: 4
+    - itemChildId: 300101
+      rate: 4
+    - itemChildId: 300102
+      rate: 4
+    - itemChildId: 300301
+      rate: 4
+  - id: 13800
+    manyGenerator: 8
+    timeUnlock: 300
+    itemBoxRates:
+    - itemChildId: 2000
+      rate: 4
+  ItemAssistantsChestCache:
+    keys:
+    - 600401
+    - 13800
+    values:
+    - id: 600401
+      manyGenerator: 8
+      timeUnlock: 300
+      itemBoxRates:
+      - itemChildId: 100101
+        rate: 4
+      - itemChildId: 100201
+        rate: 4
+      - itemChildId: 100301
+        rate: 4
+      - itemChildId: 100401
+        rate: 4
+      - itemChildId: 100501
+        rate: 4
+      - itemChildId: 100601
+        rate: 4
+      - itemChildId: 100701
+        rate: 4
+      - itemChildId: 200101
+        rate: 5
+      - itemChildId: 200201
+        rate: 4
+      - itemChildId: 200301
+        rate: 4
+      - itemChildId: 300101
+        rate: 4
+      - itemChildId: 300102
+        rate: 4
+      - itemChildId: 300301
+        rate: 4
+    - id: 13800
+      manyGenerator: 8
+      timeUnlock: 300
+      itemBoxRates:
+      - itemChildId: 2000
+        rate: 4

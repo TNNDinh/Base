@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c359d6780279b8469aa15cb0a61dab8, type: 3}
+  m_Name: LuckySpinPack
+  m_EditorClassIdentifier: 
+  dataGroups:
+  - id: 1
+    rewards: []
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 9.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 20
+    googleProductId: com.ezg013.coffeepack.unblock.puzzle.game.lucky_spin_x2_new
+    googleProductIdPremium: com.ezg013.coffeepack.unblock.puzzle.game.lucky_spin_x2_new
+    appleProductId: com.ezg013.coffeepack.unblock.puzzle.game.lucky_spin_x2_new
+    packName: lucky_spin_x2
+    isBestSeller: 0
+  - id: 2
+    rewards: []
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 2.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 0
+    googleProductId: com.ezg013.coffeepack.unblock.puzzle.game.lucky_spin_instant_claim_new
+    googleProductIdPremium: com.ezg013.coffeepack.unblock.puzzle.game.lucky_spin_instant_claim_new
+    appleProductId: com.ezg013.coffeepack.unblock.puzzle.game.lucky_spin_instant_claim_new
+    packName: lucky_spin_fill
+    isBestSeller: 0

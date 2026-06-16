@@ -1,0 +1,7 @@
+42.png
+size:1176,908
+filter:Linear,Linear
+pma:true
+barrier
+bounds:2,2,1170,902
+offsets:1,2,1172,906

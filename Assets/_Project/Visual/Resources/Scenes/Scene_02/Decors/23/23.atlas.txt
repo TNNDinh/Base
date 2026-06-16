@@ -1,0 +1,24 @@
+23.png
+size:827,1424
+filter:Linear,Linear
+pma:true
+Layer 3
+bounds:2,2,725,354
+offsets:5,5,743,372
+Layer 4
+bounds:591,1086,336,233
+offsets:0,6,336,239
+rotate:90
+carpet_2
+bounds:576,393,440,249
+rotate:90
+glow
+bounds:2,835,587,587
+offsets:50,50,687,687
+star1
+bounds:591,999,85,107
+offsets:21,11,128,128
+rotate:90
+table
+bounds:2,358,572,475
+offsets:1,1,576,477

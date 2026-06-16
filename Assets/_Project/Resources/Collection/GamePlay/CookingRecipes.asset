@@ -1,0 +1,708 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a9b684d076bb9248bc4d0d7528ebc3c, type: 3}
+  m_Name: CookingRecipes
+  m_EditorClassIdentifier: Assembly-CSharp::CookingRecipesCollection
+  dataGroups:
+  - typeTool: 2001
+    recipes:
+    - itemId:
+      - itemId: 700501
+      idResult: 400201
+      timeToCook: 1
+    - itemId:
+      - itemId: 700502
+      idResult: 400202
+      timeToCook: 2
+    - itemId:
+      - itemId: 700503
+      idResult: 400203
+      timeToCook: 4
+    - itemId:
+      - itemId: 700504
+      idResult: 400204
+      timeToCook: 8
+    - itemId:
+      - itemId: 700501
+      - itemId: 700507
+      idResult: 400207
+      timeToCook: 65
+    - itemId:
+      - itemId: 700503
+      - itemId: 700504
+      idResult: 400208
+      timeToCook: 12
+    - itemId:
+      - itemId: 700501
+      - itemId: 700505
+      idResult: 400209
+      timeToCook: 17
+    - itemId:
+      - itemId: 700504
+      - itemId: 700511
+      - itemId: 701208
+      idResult: 400210
+      timeToCook: 1164
+    - itemId:
+      - itemId: 700504
+      - itemId: 701203
+      - itemId: 701101
+      idResult: 400211
+      timeToCook: 13
+    - itemId:
+      - itemId: 700503
+      - itemId: 700507
+      - itemId: 701104
+      idResult: 400212
+      timeToCook: 76
+    - itemId:
+      - itemId: 700504
+      - itemId: 701104
+      idResult: 400213
+      timeToCook: 16
+    - itemId:
+      - itemId: 700504
+      - itemId: 700503
+      - itemId: 700507
+      idResult: 400214
+      timeToCook: 130
+    - itemId:
+      - itemId: 700502
+      - itemId: 700508
+      idResult: 400215
+      timeToCook: 76
+    - itemId:
+      - itemId: 700502
+      - itemId: 700507
+      - itemId: 700602
+      - itemId: 700301
+      idResult: 400216
+      timeToCook: 69
+  - typeTool: 2002
+    recipes:
+    - itemId:
+      - itemId: 700501
+      idResult: 400101
+      timeToCook: 1
+    - itemId:
+      - itemId: 700502
+      idResult: 400102
+      timeToCook: 2
+    - itemId:
+      - itemId: 700503
+      idResult: 400103
+      timeToCook: 4
+    - itemId:
+      - itemId: 700504
+      idResult: 400104
+      timeToCook: 8
+    - itemId:
+      - itemId: 700501
+      - itemId: 700502
+      - itemId: 700303
+      idResult: 400105
+      timeToCook: 7
+    - itemId:
+      - itemId: 700505
+      - itemId: 700502
+      - itemId: 700303
+      idResult: 400106
+      timeToCook: 22
+    - itemId:
+      - itemId: 700507
+      - itemId: 700605
+      idResult: 400109
+      timeToCook: 80
+    - itemId:
+      - itemId: 700103
+      - itemId: 700302
+      idResult: 400301
+      timeToCook: 6
+    - itemId:
+      - itemId: 700103
+      - itemId: 700302
+      - itemId: 700604
+      idResult: 400302
+      timeToCook: 14
+    - itemId:
+      - itemId: 700103
+      - itemId: 700302
+      - itemId: 700602
+      - itemId: 700301
+      idResult: 400303
+      timeToCook: 9
+    - itemId:
+      - itemId: 700103
+      - itemId: 700304
+      - itemId: 700602
+      - itemId: 700301
+      idResult: 400304
+      timeToCook: 15
+    - itemId:
+      - itemId: 700103
+      - itemId: 700304
+      - itemId: 700604
+      - itemId: 700301
+      idResult: 400305
+      timeToCook: 21
+    - itemId:
+      - itemId: 701102
+      idResult: 400601
+      timeToCook: 2
+    - itemId:
+      - itemId: 701103
+      idResult: 400602
+      timeToCook: 4
+    - itemId:
+      - itemId: 701101
+      idResult: 400603
+      timeToCook: 1
+    - itemId:
+      - itemId: 701202
+      idResult: 400604
+      timeToCook: 2
+    - itemId:
+      - itemId: 701102
+      - itemId: 700307
+      idResult: 400605
+      timeToCook: 66
+    - itemId:
+      - itemId: 701405
+      - itemId: 701202
+      idResult: 400607
+      timeToCook: 18
+    - itemId:
+      - itemId: 701204
+      - itemId: 701103
+      - itemId: 701105
+      idResult: 400609
+      timeToCook: 28
+    - itemId:
+      - itemId: 700504
+      - itemId: 700306
+      - itemId: 700201
+      - itemId: 700603
+      idResult: 400702
+      timeToCook: 45
+    - itemId:
+      - itemId: 700303
+      - itemId: 700304
+      - itemId: 700501
+      idResult: 400703
+      timeToCook: 13
+  - typeTool: 2003
+    recipes:
+    - itemId:
+      - itemId: 700902
+      idResult: 400401
+      timeToCook: 2
+    - itemId:
+      - itemId: 700903
+      idResult: 400402
+      timeToCook: 4
+    - itemId:
+      - itemId: 700904
+      idResult: 400403
+      timeToCook: 8
+    - itemId:
+      - itemId: 700905
+      idResult: 400404
+      timeToCook: 16
+    - itemId:
+      - itemId: 700906
+      idResult: 400405
+      timeToCook: 32
+    - itemId:
+      - itemId: 700907
+      - itemId: 701106
+      - itemId: 700306
+      idResult: 400407
+      timeToCook: 128
+    - itemId:
+      - itemId: 701003
+      idResult: 400408
+      timeToCook: 4
+    - itemId:
+      - itemId: 701005
+      idResult: 400409
+      timeToCook: 16
+    - itemId:
+      - itemId: 701002
+      idResult: 400410
+      timeToCook: 2
+    - itemId:
+      - itemId: 701004
+      idResult: 400411
+      timeToCook: 8
+    - itemId:
+      - itemId: 701103
+      - itemId: 701105
+      idResult: 400412
+      timeToCook: 20
+    - itemId:
+      - itemId: 701106
+      - itemId: 700305
+      idResult: 400413
+      timeToCook: 48
+    - itemId:
+      - itemId: 701207
+      idResult: 400414
+      timeToCook: 64
+    - itemId:
+      - itemId: 701107
+      idResult: 400415
+      timeToCook: 64
+    - itemId:
+      - itemId: 701404
+      idResult: 400416
+      timeToCook: 8
+    - itemId:
+      - itemId: 701405
+      idResult: 400417
+      timeToCook: 16
+    - itemId:
+      - itemId: 701407
+      idResult: 400418
+      timeToCook: 64
+    - itemId:
+      - itemId: 701304
+      idResult: 400419
+      timeToCook: 8
+    - itemId:
+      - itemId: 701002
+      - itemId: 701105
+      idResult: 400420
+      timeToCook: 18
+    - itemId:
+      - itemId: 701302
+      - itemId: 700507
+      idResult: 400421
+      timeToCook: 66
+    - itemId:
+      - itemId: 701007
+      - itemId: 700605
+      idResult: 400422
+      timeToCook: 80
+    - itemId:
+      - itemId: 701408
+      - itemId: 701108
+      - itemId: 700306
+      - itemId: 700507
+      idResult: 400425
+      timeToCook: 352
+  - typeTool: 2004
+    recipes:
+    - itemId:
+      - itemId: 701001
+      idResult: 400501
+      timeToCook: 1
+    - itemId:
+      - itemId: 701401
+      idResult: 400502
+      timeToCook: 1
+    - itemId:
+      - itemId: 701408
+      - itemId: 700904
+      - itemId: 701207
+      idResult: 400503
+      timeToCook: 200
+    - itemId:
+      - itemId: 701002
+      - itemId: 701206
+      - itemId: 700304
+      idResult: 400504
+      timeToCook: 42
+    - itemId:
+      - itemId: 701206
+      idResult: 400505
+      timeToCook: 32
+    - itemId:
+      - itemId: 701108
+      idResult: 400506
+      timeToCook: 128
+    - itemId:
+      - itemId: 701305
+      - itemId: 701203
+      - itemId: 700306
+      idResult: 400507
+      timeToCook: 52
+    - itemId:
+      - itemId: 701405
+      - itemId: 701108
+      idResult: 400508
+      timeToCook: 144
+    - itemId:
+      - itemId: 700907
+      - itemId: 701108
+      - itemId: 700306
+      idResult: 400509
+      timeToCook: 224
+    - itemId:
+      - itemId: 701307
+      - itemId: 700507
+      idResult: 400510
+      timeToCook: 128
+    - itemId:
+      - itemId: 701304
+      - itemId: 701103
+      - itemId: 700503
+      - itemId: 701201
+      idResult: 400511
+      timeToCook: 17
+  CookingRecipesCache:
+    keys: d1070000d2070000d3070000d4070000
+    values:
+    - typeTool: 2001
+      recipes:
+      - itemId:
+        - itemId: 700501
+        idResult: 400201
+        timeToCook: 1
+      - itemId:
+        - itemId: 700502
+        idResult: 400202
+        timeToCook: 2
+      - itemId:
+        - itemId: 700503
+        idResult: 400203
+        timeToCook: 4
+      - itemId:
+        - itemId: 700504
+        idResult: 400204
+        timeToCook: 8
+      - itemId:
+        - itemId: 700501
+        - itemId: 700507
+        idResult: 400207
+        timeToCook: 65
+      - itemId:
+        - itemId: 700503
+        - itemId: 700504
+        idResult: 400208
+        timeToCook: 12
+      - itemId:
+        - itemId: 700501
+        - itemId: 700505
+        idResult: 400209
+        timeToCook: 17
+      - itemId:
+        - itemId: 700504
+        - itemId: 700511
+        - itemId: 701208
+        idResult: 400210
+        timeToCook: 1164
+      - itemId:
+        - itemId: 700504
+        - itemId: 701203
+        - itemId: 701101
+        idResult: 400211
+        timeToCook: 13
+      - itemId:
+        - itemId: 700503
+        - itemId: 700507
+        - itemId: 701104
+        idResult: 400212
+        timeToCook: 76
+      - itemId:
+        - itemId: 700504
+        - itemId: 701104
+        idResult: 400213
+        timeToCook: 16
+      - itemId:
+        - itemId: 700504
+        - itemId: 700503
+        - itemId: 700507
+        idResult: 400214
+        timeToCook: 130
+      - itemId:
+        - itemId: 700502
+        - itemId: 700508
+        idResult: 400215
+        timeToCook: 76
+      - itemId:
+        - itemId: 700502
+        - itemId: 700507
+        - itemId: 700602
+        - itemId: 700301
+        idResult: 400216
+        timeToCook: 69
+    - typeTool: 2002
+      recipes:
+      - itemId:
+        - itemId: 700501
+        idResult: 400101
+        timeToCook: 1
+      - itemId:
+        - itemId: 700502
+        idResult: 400102
+        timeToCook: 2
+      - itemId:
+        - itemId: 700503
+        idResult: 400103
+        timeToCook: 4
+      - itemId:
+        - itemId: 700504
+        idResult: 400104
+        timeToCook: 8
+      - itemId:
+        - itemId: 700501
+        - itemId: 700502
+        - itemId: 700303
+        idResult: 400105
+        timeToCook: 7
+      - itemId:
+        - itemId: 700505
+        - itemId: 700502
+        - itemId: 700303
+        idResult: 400106
+        timeToCook: 22
+      - itemId:
+        - itemId: 700507
+        - itemId: 700605
+        idResult: 400109
+        timeToCook: 80
+      - itemId:
+        - itemId: 700103
+        - itemId: 700302
+        idResult: 400301
+        timeToCook: 6
+      - itemId:
+        - itemId: 700103
+        - itemId: 700302
+        - itemId: 700604
+        idResult: 400302
+        timeToCook: 14
+      - itemId:
+        - itemId: 700103
+        - itemId: 700302
+        - itemId: 700602
+        - itemId: 700301
+        idResult: 400303
+        timeToCook: 9
+      - itemId:
+        - itemId: 700103
+        - itemId: 700304
+        - itemId: 700602
+        - itemId: 700301
+        idResult: 400304
+        timeToCook: 15
+      - itemId:
+        - itemId: 700103
+        - itemId: 700304
+        - itemId: 700604
+        - itemId: 700301
+        idResult: 400305
+        timeToCook: 21
+      - itemId:
+        - itemId: 701102
+        idResult: 400601
+        timeToCook: 2
+      - itemId:
+        - itemId: 701103
+        idResult: 400602
+        timeToCook: 4
+      - itemId:
+        - itemId: 701101
+        idResult: 400603
+        timeToCook: 1
+      - itemId:
+        - itemId: 701202
+        idResult: 400604
+        timeToCook: 2
+      - itemId:
+        - itemId: 701102
+        - itemId: 700307
+        idResult: 400605
+        timeToCook: 66
+      - itemId:
+        - itemId: 701405
+        - itemId: 701202
+        idResult: 400607
+        timeToCook: 18
+      - itemId:
+        - itemId: 701204
+        - itemId: 701103
+        - itemId: 701105
+        idResult: 400609
+        timeToCook: 28
+      - itemId:
+        - itemId: 700504
+        - itemId: 700306
+        - itemId: 700201
+        - itemId: 700603
+        idResult: 400702
+        timeToCook: 45
+      - itemId:
+        - itemId: 700303
+        - itemId: 700304
+        - itemId: 700501
+        idResult: 400703
+        timeToCook: 13
+    - typeTool: 2003
+      recipes:
+      - itemId:
+        - itemId: 700902
+        idResult: 400401
+        timeToCook: 2
+      - itemId:
+        - itemId: 700903
+        idResult: 400402
+        timeToCook: 4
+      - itemId:
+        - itemId: 700904
+        idResult: 400403
+        timeToCook: 8
+      - itemId:
+        - itemId: 700905
+        idResult: 400404
+        timeToCook: 16
+      - itemId:
+        - itemId: 700906
+        idResult: 400405
+        timeToCook: 32
+      - itemId:
+        - itemId: 700907
+        - itemId: 701106
+        - itemId: 700306
+        idResult: 400407
+        timeToCook: 128
+      - itemId:
+        - itemId: 701003
+        idResult: 400408
+        timeToCook: 4
+      - itemId:
+        - itemId: 701005
+        idResult: 400409
+        timeToCook: 16
+      - itemId:
+        - itemId: 701002
+        idResult: 400410
+        timeToCook: 2
+      - itemId:
+        - itemId: 701004
+        idResult: 400411
+        timeToCook: 8
+      - itemId:
+        - itemId: 701103
+        - itemId: 701105
+        idResult: 400412
+        timeToCook: 20
+      - itemId:
+        - itemId: 701106
+        - itemId: 700305
+        idResult: 400413
+        timeToCook: 48
+      - itemId:
+        - itemId: 701207
+        idResult: 400414
+        timeToCook: 64
+      - itemId:
+        - itemId: 701107
+        idResult: 400415
+        timeToCook: 64
+      - itemId:
+        - itemId: 701404
+        idResult: 400416
+        timeToCook: 8
+      - itemId:
+        - itemId: 701405
+        idResult: 400417
+        timeToCook: 16
+      - itemId:
+        - itemId: 701407
+        idResult: 400418
+        timeToCook: 64
+      - itemId:
+        - itemId: 701304
+        idResult: 400419
+        timeToCook: 8
+      - itemId:
+        - itemId: 701002
+        - itemId: 701105
+        idResult: 400420
+        timeToCook: 18
+      - itemId:
+        - itemId: 701302
+        - itemId: 700507
+        idResult: 400421
+        timeToCook: 66
+      - itemId:
+        - itemId: 701007
+        - itemId: 700605
+        idResult: 400422
+        timeToCook: 80
+      - itemId:
+        - itemId: 701408
+        - itemId: 701108
+        - itemId: 700306
+        - itemId: 700507
+        idResult: 400425
+        timeToCook: 352
+    - typeTool: 2004
+      recipes:
+      - itemId:
+        - itemId: 701001
+        idResult: 400501
+        timeToCook: 1
+      - itemId:
+        - itemId: 701401
+        idResult: 400502
+        timeToCook: 1
+      - itemId:
+        - itemId: 701408
+        - itemId: 700904
+        - itemId: 701207
+        idResult: 400503
+        timeToCook: 200
+      - itemId:
+        - itemId: 701002
+        - itemId: 701206
+        - itemId: 700304
+        idResult: 400504
+        timeToCook: 42
+      - itemId:
+        - itemId: 701206
+        idResult: 400505
+        timeToCook: 32
+      - itemId:
+        - itemId: 701108
+        idResult: 400506
+        timeToCook: 128
+      - itemId:
+        - itemId: 701305
+        - itemId: 701203
+        - itemId: 700306
+        idResult: 400507
+        timeToCook: 52
+      - itemId:
+        - itemId: 701405
+        - itemId: 701108
+        idResult: 400508
+        timeToCook: 144
+      - itemId:
+        - itemId: 700907
+        - itemId: 701108
+        - itemId: 700306
+        idResult: 400509
+        timeToCook: 224
+      - itemId:
+        - itemId: 701307
+        - itemId: 700507
+        idResult: 400510
+        timeToCook: 128
+      - itemId:
+        - itemId: 701304
+        - itemId: 701103
+        - itemId: 700503
+        - itemId: 701201
+        idResult: 400511
+        timeToCook: 17

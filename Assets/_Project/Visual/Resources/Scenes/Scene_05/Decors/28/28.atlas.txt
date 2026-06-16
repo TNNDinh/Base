@@ -1,0 +1,13 @@
+28.png
+size:204,200
+filter:Linear,Linear
+pma:true
+Layer 50 copy 7
+bounds:2,2,199,196
+offsets:1,2,209,199
+Layer 50 copy 8
+bounds:2,2,199,196
+offsets:1,2,209,199
+chair_black
+bounds:2,2,199,196
+offsets:1,2,209,199

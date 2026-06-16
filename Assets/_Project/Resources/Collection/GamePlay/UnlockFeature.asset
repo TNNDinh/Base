@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e458050b35dfcce45bf4f5b9f03f717a, type: 3}
+  m_Name: UnlockFeature
+  m_EditorClassIdentifier: Assembly-CSharp::UnlockFeatureCollection
+  dataGroups:
+  - feature: 12
+    type: 0
+    unlockType: 0
+    unlockValue: 0
+    tag: 
+    showWhenOpen: 1
+  - feature: 63
+    type: 0
+    unlockType: 0
+    unlockValue: 1
+    tag: 
+    showWhenOpen: 0
+  - feature: 69
+    type: 0
+    unlockType: 0
+    unlockValue: 1
+    tag: 
+    showWhenOpen: 0
+  - feature: 50
+    type: 0
+    unlockType: 0
+    unlockValue: 2
+    tag: 
+    showWhenOpen: 1
+  - feature: 79
+    type: 0
+    unlockType: 0
+    unlockValue: 2
+    tag: 
+    showWhenOpen: 0
+  - feature: 21
+    type: 0
+    unlockType: 0
+    unlockValue: 4
+    tag: 
+    showWhenOpen: 0
+  - feature: 64
+    type: 0
+    unlockType: 0
+    unlockValue: 5
+    tag: 
+    showWhenOpen: 1
+  - feature: 78
+    type: 0
+    unlockType: 0
+    unlockValue: 5
+    tag: 
+    showWhenOpen: 0
+  - feature: 75
+    type: 0
+    unlockType: 0
+    unlockValue: 5
+    tag: 
+    showWhenOpen: 0
+  - feature: 11
+    type: 0
+    unlockType: 0
+    unlockValue: 6
+    tag: 
+    showWhenOpen: 1
+  - feature: 9
+    type: 0
+    unlockType: 0
+    unlockValue: 6
+    tag: 
+    showWhenOpen: 1
+  - feature: 52
+    type: 0
+    unlockType: 0
+    unlockValue: 7
+    tag: 
+    showWhenOpen: 1
+  - feature: 60
+    type: 0
+    unlockType: 0
+    unlockValue: 8
+    tag: 
+    showWhenOpen: 0
+  - feature: 5000
+    type: 0
+    unlockType: 0
+    unlockValue: 10
+    tag: 
+    showWhenOpen: 0
+  - feature: 5002
+    type: 0
+    unlockType: 0
+    unlockValue: 10
+    tag: 
+    showWhenOpen: 0
+  - feature: 5005
+    type: 0
+    unlockType: 0
+    unlockValue: 10
+    tag: 
+    showWhenOpen: 0
+  - feature: 5007
+    type: 0
+    unlockType: 0
+    unlockValue: 10
+    tag: 
+    showWhenOpen: 0
+  - feature: 14
+    type: 0
+    unlockType: 1
+    unlockValue: 23
+    tag: 
+    showWhenOpen: 1

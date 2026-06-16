@@ -1,0 +1,517 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: common
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - piggy_bank_des
+    - battle_pass_pack
+    - buy_booster
+    - remove_ads_bundle
+    - golden_bundle
+    - platinum_bundle
+    - diamond_bundle
+    - value
+    - remove_ads
+    - active
+    - unlock_feature
+    - spin_1x
+    - spin_10x
+    - add_one_spin_extra
+    - receive
+    - lucky_spin_minute
+    - battle_pass_bonus_exp
+    - online_reward_des
+    - claim_all
+    - rating_5_star
+    - rating_below_5_star
+    - rating_content_google
+    - rating_late
+    - lucky_spin_fill
+    - coming_soon
+    - bonus_silver_key
+    - bonus_silver_key_content
+    - home
+    - shop
+    - unlock_booster
+    - setting
+    - noads_content
+    - got_it
+    - require_reach_stage
+    - rating_thanks
+    - not_enough_resource
+    - tap_to_play
+    - chain_pack
+    - lucky_spin_x2
+    - claim
+    - level
+    - win_streak_bonus
+    - settings
+    - replay
+    - exit
+    - rate_us
+    - battle_royale_level_require
+    - levels
+    - players
+    - reward
+    - fail_pack
+    - continue_with
+    - avatar
+    - avatar_select
+    - frame
+    - decs_no_ads_1
+    - decs_no_ads_2
+    - decs_no_ads_3
+    - battle_pass_free
+    - vibrate
+    - sound
+    - music
+    - version
+    - bonus
+    - currency_11
+    - currency_1
+    - battle_pass_desc
+    - accept_button
+    - battle_pass_info
+    - unlock_new_feature
+    - unlock_new_features
+    - battle_royale_win_note
+    - chain_pack_desc
+    - no_ads
+    - new_feature
+    - warning_lost_streak
+    - warning_lost_streak_and_fail_event
+    - lost_streak
+    - you_win
+    - reward_share
+    - cancel_button
+    - piggy_bank
+    - bonus_reward
+    - claim_previous_first
+    - internet_please
+    - require_internet_title
+    - required_internet
+    - noti_energy_title
+    - noti_energy_content
+    - booster_pack_title
+    - energy_is_max
+    - heart_refill
+    - continue
+    - double_reward_desc
+    - get_plus_1
+    - refill
+    - dailyreward
+    - battle_pass
+    - watch_ads_claim_reward
+    - nothing_to_claim
+    - claim_now
+    - copy_to_clipboard
+    - activated
+    - purchased
+    - information
+    - quit_game_confirm
+    - total_reward
+    - remove_ads_pack
+    - purchase_fail
+    - rating_content_apple
+    - daily_reward_cooldown
+    - noti_daily_reward_title
+    - noti_daily_reward_content
+    - noti_next_day
+    - noti_next_day_content
+    - remove_ads_purchased
+    - cannot_spin
+    - piggy_bank_need_min_points
+    - booster_offer
+    - infinite_heart
+    - task
+    - renovation_task
+    - star_chest
+    - renovationtask
+    - done
+    - close
+    - locked
+    - check_its_infor
+    - inventory
+    - days
+    - daily_gift
+    - desc_daily_gift
+    - ok
+    - mystery_gift
+    - new_equipment
+    - new_generator
+    - confirm
+    - more_energy
+    - new_items
+    - lv
+    - rating
+    - and
+    - can_produce
+    - obtained_from
+    - no
+    - des_sell_rare_item
+    - do_not_have_empty_slot
+    - daily_deals
+    - language
+    - notification
+    - manage_account
+    - term_of_use
+    - privacy_policy
+    - support
+    - email
+    - change_name_success
+    - edit_name
+    - congratulations
+    - yes
+    - cancel
+    - how_to_make
+    - tap_to_continue
+    - order_mania
+    - order_mania_des
+    - contains
+    - view
+    - left
+    - store
+    - tap_to_claim
+    - merge_with_extra_fun
+    - purchase_succesful
+    - play
+    - get_more_currency
+    - refreshes_in
+    - free
+    - current_name
+    - enter_your_name
+    - should_be
+    - change
+    - daily_rewards
+    - sort_tut_tittle
+    - sort_tut_des_1
+    - sort_tut_des_2
+    - sort_tut_des_3
+    - video_bonuses
+    - level_pass
+    - activate
+    - unlock
+    - sort_tut_item_tool_tittle
+    - sort_tut_item_tool_des_1
+    - sort_tut_item_tool_des_2
+    - sort_tut_item_tool_des_3
+    - ads_not_ready
+    - not_enough
+    - not_enough_des
+    - enjoy_the_benefits
+    - remove
+    - renew
+    - how_to_play
+    - save_found
+    - save_found_des
+    - device_save
+    - online_save
+    - des_confirm_account
+    - des_confirm_data_server
+    - go
+    - video_bonuses_des
+    - get_all_without_ads
+    - best_offer
+    - backup_data_warning_title
+    - backup_data_warning
+    - login_restore_confirm
+    - title_confirm_sell_item
+    - confirm_remove_bubble
+    - renovation_completed_des
+    - start_now
+    - skip
+    - login_syncing_data
+    - login_sync_data_done
+    - login_sync_data_fail
+    - use_it_to_produce
+    - fortunecookie_1
+    - fortunecookie_2
+    - fortunecookie_3
+    - downloading
+    - have_chest_cooling_down
+    - new
+    - loading
+    - new_restaurants
+    - go_to_store
+    - need_to_upgrade
+    - name_cannot_empty
+    - energy_pack_desc
+    - tool_cook_cannot_add_self
+    - charging
+    - full_inventory
+    - id_copied
+    - level_up
+    - piggy_bank_des_2
+    - congratulations!
+    - des_expand_item
+    values:
+    - "Kumbaran\u0131z dolu! B\xFCy\xFCk elmas indirimleri i\xE7in hemen sat\u0131n
+      al\u0131n!"
+    - "Kahve Ge\xE7i\u015Fi"
+    - "Booster sat\u0131n al"
+    - "Reklam Paketini Kald\u0131r"
+    - "Alt\u0131n Paket"
+    - Platin Paket
+    - Elmas Paketi
+    - "{0}% de\u011Fer"
+    - "Reklamlar\u0131 Kald\u0131r"
+    - Aktif
+    - "Kilidi A\xE7ma \xD6zelli\u011Fi"
+    - "D\xF6nd\xFCr x1"
+    - "D\xF6nd\xFCr x1"
+    - "1 ekstra d\xF6n\xFC\u015F ekle"
+    - Almak
+    - '{0} dakika'
+    - "bonus Kahve Ge\xE7i\u015Fi xp"
+    - "\xD6d\xFCllerinizi almak i\xE7in \xE7evrimi\xE7i olun!"
+    - "T\xFCm\xFCn\xFC Talep Et"
+    - Oran
+    - "\u015Eimdi de\u011Fil"
+    - "Bu oyunu be\u011Fendiniz mi? L\xFCtfen bize bir yorum b\u0131rak\u0131n."
+    - "Kapatmak i\xE7in dokunun"
+    - "An\u0131nda Talep"
+    - "Yak\u0131nda gelecek"
+    - "Bonus alt\u0131n"
+    - "30. seviyeden itibaren, her seviye atlad\u0131\u011F\u0131n\u0131zda <color=#ffdf46>100</color>
+      alt\u0131n alacaks\u0131n\u0131z"
+    - Ev
+    - "Ma\u011Faza"
+    - "G\xFC\xE7lendiricinin kilidini a\xE7"
+    - Ayarlar
+    - "Zorunlu Reklamlar\u0131 ve Banner Reklamlar\u0131 Kald\u0131r\u0131n"
+    - "Anlad\u0131m"
+    - "{0} a\u015Famas\u0131na ula\u015F\u0131n"
+    - "Puan verdi\u011Finiz i\xE7in te\u015Fekk\xFCrler"
+    - Yeterli kaynak yok
+    - "Oynatmak i\xE7in dokunun"
+    - Zincir Paketleri
+    - "\xC7ift \xD6d\xFCl Paketi"
+    - "\u0130ddia"
+    - Seviye {0}
+    - "{0}% Alt\u0131n"
+    - Ayarlar
+    - Tekrar oynatma
+    - "\xC7\u0131k\u0131\u015F"
+    - "Bizi De\u011Ferlendirin"
+    - '{0} seviyeyi tamamla!'
+    - Seviye
+    - Oyuncular
+    - "\xD6d\xFCl"
+    - Tedarik Paketi
+    - Devam Et
+    - Avatar
+    - "Avatar\u0131 se\xE7in"
+    - "\xC7er\xE7eve"
+    - "Zorunlu Reklamlar\u0131 Kald\u0131r"
+    - "Alt banner reklamlar\u0131n\u0131 kald\u0131r\u0131n"
+    - "\xD6d\xFCller i\xE7in iste\u011Fe ba\u011Fl\u0131 reklamlar\u0131 koruyun"
+    - "\xD6zg\xFCr"
+    - "Titre\u015Fim"
+    - Ses
+    - "M\xFCzik"
+    - "s\xFCr\xFCm"
+    - Bonus
+    - "S\u0131n\u0131rs\u0131z Kalpler"
+    - "Alt\u0131n"
+    - "G\xFCnl\xFCk g\xF6revleri tamamlayarak Kahve Biletinizi y\xFCkseltin ve ileride
+      sizi bekleyen muhte\u015Fem \xF6d\xFCllerin tad\u0131n\u0131 \xE7\u0131kar\u0131n!"
+    - Onaylamak
+    - "G\xFCnl\xFCk g\xF6revleri tamamlayarak Kahve Biletinizi y\xFCkseltin ve ileride
+      sizi bekleyen muhte\u015Fem \xF6d\xFCllerin tad\u0131n\u0131 \xE7\u0131kar\u0131n!"
+    - "{0} seviyesinden sonra a\xE7\u0131l\u0131r!"
+    - "{0} seviyeden sonra a\xE7\u0131l\u0131r!"
+    - "\xD6d\xFCl\xFC {0} di\u011Fer kazananla payla\u015F\u0131yorsunuz!"
+    - "Bir\xE7ok \xFCcretsiz \xF6d\xFCl almak i\xE7in hazineyi a\xE7\u0131n"
+    - Reklam Yok
+    - "Yeni \xD6zellik"
+    - "<color=#6B3D29>%{0}</color> alt\u0131n bonusunu kaybedeceksiniz!"
+    - "Alt\u0131n Kupa'y\u0131 ge\xE7emeyeceksin!"
+    - "Kay\u0131p Seri"
+    - "Sen Kazand\u0131n"
+    - "\xD6d\xFCl\xFC {0} di\u011Fer kazananla payla\u015F\u0131yorsunuz!"
+    - "\u0130ptal etmek"
+    - Kumbara
+    - Bonus {0}%
+    - "\xD6ncekini ilk \xF6nce talep et"
+    - "L\xFCtfen internete ba\u011Flan\u0131n"
+    - "\u0130nternet Yok!"
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - "Sat\u0131n alma ba\u015Far\u0131s\u0131z oldu!"
+    - "Oyundan keyif ald\u0131ysan\u0131z l\xFCtfen bize 5 y\u0131ld\u0131z verin!"
+    - "So\u011Fumas\u0131n\u0131 bekleyin"
+    - '#VALUE!'
+    - '#VALUE!'
+    - '#VALUE!'
+    - '#VALUE!'
+    - "Sat\u0131n Alma Ba\u015Far\u0131s\u0131"
+    - "D\xF6nd\xFCr\xFClemiyor"
+    - "Toplam\u0131n 0'dan b\xFCy\xFCk olmas\u0131 gerekir"
+    - Destek Teklifi
+    - Sonsuz
+    - "G\xF6rev"
+    - "Yenileme G\xF6revi"
+    - "Y\u0131ld\u0131z Sand\u0131\u011F\u0131"
+    - Hadi yenileyelim!
+    - "Tamamlanm\u0131\u015F"
+    - "Kapal\u0131"
+    - Kilitli
+    - "Bilgilerini kontrol etmek i\xE7in bir \xF6\u011Feye dokunun."
+    - Envanter
+    - "{0}. G\xFCn"
+    - "G\xFCnl\xFCk Hediye"
+    - "Hediyenizi a\xE7mak i\xE7in her g\xFCn giri\u015F yap\u0131n!"
+    - Tamam
+    - Gizemli hediye!
+    - Yeni Ekipman!
+    - 
+    - Onaylamak
+    - Daha Fazla Enerji?
+    - "Yeni \xDCr\xFCn!"
+    - Seviye.
+    - Derecelendirme
+    - Ve
+    - "Olu\u015Fturur:"
+    - "Olu\u015Fturan:"
+    - HAYIR
+    - "Nadir bulunan bir \u015Fey! Ger\xE7ekten satmak istiyor musun?"
+    - Tahta dolu!
+    - "G\xFCnl\xFCk Spesiyaller"
+    - Dil
+    - Bildiri
+    - "Hesab\u0131 Y\xF6net"
+    - "Kullan\u0131m \u015Eartlar\u0131"
+    - "Gizlilik Politikas\u0131"
+    - Destek
+    - E-posta
+    - "\u0130sim ba\u015Far\u0131yla de\u011Fi\u015Ftirildi!"
+    - "Ad\u0131 D\xFCzenle"
+    - "Ch\xFAc m\u1EEBng"
+    - Evet
+    - "\u0130ptal etmek"
+    - "Yap\u0131m Rehberi"
+    - "Devam etmek i\xE7in dokunun"
+    - "Clara'n\u0131n Mutfa\u011F\u0131"
+    - "M\xFCmk\xFCn oldu\u011Funca \xE7ok m\xFC\u015Fteriye hizmet verin ve harika
+      \xF6d\xFCller kazan\u0131n!"
+    - "\u0130\xE7erir"
+    - "G\xF6r\xFC\u015F"
+    - sol
+    - "Ma\u011Faza"
+    - "Talep etmek i\xE7in dokunun"
+    - "Ekstra e\u011Flenceyle birle\u015Fin!"
+    - "Sat\u0131n Alma\\nBa\u015Far\u0131l\u0131!"
+    - OYNAMAK
+    - Burada daha fazla enerji edinin.
+    - 'Yenileme tarihi:'
+    - "\xD6zg\xFCr"
+    - "Mevcut ad\u0131: {0}"
+    - "Ad\u0131n\u0131z\u0131 girin..."
+    - "3-20 karakter, \xF6zel karakter yok"
+    - "De\u011Fi\u015Ftirmek"
+    - 
+    - "Nas\u0131l Oynan\u0131r"
+    - "Elmas toplamak i\xE7in enerji kullan\u0131n."
+    - "Kumbaray\u0131 a\xE7mak i\xE7in en az 132 elmas biriktirin."
+    - "Daha b\xFCy\xFCk indirimlerden yararlanmak i\xE7in elmas toplamaya devam edin!"
+    - "V\u0130DEO BONUSLARI"
+    - "SEV\u0130YE GE\xC7\u0130\u015E\u0130"
+    - "Etkinle\u015Ftir"
+    - "Kilidini a\xE7"
+    - "Pi\u015Firme Ad\u0131mlar\u0131"
+    - "Malzemeleri do\u011Fru cihaza s\xFCr\xFCkleyin."
+    - "Pi\u015Firmeye ba\u015Flamak i\xE7in butona dokunun."
+    - "Pi\u015Firme i\u015Flemi tamamland\u0131ktan sonra \xFCr\xFCn\xFC toplamak
+      i\xE7in cihaza tekrar dokunun."
+    - "Reklamlar haz\u0131r de\u011Fil!"
+    - "Yeterli Alt\u0131n Yok"
+    - "Devam etmek i\xE7in daha fazla alt\u0131na ihtiyac\u0131n\u0131z var. \u015Eimdi
+      birka\xE7 sipari\u015F tamamlay\u0131n!"
+    - "Faydalar\u0131ndan yararlan\u0131n"
+    - "kald\u0131rmak"
+    - Yenilemek
+    - "Nas\u0131l oynan\u0131r"
+    - Bulunan Verileri Kaydet
+    - "Birden fazla kay\u0131t dosyas\u0131 bulundu. Hangisiyle devam etmek istersiniz?"
+    - Cihaz Kaydet
+    - "\xC7evrimi\xE7i Kaydet"
+    - "Bu eski kay\u0131tla devam etmek istedi\u011Finizden emin misiniz? Bu i\u015Flem
+      geri al\u0131namaz!"
+    - "Bulut ilerlemenizi cihaz kayd\u0131n\u0131zla de\u011Fi\u015Ftirmeyi onayl\u0131yor
+      musunuz? Bu i\u015Flem geri al\u0131namaz!"
+    - "G\u0130TMEK"
+    - "\xDCcretsiz \xF6d\xFCller i\xE7in videoyu izleyin!"
+    - "Reklams\u0131z her \u015Feye sahip olun!"
+    - "EN \u0130Y\u0130 TEKL\u0130F"
+    - UYARI
+    - "Hesap verileriniz {0} adresindeki di\u011Fer cihazlarla senkronize ediliyor.
+      Veri kayb\u0131n\u0131 \xF6nlemek i\xE7in l\xFCtfen oyundan \xE7\u0131k\u0131n
+      ve buraya giri\u015F yapmadan \xF6nce di\u011Fer cihazlar\u0131n\u0131zdan
+      \xE7\u0131k\u0131\u015F yapt\u0131\u011F\u0131n\u0131zdan emin olun. Birden
+      fazla cihaz\u0131 ayn\u0131 anda kas\u0131tl\u0131 olarak kullanman\u0131z
+      durumunda hesap kurtarma deste\u011Fi sa\u011Flam\u0131yoruz. \xC7\u0131kmak
+      m\u0131 istiyorsunuz?"
+    - "Buluttan veri al\u0131p geri y\xFCklemek i\xE7in giri\u015F yapmak ister misiniz?"
+    - Onaylamak
+    - "Baloncuk \xF6\u011Fesini kald\u0131racaks\u0131n\u0131z. Bu i\u015Flem geri
+      al\u0131namaz!"
+    - "Yenileme Tamamland\u0131!"
+    - "Hemen Ba\u015Flay\u0131n!"
+    - atlamak
+    - Veriler senkronize ediliyor...
+    - "Veri senkronizasyonu ba\u015Far\u0131yla tamamland\u0131!"
+    - "Veri senkronizasyonu ba\u015Far\u0131s\u0131z oldu!"
+    - "Bunu \xFCretmek i\xE7in kullan\u0131n."
+    - 
+    - 
+    - 
+    - "\u0130ndiriliyor"
+    - "Bir sand\u0131k zaten a\xE7\u0131l\u0131yor."
+    - Yeni
+    - "Y\xFCkleniyor..."
+    - Yeni Restoranlar
+    - "Ma\u011Fazaya git"
+    - "Y\xFCkseltme gerekiyor"
+    - "\u0130sim bo\u015F b\u0131rak\u0131lamaz."
+    - "Daha fazla Enerji ve Elmas kazan\u0131n!"
+    - "Birle\u015Ftirmeden \xF6nce pi\u015Firmeyi bitirelim!"
+    - "\u015Earj i\u015Flemi"
+    - Stok dolu.
+    - "Kimlik Kopyaland\u0131"
+    - Seviye Atla
+    - "Elmas toplamak i\xE7in enerji kullan\u0131n. Kumbaray\u0131 indirimli fiyata
+      a\xE7mak i\xE7in en az {0} elmas biriktirin!"
+    - Tebrikler!
+    - "Hen\xFCz kimse buradan alaca\u011F\u0131n\u0131z \xFCr\xFCnlerden sipari\u015F
+      vermedi. Yine de t\u0131klamak istedi\u011Finizden emin misiniz?"

@@ -1,0 +1,1362 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: item
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - 700301_name
+    - 700302_name
+    - 700303_name
+    - 700304_name
+    - 700305_name
+    - 700306_name
+    - 700307_name
+    - 700308_name
+    - 700309_name
+    - 700310_name
+    - 700201_name
+    - 700202_name
+    - 700203_name
+    - 700204_name
+    - 700205_name
+    - 700206_name
+    - 700207_name
+    - 700208_name
+    - 700209_name
+    - 700210_name
+    - 700101_name
+    - 700102_name
+    - 700103_name
+    - 700104_name
+    - 700105_name
+    - 700106_name
+    - 700107_name
+    - 700108_name
+    - 700109_name
+    - 700110_name
+    - 700111_name
+    - 700112_name
+    - 700401_name
+    - 700402_name
+    - 700403_name
+    - 700404_name
+    - 700405_name
+    - 700406_name
+    - 700501_name
+    - 700502_name
+    - 700503_name
+    - 700504_name
+    - 700505_name
+    - 700506_name
+    - 700507_name
+    - 700508_name
+    - 700509_name
+    - 700510_name
+    - 700511_name
+    - 700512_name
+    - 700601_name
+    - 700602_name
+    - 700603_name
+    - 700604_name
+    - 700605_name
+    - 700606_name
+    - 700607_name
+    - 700608_name
+    - 700701_name
+    - 700702_name
+    - 700703_name
+    - 700704_name
+    - 700705_name
+    - 700706_name
+    - 700707_name
+    - 700801_name
+    - 700802_name
+    - 700803_name
+    - 700804_name
+    - 700805_name
+    - 700806_name
+    - 700807_name
+    - 700901_name
+    - 700902_name
+    - 700903_name
+    - 700904_name
+    - 700905_name
+    - 700906_name
+    - 700907_name
+    - 700908_name
+    - 700909_name
+    - 700910_name
+    - 700911_name
+    - 700912_name
+    - 701001_name
+    - 701002_name
+    - 701003_name
+    - 701004_name
+    - 701005_name
+    - 701006_name
+    - 701007_name
+    - 701008_name
+    - 701009_name
+    - 701010_name
+    - 701011_name
+    - 701101_name
+    - 701102_name
+    - 701103_name
+    - 701104_name
+    - 701105_name
+    - 701106_name
+    - 701107_name
+    - 701108_name
+    - 701109_name
+    - 701110_name
+    - 701111_name
+    - 701112_name
+    - 701201_name
+    - 701202_name
+    - 701203_name
+    - 701204_name
+    - 701205_name
+    - 701206_name
+    - 701207_name
+    - 701208_name
+    - 701209_name
+    - 701210_name
+    - 701211_name
+    - 701212_name
+    - 701301_name
+    - 701302_name
+    - 701303_name
+    - 701304_name
+    - 701305_name
+    - 701306_name
+    - 701307_name
+    - 701308_name
+    - 701309_name
+    - 701310_name
+    - 701311_name
+    - 701312_name
+    - 701401_name
+    - 701402_name
+    - 701403_name
+    - 701404_name
+    - 701405_name
+    - 701406_name
+    - 701407_name
+    - 701408_name
+    - 701409_name
+    - 701410_name
+    - 701411_name
+    - 100101_name
+    - 100102_name
+    - 100103_name
+    - 100104_name
+    - 100105_name
+    - 100106_name
+    - 100107_name
+    - 100108_name
+    - 100109_name
+    - 100110_name
+    - 100201_name
+    - 100202_name
+    - 100203_name
+    - 100204_name
+    - 100205_name
+    - 100206_name
+    - 100207_name
+    - 100208_name
+    - 100209_name
+    - 100210_name
+    - 100301_name
+    - 100302_name
+    - 100303_name
+    - 100304_name
+    - 100305_name
+    - 100306_name
+    - 100307_name
+    - 100308_name
+    - 100309_name
+    - 100310_name
+    - 100401_name
+    - 100402_name
+    - 100403_name
+    - 100404_name
+    - 100405_name
+    - 100406_name
+    - 100407_name
+    - 100408_name
+    - 100409_name
+    - 100410_name
+    - 100501_name
+    - 100502_name
+    - 100503_name
+    - 100504_name
+    - 100505_name
+    - 100506_name
+    - 100507_name
+    - 100508_name
+    - 100509_name
+    - 100510_name
+    - 200101_name
+    - 200102_name
+    - 200103_name
+    - 200104_name
+    - 200105_name
+    - 200106_name
+    - 200107_name
+    - 200108_name
+    - 200109_name
+    - 200110_name
+    - 200201_name
+    - 200202_name
+    - 200203_name
+    - 200204_name
+    - 200205_name
+    - 200206_name
+    - 200207_name
+    - 200208_name
+    - 200209_name
+    - 200210_name
+    - 200301_name
+    - 200302_name
+    - 200303_name
+    - 200304_name
+    - 200305_name
+    - 200306_name
+    - 200307_name
+    - 200308_name
+    - 200309_name
+    - 200310_name
+    - 200401_name
+    - 200402_name
+    - 200403_name
+    - 200404_name
+    - 200405_name
+    - 200406_name
+    - 200407_name
+    - 200408_name
+    - 200409_name
+    - 200410_name
+    - 200501_name
+    - 200502_name
+    - 200503_name
+    - 200504_name
+    - 200505_name
+    - 200506_name
+    - 200507_name
+    - 200508_name
+    - 200509_name
+    - 200510_name
+    - 300101_name
+    - 300102_name
+    - 300103_name
+    - 300104_name
+    - 300105_name
+    - 300201_name
+    - 300202_name
+    - 300203_name
+    - 300204_name
+    - 300205_name
+    - 300301_name
+    - 300302_name
+    - 300303_name
+    - 300304_name
+    - 300305_name
+    - 400101_name
+    - 400102_name
+    - 400103_name
+    - 400104_name
+    - 400105_name
+    - 400106_name
+    - 400107_name
+    - 400108_name
+    - 400109_name
+    - 400201_name
+    - 400202_name
+    - 400203_name
+    - 400204_name
+    - 400205_name
+    - 400206_name
+    - 400207_name
+    - 400208_name
+    - 400209_name
+    - 400210_name
+    - 400211_name
+    - 400212_name
+    - 400213_name
+    - 400214_name
+    - 400215_name
+    - 400216_name
+    - 400301_name
+    - 400302_name
+    - 400303_name
+    - 400304_name
+    - 400305_name
+    - 400401_name
+    - 400402_name
+    - 400403_name
+    - 400404_name
+    - 400405_name
+    - 400406_name
+    - 400407_name
+    - 400408_name
+    - 400409_name
+    - 400410_name
+    - 400411_name
+    - 400412_name
+    - 400413_name
+    - 400414_name
+    - 400415_name
+    - 400416_name
+    - 400417_name
+    - 400418_name
+    - 400419_name
+    - 400420_name
+    - 400421_name
+    - 400422_name
+    - 400423_name
+    - 400424_name
+    - 400425_name
+    - 400426_name
+    - 400501_name
+    - 400502_name
+    - 400503_name
+    - 400504_name
+    - 400505_name
+    - 400506_name
+    - 400507_name
+    - 400508_name
+    - 400509_name
+    - 400510_name
+    - 400511_name
+    - 400601_name
+    - 400602_name
+    - 400603_name
+    - 400604_name
+    - 400605_name
+    - 400606_name
+    - 400607_name
+    - 400608_name
+    - 400609_name
+    - 400701_name
+    - 400702_name
+    - 400703_name
+    - 400704_name
+    - 400705_name
+    - 400706_name
+    - 400801_name
+    - 500101_name
+    - 500102_name
+    - 500103_name
+    - 500201_name
+    - 500202_name
+    - 500203_name
+    - 500204_name
+    - 500205_name
+    - 500206_name
+    - 500207_name
+    - 500208_name
+    - 500301_name
+    - 500302_name
+    - 500303_name
+    - 500304_name
+    - 500401_name
+    - 500501_name
+    - 500601_name
+    - 500602_name
+    - 500603_name
+    - 500701_name
+    - 500702_name
+    - 500703_name
+    - 500801_name
+    - 500802_name
+    - 500803_name
+    - 500901_name
+    - 500902_name
+    - 500903_name
+    - 500904_name
+    - 500905_name
+    - 501001_name
+    - 501101_name
+    - 501102_name
+    - 501103_name
+    - 501104_name
+    - 501105_name
+    - 501106_name
+    - 501107_name
+    - 501108_name
+    - 600101_name
+    - 600201_name
+    - 600301_name
+    - 600401_name
+    - 600501_name
+    - 600601_name
+    - 600701_name
+    - 600801_name
+    - 600901_name
+    - 601001_name
+    - 601101_name
+    - 601201_name
+    - 601301_name
+    - tools_des
+    - generator_des
+    - recipes_des
+    - item_des
+    - item_max_des
+    - expand_des
+    - merge_des
+    - currency_des
+    - tool_tap_to_collect_des
+    - generator_auto_spawn_des
+    - generator_cooldown_des
+    - tool_done_des
+    - item_flush_gift_des
+    - item_choice_chest_des
+    - bowl_des
+    - sealed
+    - item_resource_6
+    - resource_name_6
+    - bubble_des
+    - 5011_501101_des
+    - 5011_501102_des
+    - 5011_501103_des
+    - 5011_501104_des
+    - 5011_501105_des
+    - 5011_501106_des
+    - 5011_501107_des
+    - 5011_501108_des
+    - 5002_500201_des
+    - 5002_500202_des
+    - 5002_500203_des
+    - 5002_500204_des
+    - 5002_500205_des
+    - 5002_500206_des
+    - 5002_500207_des
+    - 5002_500208_des
+    - 5003_500301_des
+    - 5003_500302_des
+    - 5003_500303_des
+    - 5003_500304_des
+    - 5004_500401_des
+    - 5005_500501_des
+    - 5006_500601_des
+    - 5006_500602_des
+    - 5006_500603_des
+    - 5007_500701_des
+    - 5007_500702_des
+    - 5007_500703_des
+    - 5008_500801_des
+    - 5008_500802_des
+    - 5008_500803_des
+    - 5009_500901_des
+    - 5009_500902_des
+    - 5009_500903_des
+    - 5009_500904_des
+    - 5009_500905_des
+    - 5010_501001_des
+    - 5001_500101_des
+    - 5001_500102_des
+    - 5001_500103_des
+    - 3001_300101_des_screen_info
+    - 3001_300102_des_screen_info
+    - 3001_300103_des_screen_info
+    - 3001_300104_des_screen_info
+    - 3001_300105_des_screen_info
+    - 3002_300201_des_screen_info
+    - 3002_300202_des_screen_info
+    - 3002_300203_des_screen_info
+    - 3002_300204_des_screen_info
+    - 3002_300205_des_screen_info
+    - 3003_300301_des_screen_info
+    - 3003_300302_des_screen_info
+    - 3003_300303_des_screen_info
+    - 3003_300304_des_screen_info
+    - 3003_300305_des_screen_info
+    - 5011_501101_des_screen_info
+    - 5011_501102_des_screen_info
+    - 5011_501103_des_screen_info
+    - 5011_501104_des_screen_info
+    - 5011_501105_des_screen_info
+    - 5011_501106_des_screen_info
+    - 5011_501107_des_screen_info
+    - 5011_501108_des_screen_info
+    - 5002_500201_des_screen_info
+    - 5002_500202_des_screen_info
+    - 5002_500203_des_screen_info
+    - 5002_500204_des_screen_info
+    - 5002_500205_des_screen_info
+    - 5002_500206_des_screen_info
+    - 5002_500207_des_screen_info
+    - 5002_500208_des_screen_info
+    - 5003_500301_des_screen_info
+    - 5003_500302_des_screen_info
+    - 5003_500303_des_screen_info
+    - 5003_500304_des_screen_info
+    - 5004_500401_des_screen_info
+    - 5005_500501_des_screen_info
+    - 5006_500601_des_screen_info
+    - 5006_500602_des_screen_info
+    - 5006_500603_des_screen_info
+    - 5007_500701_des_screen_info
+    - 5007_500702_des_screen_info
+    - 5007_500703_des_screen_info
+    - 5008_500801_des_screen_info
+    - 5008_500802_des_screen_info
+    - 5008_500803_des_screen_info
+    - 5009_500901_des_screen_info
+    - 5009_500902_des_screen_info
+    - 5009_500903_des_screen_info
+    - 5009_500904_des_screen_info
+    - 5009_500905_des_screen_info
+    - 5010_501001_des_screen_info
+    - 5001_500101_des_screen_info
+    - 5001_500102_des_screen_info
+    - 5001_500103_des_screen_info
+    - merge_item_types_1001
+    - merge_item_types_1002
+    - merge_item_types_1003
+    - merge_item_types_1004
+    - merge_item_types_1005
+    - merge_item_types_1006
+    - merge_item_types_1007
+    - merge_item_types_2001
+    - merge_item_types_2002
+    - merge_item_types_2003
+    - merge_item_types_2004
+    - merge_item_types_2005
+    - merge_item_types_3001
+    - merge_item_types_3002
+    - merge_item_types_3003
+    - merge_item_types_4001
+    - merge_item_types_4002
+    - merge_item_types_4003
+    - merge_item_types_4004
+    - merge_item_types_4005
+    - merge_item_types_4006
+    - merge_item_types_4007
+    - merge_item_types_4008
+    - merge_item_types_5001
+    - merge_item_types_5002
+    - merge_item_types_5003
+    - merge_item_types_5004
+    - merge_item_types_5005
+    - merge_item_types_5006
+    - merge_item_types_5007
+    - merge_item_types_5008
+    - merge_item_types_5009
+    - merge_item_types_5010
+    - merge_item_types_5011
+    - merge_item_types_6001
+    - merge_item_types_6002
+    - merge_item_types_6003
+    - merge_item_types_6004
+    - merge_item_types_6005
+    - merge_item_types_6006
+    - merge_item_types_6007
+    - merge_item_types_6008
+    - merge_item_types_6009
+    - merge_item_types_6011
+    - merge_item_types_6012
+    - merge_item_types_6013
+    - merge_item_types_6014
+    - merge_item_types_7001
+    - merge_item_types_7002
+    - merge_item_types_7003
+    - merge_item_types_7004
+    - merge_item_types_7005
+    - merge_item_types_7006
+    - merge_item_types_7007
+    - merge_item_types_7008
+    - merge_item_types_7009
+    - merge_item_types_7010
+    - merge_item_types_7011
+    - merge_item_types_7012
+    - merge_item_types_7013
+    - merge_item_types_7014
+    - 5011_boost
+    - 5002_boost
+    - 5003_boost
+    - 5004_boost
+    - 5005_boost
+    - 5006_boost
+    - 5007_boost
+    - 5008_boost
+    - 5009_boost
+    - 5010_boost
+    - 5001_boost
+    - des_recipes_done
+    values:
+    - "\u0110\xE1 vi\xEAn"
+    - "Chai s\u1EEFa"
+    - "S\u1EEFa chua"
+    - "Kem t\u01B0\u01A1i"
+    - "Ph\xF4 mai Cheddar"
+    - "B\u01A1"
+    - "Ph\xF4 mai Mozzarella"
+    - "Ph\xF4 mai Brie"
+    - 
+    - 
+    - "C\u1ED1c n\u01B0\u1EDBc l\u1ECDc"
+    - "Soda v\u1ECB cam chanh"
+    - "Tr\xE0 chanh \u0111\xF3ng chai"
+    - "N\u01B0\u1EDBc Soda (kh\xF4ng v\u1ECB)"
+    - Soda chanh
+    - "Cola thanh ng\u1ECDt"
+    - Soda Cam
+    - "Cola truy\u1EC1n th\u1ED1ng"
+    - 
+    - 
+    - "H\u1EA1t c\xE0 ph\xEA"
+    - "C\xE0 ph\xEA xay"
+    - "C\u1ED1c c\xE0 ph\xEA"
+    - "C\xE0 ph\xEA \u0111\xE1"
+    - "C\xE0 ph\xEA mang \u0111i"
+    - "C\xE0 ph\xEA \u0111\xE1 mang \u0111i"
+    - "C\xE0 ph\xEA \u1EE7 l\u1EA1nh"
+    - "C\xE0 ph\xEA pha th\u1EE7 c\xF4ng"
+    - 
+    - 
+    - 
+    - 
+    - "Chai th\u1EE7y tinh"
+    - "B\xE1t th\u1EE7y tinh"
+    - "Ly th\u1EE7y tinh"
+    - "\u0110\u0129a pha l\xEA"
+    - "B\xECnh hoa pha l\xEA"
+    - "Khay \u0111\u1EF1ng b\xE1nh pha l\xEA"
+    - "Qu\u1EA3 vi\u1EC7t qu\u1EA5t"
+    - "Qu\u1EA3 d\xE2u t\xE2y"
+    - "Qu\u1EA3 cam"
+    - "Qu\u1EA3 t\xE1o"
+    - "Qu\u1EA3 chu\u1ED1i"
+    - "Qu\u1EA3 d\u1EEBa"
+    - "Qu\u1EA3 chanh"
+    - "Qu\u1EA3 chanh leo"
+    - 
+    - 
+    - 
+    - 
+    - "M\xEDa"
+    - "\u0110\u01B0\u1EDDng tr\u1EAFng"
+    - "\u0110\u01B0\u1EDDng n\xE2u"
+    - Caramel
+    - "M\u1EADt ong"
+    - "K\u1EB9o"
+    - Marshmallow
+    - "Vi\xEAn kem"
+    - "N\u01B0\u1EDBc d\u1EEBa"
+    - "S\u1EEFa d\u1EEBa"
+    - "Th\u1EA1ch d\u1EEBa"
+    - "B\xE1nh pudding d\u1EEBa"
+    - "Soda d\u1EEBa"
+    - "K\u1EB9o d\u1EEBa"
+    - "B\xE1nh pudding d\u1EEBa"
+    - "V\u1ECF d\u1EEBa"
+    - "D\u0129a b\u1EB1ng v\u1ECF d\u1EEBa"
+    - "Mu\u1ED7ng b\u1EB1ng v\u1ECF d\u1EEBa"
+    - "C\u1ED1c b\u1EB1ng v\u1ECF d\u1EEBa"
+    - "\u0110\u0129a b\u1EB1ng v\u1ECF d\u1EEBa"
+    - "T\xF4 b\u1EB1ng v\u1ECF d\u1EEBa"
+    - "\u1EA4m b\u1EB1ng v\u1ECF d\u1EEBa"
+    - "Th\u1ECBt xay"
+    - "X\xFAc x\xEDch t\u01B0\u01A1i"
+    - "Th\u1ECBt ngu\u1ED9i"
+    - "Th\u1ECBt ba ch\u1EC9"
+    - "Ch\xE2n gi\xF2 heo"
+    - "S\u01B0\u1EDDn heo"
+    - "Th\u0103n b\xF2"
+    - 
+    - 
+    - 
+    - 
+    - 
+    - "Tr\u1EE9ng g\xE0"
+    - "\u1EE8c g\xE0"
+    - "C\xE1nh g\xE0"
+    - "\u0110\xF9i t\u1ECFi g\xE0"
+    - "G\xE0 nguy\xEAn con"
+    - "\u1EE8c v\u1ECBt"
+    - "V\u1ECBt nguy\xEAn con"
+    - 
+    - 
+    - 
+    - 
+    - "Qu\u1EA3 d\u01B0a chu\u1ED9t"
+    - "Qu\u1EA3 c\xE0 chua"
+    - "C\u1EE7 h\xE0nh t\xE2y"
+    - "C\u1EE7 c\xE0 r\u1ED1t"
+    - "Qu\u1EA3 \u1EDBt chu\xF4ng"
+    - "C\u1EE7 khoai t\xE2y"
+    - "Qu\u1EA3 c\xE0 t\xEDm"
+    - "M\u0103ng t\xE2y"
+    - 
+    - 
+    - 
+    - 
+    - "Rau m\u1EA7m"
+    - "Rau x\xE0 l\xE1ch"
+    - "Rau c\u1EA3i kale"
+    - "B\u1EAFp c\u1EA3i xanh"
+    - "B\u1EAFp c\u1EA3i t\xEDm"
+    - "S\xFAp l\u01A1 xanh"
+    - "S\xFAp l\u01A1 tr\u1EAFng"
+    - "Rau ch\xE2n v\u1ECBt"
+    - 
+    - 
+    - 
+    - 
+    - "C\xE1 c\u01A1m"
+    - "C\xE1 thu"
+    - "C\xE1 r\xF4 phi"
+    - "C\xE1 tr\xE1p"
+    - "C\xE1 tuy\u1EBFt"
+    - "C\xE1 b\u01A1n"
+    - "C\xE1 h\u1ED3i"
+    - "C\xE1 ch\u1EBDm"
+    - 
+    - 
+    - 
+    - 
+    - "Ngh\xEAu"
+    - "V\u1EB9m"
+    - "H\xE0u"
+    - "M\u1EF1c"
+    - "T\xF4m"
+    - Cua
+    - "B\u1EA1ch tu\u1ED9c"
+    - "S\xF2 \u0111i\u1EC7p"
+    - 
+    - 
+    - 
+    - "M\xE1y t\u1EA1o n\u01B0\u1EDBc u\u1ED1ng"
+    - "M\xE1y t\u1EA1o n\u01B0\u1EDBc u\u1ED1ng"
+    - "M\xE1y t\u1EA1o n\u01B0\u1EDBc u\u1ED1ng"
+    - "M\xE1y t\u1EA1o n\u01B0\u1EDBc u\u1ED1ng"
+    - "M\xE1y t\u1EA1o n\u01B0\u1EDBc u\u1ED1ng"
+    - "M\xE1y t\u1EA1o n\u01B0\u1EDBc u\u1ED1ng"
+    - "M\xE1y t\u1EA1o n\u01B0\u1EDBc u\u1ED1ng"
+    - "M\xE1y t\u1EA1o n\u01B0\u1EDBc u\u1ED1ng"
+    - "M\xE1y t\u1EA1o n\u01B0\u1EDBc u\u1ED1ng"
+    - "M\xE1y t\u1EA1o n\u01B0\u1EDBc u\u1ED1ng"
+    - "M\xE1y t\u1EA1o qu\u1EA3 v\xE0 \u0111\u01B0\u1EDDng"
+    - "M\xE1y t\u1EA1o qu\u1EA3 v\xE0 \u0111\u01B0\u1EDDng"
+    - "M\xE1y t\u1EA1o qu\u1EA3 v\xE0 \u0111\u01B0\u1EDDng"
+    - "M\xE1y t\u1EA1o qu\u1EA3 v\xE0 \u0111\u01B0\u1EDDng"
+    - "M\xE1y t\u1EA1o qu\u1EA3 v\xE0 \u0111\u01B0\u1EDDng"
+    - "M\xE1y t\u1EA1o qu\u1EA3 v\xE0 \u0111\u01B0\u1EDDng"
+    - "M\xE1y t\u1EA1o qu\u1EA3 v\xE0 \u0111\u01B0\u1EDDng"
+    - "M\xE1y t\u1EA1o qu\u1EA3 v\xE0 \u0111\u01B0\u1EDDng"
+    - "M\xE1y t\u1EA1o qu\u1EA3 v\xE0 \u0111\u01B0\u1EDDng"
+    - "M\xE1y t\u1EA1o qu\u1EA3 v\xE0 \u0111\u01B0\u1EDDng"
+    - "M\xE1y t\u1EA1o protein"
+    - "M\xE1y t\u1EA1o protein"
+    - "M\xE1y t\u1EA1o protein"
+    - "M\xE1y t\u1EA1o protein"
+    - "M\xE1y t\u1EA1o protein"
+    - "M\xE1y t\u1EA1o protein"
+    - "M\xE1y t\u1EA1o protein"
+    - "M\xE1y t\u1EA1o protein"
+    - "M\xE1y t\u1EA1o protein"
+    - "M\xE1y t\u1EA1o protein"
+    - "M\xE1y t\u1EA1o rau c\u1EE7"
+    - "M\xE1y t\u1EA1o rau c\u1EE7"
+    - "M\xE1y t\u1EA1o rau c\u1EE7"
+    - "M\xE1y t\u1EA1o rau c\u1EE7"
+    - "M\xE1y t\u1EA1o rau c\u1EE7"
+    - "M\xE1y t\u1EA1o rau c\u1EE7"
+    - "M\xE1y t\u1EA1o rau c\u1EE7"
+    - "M\xE1y t\u1EA1o rau c\u1EE7"
+    - "M\xE1y t\u1EA1o rau c\u1EE7"
+    - "M\xE1y t\u1EA1o rau c\u1EE7"
+    - "M\xE1y t\u1EA1o h\u1EA3i s\u1EA3n"
+    - "M\xE1y t\u1EA1o h\u1EA3i s\u1EA3n"
+    - "M\xE1y t\u1EA1o h\u1EA3i s\u1EA3n"
+    - "M\xE1y t\u1EA1o h\u1EA3i s\u1EA3n"
+    - "M\xE1y t\u1EA1o h\u1EA3i s\u1EA3n"
+    - "M\xE1y t\u1EA1o h\u1EA3i s\u1EA3n"
+    - "M\xE1y t\u1EA1o h\u1EA3i s\u1EA3n"
+    - "M\xE1y t\u1EA1o h\u1EA3i s\u1EA3n"
+    - "M\xE1y t\u1EA1o h\u1EA3i s\u1EA3n"
+    - "M\xE1y t\u1EA1o h\u1EA3i s\u1EA3n"
+    - "M\xE1y \xE9p tr\xE1i c\xE2y"
+    - "M\xE1y \xE9p tr\xE1i c\xE2y"
+    - "M\xE1y \xE9p tr\xE1i c\xE2y"
+    - "M\xE1y \xE9p tr\xE1i c\xE2y"
+    - "M\xE1y \xE9p tr\xE1i c\xE2y"
+    - "M\xE1y \xE9p tr\xE1i c\xE2y"
+    - "M\xE1y \xE9p tr\xE1i c\xE2y"
+    - "M\xE1y \xE9p tr\xE1i c\xE2y"
+    - "M\xE1y \xE9p tr\xE1i c\xE2y"
+    - "M\xE1y \xE9p tr\xE1i c\xE2y"
+    - "B\xE0n b\u1EBFp ch\u1EBF bi\u1EBFn"
+    - "B\xE0n b\u1EBFp ch\u1EBF bi\u1EBFn"
+    - "B\xE0n b\u1EBFp ch\u1EBF bi\u1EBFn"
+    - "B\xE0n b\u1EBFp ch\u1EBF bi\u1EBFn"
+    - "B\xE0n b\u1EBFp ch\u1EBF bi\u1EBFn"
+    - "B\xE0n b\u1EBFp ch\u1EBF bi\u1EBFn"
+    - "B\xE0n b\u1EBFp ch\u1EBF bi\u1EBFn"
+    - "B\xE0n b\u1EBFp ch\u1EBF bi\u1EBFn"
+    - "B\xE0n b\u1EBFp ch\u1EBF bi\u1EBFn"
+    - "B\xE0n b\u1EBFp ch\u1EBF bi\u1EBFn"
+    - "B\u1EBFp n\u01B0\u1EDBng"
+    - "B\u1EBFp n\u01B0\u1EDBng"
+    - "B\u1EBFp n\u01B0\u1EDBng"
+    - "B\u1EBFp n\u01B0\u1EDBng"
+    - "B\u1EBFp n\u01B0\u1EDBng"
+    - "B\u1EBFp n\u01B0\u1EDBng"
+    - "B\u1EBFp n\u01B0\u1EDBng"
+    - "B\u1EBFp n\u01B0\u1EDBng"
+    - "B\u1EBFp n\u01B0\u1EDBng"
+    - "B\u1EBFp n\u01B0\u1EDBng"
+    - "Ch\u1EA3o"
+    - "Ch\u1EA3o"
+    - "Ch\u1EA3o"
+    - "Ch\u1EA3o"
+    - "Ch\u1EA3o"
+    - "Ch\u1EA3o"
+    - "Ch\u1EA3o"
+    - "Ch\u1EA3o"
+    - "Ch\u1EA3o"
+    - "Ch\u1EA3o"
+    - "L\xF2 n\u01B0\u1EDBng"
+    - "L\xF2 n\u01B0\u1EDBng"
+    - "L\xF2 n\u01B0\u1EDBng"
+    - "L\xF2 n\u01B0\u1EDBng"
+    - "L\xF2 n\u01B0\u1EDBng"
+    - "L\xF2 n\u01B0\u1EDBng"
+    - "L\xF2 n\u01B0\u1EDBng"
+    - "L\xF2 n\u01B0\u1EDBng"
+    - "L\xF2 n\u01B0\u1EDBng"
+    - "L\xF2 n\u01B0\u1EDBng"
+    - Gold
+    - Gold
+    - Gold
+    - Gold
+    - Gold
+    - "N\u0103ng l\u01B0\u1EE3ng"
+    - "N\u0103ng l\u01B0\u1EE3ng"
+    - "N\u0103ng l\u01B0\u1EE3ng"
+    - "N\u0103ng l\u01B0\u1EE3ng"
+    - "N\u0103ng l\u01B0\u1EE3ng"
+    - "Kim c\u01B0\u01A1ng"
+    - "Kim c\u01B0\u01A1ng"
+    - "Kim c\u01B0\u01A1ng"
+    - "Kim c\u01B0\u01A1ng"
+    - "Kim c\u01B0\u01A1ng"
+    - "M\u1EE9t vi\u1EC7t qu\u1EA5t"
+    - "M\u1EE9t d\xE2u t\xE2y"
+    - "M\u1EE9t cam"
+    - "M\u1EE9t t\xE1o"
+    - "S\u1EEFa chua d\xE2u t\xE2y vi\u1EC7t qu\u1EA5t"
+    - "S\u1EEFa chua chu\u1ED1i d\xE2u t\xE2y"
+    - "Sinh t\u1ED1 xo\xE0i Sunrise"
+    - "S\u1EEFa chua h\u1ED7n h\u1EE3p tr\xE1i c\xE2y"
+    - "M\u1EE9t chanh"
+    - "N\u01B0\u1EDBc \xE9p vi\u1EC7t qu\u1EA5t"
+    - "N\u01B0\u1EDBc \xE9p d\xE2u t\xE2y"
+    - "N\u01B0\u1EDBc \xE9p cam"
+    - "N\u01B0\u1EDBc \xE9p t\xE1o"
+    - "N\u01B0\u1EDBc \xE9p d\u1EE9a"
+    - "N\u01B0\u1EDBc \xE9p d\u01B0a h\u1EA5u"
+    - "N\u01B0\u1EDBc \xE9p vi\u1EC7t qu\u1EA5t chanh"
+    - "N\u01B0\u1EDBc \xE9p cam t\xE1o"
+    - "N\u01B0\u1EDBc \xE9p n\u0103ng l\u01B0\u1EE3ng t\xEDm"
+    - "N\u01B0\u1EDBc \xE9p rau bina, t\xE1o, d\u1EE9a"
+    - "N\u01B0\u1EDBc \xE9p Detox"
+    - "N\u01B0\u1EDBc \xE9p t\u0103ng \u0111\u1EC1 kh\xE1ng"
+    - "N\u01B0\u1EDBc \xE9p c\xE0 r\u1ED1t t\xE1o"
+    - "N\u01B0\u1EDBc \xE9p t\xE1o, cam & chanh"
+    - "N\u01B0\u1EDBc \xE9p hoa qu\u1EA3 nhi\u1EC7t \u0111\u1EDBi"
+    - "N\u01B0\u1EDBc \xE9p chanh"
+    - Latte
+    - Caramel Macchiato
+    - Frappe
+    - Iced Coffee Cream
+    - Caramel Frappe
+    - "X\xFAc x\xEDch n\u01B0\u1EDBng"
+    - "Gi\u0103m b\xF4ng n\u01B0\u1EDBng"
+    - "Th\u1ECBt ba ch\u1EC9 n\u01B0\u1EDBng"
+    - "Ch\xE2n gi\xF2 heo n\u01B0\u1EDBng"
+    - "S\u01B0\u1EDDn heo n\u01B0\u1EDBng"
+    - "S\u01B0\u1EDDn b\xF2 n\u01B0\u1EDBng"
+    - "B\xEDt t\u1EBFt b\xF2 & Khoai t\xE2y"
+    - "C\xE1nh g\xE0 n\u01B0\u1EDBng"
+    - "G\xE0 n\u01B0\u1EDBng"
+    - "\u1EE8c g\xE0 n\u01B0\u1EDBng"
+    - "\u0110\xF9i t\u1ECFi g\xE0 n\u01B0\u1EDBng"
+    - "H\xE0nh t\xE2y \u0111\u1ECF & \u1EDAt chu\xF4ng n\u01B0\u1EDBng"
+    - "Khoai t\xE2y n\u01B0\u1EDBng ph\xF4 mai"
+    - "S\xFAp l\u01A1 tr\u1EAFng n\u01B0\u1EDBng"
+    - "C\xE0 t\xEDm n\u01B0\u1EDBng"
+    - "M\u1EF1c n\u01B0\u1EDBng"
+    - "T\xF4m n\u01B0\u1EDBng"
+    - "B\u1EA1ch tu\u1ED9c n\u01B0\u1EDBng"
+    - "C\xE1 tr\xE1p n\u01B0\u1EDBng"
+    - "\u1EE8c g\xE0 & \u1EDAt chu\xF4ng n\u01B0\u1EDBng"
+    - "C\xE1 thu n\u01B0\u1EDBng"
+    - "V\u1ECBt n\u01B0\u1EDBng BBQ"
+    - "Ng\xF4 n\u01B0\u1EDBng"
+    - "M\xF3n n\u01B0\u1EDBng k\u1EBFt h\u1EE3p th\u1ECBt & h\u1EA3i s\u1EA3n"
+    - "S\xF2 \u0111i\u1EC7p n\u01B0\u1EDBng b\u01A1 chanh & m\u0103ng t\xE2y"
+    - "\u0110\xF9i g\xE0 t\xE2y n\u01B0\u1EDBng"
+    - "Tr\u1EE9ng r\xE1n"
+    - "R\u01B0\u1EE3u Tequila"
+    - "Ngh\xEAu x\xE0o"
+    - "S\xF2 \u0111i\u1EC7p k\xE8m s\xFAp l\u01A1"
+    - "S\xFAp l\u01A1 xanh x\xE0o"
+    - "M\u0103ng t\xE2y x\xE0o"
+    - "C\xE1 tuy\u1EBFt \xE1p ch\u1EA3o"
+    - "T\xF4m x\xE0o m\u0103ng t\xE2y"
+    - "Th\u1ECBt b\xF2 x\xE0o m\u0103ng t\xE2y"
+    - "C\xE1 h\u1ED3i \xE1p ch\u1EA3o"
+    - "C\xE1 tr\xE1p s\u1ED1t "
+    - "C\xE0 chua th\xE1i l\xE1t"
+    - "H\xE0nh t\xE2y th\xE1i l\xE1t"
+    - "D\u01B0a leo th\xE1i l\xE1t"
+    - "X\xE0 l\xE1ch th\xE1i"
+    - Salad Caprese
+    - "Salad t\xE1o & ph\xF4 mai xanh"
+    - "Cocktail t\xF4m"
+    - "Salad khoai t\xE2y ki\u1EC3u M\u1EF9"
+    - "Salad b\u1EAFp c\u1EA3i b\xE0o"
+    - "B\xE1nh ph\xF4 mai v\u1EE5n"
+    - "T\xE1o h\u1EA7m \u0111\u01B0\u1EDDng"
+    - "B\xE1nh t\u1EA7ng qu\u1EA3 m\u1ECDng"
+    - "Panna Cotta chay d\xE2y"
+    - "Chu\u1ED1i k\xE8m kem"
+    - "B\xE1nh kem ch\xE1y"
+    - "Ng\xF4 ph\xF4 mai"
+    - "T\u0103ng l\u01B0\u1EE3t ch\u1EA1m m\xE1y t\u1EA1o \u0111\u1ED3"
+    - "T\u0103ng l\u01B0\u1EE3t ch\u1EA1m m\xE1y t\u1EA1o \u0111\u1ED3"
+    - "T\u0103ng l\u01B0\u1EE3t ch\u1EA1m m\xE1y t\u1EA1o \u0111\u1ED3"
+    - "\u0110\u1ED3ng H\u1ED3 C\xE1t"
+    - "\u0110\u1ED3ng H\u1ED3 C\xE1t"
+    - "\u0110\u1ED3ng H\u1ED3 C\xE1t"
+    - "\u0110\u1ED3ng H\u1ED3 C\xE1t"
+    - "\u0110\u1ED3ng H\u1ED3 C\xE1t"
+    - "\u0110\u1ED3ng H\u1ED3 C\xE1t"
+    - "\u0110\u1ED3ng H\u1ED3 C\xE1t"
+    - "K\xE9o"
+    - "K\xE9o"
+    - "K\xE9o"
+    - "K\xE9o"
+    - "K\xE9o"
+    - "N\u0103ng L\u01B0\u1EE3ng V\xF4 H\u1EA1n Chu\u1EA9n"
+    - "N\u0103ng L\u01B0\u1EE3ng V\xF4 H\u1EA1n N\xE2ng C\u1EA5p"
+    - "M\xE1y \u1EA2nh Sao Ch\xE9p Xanh"
+    - "M\xE1y \u1EA2nh Sao Ch\xE9p T\xEDm"
+    - "M\xE1y \u1EA2nh Sao Ch\xE9p Cam"
+    - "\u0110\u0169a Ph\xE9p"
+    - "\u0110\u0169a Ph\xE9p"
+    - "\u0110\u0169a Ph\xE9p"
+    - "Ph\xE1o Hoa T\xEAn L\u1EEDa Xanh"
+    - "Ph\xE1o Hoa T\xEAn L\u1EEDa T\xEDm"
+    - "Ph\xE1o Hoa T\xEAn L\u1EEDa Cam"
+    - "H\u1EB9n Gi\u1EDD G\u1EA5u Raccoon"
+    - "H\u1EB9n Gi\u1EDD S\xF3c"
+    - "H\u1EB9n Gi\u1EDD Kh\u1EC9"
+    - "H\u1EB9n Gi\u1EDD Th\u1ECF"
+    - "H\u1EB9n Gi\u1EDD C\xE1o"
+    - "Th\u1EBB Hoang D\xE3"
+    - "T\u0103ng T\u1ED1c"
+    - "T\u0103ng T\u1ED1c"
+    - "T\u0103ng T\u1ED1c"
+    - "T\u0103ng T\u1ED1c"
+    - "T\u0103ng T\u1ED1c"
+    - "T\u0103ng T\u1ED1c"
+    - "T\u0103ng T\u1ED1c"
+    - "T\u0103ng T\u1ED1c"
+    - "R\u01B0\u01A1ng N\u0103ng L\u01B0\u1EE3ng"
+    - "R\u01B0\u01A1ng \u0110\u1EA7u B\u1EBFp"
+    - "R\u01B0\u01A1ng Thi\u1EBFt B\u1ECB"
+    - "R\u01B0\u01A1ng Tr\u1EE3 Th\u1EE7"
+    - "Qu\xE0 T\u1EB7ng H\xE0ng Ng\xE0y"
+    - "T\xFAi May M\u1EAFn"
+    - "H\u1ED9p May M\u1EAFn"
+    - "Qu\xE0 T\u1EB7ng"
+    - "H\u1ED9p Thi\u1EBFt B\u1ECB"
+    - "H\u1ED9p Xu"
+    - "R\u01B0\u01A1ng Ch\u1ECDn L\u1EF1a"
+    - "Qu\xE0 \u0110\u1EB7c Bi\u1EC7t"
+    - "H\u1ED9p T\u1EADp S\u1EF1"
+    - "K\xE9o c\xE1c m\xF3n \u0111\u1ED3 \u0111\u1EC3 b\u1EAFt \u0111\u1EA7u chu\u1EA9n
+      b\u1ECB m\xF3n \u0103n."
+    - "Ch\u1EA1m \u0111\u1EC3 nh\u1EADn: <color=#09bc00>{0}</color>."
+    - 
+    - "Gh\xE9p \u0111\u1EC3 t\u1EA1o: <color=#09bc00>{0}</color>."
+    - "M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3 \u0111\u1EA1t c\u1EA5p \u0111\u1ED9
+      T\u1ED0I \u0110A."
+    - "Ch\u1EA1m \u0111\u1EC3 nh\u1EADn:  <color=#09bc00>{0}</color>."
+    - "Gh\xE9p \u0111\u1EC3 t\u1EA1o c\u1EA5p \u0111\u1ED9 ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp {0}."
+    - "Ch\u1EA1m v\xE0o thi\u1EBFt b\u1ECB \u0111\u1EC3 nh\u1EADn m\xF3n \u0103n!"
+    - "T\u1EF1 \u0111\u1ED9ng t\u1EA1o ra <color=#09bc00>{0}</color>."
+    - "H\xE3y t\u0103ng t\u1ED1c n\xE0o!"
+    - "Ch\u1EA1m v\xE0o thi\u1EBFt b\u1ECB \u0111\u1EC3 thu th\u1EADp."
+    - 
+    - 
+    - "Thi\u1EBFt b\u1ECB n\xE0y ch\u1EC9 s\u1EED d\u1EE5ng \u0111\u01B0\u1EE3c m\u1ED9t
+      l\u1EA7n."
+    - "(ni\xEAm phong)"
+    - "T\u0103ng t\u1ED1c n\u1EA5u \u0103n gi\xFAp r\xFAt ng\u1EAFn th\u1EDDi gian
+      n\u1EA5u 5 gi\xE2y."
+    - "T\u0103ng t\u1ED1c n\u1EA5u \u0103n"
+    - "D\xF9ng kim c\u01B0\u01A1ng \u0111\u1EC3 nh\u1EADn m\xF3n \u0111\u1ED3 b\xEAn
+      trong."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 h\u1ED3i
+      c\u1EE7a t\u1EA5t c\u1EA3 m\xE1y t\u1EA1o tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 h\u1ED3i
+      c\u1EE7a t\u1EA5t c\u1EA3 m\xE1y t\u1EA1o tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 h\u1ED3i
+      c\u1EE7a t\u1EA5t c\u1EA3 m\xE1y t\u1EA1o tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 h\u1ED3i
+      c\u1EE7a t\u1EA5t c\u1EA3 m\xE1y t\u1EA1o tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 1 gi\u1EDD cho t\u1EA5t c\u1EA3 m\xE1y
+      t\u1EA1o \u0111\u1ED3. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 2 gi\u1EDD cho t\u1EA5t c\u1EA3 m\xE1y
+      t\u1EA1o \u0111\u1ED3. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 4 gi\u1EDD cho t\u1EA5t c\u1EA3 m\xE1y
+      t\u1EA1o \u0111\u1ED3. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 8 gi\u1EDD cho t\u1EA5t c\u1EA3 m\xE1y
+      t\u1EA1o \u0111\u1ED3. M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3 \u0111\u1EA1t
+      c\u1EA5p \u0111\u1ED9 T\u1ED0I \u0110A."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 x\u1EED
+      l\xFD c\u1EE7a t\u1EA5t c\u1EA3 thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p
+      \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 x\u1EED
+      l\xFD c\u1EE7a t\u1EA5t c\u1EA3 thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p
+      \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 x\u1EED
+      l\xFD c\u1EE7a t\u1EA5t c\u1EA3 thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p
+      \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 x\u1EED
+      l\xFD c\u1EE7a t\u1EA5t c\u1EA3 thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p
+      \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 15 ph\xFAt cho t\u1EA5t c\u1EA3 c\xE1c
+      thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p
+      ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 30 ph\xFAt cho t\u1EA5t c\u1EA3 c\xE1c
+      thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p
+      ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 45 ph\xFAt cho t\u1EA5t c\u1EA3 c\xE1c
+      thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p
+      ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 60 ph\xFAt cho t\u1EA5t c\u1EA3 c\xE1c
+      thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3
+      \u0111\u1EA1t c\u1EA5p \u0111\u1ED9 T\u1ED0I \u0110A."
+    - "\u0110\u1EA1t c\u1EA5p 4 \u0111\u1EC3 chuy\u1EC3n m\u1ED9t v\u1EADt ph\u1EA9m
+      th\xE0nh hai v\u1EADt ph\u1EA9m c\u1EA5p th\u1EA5p h\u01A1n. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 4 \u0111\u1EC3 chuy\u1EC3n m\u1ED9t v\u1EADt ph\u1EA9m
+      th\xE0nh hai v\u1EADt ph\u1EA9m c\u1EA5p th\u1EA5p h\u01A1n. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 4 \u0111\u1EC3 chuy\u1EC3n m\u1ED9t v\u1EADt ph\u1EA9m
+      th\xE0nh hai v\u1EADt ph\u1EA9m c\u1EA5p th\u1EA5p h\u01A1n. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "K\xE9o v\xE0o v\u1EADt ph\u1EA9m \u0111\u1EC3 t\u1EA1o 2 v\u1EADt ph\u1EA9m
+      c\u1EA5p th\u1EA5p h\u01A1n. M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3 \u0111\u1EA1t
+      c\u1EA5p t\u1ED1i \u0111a."
+    - "Ch\u1EA1m \u0111\u1EC3 s\u1EED d\u1EE5ng. Trong 5 ph\xFAt, b\u1EA1n c\xF3
+      th\u1EC3 l\u1EA5y c\xE1c m\xF3n \u0111\u1ED3 t\u1EEB m\xE1y t\u1EA1o m\xE0
+      kh\xF4ng t\u1ED1n n\u0103ng l\u01B0\u1EE3ng (ch\u1EC9 d\xF9ng trong Ch\u1EBF
+      \u0111\u1ED9 C\u01A1 B\u1EA3n ho\u1EB7c N\xE2ng Cao)."
+    - "Ch\u1EA1m \u0111\u1EC3 s\u1EED d\u1EE5ng. Trong 10 ph\xFAt, b\u1EA1n c\xF3
+      th\u1EC3 l\u1EA5y c\xE1c m\xF3n \u0111\u1ED3 t\u1EEB m\xE1y t\u1EA1o m\xE0
+      kh\xF4ng t\u1ED1n n\u0103ng l\u01B0\u1EE3ng (ch\u1EC9 d\xF9ng trong Ch\u1EBF
+      \u0111\u1ED9 C\u01A1 B\u1EA3n ho\u1EB7c N\xE2ng Cao)."
+    - "K\xE9o n\xF3 v\xE0o m\u1ED9t m\xF3n \u0111\u1ED3 c\u1EA5p 1-2 \u0111\u1EC3
+      s\u1EED d\u1EE5ng. C\xF3 th\u1EC3 nh\xE2n v\u1EA3n m\xF3n \u0111\u1ED3 t\u1EEB
+      m\xE1y t\u1EA1o \u0111\u1ED3. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp
+      theo"
+    - "K\xE9o n\xF3 v\xE0o m\u1ED9t m\xF3n \u0111\u1ED3 c\u1EA5p 1-3 \u0111\u1EC3
+      s\u1EED d\u1EE5ng. C\xF3 th\u1EC3 nh\xE2n v\u1EA3n m\xF3n \u0111\u1ED3 t\u1EEB
+      m\xE1y t\u1EA1o \u0111\u1ED3. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp
+      theo"
+    - "K\xE9o n\xF3 v\xE0o m\u1ED9t m\xF3n \u0111\u1ED3 c\u1EA5p 1-4 \u0111\u1EC3
+      s\u1EED d\u1EE5ng. C\xF3 th\u1EC3 nh\xE2n v\u1EA3n m\xF3n \u0111\u1ED3 t\u1EEB
+      m\xE1y t\u1EA1o \u0111\u1ED3. M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3 \u0111\u1EA1t
+      c\u1EA5p t\u1ED1i \u0111a."
+    - "Ch\u1EA1m v\xE0o n\xF3 \u0111\u1EC3 th\xEAm 3 l\u1EA7n ch\u1EA1m n\u1EEFa
+      cho m\u1ED9t m\xE1y t\u1EA1o \u0111\u1ED3 ng\u1EABu nhi\xEAn tr\xEAn b\u1EA3ng.
+      Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m v\xE0o n\xF3 \u0111\u1EC3 th\xEAm 6 l\u1EA7n ch\u1EA1m n\u1EEFa
+      cho m\u1ED9t m\xE1y t\u1EA1o \u0111\u1ED3 ng\u1EABu nhi\xEAn tr\xEAn b\u1EA3ng.
+      Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m v\xE0o n\xF3 \u0111\u1EC3 th\xEAm 12 l\u1EA7n ch\u1EA1m n\u1EEFa
+      cho m\u1ED9t m\xE1y t\u1EA1o \u0111\u1ED3 ng\u1EABu nhi\xEAn tr\xEAn b\u1EA3ng.
+      M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3 \u0111\u1EA1t c\u1EA5p \u0111\u1ED9 T\u1ED0I
+      \u0110A."
+    - "Ch\u1EA1m \u0111\u1EC3 d\xF9ng l\xEAn m\u1ED9t v\u1EADt ph\u1EA9m ng\u1EABu
+      nhi\xEAn c\u1EA5p 1\u20132 tr\xEAn b\xE0n. V\u1EADt ph\u1EA9m s\u1EBD \u0111\u01B0\u1EE3c
+      t\u0103ng 1 c\u1EA5p. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 d\xF9ng l\xEAn m\u1ED9t v\u1EADt ph\u1EA9m ng\u1EABu
+      nhi\xEAn c\u1EA5p 2-3 tr\xEAn b\xE0n. V\u1EADt ph\u1EA9m s\u1EBD \u0111\u01B0\u1EE3c
+      t\u0103ng 1 c\u1EA5p. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 d\xF9ng l\xEAn m\u1ED9t v\u1EADt ph\u1EA9m ng\u1EABu
+      nhi\xEAn c\u1EA5p 3-4 tr\xEAn b\xE0n. V\u1EADt ph\u1EA9m s\u1EBD \u0111\u01B0\u1EE3c
+      t\u0103ng 1 c\u1EA5p. M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3 \u0111\u1EA1t c\u1EA5p
+      \u0111\u1ED9 T\u1ED0I \u0110A"
+    - "K\xE9o n\xF3 v\xE0o m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\u1EC3 t\u0103ng t\u1ED1c
+      m\xE1y t\u1EA1o \u0111\u1ED3 th\xEAm 5 ph\xFAt. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "K\xE9o n\xF3 v\xE0o m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\u1EC3 t\u0103ng t\u1ED1c
+      m\xE1y t\u1EA1o \u0111\u1ED3 th\xEAm 10 ph\xFAt. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "K\xE9o n\xF3 v\xE0o m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\u1EC3 t\u0103ng t\u1ED1c
+      m\xE1y t\u1EA1o \u0111\u1ED3 th\xEAm 20 ph\xFAt. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "K\xE9o n\xF3 v\xE0o m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\u1EC3 t\u0103ng t\u1ED1c
+      m\xE1y t\u1EA1o \u0111\u1ED3 th\xEAm 40 ph\xFAt. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "K\xE9o n\xF3 v\xE0o m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\u1EC3 t\u0103ng t\u1ED1c
+      m\xE1y t\u1EA1o \u0111\u1ED3 th\xEAm 80 ph\xFAt. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "K\xE9o v\xE0o v\u1EADt ph\u1EA9m \u0111\u1EC3 t\u0103ng c\u1EA5p. Kh\xF4ng
+      d\xF9ng cho m\xE1y t\u1EA1o, thi\u1EBFt b\u1ECB ho\u1EB7c m\xF3n \u0111\u1ED3
+      \u0111\u1EA1t c\u1EA5p t\u1ED1i \u0111a."
+    - "Th\xEAm 8 l\u01B0\u1EE3t ch\u1EA1m cho b\u1EA5t k\u1EF3 m\xE1y t\u1EA1o n\xE0o."
+    - "Th\xEAm 16 l\u01B0\u1EE3t ch\u1EA1m cho b\u1EA5t k\u1EF3 m\xE1y t\u1EA1o n\xE0o."
+    - "Th\xEAm 32 l\u01B0\u1EE3t ch\u1EA1m cho b\u1EA5t k\u1EF3 m\xE1y t\u1EA1o n\xE0o."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 1 v\xE0ng. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 3 v\xE0ng. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 7 v\xE0ng. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 15 v\xE0ng. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 31 v\xE0ng. \u0110\xE2y l\xE0 c\u1EA5p
+      \u0111\u1ED9 T\u1ED0I \u0110A."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 1 n\u0103ng l\u01B0\u1EE3ng. Gh\xE9p
+      \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 5 n\u0103ng l\u01B0\u1EE3ng. Gh\xE9p
+      \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 15 n\u0103ng l\u01B0\u1EE3ng. Gh\xE9p
+      \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 40 n\u0103ng l\u01B0\u1EE3ng. Gh\xE9p
+      \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 100 n\u0103ng l\u01B0\u1EE3ng. \u0110\xE2y
+      l\xE0 c\u1EA5p \u0111\u1ED9 T\u1ED0I \u0110A."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 1 kim c\u01B0\u01A1ng. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 3 kim c\u01B0\u01A1ng. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 7 kim c\u01B0\u01A1ng. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 15 kim c\u01B0\u01A1ng. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 thu th\u1EADp 31 kim c\u01B0\u01A1ng. \u0110\xE2y l\xE0
+      c\u1EA5p \u0111\u1ED9 T\u1ED0I \u0110A."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 h\u1ED3i
+      c\u1EE7a t\u1EA5t c\u1EA3 m\xE1y t\u1EA1o tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 h\u1ED3i
+      c\u1EE7a t\u1EA5t c\u1EA3 m\xE1y t\u1EA1o tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 h\u1ED3i
+      c\u1EE7a t\u1EA5t c\u1EA3 m\xE1y t\u1EA1o tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 h\u1ED3i
+      c\u1EE7a t\u1EA5t c\u1EA3 m\xE1y t\u1EA1o tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 1 gi\u1EDD cho t\u1EA5t c\u1EA3 m\xE1y
+      t\u1EA1o \u0111\u1ED3. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 2 gi\u1EDD cho t\u1EA5t c\u1EA3 m\xE1y
+      t\u1EA1o \u0111\u1ED3. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 4 gi\u1EDD cho t\u1EA5t c\u1EA3 m\xE1y
+      t\u1EA1o \u0111\u1ED3. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 8 gi\u1EDD cho t\u1EA5t c\u1EA3 m\xE1y
+      t\u1EA1o \u0111\u1ED3. M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3 \u0111\u1EA1t
+      c\u1EA5p \u0111\u1ED9 T\u1ED0I \u0110A."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 x\u1EED
+      l\xFD c\u1EE7a t\u1EA5t c\u1EA3 thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p
+      \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 x\u1EED
+      l\xFD c\u1EE7a t\u1EA5t c\u1EA3 thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p
+      \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 x\u1EED
+      l\xFD c\u1EE7a t\u1EA5t c\u1EA3 thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p
+      \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 5 \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 x\u1EED
+      l\xFD c\u1EE7a t\u1EA5t c\u1EA3 thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p
+      \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 15 ph\xFAt cho t\u1EA5t c\u1EA3 c\xE1c
+      thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p
+      ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 30 ph\xFAt cho t\u1EA5t c\u1EA3 c\xE1c
+      thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p
+      ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 45 ph\xFAt cho t\u1EA5t c\u1EA3 c\xE1c
+      thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p
+      ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 b\u1ECF qua 60 ph\xFAt cho t\u1EA5t c\u1EA3 c\xE1c
+      thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng. M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3
+      \u0111\u1EA1t c\u1EA5p \u0111\u1ED9 T\u1ED0I \u0110A."
+    - "\u0110\u1EA1t c\u1EA5p 4 \u0111\u1EC3 chuy\u1EC3n m\u1ED9t v\u1EADt ph\u1EA9m
+      th\xE0nh hai v\u1EADt ph\u1EA9m c\u1EA5p th\u1EA5p h\u01A1n. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 4 \u0111\u1EC3 chuy\u1EC3n m\u1ED9t v\u1EADt ph\u1EA9m
+      th\xE0nh hai v\u1EADt ph\u1EA9m c\u1EA5p th\u1EA5p h\u01A1n. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "\u0110\u1EA1t c\u1EA5p 4 \u0111\u1EC3 chuy\u1EC3n m\u1ED9t v\u1EADt ph\u1EA9m
+      th\xE0nh hai v\u1EADt ph\u1EA9m c\u1EA5p th\u1EA5p h\u01A1n. Gh\xE9p \u0111\u1EC3
+      l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "K\xE9o v\xE0o v\u1EADt ph\u1EA9m \u0111\u1EC3 t\u1EA1o 2 v\u1EADt ph\u1EA9m
+      c\u1EA5p th\u1EA5p h\u01A1n. M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3 \u0111\u1EA1t
+      c\u1EA5p t\u1ED1i \u0111a."
+    - "Ch\u1EA1m \u0111\u1EC3 s\u1EED d\u1EE5ng. Trong 5 ph\xFAt, b\u1EA1n c\xF3
+      th\u1EC3 l\u1EA5y c\xE1c m\xF3n \u0111\u1ED3 t\u1EEB m\xE1y t\u1EA1o m\xE0
+      kh\xF4ng t\u1ED1n n\u0103ng l\u01B0\u1EE3ng (ch\u1EC9 d\xF9ng trong Ch\u1EBF
+      \u0111\u1ED9 C\u01A1 B\u1EA3n ho\u1EB7c N\xE2ng Cao)."
+    - "Ch\u1EA1m \u0111\u1EC3 s\u1EED d\u1EE5ng. Trong 10 ph\xFAt, b\u1EA1n c\xF3
+      th\u1EC3 l\u1EA5y c\xE1c m\xF3n \u0111\u1ED3 t\u1EEB m\xE1y t\u1EA1o m\xE0
+      kh\xF4ng t\u1ED1n n\u0103ng l\u01B0\u1EE3ng (ch\u1EC9 d\xF9ng trong Ch\u1EBF
+      \u0111\u1ED9 C\u01A1 B\u1EA3n ho\u1EB7c N\xE2ng Cao)."
+    - "K\xE9o n\xF3 v\xE0o m\u1ED9t m\xF3n \u0111\u1ED3 c\u1EA5p 1-2 \u0111\u1EC3
+      s\u1EED d\u1EE5ng. C\xF3 th\u1EC3 nh\xE2n b\u1EA3n m\xF3n \u0111\u1ED3 t\u1EEB
+      m\xE1y t\u1EA1o \u0111\u1ED3. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp
+      theo"
+    - "K\xE9o n\xF3 v\xE0o m\u1ED9t m\xF3n \u0111\u1ED3 c\u1EA5p 1-3 \u0111\u1EC3
+      s\u1EED d\u1EE5ng. C\xF3 th\u1EC3 nh\xE2n b\u1EA3n m\xF3n \u0111\u1ED3 t\u1EEB
+      m\xE1y t\u1EA1o \u0111\u1ED3. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp
+      theo"
+    - "K\xE9o n\xF3 v\xE0o m\u1ED9t m\xF3n \u0111\u1ED3 c\u1EA5p 1-4 \u0111\u1EC3
+      s\u1EED d\u1EE5ng. C\xF3 th\u1EC3 nh\xE2n b\u1EA3n m\xF3n \u0111\u1ED3 t\u1EEB
+      m\xE1y t\u1EA1o \u0111\u1ED3. M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3 \u0111\u1EA1t
+      c\u1EA5p t\u1ED1i \u0111a."
+    - "Ch\u1EA1m v\xE0o n\xF3 \u0111\u1EC3 th\xEAm 3 l\u1EA7n ch\u1EA1m n\u1EEFa
+      cho m\u1ED9t m\xE1y t\u1EA1o \u0111\u1ED3 ng\u1EABu nhi\xEAn tr\xEAn b\u1EA3ng.
+      Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m v\xE0o n\xF3 \u0111\u1EC3 th\xEAm 6 l\u1EA7n ch\u1EA1m n\u1EEFa
+      cho m\u1ED9t m\xE1y t\u1EA1o \u0111\u1ED3 ng\u1EABu nhi\xEAn tr\xEAn b\u1EA3ng.
+      Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m v\xE0o n\xF3 \u0111\u1EC3 th\xEAm 12 l\u1EA7n ch\u1EA1m n\u1EEFa
+      cho m\u1ED9t m\xE1y t\u1EA1o \u0111\u1ED3 ng\u1EABu nhi\xEAn tr\xEAn b\u1EA3ng.
+      M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3 \u0111\u1EA1t c\u1EA5p \u0111\u1ED9 T\u1ED0I
+      \u0110A."
+    - "Ch\u1EA1m \u0111\u1EC3 d\xF9ng l\xEAn m\u1ED9t v\u1EADt ph\u1EA9m ng\u1EABu
+      nhi\xEAn c\u1EA5p 1\u20132 tr\xEAn b\xE0n. V\u1EADt ph\u1EA9m s\u1EBD \u0111\u01B0\u1EE3c
+      t\u0103ng 1 c\u1EA5p. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 d\xF9ng l\xEAn m\u1ED9t v\u1EADt ph\u1EA9m ng\u1EABu
+      nhi\xEAn c\u1EA5p 2-3 tr\xEAn b\xE0n. V\u1EADt ph\u1EA9m s\u1EBD \u0111\u01B0\u1EE3c
+      t\u0103ng 1 c\u1EA5p. Gh\xE9p \u0111\u1EC3 l\xEAn c\u1EA5p ti\u1EBFp theo."
+    - "Ch\u1EA1m \u0111\u1EC3 d\xF9ng l\xEAn m\u1ED9t v\u1EADt ph\u1EA9m ng\u1EABu
+      nhi\xEAn c\u1EA5p 3-4 tr\xEAn b\xE0n. V\u1EADt ph\u1EA9m s\u1EBD \u0111\u01B0\u1EE3c
+      t\u0103ng 1 c\u1EA5p. M\xF3n \u0111\u1ED3 n\xE0y \u0111\xE3 \u0111\u1EA1t c\u1EA5p
+      \u0111\u1ED9 T\u1ED0I \u0110A"
+    - "K\xE9o n\xF3 v\xE0o m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\u1EC3 t\u0103ng t\u1ED1c
+      m\xE1y t\u1EA1o \u0111\u1ED3 th\xEAm 5 ph\xFAt. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "K\xE9o n\xF3 v\xE0o m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\u1EC3 t\u0103ng t\u1ED1c
+      m\xE1y t\u1EA1o \u0111\u1ED3 th\xEAm 10 ph\xFAt. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "K\xE9o n\xF3 v\xE0o m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\u1EC3 t\u0103ng t\u1ED1c
+      m\xE1y t\u1EA1o \u0111\u1ED3 th\xEAm 20 ph\xFAt. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "K\xE9o n\xF3 v\xE0o m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\u1EC3 t\u0103ng t\u1ED1c
+      m\xE1y t\u1EA1o \u0111\u1ED3 th\xEAm 40 ph\xFAt. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "K\xE9o n\xF3 v\xE0o m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\u1EC3 t\u0103ng t\u1ED1c
+      m\xE1y t\u1EA1o \u0111\u1ED3 th\xEAm 80 ph\xFAt. Gh\xE9p \u0111\u1EC3 l\xEAn
+      c\u1EA5p ti\u1EBFp theo."
+    - "K\xE9o v\xE0o v\u1EADt ph\u1EA9m \u0111\u1EC3 t\u0103ng c\u1EA5p. Kh\xF4ng
+      d\xF9ng cho m\xE1y t\u1EA1o, thi\u1EBFt b\u1ECB ho\u1EB7c m\xF3n \u0111\u1ED3
+      \u0111\u1EA1t c\u1EA5p t\u1ED1i \u0111a."
+    - "Th\xEAm 8 l\u01B0\u1EE3t ch\u1EA1m cho b\u1EA5t k\u1EF3 m\xE1y t\u1EA1o n\xE0o."
+    - "Th\xEAm 16 l\u01B0\u1EE3t ch\u1EA1m cho b\u1EA5t k\u1EF3 m\xE1y t\u1EA1o n\xE0o."
+    - "Th\xEAm 32 l\u01B0\u1EE3t ch\u1EA1m cho b\u1EA5t k\u1EF3 m\xE1y t\u1EA1o n\xE0o."
+    - "M\xE1y T\u1EA1o \u0110\u1ED3 U\u1ED1ng"
+    - "M\xE1y T\u1EA1o Tr\xE1i C\xE2y V\xE0 \u0110\u01B0\u1EDDng"
+    - "M\xE1y T\u1EA1o Protein"
+    - "M\xE1y T\u1EA1o Rau C\u1EE7"
+    - "M\xE1y T\u1EA1o H\u1EA3i S\u1EA3n"
+    - "M\xE1y T\u1EA1o Ng\u0169 C\u1ED1c"
+    - "M\xE1y T\u1EA1o R\u01B0\u1EE3u"
+    - "M\xE1y \xC9p Tr\xE1i C\xE2y"
+    - "Qu\u1EA7y B\u1EBFp"
+    - "V\u1EC9 N\u01B0\u1EDBng"
+    - "Ch\u1EA3o"
+    - "L\xF2 N\u01B0\u1EDBng"
+    - "V\xE0ng"
+    - "N\u0103ng L\u01B0\u1EE3ng"
+    - "Kim C\u01B0\u01A1ng"
+    - "M\u1EE9t V\xE0 S\u1EEFa Chua"
+    - "Sinh T\u1ED1 V\xE0 N\u01B0\u1EDBc \xC9p"
+    - "\u0110\u1ED3 U\u1ED1ng C\xE0 Ph\xEA"
+    - "N\u01B0\u1EDBng Th\u1EADp C\u1EA9m"
+    - "M\xF3n X\xE0o"
+    - Salad
+    - "Tr\xE1ng Mi\u1EC7ng"
+    - "M\xF3n N\u01B0\u1EDBng L\xF2"
+    - "Th\u1EBB T\u0103ng L\u01B0\u1EE3t"
+    - "\u0110\u1ED3ng H\u1ED3 C\xE1t"
+    - "K\xE9o"
+    - "N\u0103ng L\u01B0\u1EE3ng V\xF4 H\u1EA1n Chu\u1EA9n"
+    - "N\u0103ng L\u01B0\u1EE3ng V\xF4 H\u1EA1n N\xE2ng C\u1EA5p"
+    - "M\xE1y \u1EA2nh Sao Ch\xE9p"
+    - "\u0110\u0169a Ph\xE9p"
+    - "Ph\xE1o Hoa T\xEAn L\u1EEDa"
+    - "H\u1EB9n Gi\u1EDD \u0110\u1ED9ng V\u1EADt"
+    - "Th\u1EBB Hoang D\xE3"
+    - "T\u0103ng T\u1ED1c"
+    - "R\u01B0\u01A1ng N\u0103ng L\u01B0\u1EE3ng"
+    - "R\u01B0\u01A1ng \u0110\u1EA7u B\u1EBFp"
+    - "R\u01B0\u01A1ng Thi\u1EBFt B\u1ECB"
+    - "R\u01B0\u01A1ng Tr\u1EE3 Th\u1EE7"
+    - "Qu\xE0 T\u1EB7ng H\xE0ng Ng\xE0y"
+    - "T\xFAi May M\u1EAFn"
+    - "H\u1ED9p May M\u1EAFn"
+    - "Qu\xE0 T\u1EB7ng"
+    - "H\u1ED9p Thi\u1EBFt B\u1ECB"
+    - "H\u1ED9p Xu"
+    - "R\u01B0\u01A1ng Ch\u1ECDn L\u1EF1a"
+    - "Qu\xE0 \u0110\u1EB7c Bi\u1EC7t"
+    - "H\u1ED9p T\u1EADp S\u1EF1"
+    - "C\xE0 Ph\xEA"
+    - "N\u01B0\u1EDBc Ng\u1ECDt"
+    - "S\u1EA3n Ph\u1EA9m S\u1EEFa"
+    - "\u0110\u1ED3 Th\u1EE7y Tinh"
+    - "Tr\xE1i C\xE2y"
+    - "\u0110\u01B0\u1EDDng V\xE0 K\u1EB9o"
+    - "S\u1EA3n Ph\u1EA9m N\u01B0\u1EDBc D\u1EEBa"
+    - "S\u1EA3n Ph\u1EA9m V\u1ECF D\u1EEBa"
+    - "Th\u1ECBt \u0110\u1ECF"
+    - "Tr\u1EE9ng V\xE0 Gia C\u1EA7m"
+    - "Rau C\u1EE7"
+    - "Rau L\xE1"
+    - "H\u1EA3i S\u1EA3n"
+    - "H\u1EA3i S\u1EA3n C\xF3 V\u1ECF"
+    - "Ch\u1EA1m \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 h\u1ED3i c\u1EE7a t\u1EA5t
+      c\u1EA3 c\xE1c m\xE1y t\u1EA1o \u0111\u1ED3 tr\xEAn b\xE0ng."
+    - "Ch\u1EA1m \u0111\u1EC3 t\u0103ng t\u1ED1c \u0111\u1ED9 x\u1EED l\xFD c\u1EE7a
+      t\u1EA5t c\u1EA3 c\xE1c thi\u1EBFt b\u1ECB tr\xEAn b\u1EA3ng."
+    - "K\xE9o n\xF3 v\xE0o m\u1ED9t m\xF3n \u0111\u1ED3 \u0111\u1EC3 s\u1EED d\u1EE5ng."
+    - "Ch\u1EA1m \u0111\u1EC3 nh\u1EADn n\u0103ng l\u01B0\u1EE3ng v\xF4 h\u1EA1n
+      trong m\u1ED9t kho\u1EA3ng th\u1EDDi gian nh\u1EA5t \u0111\u1ECBnh."
+    - "Ch\u1EA1m \u0111\u1EC3 nh\u1EADn n\u0103ng l\u01B0\u1EE3ng v\xF4 h\u1EA1n
+      trong m\u1ED9t kho\u1EA3ng th\u1EDDi gian nh\u1EA5t \u0111\u1ECBnh."
+    - "K\xE9o n\xF3 v\xE0o m\u1ED9t m\xF3n \u0111\u1ED3 \u0111\u1EC3 s\u1EED d\u1EE5ng."
+    - "Ch\u1EA1m \u0111\u1EC3 th\xEAm l\u01B0\u1EE3t ch\u1EA1m cho m\u1ED9t m\xE1y
+      t\u1EA1o \u0111\u1ED3 ng\u1EABu nhi\xEAn."
+    - "Ch\u1EA1m \u0111\u1EC3 t\u0103ng c\u1EA5p m\u1ED9t m\xF3n \u0111\u1ED3 ng\u1EABu
+      nhi\xEAn."
+    - "K\xE9o v\xE0o m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\u1EC3 t\u0103ng t\u1ED1c
+      m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\xF3."
+    - "K\xE9o n\xF3 v\xE0o m\u1ED9t m\xF3n \u0111\u1ED3 \u0111\u1EC3 s\u1EED d\u1EE5ng."
+    - "K\xE9o n\xF3 v\xE0o m\u1ED9t m\xE1y t\u1EA1o \u0111\u1ED3 \u0111\u1EC3 s\u1EED
+      d\u1EE5ng."
+    - "M\u1ED9t m\xF3n \u0103n \u0111\xE3 s\u1EB5n s\xE0ng \u0111\u1EC3 ph\u1EE5c
+      v\u1EE5."

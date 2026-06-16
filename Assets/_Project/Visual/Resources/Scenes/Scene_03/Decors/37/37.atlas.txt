@@ -1,0 +1,14 @@
+37.png
+size:2036,1852
+filter:Linear,Linear
+pma:true
+glow
+bounds:1447,306,587,587
+offsets:50,50,687,687
+stage
+bounds:2,2,1443,891
+stage_shadow
+bounds:2,895,1504,953
+star1
+bounds:1508,1741,85,107
+offsets:21,11,128,128

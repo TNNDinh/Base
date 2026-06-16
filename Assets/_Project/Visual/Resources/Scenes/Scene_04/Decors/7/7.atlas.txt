@@ -1,0 +1,25 @@
+7.png
+size:2314,1234
+filter:Linear,Linear
+pma:true
+7
+bounds:2,538,873,694
+7_front
+bounds:2,2,870,534
+offsets:0,0,871,534
+7_up
+bounds:877,662,1014,570
+7_up_shadow
+bounds:1466,166,846,494
+offsets:1,1,1015,518
+Layer 8
+bounds:1893,937,295,153
+offsets:1,3,305,158
+rotate:90
+glow
+bounds:877,73,587,587
+offsets:50,50,687,687
+star1
+bounds:1893,850,85,107
+offsets:21,11,128,128
+rotate:90

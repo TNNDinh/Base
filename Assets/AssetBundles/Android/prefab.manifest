@@ -1,0 +1,327 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.6f2
+CRC: 1636189927
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: afeaf08f32531eeafb6690833b41ce6c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: ff1d810a9ee0461fa360f5a7d0a717eb
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: d8047748eabe184d8d4613c42bbed295
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 82
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2083d635fb449ff4f99a30655e7f98cf, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9c9b58e8fc5a3d044b41c9dac3bc5736, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f9da9b9e04ad9a7428d6db9932aa51b4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 88a5f4b2ba287594089f70fb7dffd9a4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 51bc3146ebad9db40802b9fbf57b84d3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3f40aa90245de5e468456f897ee60346, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 12f9e04f5bf0b034285c6abcef49b3b3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 21746f036cfb1a2498c9876ce3bf86f1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: acdc92c8946dc3441b9200406105e212, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d117eae4333b57a4eb69e9bebbb5ccc8, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dc23632f29638ae4d9f8536cb18930ad, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 66bd0d4476e241428fb799a84f0d43ee, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 21f467208879d7c43b22573be47dfe12, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 862bb1e47e6e67a419517fe216fe0970, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7dc7648d77c24834484aa519abe03fee, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5114e8b5d95057248b15b17db093d39c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: af7a2f422da48a843a4872c69008bb8a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0848bff101191904ead4bb831f7084db, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9a4c84102c65b7249b2795722bea80da, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 86710e43de46f6f4bac7c8e50813a599, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f5f85388e938d9e4599afc6d9441ed57, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 391d2b642a5988a47a0248f343c71e13, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 085a31473b1eeb442b941f362be0903d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 96f775437eb5c5b409ee8c563889fea1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3fb48d82dc0e94a2b9246d17d04f8748, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 751c8480b05d6af48920461088fd5e35, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 022f88edfdfa44b65afcefde3c9d854e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cfabb0440166ab443bba8876756fdfa9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 932c2b0f9e63776488128861acbdb974, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c2d16d0373fc87642a14bf39ec66fc17, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 94ac0a90b8ea67f4eae2ac3545535953, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0671953a9c649e5438e4d961d1983915, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4d0390bd8b8ffd640b34fe25065ff1df, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3312d7739989d2b4e91e6319e9a96d76, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f8b2ed11d675446c5a49da1ea296d490, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6c44b3043e994030b8b2e168dffff57d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9bb4e59514e90489d985e9a17c838085, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3eba656214fa68b4493987e0bac86bea, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fa9bb3a1cfec8f147914398262e06c95, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 45facfdc6a639f041b007c036dc527b8, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f19b7e2285c104f6ca47d583f3e5444f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 31a19414c41e5ae4aae2af33fee712f6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 88682024e6e1a29478d0a0c6006ad3f9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9085046f02f69544eb97fd06b6048fe2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2fafe2cfe61f6974895a912c3755e8f1, type: 3}
+- Class: 114
+  Script: {fileID: 40306178, guid: aa0b1eebb5db27a419fa4564bbe5c9c5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5c06fc21316f6694e9113adc3417ecfd, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c75207aee7d3a5e41a889d06f8bd36e9, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 223
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+- Class: 225
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: MoneyTargetDict
+- AssemblyName: Assembly-CSharp
+  ClassName: Resource
+- AssemblyName: Assembly-CSharp
+  ClassName: TotalCreations.UI.MinMaxHelper
+- AssemblyName: Assembly-CSharp
+  ClassName: _2.BUS.Models.Sound.SoundPlayCustomModel
+- AssemblyName: Assembly-CSharp
+  ClassName: _2.BUS.Models.Sound.SoundPlayModel
+- AssemblyName: UIEffect
+  ClassName: Coffee.UIEffects.EffectPlayer
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.ArgumentCache
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentListenerMode
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.UnityEvent
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.RectOffset
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.EventSystems.EventTrigger/Entry
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.EventSystems.EventTrigger/TriggerEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.AnimationTriggers
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Button/ButtonClickedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.ColorBlock
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.FontData
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Navigation
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Slider/SliderEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.SpriteState
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Toggle/ToggleEvent
+Assets:
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Text_Template/TapText_Template/text_TapToContinue.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Frame_Template/glow_bottom.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/ScrollView_Template/ArrowBot.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Title_Template/TitleLineGroup.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_icon/button_menu_stage.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Frame_Template/glow_fullScreen.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Tab_Template/TabToggle/TabToggleGroup/TabBottomToggle_template_cell.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Text_Template/TextTemplate_old.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Text_Template/text_body.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/ToggleCheatTemplate.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Frame_Template/panel_template.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Frame_Template/Bar.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Popup_Template/popup_template_notice.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Notification_Template/notification_arrowUp.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Upgrade_Template/UpgradeAnim.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Money_Bar_Template/Money_Bar.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_accessory/FadingGlowButton.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/CooldownTimer_Template/cooldown_timer_template.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_CTA_txt.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Icon_View_Template/icon_view.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Popup_Template/popup_template_divided
+  Variant.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/ScrollView_Template/ArrowTop.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Popup_Template/popup_template.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_home_side.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_icon/button_back_right.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_template_common_txt&icon.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Popup_Template/screen_template.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_template_home_side.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Slider_Template/LevelSlider.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Tab_Template/TabToggle/TabToggleGroup/TabToggle_template_cell_old.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Effect_Template/Fx_Spread_Star_Yellow.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_GotoBattle.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Popup_Template/popup_notice_positive.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_purchase/button_purchase_currency.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Tab_Template/TabToggle/MiddleToggleGroup/MiddleToggleGroupBar.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Popup_Template/top_container_popup.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Icon_View_Template/icon_view_pack.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Frame_Template/FocusOutlineTemplate.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Money_Bar_Template/button_money_bar.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Text_Template/TapText_Template/TapToClose.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Purchase_Template/discount_container.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_purchase/button_purchase.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Money_Bar_Template/coin_manager.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/SliderTemplate.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Tab_Template/TabHelper/TabHelper_template_rail_side.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Popup_Template/DiviveBar.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_icon/button_close.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Tab_Template/TabHelper/TabHelper_MainMenu.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Tab_Template/TabToggle/TabToggleGroup/TabTogglerGroupBar.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/CooldownTimer_Template/OfferExpriesTimer_Template.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Tab_Template/TabHelper/TabHelperMiddle/TabHelperMiddle.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Text_Template/TapText_Template/text_Tap.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Text_Template/text_template.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_purchase/ButtonCurrency.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Notification_Template/notification_dot.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Purchase_Template/tag_best_seller.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_template_common_booster.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_purchase/button_purchase_iap.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_icon/button_template_icon.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_icon/button_back_old.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Slider_Template/LevelMark.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Text_Template/text_button_CTA.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Tab_Template/TabHelper/TabHelperMiddle/TabHelperMiddleContainer_template_cell.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Notification_Template/notification_text.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_icon/button_tool_tips
+  Variant.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Tab_Template/TabHelper/TabHelperContainer_template_cell.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Purchase_Template/DiscountBadgeLabel.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_purchase/button_purchase_free.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Money_Bar_Template/money_bar_require_view.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Tab_Template/TabHelper/TabHelper_NavigationBar_mainMenu.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Text_Template/TapText_Template/TextAlreadyAtTheBottom
+  Variant.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Popup_Template/popup_notice_negative.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_home_bottom.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_icon/button_info.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Title_Template/TitleRibbonGroup.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Popup_Template/top_container.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Background_Template/_bg_RawImage_Pattern.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Frame_Template/BottomBackgroundGradient.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Purchase_Template/purchase_template.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Reward_Shop_View/rewards_view.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Background_Template/_bg_Pattern_FullScreen_Dark.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Text_Template/TapText_Template/text_TapToClose.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Icon_View_Template/icon_view_bundle.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Frame_Template/glow_top.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Tab_Template/TabToggle/MiddleToggleGroup/MiddleToggleCell.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Text_Template/text_title.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_icon/button_next.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Text_Template/text_head.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Notification_Template/notification_count.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Background_Template/_bg_Pattern_FullScreen_Light.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Purchase_Template/DiscountRibbonLabel.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_battle.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_icon/button_back_left.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/ButtonCheatTemplate.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Icon_View_Template/icon_fx_view.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Frame_Template/CheckedTemplate.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Tab_Template/TabToggle/TabToggleGroup/TabToggle_template_cell.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Popup_Template/popup_template_divided_gradient.prefab
+- Assets/_Project/Visual/ArtAsset/UI/Prefab/Button_Template/button_template_common_txt&icon/button_purchase/button_purchase_ads.prefab
+Dependencies:
+- D:/Unity/m1/Assets/AssetBundles/Android/common

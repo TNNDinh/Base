@@ -1,0 +1,17 @@
+43.png
+size:2093,876
+filter:Linear,Linear
+pma:true
+door
+bounds:2,2,872,979
+offsets:6,0,878,979
+rotate:90
+door_shadow
+bounds:1748,500,374,343
+offsets:1,4,386,350
+rotate:90
+sign
+bounds:983,101,763,773
+sign_shadow
+bounds:1748,294,228,204
+offsets:12,10,240,219

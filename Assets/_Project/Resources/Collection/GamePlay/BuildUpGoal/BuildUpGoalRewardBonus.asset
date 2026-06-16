@@ -1,0 +1,3466 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97f5fc384ed182e48b163a93da122b0e, type: 3}
+  m_Name: BuildUpGoalRewardBonus
+  m_EditorClassIdentifier: Assembly-CSharp::BuildUpGoalRewardBonusCollection
+  dataGroups:
+  - type: 0
+    rewardBonuses:
+    - index: 0
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+    - index: 1
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 3
+          resNumber: 10
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+    - index: 2
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 3
+          resNumber: 10
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 100103
+    - index: 3
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 100101
+    - index: 4
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 3
+          resNumber: 8
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 100203
+    - index: 5
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 3
+          resNumber: 10
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+    - index: 6
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+    - index: 7
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 3
+          resNumber: 10
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+    - index: 8
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 3
+          resNumber: 10
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+    - index: 9
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 3
+          resNumber: 10
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+  - type: 1
+    rewardBonuses:
+    - index: 0
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 9
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 1
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+    - index: 2
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 3
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+    - index: 4
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 5
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+    - index: 6
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 7
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 8
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 9
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 10
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 11
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+    - index: 12
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+    - index: 13
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 14
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+    - index: 15
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 16
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+    - index: 17
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 18
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+    - index: 19
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 20
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+    - index: 21
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+    - index: 22
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 23
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+    - index: 24
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 25
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+    - index: 26
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 27
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 21
+          customValue: []
+    - index: 28
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 21
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 29
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 15
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+  - type: 2
+    rewardBonuses:
+    - index: 0
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 14
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 1
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 14
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 2
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 14
+          customValue: []
+    - index: 3
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 14
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 4
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 14
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 5
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 14
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 6
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 3
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 7
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 17
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 8
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 17
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 9
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 17
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 10
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 17
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 11
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 17
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 12
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 17
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 13
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 17
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 14
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 17
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 15
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 16
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 17
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 18
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 19
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 20
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 21
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 22
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 23
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 24
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 25
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 26
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 27
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 28
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 29
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 30
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 31
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 32
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 33
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 34
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 35
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 19
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 36
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 37
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 38
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 39
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 40
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+    - index: 41
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+    - index: 42
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 20
+          customValue: []
+    - index: 43
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 31
+          customValue: []
+  - type: 3
+    rewardBonuses:
+    - index: 0
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 116
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 22
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 1
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 116
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 22
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 2
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 116
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 22
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 3
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 116
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 22
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 4
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 120
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 5
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 120
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 6
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 120
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 7
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 120
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 8
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 120
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 9
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 120
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 10
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 120
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 11
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 120
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 12
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 120
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 13
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 125
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 14
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 125
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 15
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 125
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 16
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 125
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 17
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 125
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 18
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 125
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 19
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 125
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 20
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 125
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 21
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 125
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 22
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 125
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 23
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 130
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 24
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 130
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 25
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 130
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 26
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 130
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 27
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 130
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 28
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 130
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 29
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 130
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 30
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 130
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 31
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 130
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 32
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 33
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 34
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 35
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 36
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 37
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 38
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 39
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 40
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 41
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 42
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 43
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 44
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 135
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 45
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 46
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 47
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 48
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 49
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 166
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 55
+          customValue: []
+  - type: 4
+    rewardBonuses:
+    - index: 0
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 132
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 1
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 132
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 2
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 132
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 3
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 132
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 4
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 132
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 5
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 132
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 6
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 132
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 23
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 7
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 8
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 9
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 10
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 11
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 12
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 13
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 14
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 15
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 16
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 139
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 24
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 17
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 143
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 18
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 77
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 13
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 19
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 143
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 20
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 143
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 21
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 143
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 22
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 143
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 23
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 143
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 24
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 143
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 25
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 143
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 26
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 143
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 25
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 27
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 148
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 28
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 148
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 29
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 148
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 30
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 148
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 31
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 148
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 32
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 148
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 33
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 148
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 34
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 148
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 35
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 148
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 26
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 36
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 153
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 37
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 153
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 38
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 153
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 39
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 153
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 40
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 153
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 41
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 153
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 42
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 153
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 43
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 153
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 44
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 153
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 45
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 153
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 46
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 157
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 47
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 157
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 48
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 157
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 49
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 157
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 50
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 157
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 51
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 157
+          customValue: []
+        - resType: 1
+          resId: 7
+          resNumber: 1
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 27
+          customValue: []
+        - resType: 2
+          resId: 0
+          resNumber: 1
+          customValue:
+          - 500101
+    - index: 52
+      rewards:
+      - indexStep: 0
+        rewards:
+        - resType: 1
+          resId: 5
+          resNumber: 179
+          customValue: []
+        - resType: 1
+          resId: 3
+          resNumber: 45
+          customValue: []

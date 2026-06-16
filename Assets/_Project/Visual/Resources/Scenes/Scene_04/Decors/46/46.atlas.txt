@@ -1,0 +1,15 @@
+46.png
+size:866,591
+filter:Linear,Linear
+pma:true
+glow
+bounds:2,2,587,587
+offsets:50,50,687,687
+menu_board
+bounds:591,175,134,414
+menu_board_shadow
+bounds:727,196,137,393
+offsets:2,7,149,402
+star1
+bounds:591,66,85,107
+offsets:21,11,128,128

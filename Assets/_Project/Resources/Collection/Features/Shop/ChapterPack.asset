@@ -1,0 +1,917 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fe74e5b0e2e424d8808c942d1241ced, type: 3}
+  m_Name: ChapterPack
+  m_EditorClassIdentifier: 
+  dataGroups:
+  - id: 1
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 200
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 10
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 50
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 1
+      resNumber: 10000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 3
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_1
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_1
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_1
+    packName: chapter_pack_1
+    stageUnlock: 2
+  - id: 2
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 10
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 100
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 1
+      resNumber: 50000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 5
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_2
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_2
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_2
+    packName: chapter_pack_2
+    stageUnlock: 4
+  - id: 3
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 10
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 100
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 1
+      resNumber: 50000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 5
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_3
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_3
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_3
+    packName: chapter_pack_3
+    stageUnlock: 6
+  - id: 4
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 20
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 200
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 1
+      resNumber: 100000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 10
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_4
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_4
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_4
+    packName: chapter_pack_4
+    stageUnlock: 11
+  - id: 5
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 20
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 200
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 1
+      resNumber: 100000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 10
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_5
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_5
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_5
+    packName: chapter_pack_5
+    stageUnlock: 16
+  - id: 6
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 20
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 200
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 15
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_6
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_6
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_6
+    packName: chapter_pack_6
+    stageUnlock: 21
+  - id: 7
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 20
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 200
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 15
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_7
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_7
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_7
+    packName: chapter_pack_7
+    stageUnlock: 26
+  - id: 8
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 40
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 200
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 20
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_8
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_8
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_8
+    packName: chapter_pack_8
+    stageUnlock: 31
+  - id: 9
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 40
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 200
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 20
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_9
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_9
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_9
+    packName: chapter_pack_9
+    stageUnlock: 36
+  - id: 10
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 2000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 50
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 200
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 25
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_10
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_10
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_10
+    packName: chapter_pack_10
+    stageUnlock: 41
+  - id: 11
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 2000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 50
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 200
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 25
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_11
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_11
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_11
+    packName: chapter_pack_11
+    stageUnlock: 46
+  - id: 12
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 3000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 50
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 30
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_12
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_12
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_12
+    packName: chapter_pack_12
+    stageUnlock: 51
+  - id: 13
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 3000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 50
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 1000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 30
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_13
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_13
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_13
+    packName: chapter_pack_13
+    stageUnlock: 56
+  - id: 14
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 5000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 100
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 2000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 50
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_14
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_14
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_14
+    packName: chapter_pack_14
+    stageUnlock: 61
+  - id: 15
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 5000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 100
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 2000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 50
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_15
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_15
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_15
+    packName: chapter_pack_15
+    stageUnlock: 66
+  - id: 16
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 5000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 100
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 2000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 50
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_16
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_16
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_16
+    packName: chapter_pack_16
+    stageUnlock: 71
+  - id: 17
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 5000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 100
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 2000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 50
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_17
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_17
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_17
+    packName: chapter_pack_17
+    stageUnlock: 76
+  - id: 18
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 5000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 100
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 2000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 50
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_18
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_18
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_18
+    packName: chapter_pack_18
+    stageUnlock: 81
+  - id: 19
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 5000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 100
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 2000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 50
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_19
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_19
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_19
+    packName: chapter_pack_19
+    stageUnlock: 86
+  - id: 20
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 5000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 100
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 2000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 50
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_20
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_20
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_20
+    packName: chapter_pack_20
+    stageUnlock: 91
+  - id: 21
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 5000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 100
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 2000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 50
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_21
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_21
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_21
+    packName: chapter_pack_21
+    stageUnlock: 96
+  - id: 22
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 5000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 18
+      resNumber: 100
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 4
+      resNumber: 500
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    - resType: 1
+      resId: 20
+      resNumber: 2000
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 50
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 10
+    googleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_22
+    googleProductIdPremium: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_22
+    appleProductId: com.ezg.fansipan.survivor.roguelike.casual.game.chapter_pack_22
+    packName: chapter_pack_22
+    stageUnlock: 101

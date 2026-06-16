@@ -1,0 +1,18 @@
+35.png
+size:1340,1340
+filter:Linear,Linear
+pma:true
+Layer 1
+bounds:2,2,748,676
+offsets:1,1,750,691
+billboard
+bounds:763,767,568,573
+offsets:1,1,570,575
+rotate:90
+billboard 2
+bounds:763,200,565,570
+offsets:1,1,567,572
+rotate:90
+wall_4
+bounds:2,680,759,655
+offsets:1,21,761,772

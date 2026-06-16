@@ -1,0 +1,7 @@
+12.png
+size:412,416
+filter:Linear,Linear
+pma:true
+chair_waiting
+bounds:2,2,406,411
+offsets:6,1,416,413

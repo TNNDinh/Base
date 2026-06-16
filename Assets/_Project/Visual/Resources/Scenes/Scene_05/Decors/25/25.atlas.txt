@@ -1,0 +1,54 @@
+25.png
+size:588,408
+filter:Linear,Linear
+pma:true
+Layer 166
+bounds:482,31,62,59
+offsets:726,2562,3804,4228
+rotate:90
+counter_self_service
+bounds:2,2,478,404
+offsets:1,3,489,409
+emty_cup copy 2
+bounds:543,42,40,51
+offsets:1,1,42,53
+emty_cup
+bounds:543,42,40,51
+offsets:1,1,42,53
+emty_cup copy
+bounds:543,42,40,51
+offsets:1,1,42,53
+emty_cup copy 3
+bounds:543,42,40,51
+offsets:1,1,42,53
+emty_cup copy 4
+bounds:543,42,40,51
+offsets:1,1,42,53
+emty_cup copy 5
+bounds:543,42,40,51
+offsets:1,1,42,53
+emty_cup copy 6
+bounds:543,42,40,51
+offsets:1,1,42,53
+emty_cup copy 7
+bounds:543,42,40,51
+offsets:1,1,42,53
+emty_cup copy 8
+bounds:543,42,40,51
+offsets:1,1,42,53
+emty_cup copy 9
+bounds:543,42,40,51
+offsets:1,1,42,53
+menu_standee copy 4
+bounds:482,285,98,121
+offsets:1,1,105,123
+sauce copy 4
+bounds:482,95,80,82
+offsets:1,1,89,84
+sauce copy 5
+bounds:482,95,80,82
+offsets:1,1,89,84
+tissue_paper 5
+bounds:482,179,104,78
+offsets:6,17,114,96
+rotate:90

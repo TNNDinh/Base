@@ -1,0 +1,13 @@
+13.png
+size:292,388
+filter:Linear,Linear
+pma:true
+barrirer_1
+bounds:2,2,288,161
+offsets:1,1,294,163
+barrirer_2 copy 2
+bounds:2,165,249,219
+offsets:1,1,255,221
+barrirer_2 copy
+bounds:2,165,249,219
+offsets:1,1,255,221

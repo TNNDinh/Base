@@ -1,0 +1,28 @@
+<dependencies>
+  <unityversion>9.4.0</unityversion> <!-- Cập nhật tag này nếu cần, hoặc để nguyên cũng được -->
+  <androidPackages>
+    <androidPackage spec="com.unity3d.ads-mediation:adquality-sdk:9.4.0">
+    </androidPackage>
+  </androidPackages>
+
+  <androidPackages>
+    <androidPackage spec="com.unity3d.ads-mediation:adquality-unity-sdk-bridge:9.4.0">
+    </androidPackage>
+  </androidPackages>
+
+  <iosPods>
+    <iosPod name="IronSourceAdQualitySDK" version="9.4.0">
+      <sources>
+        <source>https://github.com/CocoaPods/Specs</source>
+      </sources>
+    </iosPod>
+  </iosPods>
+
+    <iosPods>
+    <iosPod name="IronSourceAdQualityUnityBridge" version="9.4.0">
+      <sources>
+        <source>https://github.com/CocoaPods/Specs</source>
+      </sources>
+    </iosPod>
+  </iosPods>
+</dependencies>

@@ -1,0 +1,21 @@
+49.png
+size:4212,3516
+filter:Linear,Linear
+pma:true
+Gradient Map 1
+bounds:2,1602,4208,1912
+offsets:1,4,4210,1922
+Layer 13 copy 8
+bounds:2,2,3756,1598
+offsets:1,6,3758,1605
+newspaper_2
+bounds:3760,1448,248,152
+offsets:1,2,252,156
+newspaper_3
+bounds:4010,1363,237,129
+offsets:1,2,241,133
+rotate:90
+newspaper_4
+bounds:4010,1363,237,129
+offsets:1,2,241,133
+rotate:90

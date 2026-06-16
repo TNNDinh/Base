@@ -1,0 +1,7 @@
+45.png
+size:272,248
+filter:Linear,Linear
+pma:true
+menu_sign
+bounds:2,2,265,243
+offsets:3,1,270,245

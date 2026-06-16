@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: shop
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - battle_pass_package
+    - chain_package
+    - golden_cup
+    - lucky_spin
+    - daily_free_rewards
+    - piggy_bank_package
+    - bundle
+    - coin
+    - remove_ads_purchased
+    - daily_deals
+    - daily_deals_2
+    - shop
+    - gem
+    - store
+    - get_more_enegry
+    - nice_boost
+    - supply_chests
+    - silver_weekly_pass
+    - golden_weekly_pass
+    - video_bonus
+    - weekly_pass
+    - weekly_pass_des_0
+    - weekly_pass_des_1
+    - weekly_pass_des_2
+    - weekly_pass_des_3
+    - weekly_pass_des_4
+    - level_pass
+    - level_pass_desc
+    - daily_rewards
+    - instant_rewards
+    - first_purchase
+    - standard_diamond
+    - luxurious
+    - last_chance
+    - des_piggy_bank_confirm
+    - soft_tut_piggy_bank_1
+    - soft_tut_piggy_bank_2
+    - soft_tut_piggy_bank_3
+    - energy_pack
+    - enjoy_the_benefits
+    - energy_trilogy
+    - energy_trilogy_des
+    - best_value
+    - buying_opportunity
+    - happiness_express_desc
+    - happiness_express_title
+    - openning_pack_title
+    - big_flash_sale
+    - diamond_discount_offer
+    - touch_to_scratch
+    - sold_out
+    - percent_discount
+    - energy_pack_desc
+    - value
+    values:
+    - "Kahve Ge\xE7i\u015Fi"
+    - "Video Bonuslar\u0131"
+    - "Alt\u0131n Kupa"
+    - "\u015Eansl\u0131 D\xF6nd\xFCrme"
+    - "\xDCcretsiz \xD6d\xFCller"
+    - Kumbara
+    - Paket
+    - Madeni para
+    - "Sat\u0131n Alma Ba\u015Far\u0131s\u0131"
+    - "G\xFCnl\xFCk Spesiyaller"
+    - "S\u0131cak F\u0131rsatlar"
+    - "Ma\u011Faza"
+    - "De\u011Ferli Ta\u015F"
+    - "Ma\u011Faza"
+    - 
+    - "G\xFCzel Destek"
+    - "Tedarik Sand\u0131klar\u0131"
+    - "G\xFCm\xFC\u015F Haftal\u0131k Ge\xE7i\u015F Kart\u0131"
+    - "Alt\u0131n Haftal\u0131k Ge\xE7i\u015F Kart\u0131"
+    - "T\xFCm\xFCn\xFC reklams\u0131z izleyin!"
+    - "Haftal\u0131k Ge\xE7i\u015F Kart\u0131"
+    - "1. MAKS\u0130MUM enerjinizi art\u0131r\u0131n."
+    - "2. Enerji geri kazan\u0131m\u0131n\u0131z\u0131 art\u0131r\u0131n."
+    - "3. Ge\xE7erli Haftal\u0131k Ge\xE7i\u015F Kart\u0131n\u0131zla her g\xFCn
+      \xFCcretsiz elmas kazan\u0131n."
+    - "4. Haftal\u0131k Bilet sat\u0131n ald\u0131ktan hemen sonra elmas kazan\u0131n."
+    - "5. G\xFCm\xFC\u015F ve Alt\u0131n Haftal\u0131k Biletler ayn\u0131 anda sat\u0131n
+      al\u0131nabilir."
+    - "Seviye Ge\xE7i\u015Fi"
+    - "Daha fazla \xF6d\xFCl toplamak i\xE7in kilidi a\xE7\u0131n!"
+    - "G\xFCnl\xFCk \xD6d\xFCller"
+    - "An\u0131nda \xD6d\xFCller"
+    - "\u0130lk Sat\u0131n Alma Teklifi"
+    - Standart Elmas Teklifi
+    - "L\xFCks Teklif"
+    - "Son \u015Eans"
+    - "Bu teklifi ger\xE7ekten reddetmek istedi\u011Finizden emin misiniz? Bu sizin
+      son \u015Fans\u0131n\u0131z!"
+    - "Elmas toplamak i\xE7in enerji kullan\u0131n."
+    - "Kumbaray\u0131 a\xE7mak i\xE7in en az {0} elmas biriktir."
+    - "Daha b\xFCy\xFCk indirimlerden yararlanmak i\xE7in elmas toplamaya devam edin!"
+    - Enerji Paketi
+    - "Avantajlardan Yararlan\u0131n"
+    - "Enerji \xDC\xE7lemesi"
+    - "Oyun deneyiminizi art\u0131rmak i\xE7in bir enerji paketi se\xE7in!"
+    - "En \u0130yi De\u011Fer"
+    - "Sat\u0131n Alma F\u0131rsat\u0131"
+    - "H\u0131zl\u0131 kargo az \xF6nce geldi! Hadi paketi a\xE7al\u0131m."
+    - Joy Express
+    - "Paketi A\xE7mak"
+    - "B\xFCy\xFCk \u0130ndirim Kampanyas\u0131"
+    - "Elmas \u0130ndirim Teklifi"
+    - "Dokunarak \xE7iz"
+    - "Hepsi sat\u0131ld\u0131"
+    - '{0}% Daha Fazla'
+    - "Daha fazla Enerji ve Elmas kazan\u0131n!"
+    - "{0}x De\u011Feri"

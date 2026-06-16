@@ -1,0 +1,167 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6bd023286cd75d4aa2e1026d47f9096, type: 3}
+  m_Name: PizzaTowerRace
+  m_EditorClassIdentifier: Assembly-CSharp::PizzaTowerRaceCollection
+  dataGroups:
+  - roundId: 0
+    requiredTokens: 4
+    botCompletionTimeSeconds: 180
+    totalBots: 4
+    breakawayThresholdPercent: 0.7
+    stopThresholdPercent: 0.95
+    speedMultiplierRange:
+    - randomSpeedMultiplierRangeBot: 0.7
+    - randomSpeedMultiplierRangeBot: 1.3
+    tokenDelayVariationRange:
+    - randomDelayVariationRange: 0.9
+    - randomDelayVariationRange: 1.1
+    speedFactorPlayerLeadsFar: 0.7
+    speedFactorPlayerLeadsNear: 1
+    speedFactorPlayerBehind: 2
+    nearFinishSlowdownFactor: 3
+    botNames:
+    - Bot1
+    botAvatarIds: 01000000
+    rankRewards:
+    - rank: 1
+      rewards:
+      - resType: 1
+        resId: 8
+        resNumber: 1
+        customValue: []
+    - rank: 2
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 50
+        customValue: []
+    - rank: 3
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 20
+        customValue: []
+  - roundId: 1
+    requiredTokens: 5
+    botCompletionTimeSeconds: 240
+    totalBots: 4
+    breakawayThresholdPercent: 0.7
+    stopThresholdPercent: 0.95
+    speedMultiplierRange:
+    - randomSpeedMultiplierRangeBot: 0.7
+    - randomSpeedMultiplierRangeBot: 1.3
+    tokenDelayVariationRange:
+    - randomDelayVariationRange: 0.9
+    - randomDelayVariationRange: 1.1
+    speedFactorPlayerLeadsFar: 0.7
+    speedFactorPlayerLeadsNear: 1
+    speedFactorPlayerBehind: 2
+    nearFinishSlowdownFactor: 3
+    botNames:
+    - Bot2
+    botAvatarIds: 02000000
+    rankRewards:
+    - rank: 1
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 200
+        customValue: []
+    - rank: 2
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 100
+        customValue: []
+    - rank: 3
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 50
+        customValue: []
+  - roundId: 2
+    requiredTokens: 9
+    botCompletionTimeSeconds: 480
+    totalBots: 4
+    breakawayThresholdPercent: 0.7
+    stopThresholdPercent: 0.95
+    speedMultiplierRange:
+    - randomSpeedMultiplierRangeBot: 0.7
+    - randomSpeedMultiplierRangeBot: 1.3
+    tokenDelayVariationRange:
+    - randomDelayVariationRange: 0.9
+    - randomDelayVariationRange: 1.1
+    speedFactorPlayerLeadsFar: 0.7
+    speedFactorPlayerLeadsNear: 1
+    speedFactorPlayerBehind: 2
+    nearFinishSlowdownFactor: 3
+    botNames:
+    - Bot3
+    botAvatarIds: 03000000
+    rankRewards:
+    - rank: 1
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 300
+        customValue: []
+    - rank: 2
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 150
+        customValue: []
+    - rank: 3
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 75
+        customValue: []
+  - roundId: 3
+    requiredTokens: 14
+    botCompletionTimeSeconds: 720
+    totalBots: 4
+    breakawayThresholdPercent: 0.7
+    stopThresholdPercent: 0.95
+    speedMultiplierRange:
+    - randomSpeedMultiplierRangeBot: 0.7
+    - randomSpeedMultiplierRangeBot: 1.3
+    tokenDelayVariationRange:
+    - randomDelayVariationRange: 0.9
+    - randomDelayVariationRange: 1.1
+    speedFactorPlayerLeadsFar: 0.7
+    speedFactorPlayerLeadsNear: 1
+    speedFactorPlayerBehind: 2
+    nearFinishSlowdownFactor: 3
+    botNames:
+    - Bot4
+    botAvatarIds: 04000000
+    rankRewards:
+    - rank: 1
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 500
+        customValue: []
+    - rank: 2
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 250
+        customValue: []
+    - rank: 3
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 125
+        customValue: []

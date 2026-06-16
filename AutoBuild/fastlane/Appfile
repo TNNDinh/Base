@@ -1,0 +1,2 @@
+json_key_file("googlekey.json")
+package_name(ENV["ANDROID_PACKAGE_NAME"] || "com.deviloper.m1.food.merge.cooking.puzzle")

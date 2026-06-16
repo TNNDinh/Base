@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: shop
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - battle_pass_package
+    - chain_package
+    - golden_cup
+    - lucky_spin
+    - daily_free_rewards
+    - piggy_bank_package
+    - bundle
+    - coin
+    - remove_ads_purchased
+    - daily_deals
+    - daily_deals_2
+    - shop
+    - gem
+    - store
+    - get_more_enegry
+    - nice_boost
+    - supply_chests
+    - silver_weekly_pass
+    - golden_weekly_pass
+    - video_bonus
+    - weekly_pass
+    - weekly_pass_des_0
+    - weekly_pass_des_1
+    - weekly_pass_des_2
+    - weekly_pass_des_3
+    - weekly_pass_des_4
+    - level_pass
+    - level_pass_desc
+    - daily_rewards
+    - instant_rewards
+    - first_purchase
+    - standard_diamond
+    - luxurious
+    - last_chance
+    - des_piggy_bank_confirm
+    - soft_tut_piggy_bank_1
+    - soft_tut_piggy_bank_2
+    - soft_tut_piggy_bank_3
+    - energy_pack
+    - enjoy_the_benefits
+    - energy_trilogy
+    - energy_trilogy_des
+    - best_value
+    - buying_opportunity
+    - happiness_express_desc
+    - happiness_express_title
+    - openning_pack_title
+    - big_flash_sale
+    - diamond_discount_offer
+    - touch_to_scratch
+    - sold_out
+    - percent_discount
+    - energy_pack_desc
+    - value
+    values:
+    - "Pass per il caff\xE8"
+    - Bonus video
+    - Coppa d'oro
+    - Spin fortunato
+    - Ricompense gratuite
+    - Salvadanaio
+    - Fascio
+    - Coniare
+    - Acquisto riuscito
+    - "Specialit\xE0 del giorno"
+    - Offerte speciali
+    - Negozio
+    - Gem
+    - Negozio
+    - 
+    - Bella spinta
+    - Casse di rifornimento
+    - Abbonamento settimanale Silver
+    - Pass settimanale d'oro
+    - "Ottieni tutto senza pubblicit\xE0!"
+    - Abbonamento settimanale
+    - 1. Ottieni un aumento di energia MASSIMA.
+    - 2. Ottieni un maggiore recupero energetico.
+    - 3. Ottieni diamanti gratis ogni giorno con un Pass Settimanale valido.
+    - 4. Ottieni diamanti subito dopo aver acquistato un Pass Settimanale.
+    - 5. Gli abbonamenti settimanali Silver e Golden possono essere acquistati contemporaneamente.
+    - Livello superato
+    - "Sblocca per raccogliere pi\xF9 ricompense!"
+    - Ricompense giornaliere
+    - Premi immediati
+    - Offerta del primo acquisto
+    - Offerta Standard Diamond
+    - Offerta di lusso
+    - "Ultima possibilit\xE0"
+    - "Sei sicuro di voler rinunciare a questa offerta? Questa \xE8 la tua ultima
+      possibilit\xE0!"
+    - Usa l'energia per raccogliere diamanti.
+    - Risparmia almeno {0} diamanti\nper aprire il salvadanaio.
+    - Continua a collezionare diamanti per usufruire di sconti maggiori!
+    - Pacchetto energetico
+    - "Goditi il \u200B\u200Bvantaggio"
+    - Trilogia dell'energia
+    - Scegli un pacchetto energetico per migliorare la tua esperienza di gioco!
+    - "Miglior rapporto qualit\xE0-prezzo"
+    - "Opportunit\xE0 di acquisto"
+    - "\xC8 appena arrivato un pacco espresso! Apriamolo."
+    - Joy Express
+    - Confezione di apertura
+    - Grande svendita lampo
+    - Offerta sconto diamanti
+    - Tocca per grattare
+    - Esaurito
+    - "{0}% in pi\xF9"
+    - "Ottieni pi\xF9 Energia e Diamanti!"
+    - Valore {0}x

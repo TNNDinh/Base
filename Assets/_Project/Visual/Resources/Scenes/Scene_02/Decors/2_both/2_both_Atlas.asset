@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: 2_both_Atlas
+  m_EditorClassIdentifier: spine-unity::Spine.Unity.SpineAtlasAsset
+  textureLoadingMode: 0
+  onDemandTextureLoader: {fileID: 0}
+  atlasFile: {fileID: 4900000, guid: 009d2b9a723e33648948f30b43feb23b, type: 3}
+  materials:
+  - {fileID: 2100000, guid: fb1534dce975cc945b111390c20c0e34, type: 2}
+  - {fileID: 2100000, guid: 19796b338a806eb4aa64f9624fc5568c, type: 2}
+  - {fileID: 2100000, guid: 678a4ed3c23cd9c4a83a90e0efbc891c, type: 2}
+  - {fileID: 2100000, guid: f50a424d42ba2ed45beb963c8dc7751d, type: 2}
+  - {fileID: 2100000, guid: 13083e56e995022478d44c11fdefac3e, type: 2}
+  - {fileID: 2100000, guid: b9b0083184b75d94aa645f7893d06f51, type: 2}
+  - {fileID: 2100000, guid: 7c925d48e13e8a046827a639a4d11bf3, type: 2}
+  - {fileID: 2100000, guid: d1594a6fefafaaf4daf85bad9ecf7c7e, type: 2}
+  - {fileID: 2100000, guid: 344b5ef2220fe30418436b45c9f29279, type: 2}
+  - {fileID: 2100000, guid: 13b43867824a69b46b7fd6c5bd038bbe, type: 2}

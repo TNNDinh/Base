@@ -1,0 +1,21 @@
+key~value
+noti_energy_title~Energy is full
+noti_energy_content~Your energy has fully recovered. Let's get to work!
+noti_new_day_title~New day has come
+noti_new_day_content~A new day has arrived. Time to open the restaurant!
+noti_lunch_title~Our customer is waiting
+noti_lunch_content~The customers are very hungry and waiting for us to serve them lunch. Let's get started!
+noti_dinner_title~What should we do tonight?
+noti_dinner_content~Let's start the night shift and serve those hungry stomachs!
+noti_recall3_title~Customer is still waiting for you
+noti_recall3_content~Let's get back to the restaurant! The customers need you, and we need you too!
+noti_recall7_title~Please come back!
+noti_recall7_content~The restaurant cannot operate without you. Please come back.
+noti_starter_pack_title~Offer is about to expire.
+noti_starter_pack_content~Grab these deals quickly before the offer expires in 15 minutes!
+noti_special_pack_title~The opportunity is slipping away.
+noti_special_pack_content~Don't miss out on these great deals. Last chance, only 15 minutes left!
+noti_piggy_bank_title~Piggy is about to vanish.
+noti_piggy_bank_content~The gems in Piggy Bank are about to expire. Grab them quickly while they're still available at a great price!
+noti_tool_done_title~The dish is ready.
+noti_tool_done_content~The dish is ready to be served. Please check it out!

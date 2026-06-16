@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.6f2
+CRC: 240359999
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 32a5928d48cee08f399cf54da0f2fe5c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 79e65b942e0ba1b441a47b0976422073
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: e62b39649e5c2c6ad3df86386fd4dad1
+HashAppended: 0
+ClassTypes:
+- Class: 114
+  Script: {fileID: 11500000, guid: c8ae40f5b9aeceb46a92021c6512c2f7, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: AddressBuildUpGoalModel
+- AssemblyName: Assembly-CSharp
+  ClassName: ThemeType
+Assets:
+- Assets/_Project/Visual/prefab_scenes/Scenes/AddressBuildUpGoal_Scene_05.asset
+Dependencies: []

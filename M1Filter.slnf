@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "M1.sln",
+    "projects": [
+      "Assembly-CSharp.csproj"
+    ]
+  }
+}

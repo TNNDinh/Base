@@ -1,0 +1,1538 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41c40184cd2bbfb47bd3f09743bd801a, type: 3}
+  m_Name: BuildUpGoalData
+  m_EditorClassIdentifier: 
+  dataGroups:
+  - theme: 0
+    minZoom: 12
+    maxZoom: 18
+    defaultZoom: 13
+    decorDetails:
+    - id: 0
+      decorModels:
+      - cost: 22
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 1
+      decorModels:
+      - cost: 40
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 2
+      decorModels:
+      - cost: 32
+        rewardData: []
+        decorOffset:
+          xOffset: -1
+          yOffset: 0
+        customCamZoom: 0
+    - id: 3
+      decorModels:
+      - cost: 24
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 4
+      decorModels:
+      - cost: 26
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 5
+      decorModels:
+      - cost: 50
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 6
+      decorModels:
+      - cost: 53
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 7
+      decorModels:
+      - cost: 20
+        rewardData: []
+        decorOffset:
+          xOffset: -1
+          yOffset: 0
+        customCamZoom: 0
+    - id: 8
+      decorModels:
+      - cost: 30
+        rewardData: []
+        decorOffset:
+          xOffset: -20
+          yOffset: -20
+        customCamZoom: 0
+    - id: 9
+      decorModels:
+      - cost: 20
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    rewardDoneScene:
+    - rwBuildUpType: 2
+      rwBuildUpId: 0
+      rwBuildUpNumber: 1
+      customRwBuildUpValue:
+      - 100304
+  - theme: 1
+    minZoom: 12
+    maxZoom: 18
+    defaultZoom: 13
+    decorDetails:
+    - id: 0
+      decorModels:
+      - cost: 37
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 1
+      decorModels:
+      - cost: 50
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 2
+      decorModels:
+      - cost: 50
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 3
+      decorModels:
+      - cost: 50
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 4
+      decorModels:
+      - cost: 50
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 5
+      decorModels:
+      - cost: 50
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 6
+      decorModels:
+      - cost: 50
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 7
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 8
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 9
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 10
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 11
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 12
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 13
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 14
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 15
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 16
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 17
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 18
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 19
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 20
+      decorModels:
+      - cost: 55
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 21
+      decorModels:
+      - cost: 80
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 22
+      decorModels:
+      - cost: 80
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 23
+      decorModels:
+      - cost: 80
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 24
+      decorModels:
+      - cost: 80
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 25
+      decorModels:
+      - cost: 80
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 26
+      decorModels:
+      - cost: 80
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 27
+      decorModels:
+      - cost: 80
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 28
+      decorModels:
+      - cost: 80
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    rewardDoneScene: []
+  - theme: 2
+    minZoom: 12
+    maxZoom: 50
+    defaultZoom: 15
+    decorDetails:
+    - id: 0
+      decorModels:
+      - cost: 125
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 4
+        customCamZoom: 20
+    - id: 1
+      decorModels:
+      - cost: 125
+        rewardData: []
+        decorOffset:
+          xOffset: 3
+          yOffset: 12
+        customCamZoom: 20
+    - id: 2
+      decorModels:
+      - cost: 125
+        rewardData: []
+        decorOffset:
+          xOffset: -8
+          yOffset: 3
+        customCamZoom: 22
+    - id: 3
+      decorModels:
+      - cost: 125
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 4
+      decorModels:
+      - cost: 125
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 5
+      decorModels:
+      - cost: 125
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 6
+      decorModels:
+      - cost: 31
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 7
+      decorModels:
+      - cost: 150
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 8
+      decorModels:
+      - cost: 150
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 2
+        customCamZoom: 0
+    - id: 9
+      decorModels:
+      - cost: 150
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 18
+    - id: 10
+      decorModels:
+      - cost: 150
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 11
+      decorModels:
+      - cost: 150
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 12
+      decorModels:
+      - cost: 150
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 13
+      decorModels:
+      - cost: 150
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 14
+      decorModels:
+      - cost: 150
+        rewardData: []
+        decorOffset:
+          xOffset: 1
+          yOffset: 0
+        customCamZoom: 0
+    - id: 15
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 16
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 17
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 18
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 19
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 1
+          yOffset: 0
+        customCamZoom: 0
+    - id: 20
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 21
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 22
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 23
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 24
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 25
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 26
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 27
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 28
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: -5
+          yOffset: 0
+        customCamZoom: 20
+    - id: 29
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 30
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 31
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 32
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 33
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 34
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: -3
+          yOffset: 3
+        customCamZoom: 22
+    - id: 35
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 36
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 37
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 38
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 1
+          yOffset: 0
+        customCamZoom: 15
+    - id: 39
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 40
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 41
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 42
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 43
+      decorModels:
+      - cost: 175
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    rewardDoneScene: []
+  - theme: 3
+    minZoom: 12
+    maxZoom: 20
+    defaultZoom: 12
+    decorDetails:
+    - id: 0
+      decorModels:
+      - cost: 245
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 18
+    - id: 1
+      decorModels:
+      - cost: 245
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 18
+    - id: 2
+      decorModels:
+      - cost: 245
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 15
+    - id: 3
+      decorModels:
+      - cost: 245
+        rewardData: []
+        decorOffset:
+          xOffset: -2
+          yOffset: 0
+        customCamZoom: 16
+    - id: 4
+      decorModels:
+      - cost: 255
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 5
+      decorModels:
+      - cost: 255
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 6
+      decorModels:
+      - cost: 255
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 7
+      decorModels:
+      - cost: 255
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 8
+      decorModels:
+      - cost: 255
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 9
+      decorModels:
+      - cost: 255
+        rewardData: []
+        decorOffset:
+          xOffset: -1
+          yOffset: 0
+        customCamZoom: 0
+    - id: 10
+      decorModels:
+      - cost: 255
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 16
+    - id: 11
+      decorModels:
+      - cost: 255
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 12
+      decorModels:
+      - cost: 255
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 13
+      decorModels:
+      - cost: 265
+        rewardData: []
+        decorOffset:
+          xOffset: 3
+          yOffset: 0
+        customCamZoom: 0
+    - id: 14
+      decorModels:
+      - cost: 265
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 15
+      decorModels:
+      - cost: 265
+        rewardData: []
+        decorOffset:
+          xOffset: 2
+          yOffset: 0
+        customCamZoom: 0
+    - id: 16
+      decorModels:
+      - cost: 265
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 13
+    - id: 17
+      decorModels:
+      - cost: 265
+        rewardData: []
+        decorOffset:
+          xOffset: 2
+          yOffset: 0
+        customCamZoom: 18
+    - id: 18
+      decorModels:
+      - cost: 265
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 18
+    - id: 19
+      decorModels:
+      - cost: 265
+        rewardData: []
+        decorOffset:
+          xOffset: 2
+          yOffset: 0
+        customCamZoom: 20
+    - id: 20
+      decorModels:
+      - cost: 265
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 21
+      decorModels:
+      - cost: 265
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 22
+      decorModels:
+      - cost: 265
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 23
+      decorModels:
+      - cost: 275
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 24
+      decorModels:
+      - cost: 275
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 25
+      decorModels:
+      - cost: 275
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 26
+      decorModels:
+      - cost: 275
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 27
+      decorModels:
+      - cost: 275
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 18
+    - id: 28
+      decorModels:
+      - cost: 275
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 29
+      decorModels:
+      - cost: 275
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 30
+      decorModels:
+      - cost: 275
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 31
+      decorModels:
+      - cost: 275
+        rewardData: []
+        decorOffset:
+          xOffset: 3
+          yOffset: 0
+        customCamZoom: 20
+    - id: 32
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: 3
+          yOffset: 0
+        customCamZoom: 20
+    - id: 33
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 15
+    - id: 34
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 35
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 36
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 37
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 38
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 39
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: -6
+          yOffset: 0
+        customCamZoom: 18
+    - id: 40
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 18
+    - id: 41
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 18
+    - id: 42
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: -1
+          yOffset: 0
+        customCamZoom: 14
+    - id: 43
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: -1
+          yOffset: 0
+        customCamZoom: 14
+    - id: 44
+      decorModels:
+      - cost: 285
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 45
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 46
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: -2
+          yOffset: 0
+        customCamZoom: 18
+    - id: 47
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 6
+          yOffset: 0
+        customCamZoom: 14
+    - id: 48
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 20
+    - id: 49
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: -5
+          yOffset: 0
+        customCamZoom: 20
+    rewardDoneScene: []
+  - theme: 4
+    minZoom: 12
+    maxZoom: 18
+    defaultZoom: 13
+    decorDetails:
+    - id: 0
+      decorModels:
+      - cost: 280
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 1
+      decorModels:
+      - cost: 280
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 2
+      decorModels:
+      - cost: 280
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 3
+      decorModels:
+      - cost: 280
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 4
+      decorModels:
+      - cost: 280
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 5
+      decorModels:
+      - cost: 280
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 6
+      decorModels:
+      - cost: 280
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 7
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 8
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 9
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 10
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 11
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 12
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 13
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 14
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 15
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 16
+      decorModels:
+      - cost: 295
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 17
+      decorModels:
+      - cost: 305
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 18
+      decorModels:
+      - cost: 165
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 19
+      decorModels:
+      - cost: 305
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 20
+      decorModels:
+      - cost: 305
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 21
+      decorModels:
+      - cost: 305
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 22
+      decorModels:
+      - cost: 305
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 23
+      decorModels:
+      - cost: 305
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 24
+      decorModels:
+      - cost: 305
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 25
+      decorModels:
+      - cost: 305
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 26
+      decorModels:
+      - cost: 305
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 27
+      decorModels:
+      - cost: 315
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 28
+      decorModels:
+      - cost: 315
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 29
+      decorModels:
+      - cost: 315
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 30
+      decorModels:
+      - cost: 315
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 31
+      decorModels:
+      - cost: 315
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 32
+      decorModels:
+      - cost: 315
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 33
+      decorModels:
+      - cost: 315
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 34
+      decorModels:
+      - cost: 315
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 35
+      decorModels:
+      - cost: 315
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 36
+      decorModels:
+      - cost: 325
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 37
+      decorModels:
+      - cost: 325
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 38
+      decorModels:
+      - cost: 325
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 39
+      decorModels:
+      - cost: 325
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 40
+      decorModels:
+      - cost: 325
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 41
+      decorModels:
+      - cost: 325
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 42
+      decorModels:
+      - cost: 325
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 43
+      decorModels:
+      - cost: 325
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 44
+      decorModels:
+      - cost: 325
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 45
+      decorModels:
+      - cost: 325
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 46
+      decorModels:
+      - cost: 335
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 47
+      decorModels:
+      - cost: 335
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 48
+      decorModels:
+      - cost: 335
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 49
+      decorModels:
+      - cost: 335
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 50
+      decorModels:
+      - cost: 335
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 51
+      decorModels:
+      - cost: 335
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    - id: 52
+      decorModels:
+      - cost: 335
+        rewardData: []
+        decorOffset:
+          xOffset: 0
+          yOffset: 0
+        customCamZoom: 0
+    rewardDoneScene: []

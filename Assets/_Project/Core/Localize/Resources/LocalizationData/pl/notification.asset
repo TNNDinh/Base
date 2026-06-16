@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: notification
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - noti_energy_title
+    - noti_energy_content
+    - noti_new_day_title
+    - noti_new_day_content
+    - noti_lunch_title
+    - noti_lunch_content
+    - noti_dinner_title
+    - noti_dinner_content
+    - noti_recall3_title
+    - noti_recall3_content
+    - noti_recall7_title
+    - noti_recall7_content
+    - noti_starter_pack_title
+    - noti_starter_pack_content
+    - noti_special_pack_title
+    - noti_special_pack_content
+    - noti_piggy_bank_title
+    - noti_piggy_bank_content
+    - noti_tool_done_title
+    - noti_tool_done_content
+    values:
+    - "Energia jest pe\u0142na"
+    - "Twoja energia ca\u0142kowicie powr\xF3ci\u0142a. Do dzie\u0142a!"
+    - "Nadszed\u0142 nowy dzie\u0144"
+    - "Nadszed\u0142 nowy dzie\u0144. Czas otworzy\u0107 restauracj\u0119!"
+    - Nasz klient czeka
+    - "Klienci s\u0105 bardzo g\u0142odni i czekaj\u0105, a\u017C podamy im lunch.
+      Zaczynajmy!"
+    - "Co powinni\u015Bmy robi\u0107 dzi\u015B wieczorem?"
+    - "Zaczynamy nocn\u0105 zmian\u0119 i zaspokajamy g\u0142\xF3d naszych \u017Co\u0142\u0105dk\xF3w!"
+    - Klient nadal na Ciebie czeka
+    - "Wracajmy do restauracji! Klienci Ci\u0119 potrzebuj\u0105, a my te\u017C!"
+    - "Prosz\u0119 wr\xF3\u0107!"
+    - "Restauracja nie mo\u017Ce funkcjonowa\u0107 bez Ciebie. Zapraszamy ponownie."
+    - "Oferta wkr\xF3tce wyga\u015Bnie."
+    - "Skorzystaj z tych ofert szybko, zanim oferta wyga\u015Bnie za 15 minut!"
+    - Szansa ucieka.
+    - "Nie przegap tych \u015Bwietnych ofert. Ostatnia szansa, zosta\u0142o tylko
+      15 minut!"
+    - Prosiaczek zaraz zniknie.
+    - "Klejnoty w Skarbonce wkr\xF3tce si\u0119 wyczerpi\u0105. Zgarnij je szybko,
+      p\xF3ki s\u0105 dost\u0119pne w \u015Bwietnej cenie!"
+    - Danie jest gotowe.
+    - "Danie jest gotowe do podania. Prosz\u0119 sprawdzi\u0107!"

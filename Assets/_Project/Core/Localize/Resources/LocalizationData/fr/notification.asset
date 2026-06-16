@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: notification
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - noti_energy_title
+    - noti_energy_content
+    - noti_new_day_title
+    - noti_new_day_content
+    - noti_lunch_title
+    - noti_lunch_content
+    - noti_dinner_title
+    - noti_dinner_content
+    - noti_recall3_title
+    - noti_recall3_content
+    - noti_recall7_title
+    - noti_recall7_content
+    - noti_starter_pack_title
+    - noti_starter_pack_content
+    - noti_special_pack_title
+    - noti_special_pack_content
+    - noti_piggy_bank_title
+    - noti_piggy_bank_content
+    - noti_tool_done_title
+    - noti_tool_done_content
+    values:
+    - "L'\xE9nergie est pleine"
+    - "Vous avez retrouv\xE9 toute votre \xE9nergie. Au travail !"
+    - "Un nouveau jour se l\xE8ve."
+    - "Un nouveau jour se l\xE8ve. Il est temps d'ouvrir le restaurant !"
+    - Notre client attend
+    - "Nos clients ont tr\xE8s faim et attendent avec impatience le d\xE9jeuner.
+      Commen\xE7ons !"
+    - Que devrions-nous faire ce soir ?
+    - "Que le service de nuit commence et que nous servions ces estomacs affam\xE9s
+      !"
+    - Le client vous attend toujours.
+    - Retournons au restaurant ! Les clients ont besoin de vous, et nous aussi !
+    - Revenez nous voir !
+    - Le restaurant ne peut pas fonctionner sans vous. Revenez nous voir !
+    - L'offre est sur le point d'expirer.
+    - Profitez vite de ces offres avant qu'elles n'expirent dans 15 minutes !
+    - "L'occasion nous \xE9chappe."
+    - "Ne ratez pas ces offres exceptionnelles ! Derni\xE8re chance, il ne reste
+      que 15 minutes !"
+    - "Piggy est sur le point de dispara\xEEtre."
+    - "Les gemmes de Piggy Bank sont sur le point d'expirer. Profitez-en vite tant
+      qu'elles sont encore disponibles \xE0 un prix avantageux !"
+    - "Le plat est pr\xEAt."
+    - "Le plat est pr\xEAt \xE0 \xEAtre servi. N'h\xE9sitez pas \xE0 le go\xFBter
+      !"

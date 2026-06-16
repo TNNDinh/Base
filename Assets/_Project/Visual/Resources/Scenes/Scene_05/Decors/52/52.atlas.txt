@@ -1,0 +1,10 @@
+52.png
+size:824,336
+filter:Linear,Linear
+pma:true
+bench_1
+bounds:439,2,380,331
+offsets:28,1,410,334
+bench_2
+bounds:2,3,435,330
+offsets:1,2,440,334

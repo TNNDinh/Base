@@ -1,0 +1,172 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.6f2
+CRC: 2745685462
+HashAppended: 0
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: avatarselect
+      Dependencies:
+        Dependency_0: common
+    Info_1:
+      Name: battlepass
+      Dependencies:
+        Dependency_0: common
+    Info_2:
+      Name: battlepasspackage
+      Dependencies:
+        Dependency_0: common
+    Info_3:
+      Name: buycurrency
+      Dependencies:
+        Dependency_0: common
+    Info_4:
+      Name: changename
+      Dependencies:
+        Dependency_0: common
+    Info_5:
+      Name: chefsbook
+      Dependencies:
+        Dependency_0: iteminfo
+        Dependency_1: common
+        Dependency_2: gameplay
+    Info_6:
+      Name: confirmsellrareitem
+      Dependencies:
+        Dependency_0: iteminfo
+        Dependency_1: common
+        Dependency_2: gameplay
+    Info_7:
+      Name: choicechest
+      Dependencies:
+        Dependency_0: iteminfo
+        Dependency_1: common
+        Dependency_2: gameplay
+    Info_8:
+      Name: dailyreward
+      Dependencies:
+        Dependency_0: common
+    Info_9:
+      Name: energypack
+      Dependencies:
+        Dependency_0: common
+    Info_10:
+      Name: energytrilogy
+      Dependencies:
+        Dependency_0: common
+    Info_11:
+      Name: inventory
+      Dependencies:
+        Dependency_0: common
+        Dependency_1: gameplay
+    Info_12:
+      Name: iteminfo
+      Dependencies:
+        Dependency_0: common
+        Dependency_1: gameplay
+    Info_13:
+      Name: newequipment
+      Dependencies:
+        Dependency_0: iteminfo
+        Dependency_1: common
+        Dependency_2: gameplay
+    Info_14:
+      Name: notenoughcurrency
+      Dependencies: {}
+    Info_15:
+      Name: openstarchest
+      Dependencies:
+        Dependency_0: common
+    Info_16:
+      Name: prefab
+      Dependencies:
+        Dependency_0: common
+    Info_17:
+      Name: openzonebuildupgoal
+      Dependencies:
+        Dependency_0: common
+        Dependency_1: gameplay
+    Info_18:
+      Name: ordermaniareward
+      Dependencies:
+        Dependency_0: common
+    Info_19:
+      Name: ordermania
+      Dependencies:
+        Dependency_0: common
+    Info_20:
+      Name: piggybank
+      Dependencies:
+        Dependency_0: common
+    Info_21:
+      Name: popupnexttheme
+      Dependencies:
+        Dependency_0: openzonebuildupgoal
+        Dependency_1: common
+    Info_22:
+      Name: renovationcompleted
+      Dependencies:
+        Dependency_0: prefab
+        Dependency_1: common
+    Info_23:
+      Name: savefound
+      Dependencies:
+        Dependency_0: common
+        Dependency_1: gameplay
+    Info_24:
+      Name: maskchangescene
+      Dependencies:
+        Dependency_0: selecttheme
+        Dependency_1: common
+    Info_25:
+      Name: selecttheme
+      Dependencies:
+        Dependency_0: common
+    Info_26:
+      Name: videobonuses
+      Dependencies:
+        Dependency_0: common
+    Info_27:
+      Name: common
+      Dependencies: {}
+    Info_28:
+      Name: homescreen
+      Dependencies:
+        Dependency_0: common
+    Info_29:
+      Name: confirmaccount
+      Dependencies:
+        Dependency_0: common
+    Info_30:
+      Name: confirmaccountserver
+      Dependencies:
+        Dependency_0: common
+    Info_31:
+      Name: scene_01
+      Dependencies:
+        Dependency_0: common
+    Info_32:
+      Name: scene_02
+      Dependencies:
+        Dependency_0: common
+    Info_33:
+      Name: scene_03
+      Dependencies:
+        Dependency_0: common
+    Info_34:
+      Name: scene_04
+      Dependencies:
+        Dependency_0: common
+    Info_35:
+      Name: scene_05
+      Dependencies: {}
+    Info_36:
+      Name: tutorials
+      Dependencies:
+        Dependency_0: common
+    Info_37:
+      Name: gameplay
+      Dependencies:
+        Dependency_0: iteminfo
+        Dependency_1: prefab
+        Dependency_2: common

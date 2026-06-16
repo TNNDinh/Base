@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b97934eab0ebdb8419435c0fb3da7bea, type: 3}
+  m_Name: ItemInfoCheckUnlockItem
+  m_EditorClassIdentifier: Assembly-CSharp::ItemInfoCheckUnlockItemCollection
+  dataGroup:
+  - type: 6004
+    id: 600401
+  - type: 6002
+    id: 600201
+  - type: 6003
+    id: 600301
+  - type: 6005
+    id: 600501
+  - type: 6008
+    id: 600801
+  - type: 6007
+    id: 600701
+  ItemInfoCheckUnlockItem:
+    keys:
+    - itemSaveType: 6004
+      idItem: 600401
+    - itemSaveType: 6002
+      idItem: 600201
+    - itemSaveType: 6003
+      idItem: 600301
+    - itemSaveType: 6005
+      idItem: 600501
+    - itemSaveType: 6008
+      idItem: 600801
+    - itemSaveType: 6007
+      idItem: 600701
+    values:
+    - type: 6004
+      id: 600401
+    - type: 6002
+      id: 600201
+    - type: 6003
+      id: 600301
+    - type: 6005
+      id: 600501
+    - type: 6008
+      id: 600801
+    - type: 6007
+      id: 600701

@@ -1,0 +1,15 @@
+38.png
+size:739,591
+filter:Linear,Linear
+pma:true
+glow
+bounds:2,2,587,587
+offsets:50,50,687,687
+potted_plants
+bounds:591,400,146,189
+potted_plants_shadow
+bounds:591,297,139,101
+offsets:2,8,151,121
+star1
+bounds:591,188,85,107
+offsets:21,11,128,128

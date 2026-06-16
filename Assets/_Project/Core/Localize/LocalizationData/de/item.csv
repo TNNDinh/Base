@@ -1,0 +1,581 @@
+key~value
+700301_name~Eiswürfel
+700302_name~Milchflasche
+700303_name~Joghurt
+700304_name~Frische Sahne
+700305_name~Cheddar-Käse
+700306_name~Butter
+700307_name~Mozzarella
+700308_name~Brie-Käse
+700309_name~
+700310_name~
+700201_name~Glas Wasser
+700202_name~Zitronenlimonade
+700203_name~Zitronentee in Flaschen
+700204_name~Sodawasser
+700205_name~Zitronen-Limetten-Limonade
+700206_name~Süße Cola
+700207_name~Orangenlimonade
+700208_name~Klassische Cola
+700209_name~
+700210_name~
+700101_name~Kaffeebohne
+700102_name~Gemahlener Kaffee
+700103_name~Tasse Kaffee
+700104_name~Eiskaffee
+700105_name~Kaffee zum Mitnehmen
+700106_name~Eiskaffee zum Mitnehmen
+700107_name~Cold Brew
+700108_name~Kaffee darüber gießen
+700109_name~
+700110_name~
+700111_name~
+700112_name~
+700401_name~Glasflasche
+700402_name~Glasschale
+700403_name~Glasbecher
+700404_name~Kristallplatte
+700405_name~Kristallvase
+700406_name~Kristall-Kuchenständer
+700501_name~Blaubeere
+700502_name~Erdbeere
+700503_name~Orange
+700504_name~Apfel
+700505_name~Banane
+700506_name~Kokosnuss
+700507_name~Zitrone
+700508_name~Passionsfrucht
+700509_name~
+700510_name~
+700511_name~
+700512_name~
+700601_name~Zuckerrohr
+700602_name~Zucker
+700603_name~Brauner Zucker
+700604_name~Karamell
+700605_name~Honig
+700606_name~Süßigkeiten
+700607_name~Marshmallow
+700608_name~Eine Kugel Eiscreme
+700701_name~Kokoswasser
+700702_name~Kokosmilch
+700703_name~Kokosnussgelee
+700704_name~Kokosnusseis
+700705_name~Kokosnusslimonade
+700706_name~Kokosnussbonbons
+700707_name~Kokosnusspudding
+700801_name~Kokosnussschale
+700802_name~Kokosnussschalenteller
+700803_name~Kokosnussschalenlöffel
+700804_name~Kokosnussschalenbecher
+700805_name~Kokosnussschalen-Gericht
+700806_name~Schale aus Kokosnussschale
+700807_name~Kokosnussschalentopf
+700901_name~Hackfleisch
+700902_name~Frische Wurst
+700903_name~Schinken
+700904_name~Schweinebauch
+700905_name~Schweinshaxe
+700906_name~Schweinerippchen
+700907_name~Rinderfilet
+700908_name~
+700909_name~
+700910_name~
+700911_name~
+700912_name~
+701001_name~Hühnerei
+701002_name~Hühnerbrust
+701003_name~Hähnchenflügel
+701004_name~Hähnchenschenkel
+701005_name~Ganzes Hähnchen
+701006_name~Entenbrust
+701007_name~Ganze Ente
+701008_name~
+701009_name~
+701010_name~
+701011_name~
+701101_name~Gurke
+701102_name~Tomate
+701103_name~Rote Zwiebel
+701104_name~Karotte
+701105_name~Paprika
+701106_name~Kartoffel
+701107_name~Aubergine
+701108_name~Spargel
+701109_name~
+701110_name~
+701111_name~
+701112_name~
+701201_name~Sprossen
+701202_name~Kopfsalat
+701203_name~Grünkohl
+701204_name~Kohl
+701205_name~Rotkohl
+701206_name~Brokkoli
+701207_name~Blumenkohl
+701208_name~Spinat
+701209_name~
+701210_name~
+701211_name~
+701212_name~
+701301_name~Sardelle
+701302_name~Makrele
+701303_name~Tilapia
+701304_name~Seebrasse
+701305_name~Kabeljau
+701306_name~Heilbutt
+701307_name~Lachs
+701308_name~Sae Bass
+701309_name~
+701310_name~
+701311_name~
+701312_name~
+701401_name~Muschel
+701402_name~Muschel
+701403_name~Auster
+701404_name~Tintenfisch
+701405_name~Garnele
+701406_name~Krabbe
+701407_name~Oktopus
+701408_name~Jakobsmuschel
+701409_name~
+701410_name~
+701411_name~
+100101_name~Getränkegenerator
+100102_name~Getränkegenerator
+100103_name~Getränkegenerator
+100104_name~Getränkegenerator
+100105_name~Getränkegenerator
+100106_name~Getränkegenerator
+100107_name~Getränkegenerator
+100108_name~Getränkegenerator
+100109_name~Getränkegenerator
+100110_name~Getränkegenerator
+100201_name~Frucht- und Zuckergenerator
+100202_name~Frucht- und Zuckergenerator
+100203_name~Frucht- und Zuckergenerator
+100204_name~Frucht- und Zuckergenerator
+100205_name~Frucht- und Zuckergenerator
+100206_name~Frucht- und Zuckergenerator
+100207_name~Frucht- und Zuckergenerator
+100208_name~Frucht- und Zuckergenerator
+100209_name~Frucht- und Zuckergenerator
+100210_name~Frucht- und Zuckergenerator
+100301_name~Proteingenerator
+100302_name~Proteingenerator
+100303_name~Proteingenerator
+100304_name~Proteingenerator
+100305_name~Proteingenerator
+100306_name~Proteingenerator
+100307_name~Proteingenerator
+100308_name~Proteingenerator
+100309_name~Proteingenerator
+100310_name~Proteingenerator
+100401_name~Gemüsegenerator
+100402_name~Gemüsegenerator
+100403_name~Gemüsegenerator
+100404_name~Gemüsegenerator
+100405_name~Gemüsegenerator
+100406_name~Gemüsegenerator
+100407_name~Gemüsegenerator
+100408_name~Gemüsegenerator
+100409_name~Gemüsegenerator
+100410_name~Gemüsegenerator
+100501_name~Meeresfrüchte-Generator
+100502_name~Meeresfrüchte-Generator
+100503_name~Meeresfrüchte-Generator
+100504_name~Meeresfrüchte-Generator
+100505_name~Meeresfrüchte-Generator
+100506_name~Meeresfrüchte-Generator
+100507_name~Meeresfrüchte-Generator
+100508_name~Meeresfrüchte-Generator
+100509_name~Meeresfrüchte-Generator
+100510_name~Meeresfrüchte-Generator
+200101_name~Entsafter
+200102_name~Entsafter
+200103_name~Entsafter
+200104_name~Entsafter
+200105_name~Entsafter
+200106_name~Entsafter
+200107_name~Entsafter
+200108_name~Entsafter
+200109_name~Entsafter
+200110_name~Entsafter
+200201_name~Chef-Theke
+200202_name~Chef-Theke
+200203_name~Chef-Theke
+200204_name~Chef-Theke
+200205_name~Chef-Theke
+200206_name~Chef-Theke
+200207_name~Chef-Theke
+200208_name~Chef-Theke
+200209_name~Chef-Theke
+200210_name~Chef-Theke
+200301_name~Grill
+200302_name~Grill
+200303_name~Grill
+200304_name~Grill
+200305_name~Grill
+200306_name~Grill
+200307_name~Grill
+200308_name~Grill
+200309_name~Grill
+200310_name~Grill
+200401_name~Pfanne
+200402_name~Pfanne
+200403_name~Pfanne
+200404_name~Pfanne
+200405_name~Pfanne
+200406_name~Pfanne
+200407_name~Pfanne
+200408_name~Pfanne
+200409_name~Pfanne
+200410_name~Pfanne
+200501_name~Ofen
+200502_name~Ofen
+200503_name~Ofen
+200504_name~Ofen
+200505_name~Ofen
+200506_name~Ofen
+200507_name~Ofen
+200508_name~Ofen
+200509_name~Ofen
+200510_name~Ofen
+300101_name~Gold
+300102_name~Gold
+300103_name~Gold
+300104_name~Gold
+300105_name~Gold
+300201_name~Energie
+300202_name~Energie
+300203_name~Energie
+300204_name~Energie
+300205_name~Energie
+300301_name~Diamant
+300302_name~Diamant
+300303_name~Diamant
+300304_name~Diamant
+300305_name~Diamant
+400101_name~Blaubeermarmelade
+400102_name~Erdbeermarmelade
+400103_name~Orangenmarmelade
+400104_name~Apfelmarmelade
+400105_name~Joghurt Erdbeere Blaubeere
+400106_name~Joghurt Banane Erdbeere
+400107_name~Sonnenaufgang Mango Lassi
+400108_name~Joghurt-Saft-Mix
+400109_name~Zitronenmarmelade
+400201_name~Blaubeersaft
+400202_name~Erdbeersaft
+400203_name~Orangensaft
+400204_name~Apfelsaft
+400205_name~Ananassaft
+400206_name~Wassermelonensaft
+400207_name~Blaubeer-Zitronensaft
+400208_name~Orangen-Apfelsaft
+400209_name~Lila Kraft
+400210_name~Spinat-Apfel-Ananas-Saft
+400211_name~Entgiftung & Reine Haut
+400212_name~Stärkt das Immunsystem und sorgt für einen strahlenden Teint.
+400213_name~Karotten-Apfelsaft
+400214_name~Apfel-, Orangen- und Zitronensaft
+400215_name~Tropischer Sonnenaufgang
+400216_name~Rosa Limonade
+400301_name~Latte
+400302_name~Caramel Macchiato
+400303_name~Frappé
+400304_name~Eiskaffeecreme
+400305_name~Karamell-Frappé
+400401_name~Gegrillte Wurst
+400402_name~Gegrillter Schinken
+400403_name~Gegrillter Schweinebauch
+400404_name~Gegrillte Schweinshaxe
+400405_name~Gegrillte Schweinerippchen
+400406_name~Gegrillte Rinderrippchen
+400407_name~Rindersteak mit Kartoffeln
+400408_name~Gegrillter Hähnchenflügel
+400409_name~Gegrilltes Hähnchen
+400410_name~Gegrillte Hähnchenbrust
+400411_name~Gegrillte Hähnchenkeule
+400412_name~Gegrillte rote Zwiebel und Paprika
+400413_name~Gegrillte Kartoffelkäse
+400414_name~Gegrillter Blumenkohl
+400415_name~Gegrillte Aubergine
+400416_name~Gegrillter Tintenfisch
+400417_name~Gegrillte Garnelen
+400418_name~Gegrillter Oktopus
+400419_name~Gegrillte Dorade
+400420_name~Gegrillte Hähnchenbrust und Paprika
+400421_name~Gegrillte Makrele
+400422_name~BBQ-Ente
+400423_name~Gegrillter Mais
+400424_name~Surf & Turf
+400425_name~Gegrillte Jakobsmuscheln in Zitronenbutter mit Spargel
+400426_name~Gegrillte Putenkeule
+400501_name~Gebratenes Ei
+400502_name~Gebratene Muscheln
+400503_name~Jakobsmuscheln mit Blumenkohl
+400504_name~Cremige Hähnchenbrust
+400505_name~Gebratener Brokkoli
+400506_name~Gebratener Spargel
+400507_name~Gebratener Kabeljau mit Grünkohl
+400508_name~Garnelen mit Spargel
+400509_name~Rindfleisch-Spargel-Pfanne
+400510_name~Gebratener Lachs
+400511_name~Zitrus-Seebrasse
+400601_name~Tomatenscheiben
+400602_name~Zwiebelscheiben
+400603_name~Gurkenscheiben
+400604_name~Geschredderter Salat
+400605_name~Caprese-Salat
+400606_name~Apfel-Blauschimmelkäse-Salat
+400607_name~Garnelencocktail
+400608_name~Amerikanischer Kartoffelsalat
+400609_name~Krautsalat
+400701_name~Dekonstruierter Käsekuchen
+400702_name~Apfelkompott
+400703_name~Beeren-Kokos-Trifle
+400704_name~Passionsfrucht-Panna Cotta
+400705_name~Bananensplit
+400706_name~Verbrannte Creme
+400801_name~Mais mit Käse
+500101_name~Card Plus
+500102_name~Card Plus
+500103_name~Card Plus
+500201_name~Sanduhr
+500202_name~Sanduhr
+500203_name~Sanduhr
+500204_name~Sanduhr
+500205_name~Sanduhr
+500206_name~Sanduhr
+500207_name~Sanduhr
+500208_name~Sanduhr
+500301_name~Schere
+500302_name~Schere
+500303_name~Schere
+500304_name~Schere
+500401_name~Standard Unbegrenzte Energie
+500501_name~Verbesserte unbegrenzte Energie
+500601_name~Blaue Duplikatkamera
+500602_name~Lila Duplikatkamera
+500603_name~Orange Duplicate Camera
+500701_name~Zauberstab
+500702_name~Zauberstab
+500703_name~Zauberstab
+500801_name~Blue Rocket Cracker
+500802_name~Lila Raketenknacker
+500803_name~Orange Rocket Cracker
+500901_name~Waschbär-Timer
+500902_name~Eichhörnchen-Timer
+500903_name~Monkey Timer
+500904_name~Kaninchen-Timer
+500905_name~Fuchs-Zeitnehmer
+501001_name~Wildcard
+501101_name~Geschwindigkeitsschub
+501102_name~Geschwindigkeitsschub
+501103_name~Geschwindigkeitsschub
+501104_name~Geschwindigkeitsschub
+501105_name~Geschwindigkeitsschub
+501106_name~Geschwindigkeitsschub
+501107_name~Geschwindigkeitsschub
+501108_name~Geschwindigkeitsschub
+600101_name~Energietruhe
+600201_name~Chef Chest
+600301_name~Ausrüstungskiste
+600401_name~Assistans Brust
+600501_name~Tägliches Geschenk
+600601_name~Glückshandtasche
+600701_name~Glücksbox
+600801_name~Geschenk
+600901_name~Ausrüstungsbox
+601001_name~Münzbox
+601101_name~Auswahltruhe
+601201_name~Plüschtier
+601301_name~Trainee Box
+tools_des~Ziehen Sie die Zutaten per Drag & Drop in die entsprechenden Menüpunkte.
+generator_des~Tippe, um Gegenstände zu erzeugen: <color=#09bc00>{0}</color>.
+recipes_des~{0}
+item_des~Zusammenführen ergibt: <color=#09bc00>{0}</color>.
+item_max_des~Dieser Gegenstand hat die höchste Stufe.
+expand_des~Tippen Sie hier, um in Folgendes zu transformieren: <color=#09bc00>{0}</color>.
+merge_des~Durch Fusion die nächste Stufe erreichen.
+currency_des~Zum Sammeln tippen {0}
+tool_tap_to_collect_des~Tippe auf das Gerät, um das Gericht zu erhalten!
+generator_auto_spawn_des~Erzeugt automatisch <color=#09bc00>{0}</color>.
+generator_cooldown_des~Lasst es uns beschleunigen.
+tool_done_des~Tippe auf das Gerät, um es zu sammeln.
+item_flush_gift_des~
+item_choice_chest_des~
+bowl_des~Dieses Gerät kann nur einmal verwendet werden.
+sealed~(versiegelt)
+item_resource_6~Mit einem Kochboost kann der Kochvorgang um 5 Sekunden beschleunigt werden.
+resource_name_6~Koch-Boost
+bubble_des~Gib Diamanten aus, um den Gegenstand im Inneren zu erhalten.
+5011_501101_des~Erreiche Level 5, um die Ladegeschwindigkeit aller Generatoren auf dem Spielfeld zu erhöhen. Verschmelze sie, um das nächste Level zu erreichen.
+5011_501102_des~Erreiche Level 5, um die Ladegeschwindigkeit aller Generatoren auf dem Spielfeld zu erhöhen. Verschmelze sie, um das nächste Level zu erreichen.
+5011_501103_des~Erreiche Level 5, um die Ladegeschwindigkeit aller Generatoren auf dem Spielfeld zu erhöhen. Verschmelze sie, um das nächste Level zu erreichen.
+5011_501104_des~Erreiche Level 5, um die Ladegeschwindigkeit aller Generatoren auf dem Spielfeld zu erhöhen. Verschmelze sie, um das nächste Level zu erreichen.
+5011_501105_des~Tippe, um die Wartezeit für alle Generatoren auf dem Spielfeld um eine Stunde zu überspringen. Verschmelze Generatoren, um das nächste Level zu erreichen.
+5011_501106_des~Tippe, um die Wartezeit von 2 Stunden für alle Generatoren auf dem Spielfeld zu überspringen. Verschmelze Generatoren, um das nächste Level zu erreichen.
+5011_501107_des~Tippe, um die Wartezeit von 4 Stunden für alle Generatoren auf dem Spielfeld zu überspringen. Verschmelze Generatoren, um das nächste Level zu erreichen.
+5011_501108_des~Tippe, um 8 Stunden für alle Generatoren auf dem Spielbrett zu überspringen. Dieser Gegenstand hat die höchste Stufe.
+5002_500201_des~Erreiche Stufe 5, um die Verarbeitungsgeschwindigkeit aller Geräte auf dem Spielbrett zu erhöhen. Verschmelze Geräte, um die nächste Stufe zu erreichen.
+5002_500202_des~Erreiche Stufe 5, um die Verarbeitungsgeschwindigkeit aller Geräte auf dem Spielbrett zu erhöhen. Verschmelze Geräte, um die nächste Stufe zu erreichen.
+5002_500203_des~Erreiche Stufe 5, um die Verarbeitungsgeschwindigkeit aller Geräte auf dem Spielbrett zu erhöhen. Verschmelze Geräte, um die nächste Stufe zu erreichen.
+5002_500204_des~Erreiche Stufe 5, um die Verarbeitungsgeschwindigkeit aller Geräte auf dem Spielbrett zu erhöhen. Verschmelze Geräte, um die nächste Stufe zu erreichen.
+5002_500205_des~Tippe, um 15 m zu überspringen und alle Geräte auf dem Spielbrett anzuzeigen. Verschmelze, um das nächste Level zu erreichen.
+5002_500206_des~Tippe, um 30 m zu überspringen und alle Geräte auf dem Spielbrett anzuzeigen. Verschmelze, um das nächste Level zu erreichen.
+5002_500207_des~Tippe, um 45 m zu überspringen und alle Geräte auf dem Spielbrett anzuzeigen. Verschmelze, um das nächste Level zu erreichen.
+5002_500208_des~Tippe, um 60 m zu überspringen und alle Geräte auf dem Spielbrett anzuzeigen. Dieser Gegenstand hat die höchste Stufe.
+5003_500301_des~Erreiche Stufe 4, um einen Gegenstand in zwei Gegenstände niedrigerer Stufen umzuwandeln. Verschmelze sie, um die nächste Stufe zu erreichen.
+5003_500302_des~Erreiche Stufe 4, um einen Gegenstand in zwei Gegenstände niedrigerer Stufen umzuwandeln. Verschmelze sie, um die nächste Stufe zu erreichen.
+5003_500303_des~Erreiche Stufe 4, um einen Gegenstand in zwei Gegenstände niedrigerer Stufen umzuwandeln. Verschmelze sie, um die nächste Stufe zu erreichen.
+5003_500304_des~Ziehe es auf ein Objekt, um zwei Objekte niedrigerer Stufe zu erhalten. Dieses Objekt hat die höchste Stufe.
+5004_500401_des~Tippe, um es zu benutzen. Für 5 Minuten kannst du Gegenstände von Generatoren ohne Energiekosten erhalten, aber nur im Basis- oder Fortgeschrittenenmodus.
+5005_500501_des~Tippe, um es zu benutzen. Innerhalb von 10 Minuten kannst du Gegenstände von Generatoren ohne Energiekosten erhalten, aber nur im Basis- oder Fortgeschrittenenmodus.
+5006_500601_des~Duplizieren Sie einen Gegenstand der Stufe 1-2
+5006_500602_des~Duplizieren Sie einen Gegenstand der Stufe 1-3
+5006_500603_des~Duplizieren Sie einen Gegenstand der Stufe 1-4
+5007_500701_des~Tippe darauf, um 3 weitere Punkte zu einem Zufallsgenerator auf dem Spielfeld hinzuzufügen. Füge die Punkte zusammen, um das nächste Level zu erreichen.
+5007_500702_des~Tippe darauf, um 6 weitere Punkte zu einem Zufallsgenerator auf dem Spielfeld hinzuzufügen. Füge die Punkte zusammen, um das nächste Level zu erreichen.
+5007_500703_des~Tippe darauf, um 12 weitere Tippvorgänge zu einem Zufallsgenerator auf dem Spielfeld hinzuzufügen. Dieser Gegenstand hat die höchste Stufe.
+5008_500801_des~Tippe darauf, um es auf ein zufälliges Item der Stufe 1–2 auf dem Spielfeld anzuwenden. Es kann Items von Generatoren um eine Stufe verbessern. Verschmelze sie, um die nächste Stufe zu erreichen.
+5008_500802_des~Tippe, um es auf ein zufälliges Item der Stufe 2 oder 3 auf dem Spielfeld anzuwenden. Es kann Items von Generatoren um eine Stufe verbessern. Verschmelze sie, um die nächste Stufe zu erreichen.
+5008_500803_des~Tippe darauf, um es auf ein zufälliges Item der Stufe 3-4 auf dem Spielfeld anzuwenden. Es kann Items von Generatoren um eine Stufe verbessern. Dieses Item hat die maximale Stufe.
+5009_500901_des~Ziehe es auf einen Generator, um die Generatorleistung um 5 Minuten zu beschleunigen. Verschmelze es, um das nächste Level zu erreichen.
+5009_500902_des~Ziehe es auf einen Generator, um die Generatorleistung um 10 Minuten zu beschleunigen. Verschmelze es, um das nächste Level zu erreichen.
+5009_500903_des~Ziehe es auf einen Generator, um die Generatorleistung um 20 Minuten zu beschleunigen. Verschmelze es, um das nächste Level zu erreichen.
+5009_500904_des~Ziehe es auf einen Generator, um die Generatorleistung um 40 Minuten zu beschleunigen. Verschmelze es, um das nächste Level zu erreichen.
+5009_500905_des~Ziehe es auf einen Generator, um die Generatorleistung um 80 Minuten zu beschleunigen. Verschmelze es, um das nächste Level zu erreichen.
+5010_501001_des~Ziehe es auf einen Gegenstand, um ihn aufzuleveln. Es kann nicht für Generatoren, Ausrüstung oder Gegenstände der höchsten Stufe verwendet werden.
+5001_500101_des~Fügen Sie jedem Generator 8 Zapfstellen hinzu.
+5001_500102_des~Fügen Sie jedem Generator 16 Zapfstellen hinzu.
+5001_500103_des~Fügen Sie jedem Generator 32 Zapfstellen hinzu.
+3001_300101_des_screen_info~Tippe, um 1 Münze zu erhalten. Verschmelze, um das nächste Level zu erreichen.
+3001_300102_des_screen_info~Tippe, um 3 Münzen zu sammeln. Verschmelze sie, um das nächste Level zu erreichen.
+3001_300103_des_screen_info~Tippe, um 7 Münzen zu sammeln. Verschmelze sie, um das nächste Level zu erreichen.
+3001_300104_des_screen_info~Tippe, um 15 Münzen zu sammeln. Verschmelze sie, um das nächste Level zu erreichen.
+3001_300105_des_screen_info~Tippe, um 31 Münzen zu sammeln. Dieser Gegenstand ist auf der höchsten Stufe.
+3002_300201_des_screen_info~Tippe, um 1 Energie zu erhalten. Verschmelze, um das nächste Level zu erreichen.
+3002_300202_des_screen_info~Tippe, um 5 Energie zu sammeln. Verschmelze, um das nächste Level zu erreichen.
+3002_300203_des_screen_info~Tippe, um 15 Energie zu sammeln. Verschmelze, um das nächste Level zu erreichen.
+3002_300204_des_screen_info~Tippe, um 40 Energie zu sammeln. Verschmelze, um das nächste Level zu erreichen.
+3002_300205_des_screen_info~Tippe, um 100 Energie zu sammeln. Dieser Gegenstand ist auf der maximalen Stufe.\n\n
+3003_300301_des_screen_info~Tippe, um 1 Diamanten zu sammeln. Verschmelze sie, um das nächste Level zu erreichen.
+3003_300302_des_screen_info~Tippe, um 3 Diamanten zu sammeln. Verschmelze sie, um das nächste Level zu erreichen.
+3003_300303_des_screen_info~Tippe, um 7 Diamanten zu sammeln. Verschmelze sie, um das nächste Level zu erreichen.
+3003_300304_des_screen_info~Tippe, um 15 Diamanten zu sammeln. Verschmelze sie, um das nächste Level zu erreichen.
+3003_300305_des_screen_info~Tippe, um 31 Diamanten zu sammeln. Dieser Gegenstand ist auf der höchsten Stufe.
+5011_501101_des_screen_info~Erreiche Level 5, um die Ladegeschwindigkeit aller Generatoren auf dem Spielfeld zu erhöhen. Verschmelze sie, um das nächste Level zu erreichen.
+5011_501102_des_screen_info~Erreiche Level 5, um die Ladegeschwindigkeit aller Generatoren auf dem Spielfeld zu erhöhen. Verschmelze sie, um das nächste Level zu erreichen.
+5011_501103_des_screen_info~Erreiche Level 5, um die Ladegeschwindigkeit aller Generatoren auf dem Spielfeld zu erhöhen. Verschmelze sie, um das nächste Level zu erreichen.
+5011_501104_des_screen_info~Erreiche Level 5, um die Ladegeschwindigkeit aller Generatoren auf dem Spielfeld zu erhöhen. Verschmelze sie, um das nächste Level zu erreichen.
+5011_501105_des_screen_info~Tippe, um die Wartezeit für alle Generatoren auf dem Spielfeld um eine Stunde zu überspringen. Verschmelze Generatoren, um das nächste Level zu erreichen.
+5011_501106_des_screen_info~Tippe, um die Wartezeit von 2 Stunden für alle Generatoren auf dem Spielfeld zu überspringen. Verschmelze Generatoren, um das nächste Level zu erreichen.
+5011_501107_des_screen_info~Tippe, um die Wartezeit von 4 Stunden für alle Generatoren auf dem Spielfeld zu überspringen. Verschmelze Generatoren, um das nächste Level zu erreichen.
+5011_501108_des_screen_info~Tippe, um 8 Stunden für alle Generatoren auf dem Spielbrett zu überspringen. Dieser Gegenstand hat die höchste Stufe.
+5002_500201_des_screen_info~Erreiche Stufe 5, um die Verarbeitungsgeschwindigkeit aller Geräte auf dem Spielbrett zu erhöhen. Verschmelze Geräte, um die nächste Stufe zu erreichen.
+5002_500202_des_screen_info~Erreiche Stufe 5, um die Verarbeitungsgeschwindigkeit aller Geräte auf dem Spielbrett zu erhöhen. Verschmelze Geräte, um die nächste Stufe zu erreichen.
+5002_500203_des_screen_info~Erreiche Stufe 5, um die Verarbeitungsgeschwindigkeit aller Geräte auf dem Spielbrett zu erhöhen. Verschmelze Geräte, um die nächste Stufe zu erreichen.
+5002_500204_des_screen_info~Erreiche Stufe 5, um die Verarbeitungsgeschwindigkeit aller Geräte auf dem Spielbrett zu erhöhen. Verschmelze Geräte, um die nächste Stufe zu erreichen.
+5002_500205_des_screen_info~Tippe, um 15 m zu überspringen und alle Geräte auf dem Spielbrett anzuzeigen. Verschmelze, um das nächste Level zu erreichen.
+5002_500206_des_screen_info~Tippe, um 30 m zu überspringen und alle Geräte auf dem Spielbrett anzuzeigen. Verschmelze, um das nächste Level zu erreichen.
+5002_500207_des_screen_info~Tippe, um 45 m zu überspringen und alle Geräte auf dem Spielbrett anzuzeigen. Verschmelze, um das nächste Level zu erreichen.
+5002_500208_des_screen_info~Tippe, um 60 m zu überspringen und alle Geräte auf dem Spielbrett anzuzeigen. Dieser Gegenstand hat die höchste Stufe.
+5003_500301_des_screen_info~Erreiche Stufe 4, um einen Gegenstand in zwei Gegenstände niedrigerer Stufen umzuwandeln. Verschmelze sie, um die nächste Stufe zu erreichen.
+5003_500302_des_screen_info~Erreiche Stufe 4, um einen Gegenstand in zwei Gegenstände niedrigerer Stufen umzuwandeln. Verschmelze sie, um die nächste Stufe zu erreichen.
+5003_500303_des_screen_info~Erreiche Stufe 4, um einen Gegenstand in zwei Gegenstände niedrigerer Stufen umzuwandeln. Verschmelze sie, um die nächste Stufe zu erreichen.
+5003_500304_des_screen_info~Ziehe es auf ein Objekt, um zwei Objekte niedrigerer Stufe zu erhalten. Dieses Objekt hat die höchste Stufe.
+5004_500401_des_screen_info~Tippe, um es zu benutzen. Für 5 Minuten kannst du Gegenstände von Generatoren ohne Energiekosten erhalten, aber nur im Basis- oder Fortgeschrittenenmodus.
+5005_500501_des_screen_info~Tippe, um es zu benutzen. Innerhalb von 10 Minuten kannst du Gegenstände von Generatoren ohne Energiekosten erhalten, aber nur im Basis- oder Fortgeschrittenenmodus.
+5006_500601_des_screen_info~Duplizieren Sie einen Gegenstand der Stufe 1-2
+5006_500602_des_screen_info~Duplizieren Sie einen Gegenstand der Stufe 1-3
+5006_500603_des_screen_info~Duplizieren Sie einen Gegenstand der Stufe 1-4
+5007_500701_des_screen_info~Tippe darauf, um 3 weitere Punkte zu einem Zufallsgenerator auf dem Spielfeld hinzuzufügen. Füge die Punkte zusammen, um das nächste Level zu erreichen.
+5007_500702_des_screen_info~Tippe darauf, um 6 weitere Punkte zu einem Zufallsgenerator auf dem Spielfeld hinzuzufügen. Füge die Punkte zusammen, um das nächste Level zu erreichen.
+5007_500703_des_screen_info~Tippe darauf, um 12 weitere Tippvorgänge zu einem Zufallsgenerator auf dem Spielfeld hinzuzufügen. Dieser Gegenstand hat die höchste Stufe.
+5008_500801_des_screen_info~Tippe darauf, um es auf ein zufälliges Item der Stufe 1–2 auf dem Spielfeld anzuwenden. Es kann Items von Generatoren um eine Stufe verbessern. Verschmelze sie, um die nächste Stufe zu erreichen.
+5008_500802_des_screen_info~Tippe, um es auf ein zufälliges Item der Stufe 2 oder 3 auf dem Spielfeld anzuwenden. Es kann Items von Generatoren um eine Stufe verbessern. Verschmelze sie, um die nächste Stufe zu erreichen.
+5008_500803_des_screen_info~Tippe darauf, um es auf ein zufälliges Item der Stufe 3-4 auf dem Spielfeld anzuwenden. Es kann Items von Generatoren um eine Stufe verbessern. Dieses Item hat die maximale Stufe.
+5009_500901_des_screen_info~Ziehe es auf einen Generator, um die Generatorleistung um 5 Minuten zu beschleunigen. Verschmelze es, um das nächste Level zu erreichen.
+5009_500902_des_screen_info~Ziehe es auf einen Generator, um die Generatorleistung um 10 Minuten zu beschleunigen. Verschmelze es, um das nächste Level zu erreichen.
+5009_500903_des_screen_info~Ziehe es auf einen Generator, um die Generatorleistung um 20 Minuten zu beschleunigen. Verschmelze es, um das nächste Level zu erreichen.
+5009_500904_des_screen_info~Ziehe es auf einen Generator, um die Generatorleistung um 40 Minuten zu beschleunigen. Verschmelze es, um das nächste Level zu erreichen.
+5009_500905_des_screen_info~Ziehe es auf einen Generator, um die Generatorleistung um 80 Minuten zu beschleunigen. Verschmelze es, um das nächste Level zu erreichen.
+5010_501001_des_screen_info~Ziehe es auf einen Gegenstand, um ihn aufzuleveln. Es kann nicht für Generatoren, Ausrüstung oder Gegenstände der höchsten Stufe verwendet werden.
+5001_500101_des_screen_info~Fügen Sie jedem Generator 8 Zapfstellen hinzu.
+5001_500102_des_screen_info~Fügen Sie jedem Generator 16 Zapfstellen hinzu.
+5001_500103_des_screen_info~Fügen Sie jedem Generator 32 Zapfstellen hinzu.
+merge_item_types_1001~Getränkegenerator
+merge_item_types_1002~Frucht- und Zuckergenerator
+merge_item_types_1003~Proteingenerator
+merge_item_types_1004~Gemüsegenerator
+merge_item_types_1005~Meeresfrüchte-Generator
+merge_item_types_1006~Getreidegenerator
+merge_item_types_1007~Alkoholgenerator
+merge_item_types_2001~Entsafter
+merge_item_types_2002~Chef-Theke
+merge_item_types_2003~Grill
+merge_item_types_2004~Pfanne
+merge_item_types_2005~Ofen
+merge_item_types_3001~Gold
+merge_item_types_3002~Energie
+merge_item_types_3003~Diamant
+merge_item_types_4001~Marmeladen-Joghurt-Mischung
+merge_item_types_4002~Smoothies und Säfte
+merge_item_types_4003~Kaffeegetränke
+merge_item_types_4004~Gemischter Grill
+merge_item_types_4005~Gebratenes Gericht
+merge_item_types_4006~Salat
+merge_item_types_4007~Desserts
+merge_item_types_4008~Ofengerichte
+merge_item_types_5001~Card Plus
+merge_item_types_5002~Sanduhr
+merge_item_types_5003~Schere
+merge_item_types_5004~Standard Unbegrenzte Energie
+merge_item_types_5005~Verbesserte unbegrenzte Energie
+merge_item_types_5006~Duplikatkamera
+merge_item_types_5007~Zauberstab
+merge_item_types_5008~Raketenknacker
+merge_item_types_5009~Tierzeitnehmer
+merge_item_types_5010~Wildcard
+merge_item_types_5011~Geschwindigkeitsschub
+merge_item_types_6001~Energietruhe
+merge_item_types_6002~Chef Chest
+merge_item_types_6003~Ausrüstungskiste
+merge_item_types_6004~Assistenten-Truhe
+merge_item_types_6005~Tägliches Geschenk
+merge_item_types_6006~Glückshandtasche
+merge_item_types_6007~Glücksbox
+merge_item_types_6008~Geschenk
+merge_item_types_6009~Ausrüstungsbox
+merge_item_types_6011~Münzbox
+merge_item_types_6012~Auswahltruhe
+merge_item_types_6013~Spülgeschenk
+merge_item_types_6014~Trainee Box
+merge_item_types_7001~Kaffee
+merge_item_types_7002~Erfrischungsgetränke
+merge_item_types_7003~Milchprodukte
+merge_item_types_7004~Glaswaren
+merge_item_types_7005~Obst
+merge_item_types_7006~Zucker und Süßigkeiten
+merge_item_types_7007~Kokoswasserprodukte
+merge_item_types_7008~Kokosnussschalenprodukte
+merge_item_types_7009~Rotes Fleisch
+merge_item_types_7010~Eier und Geflügel
+merge_item_types_7011~Gemüse
+merge_item_types_7012~Blattgemüse
+merge_item_types_7013~Meeresfrüchte
+merge_item_types_7014~Schalentiere
+5011_boost~Tippen Sie, um die Ladegeschwindigkeit aller Generatoren auf dem Board zu erhöhen.
+5002_boost~Tippen Sie, um die Verarbeitungsgeschwindigkeit aller Geräte auf dem Board zu erhöhen.
+5003_boost~Ziehen Sie es auf ein Element, um es zu verwenden.
+5004_boost~Tippe, um für einen bestimmten Zeitraum unbegrenzt Energie zu erhalten.
+5005_boost~Tippe, um für einen bestimmten Zeitraum unbegrenzt Energie zu erhalten.
+5006_boost~Ziehen Sie es auf ein Element, um es zu verwenden.
+5007_boost~Tippe darauf, um einem Zufallsgenerator weitere Tippvorgänge hinzuzufügen.
+5008_boost~Tippe darauf, um die Stufe eines zufällig ausgewählten Gegenstands zu erhöhen.
+5009_boost~Ziehen Sie es zu einem Generator, um den Generator zu beschleunigen.
+5010_boost~Ziehen Sie es auf ein Element, um es zu verwenden.
+5001_boost~Ziehen Sie es auf einen Generator, um es zu verwenden.
+des_recipes_done~Ein fertiges Gericht, bereit zum Servieren.

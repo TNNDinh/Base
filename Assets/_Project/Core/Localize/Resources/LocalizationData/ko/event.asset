@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: event
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - start
+    - new_round_speed_feast
+    - speed_feast_race_title
+    - speed_feast_desc
+    - speed_feast_desc_2
+    - order
+    - speed_feast_softtut_title
+    - sort_tut_speed_feast_des_1
+    - sort_tut_speed_feast_des_2
+    - sort_tut_speed_feast_des_3
+    values:
+    - "\uC2DC\uC791 !"
+    - "\uC0C8\uB85C\uC6B4 \uB77C\uC6B4\uB4DC\uAC00 \uC2DC\uC791\uB418\uC5C8\uC2B5\uB2C8\uB2E4!"
+    - "\uC2A4\uD53C\uB4DC \uD53C\uC2A4\uD2B8"
+    - "\uAC00\uC7A5 \uBE60\uB978 \uBC30\uC1A1 \uACBD\uC7C1\uC5D0 \uCC38\uC5EC\uD558\uC138\uC694!\\n\uC8FC\uBB38\uC744
+      \uC644\uB8CC\uD558\uACE0 \uB180\uB77C\uC6B4 \uC0C1\uD488\uC744 \uBC1B\uC73C\uC138\uC694!"
+    - "\uB2E4\uB978 \uC0AC\uB78C\uB4E4\uBCF4\uB2E4 \uBA3C\uC800 {0}\uAC1C\uC758 \uC8FC\uBB38\uC744
+      \uC644\uB8CC\uD558\uACE0 \uB180\uB77C\uC6B4 \uC0C1\uD488\uC744 \uBC1B\uC73C\uC138\uC694!"
+    - "\uBA85\uB839"
+    - "\uAC8C\uC784 \uBC29\uBC95"
+    - "\uC8FC\uBB38\uC744 \uC644\uB8CC\uD558\uC5EC \uD1A0\uD070\uC744 \uD68D\uB4DD\uD558\uC138\uC694."
+    - "\uD1A0\uD070\uC744 \uBAA8\uC544 \uC21C\uC704\uD45C\uC5D0\uC11C \uC0C1\uC704\uAD8C\uC5D0
+      \uC624\uB974\uC138\uC694."
+    - "\uBAA8\uB4E0 \uB77C\uC6B4\uB4DC\uB97C \uC644\uB8CC\uD558\uACE0 \uBA4B\uC9C4
+      \uBCF4\uC0C1\uC744 \uD68D\uB4DD\uD558\uC138\uC694!"

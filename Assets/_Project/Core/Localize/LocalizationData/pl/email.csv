@@ -1,0 +1,71 @@
+key~value
+mail_title~Skrzynka odbiorcza
+mail_title_general~Ostatni ocalały
+mail_system~System
+mail_day_ago~{0} dni temu
+mail_expired~Wygasło za {0} dni
+mail_cannot_delete~Nie można usunąć
+mail_cannot_claim~Nie można ubiegać się
+mail_delete~Usuń pocztę
+mail_delete_confirm~Czy chcesz usunąć?
+mail_empty~Pusty
+mail_banned_title~Konto zablokowane
+mail_banned_content~System wykrył, że Twoje zachowanie jest oszustwem/hackowaniem, jeśli
+mail_welcome_title~Witamy w The Last Survivor
+mail_welcome_content~Mam nadzieję, że gra zapewni Ci chwile relaksu, zaczynajmy...!
+mail_wait_refresh~Poczekaj na {0}
+mail_wait_cannot_refresh~Trwa ładowanie poczty...!
+mail_updated~Poczta jest aktualizowana
+mail_title_temp_1~Bezpłatna wersja próbna bez reklam
+mail_title_temp_2~Przygoda zakończona!
+mail_title_temp_3~Rozpoczęło się losowanie!
+mail_title_temp_4~E-mail z informacją o odszkodowaniu za konserwację!
+mail_title_temp_5~Nowy bohater już dostępny!!!
+mail_title_temp_6~Wydarzenie podróżnicze w tym tygodniu oficjalnie się rozpoczęło!
+mail_title_temp_7~Nowy sezon Areny już się rozpoczął!
+mail_title_temp_8~Kod podarunkowy na nową wersję gry!
+mail_title_temp_9~tytuł_poczty_temp_9
+mail_title_temp_10~tytuł_poczty_temp_10
+mail_content_temp_1~Bohaterze,\nProszę, skorzystaj z naszego pakietu próbnego bez reklam. Mamy nadzieję, że ten pakiet będzie dla Ciebie wspaniałym doświadczeniem.
+mail_content_temp_2~Bohaterze,\nMam nadzieję, że ta wiadomość zastanie Cię w dobrym zdrowiu. Chciałem się podzielić z Tobą wiadomością, że nasza ekscytująca przygoda oficjalnie dobiegła końca!\n\nZ poważaniem.
+mail_content_temp_3~Losowanie nagród już otwarte! Dołącz do nas i zdobądź szansę na wygranie nowego bohatera!\n\nZ poważaniem.
+mail_content_temp_4~Bohaterze,\nPrzepraszamy za wszelkie niedogodności spowodowane konserwacją. Prosimy przyjąć tę nagrodę jako rekompensatę.
+mail_content_temp_5~Do miasta przybywa nowy bohater! Nie przegap okazji, by go wypróbować i poczuć emocje na własnej skórze!\n\nZ poważaniem.
+mail_content_temp_6~Bohaterze,\nMam nadzieję, że wszystko u Ciebie w porządku. Chciałem Cię poinformować, że nasza podróżnicza przygoda oficjalnie dobiegła końca!\n\nZ poważaniem.
+mail_content_temp_7~Bohaterze,\nMam nadzieję, że masz się dobrze. Chciałem Cię poinformować, że nasz sezon Areny oficjalnie dobiegł końca!\n\nZ poważaniem.
+mail_content_temp_8~Nowa aktualizacja jest już gotowa, wysyłamy Ci kod podarunkowy, baw się dobrze grając w grę: <color=yellow>{0}</color>
+mail_content_temp_9~temp_zawartości_poczty_9
+mail_content_temp_10~temp_zawartości_poczty_10
+mail_travel_ranking_reward_title~Nagroda za ranking podróży
+mail_travel_ranking_reward_content_1~Gratulacje! To Twoja ostateczna nagroda za zajęcie <color=#ffdf46>miejsca w TOP 1</color> rankingu podróży. Dziękujemy za udział w naszym wydarzeniu; mamy nadzieję, że Ci się podobało.
+mail_travel_ranking_reward_content_2~Gratulacje! To Twoja ostateczna nagroda za zajęcie <color=#ffdf46>miejsca w TOP 2</color> w rankingu podróży. Dziękujemy za udział w naszym wydarzeniu; mamy nadzieję, że Ci się podobało.
+mail_travel_ranking_reward_content_3~Gratulacje! To Twoja ostateczna nagroda za zajęcie <color=#ffdf46>miejsca w TOP 3</color> rankingu podróży. Dziękujemy za udział w naszym wydarzeniu; mamy nadzieję, że Ci się podobało.
+mail_travel_ranking_reward_content_4~Gratulacje! To Twoja ostatnia nagroda za zajęcie <color=#ffdf46>miejsca w TOP 4</color> rankingu podróży. Dziękujemy za udział w naszym wydarzeniu; mamy nadzieję, że Ci się podobało.
+mail_travel_ranking_reward_content_5~Gratulacje! To Twoja ostateczna nagroda za zajęcie <color=#ffdf46>TOP 5</color> w rankingu podróży. Dziękujemy za udział w naszym wydarzeniu; mamy nadzieję, że Ci się podobało.
+mail_travel_ranking_reward_content_6~Gratulacje! To Twoja ostateczna nagroda za zajęcie <color=#ffdf46>miejsca w TOP 6</color> rankingu podróży. Dziękujemy za udział w naszym wydarzeniu; mamy nadzieję, że Ci się podobało.
+mail_travel_ranking_reward_content_7~Gratulacje! To Twoja ostateczna nagroda za zajęcie <color=#ffdf46>miejsca w TOP 7</color> rankingu podróży. Dziękujemy za udział w naszym wydarzeniu; mamy nadzieję, że Ci się podobało.
+mail_travel_ranking_reward_content_8~Gratulacje! To Twoja ostateczna nagroda za zajęcie <color=#ffdf46>miejsca w TOP 8</color> rankingu podróży. Dziękujemy za udział w naszym wydarzeniu; mamy nadzieję, że Ci się podobało.
+mail_travel_ranking_reward_content_9~Gratulacje! To Twoja ostatnia nagroda za zajęcie <color=#ffdf46>miejsca w TOP 9</color> rankingu podróży. Dziękujemy za udział w naszym wydarzeniu; mamy nadzieję, że Ci się podobało.
+mail_travel_ranking_reward_content_10~Gratulacje! To Twoja ostateczna nagroda za zajęcie <color=#ffdf46>TOP 10</color> w rankingu podróży. Dziękujemy za udział w naszym wydarzeniu; mamy nadzieję, że Ci się podobało.
+mail_travel_ranking_reward_content_11~Gratulacje! To Twoja ostateczna nagroda za zajęcie <color=#ffdf46>miejsca w TOP 11</color> rankingu podróży. Dziękujemy za udział w naszym wydarzeniu; mamy nadzieję, że Ci się podobało.
+mail_travel_ranking_reward_content_21~Gratulacje! To Twoja ostateczna nagroda za zajęcie <color=#ffdf46>miejsca w TOP 21</color> rankingu podróży. Dziękujemy za udział w naszym wydarzeniu; mamy nadzieję, że Ci się podobało.
+title_mail_open_arena~Nowy sezon Areny oficjalnie się rozpoczął!
+title_mail_close_arena~Arena wkrótce się zakończy
+title_mail_open_dungeon~Nowy sezon Dungeon oficjalnie się rozpoczął!
+title_mail_close_dungeon~Sezon Dungeon prawie dobiegł końca, koniecznie dołącz
+title_mail_open_travel~Nowe wydarzenie podróżnicze jest już dostępne!
+title_mail_close_travel~Podróż wkrótce dobiegnie końca!
+title_mail_open_adventure~Nowy Sezon Przygód oficjalnie się rozpoczął!
+title_mail_close_adventure~Przygoda tego sezonu wkrótce dobiegnie końca!
+title_mail_open_luckydraw~Rozpoczęło się nowe losowanie!
+title_mail_close_luckydraw~Odliczanie do losowania nagród prawie dobiegło końca!
+content_mail_open_arena~Witaj Bohaterze,\nNowy sezon Areny został otwarty. Dołącz, aby zwiększyć swoją kuźnię.\n\nPozdrawiam.
+content_mail_close_arena~\nWitaj Bohaterze,\nMam nadzieję, że wszystko u Ciebie w porządku! Chciałem Ci przypomnieć, że obecny sezon Areny wkrótce się kończy. Nie przegap szansy na zdobycie wszystkich nagród.\n\nPozdrawiam.
+content_mail_open_dungeon~Witaj Bohaterze,\nGudday, nasz ukochany bohaterze. Chcieliśmy Cię poinformować, że obecny sezon Lochów jest już otwarty. Dołącz do walki i zbierz mnóstwo zasobów!\n\nPozdrawiam.
+content_mail_close_dungeon~Witaj Bohaterze,\nMam nadzieję, że masz się dobrze! Chciałem Cię poinformować, że obecny sezon Lochów wkrótce dobiegnie końca. Nie zapomnij odebrać nagród przed końcem sezonu.\n\nPozdrawiam.
+content_mail_open_travel~Witaj Bohaterze,\nDzień dobry, nasz kochany bohaterze! Chcieliśmy Cię poinformować, że nowy sezon podróżniczy jest już otwarty. Dołącz do przygody i zyskaj szansę na zdobycie mnóstwa nagród. Życzymy Ci powodzenia!\n\nPozdrawiamy.
+content_mail_close_travel~Witaj Bohaterze,\nChcieliśmy Cię poinformować, że wydarzenie podróżnicze wkrótce się kończy. Nie przegap szansy na zdobycie szczytu!\n\nPozdrawiam serdecznie.
+content_mail_open_adventure~Witaj Bohaterze,\nŻyczymy Ci wspaniałego dnia, nasz ukochany bohaterze! Nowa przygoda jest już dostępna. Weź udział w wyprawie i uratuj nowych bohaterów. Życzymy Ci powodzenia.\n\nPozdrawiamy.
+content_mail_close_adventure~Witaj Bohaterze,\nChcieliśmy Cię poinformować, że przygoda tego sezonu wkrótce dobiegnie końca. Nie przegap szansy na uratowanie i zdobycie nowego bohatera!\n\nPozdrawiam serdecznie.
+content_mail_open_luckydraw~Witaj Bohaterze,\nDzień dobry! Nowe losowanie nagród już dostępne. Dołącz już teraz, aby mieć szansę na wylosowanie nowych bohaterów, jeśli nie udało Ci się ich uratować w przygodzie. Powodzenia!\n\nPozdrawiam.
+content_mail_close_luckydraw~Witaj Bohaterze,\nChcieliśmy Cię poinformować, że losowanie nagród wkrótce się zakończy. Nie przegap szansy na wyłonienie nowego bohatera. Życzymy Ci powodzenia!\n\nPozdrawiamy

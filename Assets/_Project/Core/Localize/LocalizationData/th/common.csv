@@ -1,0 +1,242 @@
+key~value
+piggy_bank_des~กระปุกออมสินเต็ม! ซื้อเลย ประหยัดเพชรได้มหาศาล!
+battle_pass_pack~บัตรผ่านกาแฟ
+buy_booster~ซื้อบูสเตอร์
+remove_ads_bundle~ลบชุดโฆษณา
+golden_bundle~โกลเด้นบันเดิล
+platinum_bundle~แพลตตินัมบันเดิล
+diamond_bundle~ไดมอนด์บันเดิล
+value~ค่า {0}%
+remove_ads~ลบโฆษณา
+active~คล่องแคล่ว
+unlock_feature~ปลดล็อคคุณสมบัติ
+spin_1x~หมุน x1
+spin_10x~หมุน x1
+add_one_spin_extra~เพิ่มสปินพิเศษ 1 ครั้ง
+receive~รับ
+lucky_spin_minute~{0} นาที
+battle_pass_bonus_exp~โบนัส Coffee Pass xp
+online_reward_des~ออนไลน์เพื่อรับรางวัล!
+claim_all~อ้างสิทธิ์ทั้งหมด
+rating_5_star~ประเมิน
+rating_below_5_star~ไม่ใช่ตอนนี้
+rating_content_google~คุณสนุกกับเกมนี้ไหม? โปรดเขียนรีวิวให้เราด้วย
+rating_late~แตะเพื่อปิด
+lucky_spin_fill~เรียกร้องทันที
+coming_soon~เร็วๆ นี้
+bonus_silver_key~โบนัสทอง
+bonus_silver_key_content~ตั้งแต่เลเวล 30 ขึ้นไป คุณจะได้รับทอง <color=#ffdf46>100</color> ทุกครั้งที่คุณเลเวลอัพ
+home~บ้าน
+shop~ร้านค้า
+unlock_booster~ปลดล็อคบูสเตอร์
+setting~การตั้งค่า
+noads_content~ลบโฆษณาบังคับและโฆษณาแบนเนอร์
+got_it~เข้าใจแล้ว
+require_reach_stage~ถึงขั้น {0}
+rating_thanks~ขอบคุณสำหรับการให้คะแนน
+not_enough_resource~ทรัพยากรไม่เพียงพอ
+tap_to_play~แตะเพื่อเล่น
+chain_pack~แพ็คโซ่
+lucky_spin_x2~แพ็ครางวัลสองเท่า
+claim~เรียกร้อง
+level~ระดับ {0}
+win_streak_bonus~ทองคำ {0}%
+settings~การตั้งค่า
+replay~รีเพลย์
+exit~ทางออก
+rate_us~ให้คะแนนเรา
+battle_royale_level_require~ผ่าน {0} ด่าน!
+levels~ระดับ
+players~ผู้เล่น
+reward~รางวัล
+fail_pack~แพ็คอุปกรณ์
+continue_with~ดำเนินการต่อด้วย
+avatar~อวตาร
+avatar_select~เลือกอวาตาร์
+frame~กรอบ
+decs_no_ads_1~ลบโฆษณาที่จำเป็น
+decs_no_ads_2~ลบโฆษณาแบนเนอร์ด้านล่างออก
+decs_no_ads_3~เก็บโฆษณาไว้เป็นทางเลือกเพื่อรับรางวัล
+battle_pass_free~ฟรี
+vibrate~สั่น
+sound~เสียง
+music~ดนตรี
+version~เวอร์ชัน
+bonus~โบนัส
+currency_11~หัวใจไม่จำกัด
+currency_1~ทอง
+battle_pass_desc~ยกระดับ Coffee Pass ของคุณโดยทำภารกิจประจำวันให้สำเร็จ และค้นพบรางวัลอันน่าทึ่งมากมายที่รออยู่ข้างหน้า!
+accept_button~ยืนยัน
+battle_pass_info~ยกระดับ Coffee Pass ของคุณโดยทำภารกิจประจำวันให้สำเร็จ และค้นพบรางวัลอันน่าทึ่งมากมายที่รออยู่ข้างหน้า!
+unlock_new_feature~ปลดล็อคหลังจาก {0} เลเวล!
+unlock_new_features~ปลดล็อคหลังจาก {0} เลเวล!
+battle_royale_win_note~คุณกำลังแบ่งปันรางวัลกับผู้ชนะอีก {0} ราย!
+chain_pack_desc~เปิดสมบัติเพื่อรับรางวัลฟรีมากมาย
+no_ads~ไม่มีโฆษณา
+new_feature~ฟีเจอร์ใหม่
+warning_lost_streak~คุณจะสูญเสียโบนัสทอง <color=#6B3D29>{0}%</color>!
+warning_lost_streak_and_fail_event~คุณจะล้มเหลวในการคว้าถ้วยทองคำ!
+lost_streak~สตรีคที่หายไป
+you_win~คุณชนะ
+reward_share~คุณกำลังแบ่งปันรางวัลกับผู้ชนะอีก {0} ราย!
+cancel_button~ยกเลิก
+piggy_bank~กระปุกออมสิน
+bonus_reward~โบนัส {0}%
+claim_previous_first~อ้างสิทธิ์ก่อนหน้าก่อน
+internet_please~กรุณาเชื่อมต่ออินเตอร์เน็ต
+require_internet_title~ไม่มีอินเตอร์เน็ต!
+required_internet~
+noti_energy_title~
+noti_energy_content~
+booster_pack_title~
+energy_is_max~
+heart_refill~
+continue~
+double_reward_desc~
+get_plus_1~
+refill~
+dailyreward~
+battle_pass~
+watch_ads_claim_reward~
+nothing_to_claim~
+claim_now~
+copy_to_clipboard~
+activated~
+purchased~
+information~
+quit_game_confirm~
+total_reward~
+remove_ads_pack~
+purchase_fail~การสั่งซื้อล้มเหลว!
+rating_content_apple~ถ้าคุณชอบเกมนี้ โปรดให้คะแนน 5 ดาวแก่เราด้วย!
+daily_reward_cooldown~รอให้เย็นลง
+noti_daily_reward_title~#VALUE!
+noti_daily_reward_content~#VALUE!
+noti_next_day~#VALUE!
+noti_next_day_content~#VALUE!
+remove_ads_purchased~ความสำเร็จในการซื้อ
+cannot_spin~หมุนไม่ได้
+piggy_bank_need_min_points~ผลรวมจะต้องมากกว่า 0
+booster_offer~ข้อเสนอบูสเตอร์
+infinite_heart~อนันต์
+task~งาน
+renovation_task~งานปรับปรุงใหม่
+star_chest~หีบสมบัติดวงดาว
+renovationtask~มาปรับปรุงกันเถอะ!
+done~สมบูรณ์
+close~ปิด
+locked~ล็อคแล้ว
+check_its_infor~แตะที่รายการเพื่อตรวจสอบข้อมูล
+inventory~รายการสิ่งของ
+days~วัน {0}
+daily_gift~ของขวัญประจำวัน
+desc_daily_gift~เข้าสู่ระบบทุกวันเพื่อแกะของขวัญ!
+ok~ตกลง
+mystery_gift~ของขวัญลึกลับ!
+new_equipment~อุปกรณ์ใหม่!
+new_generator~
+confirm~ยืนยัน
+more_energy~พลังงานเพิ่มมากขึ้น?
+new_items~สินค้าใหม่!
+lv~ระดับ
+rating~การจัดอันดับ
+and~และ
+can_produce~สร้าง:
+obtained_from~สร้างโดย:
+no~เลขที่
+des_sell_rare_item~หายากนะเนี่ย! จะขายจริงๆ เหรอเนี่ย?
+do_not_have_empty_slot~บอร์ดเต็มแล้ว!
+daily_deals~รายการพิเศษประจำวัน
+language~ภาษา
+notification~การแจ้งเตือน
+manage_account~จัดการบัญชี
+term_of_use~เงื่อนไขการใช้งาน
+privacy_policy~นโยบายความเป็นส่วนตัว
+support~สนับสนุน
+email~อีเมล
+change_name_success~เปลี่ยนชื่อสำเร็จแล้ว!
+edit_name~แก้ไขชื่อ
+congratulations~Chúc mừng
+yes~ใช่
+cancel~ยกเลิก
+how_to_make~คู่มือการทำ
+tap_to_continue~แตะเพื่อดำเนินการต่อ
+order_mania~ครัวของคลาร่า
+order_mania_des~ให้บริการลูกค้ามากที่สุดเท่าที่คุณทำได้เพื่อรับรางวัลสุดพิเศษ!
+contains~ประกอบด้วย
+view~ดู
+left~ซ้าย
+store~เก็บ
+tap_to_claim~แตะเพื่อรับสิทธิ์
+merge_with_extra_fun~ผสานกับความสนุกพิเศษ!
+purchase_succesful~ซื้อ\nสำเร็จ!
+play~เล่น
+get_more_currency~รับพลังงานเพิ่มได้ที่นี่
+refreshes_in~รีเฟรชใน:
+free~ฟรี
+current_name~ชื่อปัจจุบัน: {0}
+enter_your_name~กรุณากรอกชื่อของคุณ...
+should_be~ตัวอักษร 3-20 ตัว ห้ามใช้อักขระพิเศษ
+change~เปลี่ยน
+daily_rewards~
+sort_tut_tittle~วิธีการเล่น
+sort_tut_des_1~ใช้พลังงานเพื่อรวบรวมเพชร
+sort_tut_des_2~เก็บเพชรอย่างน้อย 132 เม็ดเพื่อเปิดกระปุกออมสิน
+sort_tut_des_3~สะสมเพชรอย่างต่อเนื่องเพื่อรับส่วนลดที่มากขึ้น!
+video_bonuses~โบนัสวิดีโอ
+level_pass~ผ่านระดับ
+activate~เปิดใช้งาน
+unlock~ปลดล็อค
+sort_tut_item_tool_tittle~ขั้นตอนการปรุงอาหาร
+sort_tut_item_tool_des_1~ลากส่วนผสมไปยังเครื่องใช้ที่ถูกต้อง
+sort_tut_item_tool_des_2~แตะปุ่มเพื่อเริ่มการปรุงอาหาร
+sort_tut_item_tool_des_3~เมื่อปรุงเสร็จแล้วให้แตะเครื่องอีกครั้งเพื่อรวบรวมผลิตภัณฑ์
+ads_not_ready~โฆษณายังไม่พร้อม!
+not_enough~ทองไม่เพียงพอ
+not_enough_des~คุณต้องการทองเพิ่มเพื่อดำเนินการต่อ ทำตามคำสั่งซื้อให้เสร็จตอนนี้เลย!
+enjoy_the_benefits~เพลิดเพลินไปกับผลประโยชน์
+remove~ลบ
+renew~ต่ออายุ
+how_to_play~วิธีการเล่น
+save_found~บันทึกข้อมูลที่พบ
+save_found_des~พบไฟล์บันทึกหลายไฟล์ คุณต้องการดำเนินการต่อด้วยไฟล์ใด
+device_save~บันทึกอุปกรณ์
+online_save~ประหยัดออนไลน์
+des_confirm_account~คุณแน่ใจหรือไม่ว่าต้องการดำเนินการต่อด้วยการบันทึกเดิมนี้? การกระทำนี้ไม่สามารถย้อนกลับได้!
+des_confirm_data_server~ยืนยันการแทนที่ความคืบหน้าบนคลาวด์ของคุณด้วยการบันทึกอุปกรณ์ของคุณแล้วใช่ไหม? ไม่สามารถย้อนกลับได้!
+go~ไป
+video_bonuses_des~ชมวิดีโอเพื่อรับรางวัลฟรี!
+get_all_without_ads~รับทุกสิ่งโดยไม่ต้องโฆษณา!
+best_offer~ข้อเสนอที่ดีที่สุด
+backup_data_warning_title~คำเตือน
+backup_data_warning~ข้อมูลบัญชีกำลังซิงค์กับอุปกรณ์อื่นที่ {0} โปรดออกจากเกมและตรวจสอบให้แน่ใจว่าได้ออกจากระบบอุปกรณ์อื่น ๆ ก่อนเข้าสู่ระบบที่นี่เพื่อหลีกเลี่ยงการสูญเสียข้อมูล เราไม่รองรับการกู้คืนบัญชีหากคุณจงใจใช้อุปกรณ์หลายเครื่องพร้อมกัน คุณต้องการออกจากเกมหรือไม่
+login_restore_confirm~คุณต้องการเข้าสู่ระบบและกู้คืนข้อมูลจากระบบคลาวด์หรือไม่?
+title_confirm_sell_item~ยืนยัน
+confirm_remove_bubble~คุณกำลังจะลบไอเทมที่เป็นฟองอากาศ การกระทำนี้ไม่สามารถย้อนกลับได้!
+renovation_completed_des~การปรับปรุงเสร็จสมบูรณ์แล้ว!
+start_now~เริ่มเลย!
+skip~ข้าม
+login_syncing_data~กำลังซิงโครไนซ์ข้อมูล...
+login_sync_data_done~การซิงโครไนซ์ข้อมูลสำเร็จแล้ว!
+login_sync_data_fail~การซิงโครไนซ์ข้อมูลล้มเหลว!
+use_it_to_produce~นำไปใช้ในการผลิต
+fortunecookie_1~
+fortunecookie_2~
+fortunecookie_3~
+downloading~กำลังดาวน์โหลด
+have_chest_cooling_down~หีบสมบัติกำลังเปิดออกแล้ว
+new~ใหม่
+loading~กำลังโหลด...
+new_restaurants~ร้านอาหารใหม่
+go_to_store~ไปที่ร้านค้า
+need_to_upgrade~จำเป็นต้องอัปเกรด
+name_cannot_empty~ชื่อต้องไม่ว่างเปล่า
+energy_pack_desc~รับพลังงานและเพชรเพิ่ม!
+tool_cook_cannot_add_self~มาทำอาหารให้เสร็จก่อนแล้วค่อยรวมกัน!
+charging~กำลังชาร์จ
+full_inventory~สินค้าเต็มแล้ว
+id_copied~คัดลอกรหัสประจำตัวแล้ว
+level_up~เลเวลอัพ
+piggy_bank_des_2~ใช้พลังงานเพื่อสะสมเพชร สะสมเพชรอย่างน้อย {0} เม็ดเพื่อเปิดกระปุกออมสินในราคาพิเศษ!
+congratulations!~ยินดีด้วย!
+des_expand_item~ไม่มีใครสั่งซื้อสินค้าใดๆ ที่คุณจะได้รับจากหน้านี้ คุณแน่ใจหรือว่าต้องการแตะที่หน้านี้อยู่ดี?

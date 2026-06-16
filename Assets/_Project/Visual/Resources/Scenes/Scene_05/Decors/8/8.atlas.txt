@@ -1,0 +1,7 @@
+8.png
+size:560,480
+filter:Linear,Linear
+pma:true
+menu_led
+bounds:2,2,554,475
+offsets:0,4,557,482

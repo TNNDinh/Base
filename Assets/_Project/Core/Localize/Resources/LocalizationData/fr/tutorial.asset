@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - tut_1
+    - tut_2
+    - tut_3
+    - tut_4
+    - tut_5
+    - tut_6
+    - tut_7
+    - tut_8
+    - tut_9
+    - tut_10
+    - tut_11
+    - tut_13
+    - tut_14
+    - tut_17
+    - tut_19
+    - tut_20
+    - tut_30
+    - tut_31
+    - tut_33
+    - tut_34
+    - tut_37
+    - tut_38
+    - tut_39
+    - tut_42
+    - tut_69
+    - tut_76
+    - tut_77
+    - tut_79
+    - tut_83
+    - tut_85
+    - tut_86
+    - tut_87
+    - tut_expand_f1015
+    - tuttes1
+    - tuttes2
+    - tut_drag_item_1010_to_tool
+    - tut_select_bubble
+    - tut_explode_bubble
+    - tut_booster_plus
+    - tut_shop_get_daily_gift
+    - tut_unlock_level_pass
+    - screentut11_2
+    - tut_click_card_tool
+    values:
+    - "Enchant\xE9e ! Je suis Clara. Venez d\xE9couvrir notre jolie cuisine !"
+    - "Mettons de l'ordre dans cette cuisine en d\xE9sordre. <color=#09bc00>Faites
+      glisser les \xE9l\xE9ments identiques</color> ensemble pour les <color=#09bc00>fusionner</color>\_!"
+    - "Continuez \xE0 associer ! Quel est l'objet du niveau suivant ?"
+    - "D\xE9verrouillez les bo\xEEtes\_! Fusionnez l'objet emball\xE9 pour lib\xE9rer
+      les ingr\xE9dients \xE0 l'int\xE9rieur."
+    - "Un nouveau g\xE9n\xE9rateur ! On peut obtenir du <color=#09bc00>grain de caf\xE9</color>
+      gr\xE2ce \xE0 lui."
+    - "<color=#09bc00>Appuyez</color> sur le g\xE9n\xE9rateur pour obtenir les ingr\xE9dients
+      de votre premi\xE8re commande\_!"
+    - "Parfait ! Mais il nous faut plus de Coffee Bean, n'est-ce pas ? Encore une
+      dose, s'il vous pla\xEEt !"
+    - "<color=#09bc00>Faites-les glisser et fusionnez</color> pour terminer votre
+      premi\xE8re commande\_!"
+    - "G\xE9nial ! <color=#09bc00>Appuyez sur la commande</color> pour servir le
+      client et r\xE9cup\xE9rer votre <color=#09bc00>or</color> !"
+    - "Bravo ! Continuez \xE0 fusionner les articles identiques pour finaliser ces
+      commandes !"
+    - "Commande pr\xEAte ! Appuyez pour servir le client !"
+    - "L'argent est pr\xEAt ! Nettoyons et d\xE9corons l'endroit pour qu'il soit
+      magnifique !"
+    - "Il est temps de faire le m\xE9nage ! Commen\xE7ons par cet endroit !"
+    - "Super ! Encore un g\xE9n\xE9rateur ! Fusionnons-les pour une am\xE9lioration
+      !"
+    - "Nous avons une nouvelle commande ! Touchons l'\xE9cran pour voir comment nous
+      pouvons la r\xE9aliser."
+    - "Voici comment vous pouvez vous procurer les ingr\xE9dients !"
+    - Ouf ! On a fini tellement de commandes. Retournons au restaurant !
+    - "Cette superbe enseigne va vraiment donner du cachet \xE0 notre caf\xE9 !"
+    - "Super boulot ! On a pass\xE9 au niveau sup\xE9rieur ! Appuie ici pour voir
+      tes r\xE9compenses !"
+    - "<color=#09bc00>Appuyez</color> et <color=#09bc00>r\xE9clamez</color> votre
+      r\xE9compense\_!"
+    - "Voici vos r\xE9compenses ! Touchez l'\xE9cran pour les placer sur le plateau
+      et les fusionner en un tout nouveau g\xE9n\xE9rateur !"
+    - "Regardez, un autre g\xE9n\xE9rateur ! Il produit des <color=#09bc00>Fruits</color>
+      et du <color=#09bc00>Sucre et Bonbons</color>."
+    - "Actionnez le distributeur de boissons pour servir de l'eau fra\xEEche \xE0
+      notre client !"
+    - "Waouh ! <color=#09bc00>Serve Mania</color> est arriv\xE9. Offrons \xE0 nos
+      clients des r\xE9compenses exceptionnelles !"
+    - "Vous n'avez plus d'\xE9nergie\_! Appuyez ici pour en obtenir davantage."
+    - "Un client vient de commander du jus ! Cliquez ici pour voir comment le pr\xE9parer."
+    - "Un client vient de commander de la confiture ! Cliquez ici pour d\xE9couvrir
+      la recette."
+    - Cliquez ici pour voir comment le fabriquer.
+    - "Vous pouvez voir tous les \xE9l\xE9ments contenus dans l'\xE9quipement ici.
+      Appuyez sur \xAB\_D\xE9marrer\_\xBB pour l'activer\_!"
+    - "L'utilisation d'un <color=#09bc00>Cooking Boost</color> peut r\xE9duire le
+      temps de cuisson. C'est gratuit cette fois-ci\_!"
+    - "La confiture de myrtilles est pr\xEAte. Touchez le comptoir du chef pour la
+      r\xE9cup\xE9rer."
+    - "Le g\xE9n\xE9rateur est en cours de recharge. Pas d'inqui\xE9tude, vous pouvez
+      appuyer ici pour \xE9viter l'attente\_!"
+    - Touchez la bouteille de lait pour recevoir une bouteille en verre !
+    - "Touchez les f\xE8ves de cacao pour obtenir de la <color=#09bc00>poudre de
+      cacao</color>\_!"
+    - "Cliquez ici pour voir comment utiliser l'\xE9quipement !"
+    - Placez les myrtilles dans le comptoir du chef pour faire de la confiture de
+      myrtilles !
+    - "Oh, regardez ! Il y a un ingr\xE9dient emprisonn\xE9 dans la bulle."
+    - "Elles sont \xE0 dur\xE9e limit\xE9e\_! Utilisez des diamants pour les obtenir
+      avant qu\u2019elles ne disparaissent. C\u2019est gratuit cette fois-ci\_!"
+    - "Faites glisser ce booster vers le g\xE9n\xE9rateur et ajoutez-y des prises."
+    - "Consultez la boutique tous les jours pour d\xE9couvrir les offres du jour
+      et votre cadeau gratuit !"
+    - "D\xE9bloquez le Pass de niveau pour obtenir encore plus de r\xE9compenses
+      !"
+    - "Touchez les bo\xEEtes cadeaux pour r\xE9clamer vos r\xE9compenses !"
+    - "Cliquez ici pour r\xE9server une partie du comptoir du chef."

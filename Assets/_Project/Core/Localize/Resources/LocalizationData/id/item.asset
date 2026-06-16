@@ -1,0 +1,1243 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: item
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - 700301_name
+    - 700302_name
+    - 700303_name
+    - 700304_name
+    - 700305_name
+    - 700306_name
+    - 700307_name
+    - 700308_name
+    - 700309_name
+    - 700310_name
+    - 700201_name
+    - 700202_name
+    - 700203_name
+    - 700204_name
+    - 700205_name
+    - 700206_name
+    - 700207_name
+    - 700208_name
+    - 700209_name
+    - 700210_name
+    - 700101_name
+    - 700102_name
+    - 700103_name
+    - 700104_name
+    - 700105_name
+    - 700106_name
+    - 700107_name
+    - 700108_name
+    - 700109_name
+    - 700110_name
+    - 700111_name
+    - 700112_name
+    - 700401_name
+    - 700402_name
+    - 700403_name
+    - 700404_name
+    - 700405_name
+    - 700406_name
+    - 700501_name
+    - 700502_name
+    - 700503_name
+    - 700504_name
+    - 700505_name
+    - 700506_name
+    - 700507_name
+    - 700508_name
+    - 700509_name
+    - 700510_name
+    - 700511_name
+    - 700512_name
+    - 700601_name
+    - 700602_name
+    - 700603_name
+    - 700604_name
+    - 700605_name
+    - 700606_name
+    - 700607_name
+    - 700608_name
+    - 700701_name
+    - 700702_name
+    - 700703_name
+    - 700704_name
+    - 700705_name
+    - 700706_name
+    - 700707_name
+    - 700801_name
+    - 700802_name
+    - 700803_name
+    - 700804_name
+    - 700805_name
+    - 700806_name
+    - 700807_name
+    - 700901_name
+    - 700902_name
+    - 700903_name
+    - 700904_name
+    - 700905_name
+    - 700906_name
+    - 700907_name
+    - 700908_name
+    - 700909_name
+    - 700910_name
+    - 700911_name
+    - 700912_name
+    - 701001_name
+    - 701002_name
+    - 701003_name
+    - 701004_name
+    - 701005_name
+    - 701006_name
+    - 701007_name
+    - 701008_name
+    - 701009_name
+    - 701010_name
+    - 701011_name
+    - 701101_name
+    - 701102_name
+    - 701103_name
+    - 701104_name
+    - 701105_name
+    - 701106_name
+    - 701107_name
+    - 701108_name
+    - 701109_name
+    - 701110_name
+    - 701111_name
+    - 701112_name
+    - 701201_name
+    - 701202_name
+    - 701203_name
+    - 701204_name
+    - 701205_name
+    - 701206_name
+    - 701207_name
+    - 701208_name
+    - 701209_name
+    - 701210_name
+    - 701211_name
+    - 701212_name
+    - 701301_name
+    - 701302_name
+    - 701303_name
+    - 701304_name
+    - 701305_name
+    - 701306_name
+    - 701307_name
+    - 701308_name
+    - 701309_name
+    - 701310_name
+    - 701311_name
+    - 701312_name
+    - 701401_name
+    - 701402_name
+    - 701403_name
+    - 701404_name
+    - 701405_name
+    - 701406_name
+    - 701407_name
+    - 701408_name
+    - 701409_name
+    - 701410_name
+    - 701411_name
+    - 100101_name
+    - 100102_name
+    - 100103_name
+    - 100104_name
+    - 100105_name
+    - 100106_name
+    - 100107_name
+    - 100108_name
+    - 100109_name
+    - 100110_name
+    - 100201_name
+    - 100202_name
+    - 100203_name
+    - 100204_name
+    - 100205_name
+    - 100206_name
+    - 100207_name
+    - 100208_name
+    - 100209_name
+    - 100210_name
+    - 100301_name
+    - 100302_name
+    - 100303_name
+    - 100304_name
+    - 100305_name
+    - 100306_name
+    - 100307_name
+    - 100308_name
+    - 100309_name
+    - 100310_name
+    - 100401_name
+    - 100402_name
+    - 100403_name
+    - 100404_name
+    - 100405_name
+    - 100406_name
+    - 100407_name
+    - 100408_name
+    - 100409_name
+    - 100410_name
+    - 100501_name
+    - 100502_name
+    - 100503_name
+    - 100504_name
+    - 100505_name
+    - 100506_name
+    - 100507_name
+    - 100508_name
+    - 100509_name
+    - 100510_name
+    - 200101_name
+    - 200102_name
+    - 200103_name
+    - 200104_name
+    - 200105_name
+    - 200106_name
+    - 200107_name
+    - 200108_name
+    - 200109_name
+    - 200110_name
+    - 200201_name
+    - 200202_name
+    - 200203_name
+    - 200204_name
+    - 200205_name
+    - 200206_name
+    - 200207_name
+    - 200208_name
+    - 200209_name
+    - 200210_name
+    - 200301_name
+    - 200302_name
+    - 200303_name
+    - 200304_name
+    - 200305_name
+    - 200306_name
+    - 200307_name
+    - 200308_name
+    - 200309_name
+    - 200310_name
+    - 200401_name
+    - 200402_name
+    - 200403_name
+    - 200404_name
+    - 200405_name
+    - 200406_name
+    - 200407_name
+    - 200408_name
+    - 200409_name
+    - 200410_name
+    - 200501_name
+    - 200502_name
+    - 200503_name
+    - 200504_name
+    - 200505_name
+    - 200506_name
+    - 200507_name
+    - 200508_name
+    - 200509_name
+    - 200510_name
+    - 300101_name
+    - 300102_name
+    - 300103_name
+    - 300104_name
+    - 300105_name
+    - 300201_name
+    - 300202_name
+    - 300203_name
+    - 300204_name
+    - 300205_name
+    - 300301_name
+    - 300302_name
+    - 300303_name
+    - 300304_name
+    - 300305_name
+    - 400101_name
+    - 400102_name
+    - 400103_name
+    - 400104_name
+    - 400105_name
+    - 400106_name
+    - 400107_name
+    - 400108_name
+    - 400109_name
+    - 400201_name
+    - 400202_name
+    - 400203_name
+    - 400204_name
+    - 400205_name
+    - 400206_name
+    - 400207_name
+    - 400208_name
+    - 400209_name
+    - 400210_name
+    - 400211_name
+    - 400212_name
+    - 400213_name
+    - 400214_name
+    - 400215_name
+    - 400216_name
+    - 400301_name
+    - 400302_name
+    - 400303_name
+    - 400304_name
+    - 400305_name
+    - 400401_name
+    - 400402_name
+    - 400403_name
+    - 400404_name
+    - 400405_name
+    - 400406_name
+    - 400407_name
+    - 400408_name
+    - 400409_name
+    - 400410_name
+    - 400411_name
+    - 400412_name
+    - 400413_name
+    - 400414_name
+    - 400415_name
+    - 400416_name
+    - 400417_name
+    - 400418_name
+    - 400419_name
+    - 400420_name
+    - 400421_name
+    - 400422_name
+    - 400423_name
+    - 400424_name
+    - 400425_name
+    - 400426_name
+    - 400501_name
+    - 400502_name
+    - 400503_name
+    - 400504_name
+    - 400505_name
+    - 400506_name
+    - 400507_name
+    - 400508_name
+    - 400509_name
+    - 400510_name
+    - 400511_name
+    - 400601_name
+    - 400602_name
+    - 400603_name
+    - 400604_name
+    - 400605_name
+    - 400606_name
+    - 400607_name
+    - 400608_name
+    - 400609_name
+    - 400701_name
+    - 400702_name
+    - 400703_name
+    - 400704_name
+    - 400705_name
+    - 400706_name
+    - 400801_name
+    - 500101_name
+    - 500102_name
+    - 500103_name
+    - 500201_name
+    - 500202_name
+    - 500203_name
+    - 500204_name
+    - 500205_name
+    - 500206_name
+    - 500207_name
+    - 500208_name
+    - 500301_name
+    - 500302_name
+    - 500303_name
+    - 500304_name
+    - 500401_name
+    - 500501_name
+    - 500601_name
+    - 500602_name
+    - 500603_name
+    - 500701_name
+    - 500702_name
+    - 500703_name
+    - 500801_name
+    - 500802_name
+    - 500803_name
+    - 500901_name
+    - 500902_name
+    - 500903_name
+    - 500904_name
+    - 500905_name
+    - 501001_name
+    - 501101_name
+    - 501102_name
+    - 501103_name
+    - 501104_name
+    - 501105_name
+    - 501106_name
+    - 501107_name
+    - 501108_name
+    - 600101_name
+    - 600201_name
+    - 600301_name
+    - 600401_name
+    - 600501_name
+    - 600601_name
+    - 600701_name
+    - 600801_name
+    - 600901_name
+    - 601001_name
+    - 601101_name
+    - 601201_name
+    - 601301_name
+    - tools_des
+    - generator_des
+    - recipes_des
+    - item_des
+    - item_max_des
+    - expand_des
+    - merge_des
+    - currency_des
+    - tool_tap_to_collect_des
+    - generator_auto_spawn_des
+    - generator_cooldown_des
+    - tool_done_des
+    - item_flush_gift_des
+    - item_choice_chest_des
+    - bowl_des
+    - sealed
+    - item_resource_6
+    - resource_name_6
+    - bubble_des
+    - 5011_501101_des
+    - 5011_501102_des
+    - 5011_501103_des
+    - 5011_501104_des
+    - 5011_501105_des
+    - 5011_501106_des
+    - 5011_501107_des
+    - 5011_501108_des
+    - 5002_500201_des
+    - 5002_500202_des
+    - 5002_500203_des
+    - 5002_500204_des
+    - 5002_500205_des
+    - 5002_500206_des
+    - 5002_500207_des
+    - 5002_500208_des
+    - 5003_500301_des
+    - 5003_500302_des
+    - 5003_500303_des
+    - 5003_500304_des
+    - 5004_500401_des
+    - 5005_500501_des
+    - 5006_500601_des
+    - 5006_500602_des
+    - 5006_500603_des
+    - 5007_500701_des
+    - 5007_500702_des
+    - 5007_500703_des
+    - 5008_500801_des
+    - 5008_500802_des
+    - 5008_500803_des
+    - 5009_500901_des
+    - 5009_500902_des
+    - 5009_500903_des
+    - 5009_500904_des
+    - 5009_500905_des
+    - 5010_501001_des
+    - 5001_500101_des
+    - 5001_500102_des
+    - 5001_500103_des
+    - 3001_300101_des_screen_info
+    - 3001_300102_des_screen_info
+    - 3001_300103_des_screen_info
+    - 3001_300104_des_screen_info
+    - 3001_300105_des_screen_info
+    - 3002_300201_des_screen_info
+    - 3002_300202_des_screen_info
+    - 3002_300203_des_screen_info
+    - 3002_300204_des_screen_info
+    - 3002_300205_des_screen_info
+    - 3003_300301_des_screen_info
+    - 3003_300302_des_screen_info
+    - 3003_300303_des_screen_info
+    - 3003_300304_des_screen_info
+    - 3003_300305_des_screen_info
+    - 5011_501101_des_screen_info
+    - 5011_501102_des_screen_info
+    - 5011_501103_des_screen_info
+    - 5011_501104_des_screen_info
+    - 5011_501105_des_screen_info
+    - 5011_501106_des_screen_info
+    - 5011_501107_des_screen_info
+    - 5011_501108_des_screen_info
+    - 5002_500201_des_screen_info
+    - 5002_500202_des_screen_info
+    - 5002_500203_des_screen_info
+    - 5002_500204_des_screen_info
+    - 5002_500205_des_screen_info
+    - 5002_500206_des_screen_info
+    - 5002_500207_des_screen_info
+    - 5002_500208_des_screen_info
+    - 5003_500301_des_screen_info
+    - 5003_500302_des_screen_info
+    - 5003_500303_des_screen_info
+    - 5003_500304_des_screen_info
+    - 5004_500401_des_screen_info
+    - 5005_500501_des_screen_info
+    - 5006_500601_des_screen_info
+    - 5006_500602_des_screen_info
+    - 5006_500603_des_screen_info
+    - 5007_500701_des_screen_info
+    - 5007_500702_des_screen_info
+    - 5007_500703_des_screen_info
+    - 5008_500801_des_screen_info
+    - 5008_500802_des_screen_info
+    - 5008_500803_des_screen_info
+    - 5009_500901_des_screen_info
+    - 5009_500902_des_screen_info
+    - 5009_500903_des_screen_info
+    - 5009_500904_des_screen_info
+    - 5009_500905_des_screen_info
+    - 5010_501001_des_screen_info
+    - 5001_500101_des_screen_info
+    - 5001_500102_des_screen_info
+    - 5001_500103_des_screen_info
+    - merge_item_types_1001
+    - merge_item_types_1002
+    - merge_item_types_1003
+    - merge_item_types_1004
+    - merge_item_types_1005
+    - merge_item_types_1006
+    - merge_item_types_1007
+    - merge_item_types_2001
+    - merge_item_types_2002
+    - merge_item_types_2003
+    - merge_item_types_2004
+    - merge_item_types_2005
+    - merge_item_types_3001
+    - merge_item_types_3002
+    - merge_item_types_3003
+    - merge_item_types_4001
+    - merge_item_types_4002
+    - merge_item_types_4003
+    - merge_item_types_4004
+    - merge_item_types_4005
+    - merge_item_types_4006
+    - merge_item_types_4007
+    - merge_item_types_4008
+    - merge_item_types_5001
+    - merge_item_types_5002
+    - merge_item_types_5003
+    - merge_item_types_5004
+    - merge_item_types_5005
+    - merge_item_types_5006
+    - merge_item_types_5007
+    - merge_item_types_5008
+    - merge_item_types_5009
+    - merge_item_types_5010
+    - merge_item_types_5011
+    - merge_item_types_6001
+    - merge_item_types_6002
+    - merge_item_types_6003
+    - merge_item_types_6004
+    - merge_item_types_6005
+    - merge_item_types_6006
+    - merge_item_types_6007
+    - merge_item_types_6008
+    - merge_item_types_6009
+    - merge_item_types_6011
+    - merge_item_types_6012
+    - merge_item_types_6013
+    - merge_item_types_6014
+    - merge_item_types_7001
+    - merge_item_types_7002
+    - merge_item_types_7003
+    - merge_item_types_7004
+    - merge_item_types_7005
+    - merge_item_types_7006
+    - merge_item_types_7007
+    - merge_item_types_7008
+    - merge_item_types_7009
+    - merge_item_types_7010
+    - merge_item_types_7011
+    - merge_item_types_7012
+    - merge_item_types_7013
+    - merge_item_types_7014
+    - 5011_boost
+    - 5002_boost
+    - 5003_boost
+    - 5004_boost
+    - 5005_boost
+    - 5006_boost
+    - 5007_boost
+    - 5008_boost
+    - 5009_boost
+    - 5010_boost
+    - 5001_boost
+    - des_recipes_done
+    values:
+    - Es batu
+    - Botol Susu
+    - Yogurt
+    - Krim Segar
+    - Keju Cheddar
+    - Mentega
+    - Keju Mozzarella
+    - Keju Brie
+    - 
+    - 
+    - Segelas Air
+    - Soda Jeruk
+    - Teh Lemon dalam Botol
+    - Air soda
+    - Soda Lemon-Lime
+    - Cola Manis
+    - Soda Jeruk
+    - Cola Klasik
+    - 
+    - 
+    - Biji kopi
+    - Kopi Bubuk
+    - Secangkir Kopi
+    - Kopi Dingin
+    - Kopi untuk dibawa pulang
+    - Kopi Dingin untuk Dibawa Pulang
+    - Cold Brew
+    - Tuang kopi
+    - 
+    - 
+    - 
+    - 
+    - Botol Kaca
+    - Mangkuk Kaca
+    - Gelas kaca
+    - Piring Kristal
+    - Vas Kristal
+    - Tempat Kue Kristal
+    - Bluberi
+    - Stroberi
+    - Oranye
+    - Apel
+    - Pisang
+    - Kelapa
+    - Jeruk nipis
+    - Buah Markisa
+    - 
+    - 
+    - 
+    - 
+    - Tebu
+    - Gula
+    - Gula merah
+    - Karamel
+    - Sayang
+    - Permen
+    - Marshmallow
+    - Satu sendok es krim
+    - Air Kelapa
+    - Santan
+    - Jeli Kelapa
+    - Es Krim Kelapa
+    - Soda Kelapa
+    - Permen Kelapa
+    - Puding Kelapa
+    - Batok kelapa
+    - Piring Tempurung Kelapa
+    - Sendok Tempurung Kelapa
+    - Cangkir Tempurung Kelapa
+    - Hidangan dari Tempurung Kelapa
+    - Mangkuk Tempurung Kelapa
+    - Panci dari Tempurung Kelapa
+    - Daging Giling
+    - Sosis Segar
+    - Ham
+    - Perut Babi
+    - Kaki Babi
+    - Iga Babi
+    - Daging Tenderloin Sapi
+    - 
+    - 
+    - 
+    - 
+    - 
+    - Telur Ayam
+    - Dada ayam
+    - Sayap Ayam
+    - Paha Ayam
+    - Ayam Utuh
+    - Dada Bebek
+    - Bebek Utuh
+    - 
+    - 
+    - 
+    - 
+    - Timun
+    - Tomat
+    - \nBawang merah
+    - Wortel
+    - Paprika
+    - Kentang
+    - Terung
+    - Asparagus
+    - 
+    - 
+    - 
+    - 
+    - Kecambah
+    - Selada
+    - Kubis
+    - Kubis
+    - Kubis Merah
+    - Brokoli
+    - Kembang kol
+    - Bayam
+    - 
+    - 
+    - 
+    - 
+    - Ikan teri
+    - Ikan kembung
+    - Ikan nila
+    - Ikan Kakap Laut
+    - Ikan kod
+    - Ikan halibut
+    - Ikan salmon
+    - Sae Bass
+    - 
+    - 
+    - 
+    - 
+    - Kerang
+    - Remis
+    - Tiram
+    - Cumi-cumi
+    - Udang
+    - Kepiting
+    - Gurita
+    - Kerang
+    - 
+    - 
+    - 
+    - Generator Minuman
+    - Generator Minuman
+    - Generator Minuman
+    - Generator Minuman
+    - Generator Minuman
+    - Generator Minuman
+    - Generator Minuman
+    - Generator Minuman
+    - Generator Minuman
+    - Generator Minuman
+    - Generator Buah dan Gula
+    - Generator Buah dan Gula
+    - Generator Buah dan Gula
+    - Generator Buah dan Gula
+    - Generator Buah dan Gula
+    - Generator Buah dan Gula
+    - Generator Buah dan Gula
+    - Generator Buah dan Gula
+    - Generator Buah dan Gula
+    - Generator Buah dan Gula
+    - Generator Protein
+    - Generator Protein
+    - Generator Protein
+    - Generator Protein
+    - Generator Protein
+    - Generator Protein
+    - Generator Protein
+    - Generator Protein
+    - Generator Protein
+    - Generator Protein
+    - Generator Sayuran
+    - Generator Sayuran
+    - Generator Sayuran
+    - Generator Sayuran
+    - Generator Sayuran
+    - Generator Sayuran
+    - Generator Sayuran
+    - Generator Sayuran
+    - Generator Sayuran
+    - Generator Sayuran
+    - Generator Makanan Laut
+    - Generator Makanan Laut
+    - Generator Makanan Laut
+    - Generator Makanan Laut
+    - Generator Makanan Laut
+    - Generator Makanan Laut
+    - Generator Makanan Laut
+    - Generator Makanan Laut
+    - Generator Makanan Laut
+    - Generator Makanan Laut
+    - Alat pemeras jus
+    - Alat pemeras jus
+    - Alat pemeras jus
+    - Alat pemeras jus
+    - Alat pemeras jus
+    - Alat pemeras jus
+    - Alat pemeras jus
+    - Alat pemeras jus
+    - Alat pemeras jus
+    - Alat pemeras jus
+    - Meja Koki
+    - Meja Koki
+    - Meja Koki
+    - Meja Koki
+    - Meja Koki
+    - Meja Koki
+    - Meja Koki
+    - Meja Koki
+    - Meja Koki
+    - Meja Koki
+    - Memanggang
+    - Memanggang
+    - Memanggang
+    - Memanggang
+    - Memanggang
+    - Memanggang
+    - Memanggang
+    - Memanggang
+    - Memanggang
+    - Memanggang
+    - Panci
+    - Panci
+    - Panci
+    - Panci
+    - Panci
+    - Panci
+    - Panci
+    - Panci
+    - Panci
+    - Panci
+    - Oven
+    - Oven
+    - Oven
+    - Oven
+    - Oven
+    - Oven
+    - Oven
+    - Oven
+    - Oven
+    - Oven
+    - Emas
+    - Emas
+    - Emas
+    - Emas
+    - Emas
+    - Energi
+    - Energi
+    - Energi
+    - Energi
+    - Energi
+    - Berlian
+    - Berlian
+    - Berlian
+    - Berlian
+    - Berlian
+    - Selai Blueberry
+    - Selai Stroberi
+    - Selai Jeruk
+    - Selai Apel
+    - Yogurt Stroberi Blueberry
+    - Yogurt Pisang Stroberi
+    - Lassi Mangga Matahari Terbit
+    - Campuran Jus Yogurt
+    - Selai Lemon
+    - Jus Blueberry
+    - Jus Stroberi
+    - Jus jeruk
+    - Jus Apel
+    - Jus Nanas
+    - Jus Semangka
+    - Jus Blueberry Lemon
+    - Jus Jeruk Apel
+    - Kekuatan Ungu
+    - Jus Bayam Apel Nanas
+    - Detoksifikasi & Kulit Bersih
+    - Meningkatkan Imunitas & Mencerahkan Kulit
+    - Jus Wortel Apel
+    - Jus Apel, Jeruk & Lemon
+    - Matahari Terbit Tropis
+    - Limun Merah Muda
+    - Latte
+    - Caramel Macchiato
+    - Frape
+    - Krim Kopi Dingin
+    - Frappe Karamel
+    - Sosis Panggang
+    - Ham Panggang
+    - Perut Babi Panggang
+    - Kaki Babi Panggang
+    - Iga Babi Panggang
+    - Iga Sapi Panggang
+    - Steak Daging Sapi & Kentang
+    - Sayap Ayam Panggang
+    - Ayam Panggang
+    - Dada Ayam Panggang
+    - Paha Ayam Panggang
+    - Bawang Merah dan Paprika Panggang
+    - Kentang Panggang Keju
+    - Kembang Kol Panggang
+    - Terong Panggang
+    - Cumi Bakar
+    - Udang Bakar
+    - Gurita Panggang
+    - Ikan Kakap Panggang
+    - Dada Ayam Panggang & Paprika
+    - Ikan Makarel Panggang
+    - Bebek Panggang BBQ
+    - Jagung Bakar
+    - Surf & Turf
+    - Kerang Panggang dengan Saus Mentega Lemon dan Asparagus
+    - Kaki Kalkun Panggang
+    - Telur Goreng
+    - Kerang Tumis
+    - Kerang dengan Kembang Kol
+    - Dada Ayam Krim
+    - Brokoli Goreng
+    - Asparagus Goreng
+    - Ikan Kod Panggang dengan Kale
+    - Udang dengan Asparagus
+    - Tumis Daging Sapi dan Asparagus
+    - Salmon Goreng
+    - Ikan Kakap Jeruk
+    - Irisan Tomat
+    - Irisan Bawang
+    - Irisan Mentimun
+    - Selada Iris
+    - Salad Caprese
+    - Salad Apel Keju Biru
+    - Koktail Udang
+    - Salad Kentang Amerika
+    - Salad Kol
+    - Cheesecake yang Diuraikan
+    - Kompot Apel
+    - Trifle Beri dan Kelapa
+    - Panna Cotta Buah Markisa
+    - Banana split
+    - Krim Terbakar
+    - Jagung dengan Keju
+    - Kartu Plus
+    - Kartu Plus
+    - Kartu Plus
+    - Jam pasir
+    - Jam pasir
+    - Jam pasir
+    - Jam pasir
+    - Jam pasir
+    - Jam pasir
+    - Jam pasir
+    - Jam pasir
+    - Gunting
+    - Gunting
+    - Gunting
+    - Gunting
+    - Energi Tak Terbatas Standar
+    - Energi Tak Terbatas yang Ditingkatkan
+    - Kamera Duplikat Biru
+    - Kamera Duplikat Ungu
+    - Kamera Duplikat Oranye
+    - Tongkat Ajaib
+    - Tongkat Ajaib
+    - Tongkat Ajaib
+    - Kerupuk Roket Biru
+    - Kerupuk Roket Ungu
+    - Pemecah Roket Jeruk
+    - Pengatur Waktu Rakun
+    - Pengatur Waktu Tupai
+    - Pengatur Waktu Monyet
+    - Pengatur Waktu Kelinci
+    - Pengatur Waktu Rubah
+    - Kartu Liar
+    - Peningkatan Kecepatan
+    - Peningkatan Kecepatan
+    - Peningkatan Kecepatan
+    - Peningkatan Kecepatan
+    - Peningkatan Kecepatan
+    - Peningkatan Kecepatan
+    - Peningkatan Kecepatan
+    - Peningkatan Kecepatan
+    - Kotak Energi
+    - Kotak Koki
+    - Kotak Peralatan
+    - Dada Asisten
+    - Hadiah Harian
+    - Tas Tangan Keberuntungan
+    - Kotak Keberuntungan
+    - Hadiah
+    - Kotak Peralatan
+    - Kotak Koin
+    - Kotak Pilihan
+    - Hadiah Mewah
+    - Kotak Peserta Pelatihan
+    - Seret item untuk memulai hidangan.
+    - 'Ketuk untuk memunculkan item: <color=#09bc00>{0}</color>.'
+    - '{0}'
+    - 'Gabungkan untuk menghasilkan: <color=#09bc00>{0}</color>.'
+    - Item ini berada pada level MAX.
+    - 'Ketuk untuk mengubah ke: <color=#09bc00>{0}</color>.'
+    - Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan {0}
+    - Ketuk peralatan untuk mendapatkan hidangan!
+    - Memunculkan <color=#09bc00>{0}</color> secara otomatis.
+    - Mari kita percepat.
+    - Ketuk peralatan untuk mengumpulkan.
+    - 
+    - 
+    - Peralatan ini hanya dapat digunakan satu kali.
+    - (tertutup)
+    - Cooking Boost dapat mempercepat proses memasak hingga 5 detik.
+    - Peningkatan Memasak
+    - Gunakan berlian untuk mendapatkan item di dalamnya.
+    - Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk melewati 1 jam untuk semua generator di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk melewati 2 jam untuk semua generator di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk melewati 4 jam untuk semua generator di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk melewati 8 jam untuk semua generator di papan. Item ini level MAKS.
+    - Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk melewati 15 menit untuk semua peralatan di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk melewati 30 menit untuk semua peralatan di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk melewati 45 menit untuk semua peralatan di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk melewati 60 menit untuk semua peralatan di papan. Item ini level
+      MAKS.
+    - Capai level 4 untuk mengubah satu item menjadi dua item dengan level lebih
+      rendah. Gabungkan untuk mencapai level berikutnya.
+    - Capai level 4 untuk mengubah satu item menjadi dua item dengan level lebih
+      rendah. Gabungkan untuk mencapai level berikutnya.
+    - Capai level 4 untuk mengubah satu item menjadi dua item dengan level lebih
+      rendah. Gabungkan untuk mencapai level berikutnya.
+    - Seret ke suatu item untuk mendapatkan dua item level lebih rendah. Item ini
+      level MAKSIMAL.
+    - Ketuk untuk menggunakannya. Selama 5 menit, Anda bisa mendapatkan item dari
+      generator tanpa biaya energi, tetapi hanya dalam Mode Dasar atau Mode Lanjutan.
+    - Ketuk untuk menggunakannya. Selama 10 menit, Anda bisa mendapatkan item dari
+      generator tanpa biaya energi, tetapi hanya dalam Mode Dasar atau Mode Lanjutan.
+    - Gandakan item level 1-2
+    - Gandakan item level 1-3
+    - Gandakan item level 1-4
+    - Ketuk untuk menambahkan 3 ketukan ke generator acak di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk menambahkan 6 ketukan ke generator acak di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk menambahkan 12 ketukan ke generator acak di papan. Item ini level
+      MAKS.
+    - "Ketuk untuk menggunakannya pada item level 1\u20132 acak di papan. Item dari
+      generator dapat ditingkatkan satu level. Gabungkan untuk mencapai level berikutnya."
+    - Ketuk untuk menggunakannya pada item acak level 2-3 di papan. Item dari generator
+      dapat ditingkatkan satu level. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk menggunakannya pada item acak level 3-4 di papan. Item ini dapat
+      ditingkatkan satu levelnya dari generator. Item ini berada pada level MAKS.
+    - Seret ke generator untuk mempercepat generator selama 5 menit. Gabungkan untuk
+      mencapai level berikutnya.
+    - Seret ke generator untuk mempercepat generator 10 menit. Gabungkan untuk mencapai
+      level berikutnya.
+    - Seret ke generator untuk mempercepat generator selama 20 menit. Gabungkan untuk
+      mencapai level berikutnya.
+    - Seret ke generator untuk mempercepat generator selama 40 menit. Gabungkan untuk
+      mencapai level berikutnya.
+    - Seret ke generator untuk mempercepat generator selama 80 menit. Gabungkan untuk
+      mencapai level berikutnya.
+    - Seret ke item untuk menaikkan levelnya. Tidak bisa digunakan pada generator,
+      peralatan, atau item level maksimum apa pun.
+    - Tambahkan 8 keran ke generator mana pun.
+    - Tambahkan 16 keran ke generator mana pun.
+    - Tambahkan 32 keran ke generator mana pun.
+    - Ketuk untuk mengumpulkan 1 koin. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan 3 koin. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan 7 koin. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan 15 koin. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan 31 koin. Item ini berada di level maksimal.
+    - Ketuk untuk mengumpulkan 1 energi. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan 5 energi. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan 15 energi. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan 40 energi. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan 100 energi. Item ini berada di level maksimal.\n\n
+    - Ketuk untuk mengumpulkan 1 berlian. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan 3 berlian. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan 7 berlian. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan 15 berlian. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk mengumpulkan 31 berlian. Item ini berada di level maksimal.
+    - Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk melewati 1 jam untuk semua generator di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk melewati 2 jam untuk semua generator di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk melewati 4 jam untuk semua generator di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk melewati 8 jam untuk semua generator di papan. Item ini level MAKS.
+    - Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan.
+      Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk melewati 15 menit untuk semua peralatan di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk melewati 30 menit untuk semua peralatan di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk melewati 45 menit untuk semua peralatan di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk melewati 60 menit untuk semua peralatan di papan. Item ini level
+      MAKS.
+    - Capai level 4 untuk mengubah satu item menjadi dua item dengan level lebih
+      rendah. Gabungkan untuk mencapai level berikutnya.
+    - Capai level 4 untuk mengubah satu item menjadi dua item dengan level lebih
+      rendah. Gabungkan untuk mencapai level berikutnya.
+    - Capai level 4 untuk mengubah satu item menjadi dua item dengan level lebih
+      rendah. Gabungkan untuk mencapai level berikutnya.
+    - Seret ke suatu item untuk mendapatkan dua item level lebih rendah. Item ini
+      level MAKSIMAL.
+    - Ketuk untuk menggunakannya. Selama 5 menit, Anda bisa mendapatkan item dari
+      generator tanpa biaya energi, tetapi hanya dalam Mode Dasar atau Mode Lanjutan.
+    - Ketuk untuk menggunakannya. Selama 10 menit, Anda bisa mendapatkan item dari
+      generator tanpa biaya energi, tetapi hanya dalam Mode Dasar atau Mode Lanjutan.
+    - Gandakan item level 1-2
+    - Gandakan item level 1-3
+    - Gandakan item level 1-4
+    - Ketuk untuk menambahkan 3 ketukan ke generator acak di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk menambahkan 6 ketukan ke generator acak di papan. Gabungkan untuk
+      mencapai level berikutnya.
+    - Ketuk untuk menambahkan 12 ketukan ke generator acak di papan. Item ini level
+      MAKS.
+    - "Ketuk untuk menggunakannya pada item level 1\u20132 acak di papan. Item dari
+      generator dapat ditingkatkan satu level. Gabungkan untuk mencapai level berikutnya."
+    - Ketuk untuk menggunakannya pada item acak level 2-3 di papan. Item dari generator
+      dapat ditingkatkan satu level. Gabungkan untuk mencapai level berikutnya.
+    - Ketuk untuk menggunakannya pada item acak level 3-4 di papan. Item ini dapat
+      ditingkatkan satu levelnya dari generator. Item ini berada pada level MAKS.
+    - Seret ke generator untuk mempercepat generator selama 5 menit. Gabungkan untuk
+      mencapai level berikutnya.
+    - Seret ke generator untuk mempercepat generator 10 menit. Gabungkan untuk mencapai
+      level berikutnya.
+    - Seret ke generator untuk mempercepat generator selama 20 menit. Gabungkan untuk
+      mencapai level berikutnya.
+    - Seret ke generator untuk mempercepat generator selama 40 menit. Gabungkan untuk
+      mencapai level berikutnya.
+    - Seret ke generator untuk mempercepat generator selama 80 menit. Gabungkan untuk
+      mencapai level berikutnya.
+    - Seret ke item untuk menaikkan levelnya. Tidak bisa digunakan pada generator,
+      peralatan, atau item level maksimum apa pun.
+    - Tambahkan 8 keran ke generator mana pun.
+    - Tambahkan 16 keran ke generator mana pun.
+    - Tambahkan 32 keran ke generator mana pun.
+    - Generator Minuman
+    - Generator Buah dan Gula
+    - Generator Protein
+    - Generator Sayuran
+    - Generator Makanan Laut
+    - Generator Biji-bijian
+    - Generator Alkohol
+    - Alat pemeras jus
+    - Meja Koki
+    - Memanggang
+    - Panci
+    - Oven
+    - Emas
+    - Energi
+    - Berlian
+    - Campuran Selai dan Yogurt
+    - Smoothie dan Jus
+    - Minuman Kopi
+    - Panggangan Campur
+    - Masakan Tumis
+    - Salad
+    - Makanan penutup
+    - Hidangan yang Dipanggang dalam Oven
+    - Kartu Plus
+    - Jam pasir
+    - Gunting
+    - Energi Tak Terbatas Standar
+    - Energi Tak Terbatas yang Ditingkatkan
+    - Kamera Duplikat
+    - Tongkat Ajaib
+    - Roket Cracker
+    - Pengatur Waktu Hewan
+    - Kartu Liar
+    - Peningkatan Kecepatan
+    - Kotak Energi
+    - Kotak Koki
+    - Kotak Peralatan
+    - Asisten Dada
+    - Hadiah Harian
+    - Tas Keberuntungan
+    - Kotak Keberuntungan
+    - Hadiah
+    - Kotak Peralatan
+    - Kotak Koin
+    - Kotak Pilihan
+    - Hadiah Siram
+    - Kotak Peserta Pelatihan
+    - Kopi
+    - Minuman Ringan
+    - Produk Susu
+    - Barang pecah belah
+    - Buah
+    - Gula dan Permen
+    - Produk Air Kelapa
+    - Produk Tempurung Kelapa
+    - Daging Merah
+    - Telur dan Unggas
+    - Sayuran
+    - Sayuran Daun
+    - Hidangan laut
+    - Kerang
+    - Ketuk untuk meningkatkan kecepatan pengisian semua generator di papan.
+    - Ketuk untuk meningkatkan kecepatan pemrosesan semua peralatan di papan.
+    - Seret ke suatu item untuk menggunakannya.
+    - Ketuk untuk mendapatkan energi tak terbatas selama jangka waktu tertentu.
+    - Ketuk untuk mendapatkan energi tak terbatas selama jangka waktu tertentu.
+    - Seret ke suatu item untuk menggunakannya.
+    - Ketuk di atasnya untuk menambahkan ketukan ke generator acak.
+    - Ketuk untuk meningkatkan level item acak.
+    - Seret ke generator untuk mempercepat generator.
+    - Seret ke suatu item untuk menggunakannya.
+    - Seret ke generator untuk menggunakannya.
+    - Hidangan yang sudah jadi dan siap disajikan.

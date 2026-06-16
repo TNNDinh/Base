@@ -1,0 +1,7 @@
+26.png
+size:224,240
+filter:Linear,Linear
+pma:true
+trash_can
+bounds:2,2,220,234
+offsets:1,1,226,237

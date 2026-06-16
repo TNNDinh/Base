@@ -1,0 +1,7 @@
+9.png
+size:588,396
+filter:Linear,Linear
+pma:true
+decor
+bounds:2,2,584,392
+offsets:1,2,587,396

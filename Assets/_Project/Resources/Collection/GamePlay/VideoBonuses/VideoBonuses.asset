@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef0e6723f65f3dc4bb23b344cf12bf2a, type: 3}
+  m_Name: VideoBonuses
+  m_EditorClassIdentifier: Assembly-CSharp::VideoBonusesCollection
+  dataGroups:
+  - reward:
+      resType: 1
+      resId: 3
+      resNumber: 25
+      customValue: []
+  - reward:
+      resType: 1
+      resId: 2
+      resNumber: 2
+      customValue: []
+  - reward:
+      resType: 1
+      resId: 3
+      resNumber: 25
+      customValue: []
+  - reward:
+      resType: 1
+      resId: 6
+      resNumber: 40
+      customValue: []
+  - reward:
+      resType: 1
+      resId: 3
+      resNumber: 30
+      customValue: []
+  - reward:
+      resType: 1
+      resId: 2
+      resNumber: 3
+      customValue: []
+  - reward:
+      resType: 1
+      resId: 3
+      resNumber: 30
+      customValue: []
+  - reward:
+      resType: 2
+      resId: 5001
+      resNumber: 1
+      customValue:
+      - 500101
+  - reward:
+      resType: 1
+      resId: 3
+      resNumber: 40
+      customValue: []
+  - reward:
+      resType: 1
+      resId: 2
+      resNumber: 5
+      customValue: []
+  - reward:
+      resType: 2
+      resId: 6008
+      resNumber: 1
+      customValue:
+      - 600801

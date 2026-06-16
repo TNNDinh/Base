@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: notification
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - noti_energy_title
+    - noti_energy_content
+    - noti_new_day_title
+    - noti_new_day_content
+    - noti_lunch_title
+    - noti_lunch_content
+    - noti_dinner_title
+    - noti_dinner_content
+    - noti_recall3_title
+    - noti_recall3_content
+    - noti_recall7_title
+    - noti_recall7_content
+    - noti_starter_pack_title
+    - noti_starter_pack_content
+    - noti_special_pack_title
+    - noti_special_pack_content
+    - noti_piggy_bank_title
+    - noti_piggy_bank_content
+    - noti_tool_done_title
+    - noti_tool_done_content
+    values:
+    - Enerji dolu
+    - "Enerjiniz tamamen yerine geldi. Hadi i\u015Fe koyulal\u0131m!"
+    - "Yeni bir g\xFCn do\u011Fdu."
+    - "Yeni bir g\xFCn do\u011Fdu. Restoran\u0131 a\xE7ma vakti geldi!"
+    - "M\xFC\u015Fterimiz bekliyor."
+    - "M\xFC\u015Fteriler \xE7ok a\xE7 ve \xF6\u011Fle yeme\u011Fimizi bekliyorlar.
+      Hadi ba\u015Flayal\u0131m!"
+    - "Bu ak\u015Fam ne yapmal\u0131y\u0131z?"
+    - "Haydi gece vardiyas\u0131na ba\u015Flayal\u0131m ve o a\xE7 mideleri doyural\u0131m!"
+    - "M\xFC\u015Fteri hala sizi bekliyor."
+    - "Hadi restorana geri d\xF6nelim! M\xFC\u015Fterilerin size ihtiyac\u0131 var,
+      bizim de size ihtiyac\u0131m\u0131z var!"
+    - "L\xFCtfen tekrar gelin!"
+    - "Siz olmadan restoran \xE7al\u0131\u015Famaz. L\xFCtfen tekrar gelin."
+    - "Teklifin s\xFCresi yak\u0131nda sona erecek."
+    - "Bu f\u0131rsatlar\u0131 15 dakika i\xE7inde ka\xE7\u0131rmay\u0131n!"
+    - "F\u0131rsat elden ka\xE7\u0131yor."
+    - "Bu harika f\u0131rsatlar\u0131 ka\xE7\u0131rmay\u0131n. Son \u015Fans, sadece
+      15 dakika kald\u0131!"
+    - Piggy az sonra ortadan kaybolacak.
+    - "Kumbaradaki de\u011Ferli ta\u015Flar\u0131n s\xFCresi dolmak \xFCzere. Harika
+      fiyattan h\xE2l\xE2 mevcutken hemen al\u0131n!"
+    - "Yemek haz\u0131r."
+    - "Yemek servise haz\u0131r. L\xFCtfen tad\u0131na bak\u0131n!"

@@ -1,0 +1,213 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2310154265f2082429e65596cf9c9225, type: 3}
+  m_Name: ItemCurrency
+  m_EditorClassIdentifier: Assembly-CSharp::ItemCurrencyCollection
+  datagroup:
+  - id: 300101
+    resource:
+      resType: 1
+      resId: 1
+      resNumber: 1
+      customValue: []
+  - id: 300102
+    resource:
+      resType: 1
+      resId: 1
+      resNumber: 3
+      customValue: []
+  - id: 300103
+    resource:
+      resType: 1
+      resId: 1
+      resNumber: 7
+      customValue: []
+  - id: 300104
+    resource:
+      resType: 1
+      resId: 1
+      resNumber: 15
+      customValue: []
+  - id: 300105
+    resource:
+      resType: 1
+      resId: 1
+      resNumber: 31
+      customValue: []
+  - id: 300201
+    resource:
+      resType: 1
+      resId: 3
+      resNumber: 1
+      customValue: []
+  - id: 300202
+    resource:
+      resType: 1
+      resId: 3
+      resNumber: 5
+      customValue: []
+  - id: 300203
+    resource:
+      resType: 1
+      resId: 3
+      resNumber: 15
+      customValue: []
+  - id: 300204
+    resource:
+      resType: 1
+      resId: 3
+      resNumber: 40
+      customValue: []
+  - id: 300205
+    resource:
+      resType: 1
+      resId: 3
+      resNumber: 100
+      customValue: []
+  - id: 300301
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 1
+      customValue: []
+  - id: 300302
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 3
+      customValue: []
+  - id: 300303
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 7
+      customValue: []
+  - id: 300304
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 15
+      customValue: []
+  - id: 300305
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 31
+      customValue: []
+  ItemCurrencyCache:
+    keys:
+    - 300101
+    - 300102
+    - 300103
+    - 300104
+    - 300105
+    - 300201
+    - 300202
+    - 300203
+    - 300204
+    - 300205
+    - 300301
+    - 300302
+    - 300303
+    - 300304
+    - 300305
+    values:
+    - id: 300101
+      resource:
+        resType: 1
+        resId: 1
+        resNumber: 1
+        customValue: []
+    - id: 300102
+      resource:
+        resType: 1
+        resId: 1
+        resNumber: 3
+        customValue: []
+    - id: 300103
+      resource:
+        resType: 1
+        resId: 1
+        resNumber: 7
+        customValue: []
+    - id: 300104
+      resource:
+        resType: 1
+        resId: 1
+        resNumber: 15
+        customValue: []
+    - id: 300105
+      resource:
+        resType: 1
+        resId: 1
+        resNumber: 31
+        customValue: []
+    - id: 300201
+      resource:
+        resType: 1
+        resId: 3
+        resNumber: 1
+        customValue: []
+    - id: 300202
+      resource:
+        resType: 1
+        resId: 3
+        resNumber: 5
+        customValue: []
+    - id: 300203
+      resource:
+        resType: 1
+        resId: 3
+        resNumber: 15
+        customValue: []
+    - id: 300204
+      resource:
+        resType: 1
+        resId: 3
+        resNumber: 40
+        customValue: []
+    - id: 300205
+      resource:
+        resType: 1
+        resId: 3
+        resNumber: 100
+        customValue: []
+    - id: 300301
+      resource:
+        resType: 1
+        resId: 2
+        resNumber: 1
+        customValue: []
+    - id: 300302
+      resource:
+        resType: 1
+        resId: 2
+        resNumber: 3
+        customValue: []
+    - id: 300303
+      resource:
+        resType: 1
+        resId: 2
+        resNumber: 7
+        customValue: []
+    - id: 300304
+      resource:
+        resType: 1
+        resId: 2
+        resNumber: 15
+        customValue: []
+    - id: 300305
+      resource:
+        resType: 1
+        resId: 2
+        resNumber: 31
+        customValue: []

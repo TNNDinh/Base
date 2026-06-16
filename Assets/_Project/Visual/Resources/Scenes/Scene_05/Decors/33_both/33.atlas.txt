@@ -1,0 +1,35 @@
+33.png
+size:2600,2076
+filter:Linear,Linear
+pma:true
+Group 15
+bounds:2,84,1666,993
+offsets:1,1,1668,995
+Layer 151
+bounds:1670,458,609,365
+offsets:1,1,612,367
+Layer 152
+bounds:2281,422,401,237
+offsets:1,1,403,239
+rotate:90
+Layer 153
+bounds:1670,160,475,296
+offsets:1,1,477,298
+Layer 154
+bounds:2147,2,354,207
+offsets:1,1,356,209
+Layer 155
+bounds:2147,211,357,209
+offsets:1,1,359,211
+Layer 156
+bounds:1681,825,910,621
+offsets:1,1,912,623
+Layer 157
+bounds:1681,1448,914,624
+offsets:1,1,916,626
+Layer 159
+bounds:1670,29,227,129
+offsets:1,1,229,131
+floor_3
+bounds:2,1079,1677,993
+offsets:1,1,1679,995

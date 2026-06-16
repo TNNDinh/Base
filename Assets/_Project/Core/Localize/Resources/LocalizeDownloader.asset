@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1b55333a469b9c448d2cde2f3b374ef, type: 3}
+  m_Name: LocalizeDownloader
+  m_EditorClassIdentifier: 
+  downloadPath: https://docs.google.com/spreadsheets/d/1JDChbnV93bYxYP7ulX4X6KYZk9XAS4kHQDihaEnD-3c
+  saveFilePath: Assets\_Project\Core\Localize\LocalizationData
+  codeList:
+  - en
+  - vi
+  - pt
+  - id
+  - ru
+  - th
+  - es
+  - ko
+  - ja
+  - zhcn
+  - zhtw
+  - fr
+  - de
+  - it
+  - pl
+  - nl
+  - tr
+  itemList:
+  - sheetName: common
+    sheetId: 1569151554
+    download: 1
+  - sheetName: item
+    sheetId: 448968395
+    download: 1
+  - sheetName: shop
+    sheetId: 838166083
+    download: 1
+  - sheetName: tutorial
+    sheetId: 2087979143
+    download: 1
+  - sheetName: scene
+    sheetId: 1285180064
+    download: 1
+  - sheetName: settings
+    sheetId: 694454083
+    download: 1
+  - sheetName: email
+    sheetId: 1762021964
+    download: 1
+  - sheetName: event
+    sheetId: 1357569831
+    download: 1
+  - sheetName: notification
+    sheetId: 1012864280
+    download: 1

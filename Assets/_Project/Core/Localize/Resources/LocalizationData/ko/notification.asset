@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: notification
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - noti_energy_title
+    - noti_energy_content
+    - noti_new_day_title
+    - noti_new_day_content
+    - noti_lunch_title
+    - noti_lunch_content
+    - noti_dinner_title
+    - noti_dinner_content
+    - noti_recall3_title
+    - noti_recall3_content
+    - noti_recall7_title
+    - noti_recall7_content
+    - noti_starter_pack_title
+    - noti_starter_pack_content
+    - noti_special_pack_title
+    - noti_special_pack_content
+    - noti_piggy_bank_title
+    - noti_piggy_bank_content
+    - noti_tool_done_title
+    - noti_tool_done_content
+    values:
+    - "\uC5D0\uB108\uC9C0\uAC00 \uAC00\uB4DD\uD569\uB2C8\uB2E4"
+    - "\uC644\uC804\uD788 \uAE30\uB825\uC744 \uD68C\uBCF5\uD558\uC168\uAD70\uC694.
+      \uC774\uC81C \uC77C\uC744 \uC2DC\uC791\uD574 \uBD05\uC2DC\uB2E4!"
+    - "\uC0C8\uB85C\uC6B4 \uB0A0\uC774 \uBC1D\uC558\uC2B5\uB2C8\uB2E4"
+    - "\uC0C8\uB85C\uC6B4 \uB0A0\uC774 \uBC1D\uC558\uC2B5\uB2C8\uB2E4. \uC774\uC81C
+      \uB808\uC2A4\uD1A0\uB791 \uBB38\uC744 \uC5F4 \uC2DC\uAC04\uC785\uB2C8\uB2E4!"
+    - "\uACE0\uAC1D\uB2D8\uC774 \uAE30\uB2E4\uB9AC\uACE0 \uACC4\uC2ED\uB2C8\uB2E4."
+    - "\uC190\uB2D8\uB4E4\uC774 \uB108\uBB34 \uBC30\uACE0\uD30C\uC11C \uC810\uC2EC\uC744
+      \uAE30\uB2E4\uB9AC\uACE0 \uACC4\uC138\uC694. \uC5B4\uC11C \uC2DC\uC791\uD574
+      \uBCFC\uAE4C\uC694!"
+    - "\uC624\uB298 \uBC24 \uBB50 \uD560\uAE4C?"
+    - "\uC57C\uAC04 \uADFC\uBB34\uB97C \uC2DC\uC791\uD574\uC11C \uBC30\uACE0\uD508
+      \uC0AC\uB78C\uB4E4\uC5D0\uAC8C \uC74C\uC2DD\uC744 \uC81C\uACF5\uD569\uC2DC\uB2E4!"
+    - "\uACE0\uAC1D\uC774 \uC544\uC9C1 \uB2F9\uC2E0\uC744 \uAE30\uB2E4\uB9AC\uACE0
+      \uC788\uC2B5\uB2C8\uB2E4."
+    - "\uB808\uC2A4\uD1A0\uB791\uC73C\uB85C \uB3CC\uC544\uAC00\uC790! \uC190\uB2D8\uB4E4\uB3C4
+      \uB2F9\uC2E0\uC774 \uD544\uC694\uD558\uACE0, \uC6B0\uB9AC\uB3C4 \uB2F9\uC2E0\uC774
+      \uD544\uC694\uD574!"
+    - "\uC81C\uBC1C \uB3CC\uC544\uC640 \uC918!"
+    - "\uC190\uB2D8\uC774 \uC5C6\uC73C\uBA74 \uC2DD\uB2F9\uC740 \uC6B4\uC601\uD560
+      \uC218 \uC5C6\uC2B5\uB2C8\uB2E4. \uAF2D \uB2E4\uC2DC \uC640\uC8FC\uC138\uC694."
+    - "\uC774 \uD61C\uD0DD\uC740 \uACE7 \uC885\uB8CC\uB429\uB2C8\uB2E4."
+    - "15\uBD84 \uD6C4 \uD589\uC0AC\uAC00 \uC885\uB8CC\uB418\uAE30 \uC804\uC5D0 \uC774
+      \uD2B9\uBCC4 \uD560\uC778 \uD61C\uD0DD\uC744 \uB193\uCE58\uC9C0 \uB9C8\uC138\uC694!"
+    - "\uAE30\uD68C\uAC00 \uC0AC\uB77C\uC9C0\uACE0 \uC788\uC2B5\uB2C8\uB2E4."
+    - "\uC774 \uC808\uD638\uC758 \uAE30\uD68C\uB97C \uB193\uCE58\uC9C0 \uB9C8\uC138\uC694.
+      \uB9C8\uC9C0\uB9C9 \uAE30\uD68C\uC785\uB2C8\uB2E4! \uB2E8 15\uBD84\uBC16\uC5D0
+      \uB0A8\uC9C0 \uC54A\uC558\uC5B4\uC694!"
+    - "\uD53C\uAE30\uAC00 \uACE7 \uC0AC\uB77C\uC9C8 \uAC70\uC608\uC694."
+    - "\uD53C\uAE30 \uBC45\uD06C\uC758 \uBCF4\uC11D\uB4E4\uC774 \uACE7 \uD310\uB9E4
+      \uC885\uB8CC\uB429\uB2C8\uB2E4. \uC88B\uC740 \uAC00\uACA9\uC5D0 \uAD6C\uB9E4\uD560
+      \uC218 \uC788\uC744 \uB54C \uC11C\uB458\uB7EC \uAD6C\uC785\uD558\uC138\uC694!"
+    - "\uC74C\uC2DD\uC774 \uC644\uC131\uB418\uC5C8\uC2B5\uB2C8\uB2E4."
+    - "\uC74C\uC2DD\uC774 \uC900\uBE44\uB418\uC5C8\uC2B5\uB2C8\uB2E4. \uB4DC\uC154
+      \uBCF4\uC138\uC694!"

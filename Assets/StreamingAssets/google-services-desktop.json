@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "48645287999",
+    "project_id": "m1-food-merge",
+    "storage_bucket": "m1-food-merge.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:48645287999:android:159ee1b56eee3dc0d9888a",
+        "android_client_info": {
+          "package_name": "com.deviloper.m1.food.merge.cooking.puzzle"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "48645287999-r2q025lcsa5trjt3ersvfbub1a7h7std.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.deviloper.m1.food.merge.cooking.puzzle",
+            "certificate_hash": "b20d2ba60e4e5c6fae6de76be6378e72c88a2036"
+          }
+        },
+        {
+          "client_id": "48645287999-5l1memoud80q2b2h3emnahcd3s5cugat.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcs0EZsuExHT21pxnm_CoRp3WSZ7Ody_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "48645287999-5l1memoud80q2b2h3emnahcd3s5cugat.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

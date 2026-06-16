@@ -1,0 +1,511 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: common
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - piggy_bank_des
+    - battle_pass_pack
+    - buy_booster
+    - remove_ads_bundle
+    - golden_bundle
+    - platinum_bundle
+    - diamond_bundle
+    - value
+    - remove_ads
+    - active
+    - unlock_feature
+    - spin_1x
+    - spin_10x
+    - add_one_spin_extra
+    - receive
+    - lucky_spin_minute
+    - battle_pass_bonus_exp
+    - online_reward_des
+    - claim_all
+    - rating_5_star
+    - rating_below_5_star
+    - rating_content_google
+    - rating_late
+    - lucky_spin_fill
+    - coming_soon
+    - bonus_silver_key
+    - bonus_silver_key_content
+    - home
+    - shop
+    - unlock_booster
+    - setting
+    - noads_content
+    - got_it
+    - require_reach_stage
+    - rating_thanks
+    - not_enough_resource
+    - tap_to_play
+    - chain_pack
+    - lucky_spin_x2
+    - claim
+    - level
+    - win_streak_bonus
+    - settings
+    - replay
+    - exit
+    - rate_us
+    - battle_royale_level_require
+    - levels
+    - players
+    - reward
+    - fail_pack
+    - continue_with
+    - avatar
+    - avatar_select
+    - frame
+    - decs_no_ads_1
+    - decs_no_ads_2
+    - decs_no_ads_3
+    - battle_pass_free
+    - vibrate
+    - sound
+    - music
+    - version
+    - bonus
+    - currency_11
+    - currency_1
+    - battle_pass_desc
+    - accept_button
+    - battle_pass_info
+    - unlock_new_feature
+    - unlock_new_features
+    - battle_royale_win_note
+    - chain_pack_desc
+    - no_ads
+    - new_feature
+    - warning_lost_streak
+    - warning_lost_streak_and_fail_event
+    - lost_streak
+    - you_win
+    - reward_share
+    - cancel_button
+    - piggy_bank
+    - bonus_reward
+    - claim_previous_first
+    - internet_please
+    - require_internet_title
+    - required_internet
+    - noti_energy_title
+    - noti_energy_content
+    - booster_pack_title
+    - energy_is_max
+    - heart_refill
+    - continue
+    - double_reward_desc
+    - get_plus_1
+    - refill
+    - dailyreward
+    - battle_pass
+    - watch_ads_claim_reward
+    - nothing_to_claim
+    - claim_now
+    - copy_to_clipboard
+    - activated
+    - purchased
+    - information
+    - quit_game_confirm
+    - total_reward
+    - remove_ads_pack
+    - purchase_fail
+    - rating_content_apple
+    - daily_reward_cooldown
+    - noti_daily_reward_title
+    - noti_daily_reward_content
+    - noti_next_day
+    - noti_next_day_content
+    - remove_ads_purchased
+    - cannot_spin
+    - piggy_bank_need_min_points
+    - booster_offer
+    - infinite_heart
+    - task
+    - renovation_task
+    - star_chest
+    - renovationtask
+    - done
+    - close
+    - locked
+    - check_its_infor
+    - inventory
+    - days
+    - daily_gift
+    - desc_daily_gift
+    - ok
+    - mystery_gift
+    - new_equipment
+    - new_generator
+    - confirm
+    - more_energy
+    - new_items
+    - lv
+    - rating
+    - and
+    - can_produce
+    - obtained_from
+    - no
+    - des_sell_rare_item
+    - do_not_have_empty_slot
+    - daily_deals
+    - language
+    - notification
+    - manage_account
+    - term_of_use
+    - privacy_policy
+    - support
+    - email
+    - change_name_success
+    - edit_name
+    - congratulations
+    - yes
+    - cancel
+    - how_to_make
+    - tap_to_continue
+    - order_mania
+    - order_mania_des
+    - contains
+    - view
+    - left
+    - store
+    - tap_to_claim
+    - merge_with_extra_fun
+    - purchase_succesful
+    - play
+    - get_more_currency
+    - refreshes_in
+    - free
+    - current_name
+    - enter_your_name
+    - should_be
+    - change
+    - daily_rewards
+    - sort_tut_tittle
+    - sort_tut_des_1
+    - sort_tut_des_2
+    - sort_tut_des_3
+    - video_bonuses
+    - level_pass
+    - activate
+    - unlock
+    - sort_tut_item_tool_tittle
+    - sort_tut_item_tool_des_1
+    - sort_tut_item_tool_des_2
+    - sort_tut_item_tool_des_3
+    - ads_not_ready
+    - not_enough
+    - not_enough_des
+    - enjoy_the_benefits
+    - remove
+    - renew
+    - how_to_play
+    - save_found
+    - save_found_des
+    - device_save
+    - online_save
+    - des_confirm_account
+    - des_confirm_data_server
+    - go
+    - video_bonuses_des
+    - get_all_without_ads
+    - best_offer
+    - backup_data_warning_title
+    - backup_data_warning
+    - login_restore_confirm
+    - title_confirm_sell_item
+    - confirm_remove_bubble
+    - renovation_completed_des
+    - start_now
+    - skip
+    - login_syncing_data
+    - login_sync_data_done
+    - login_sync_data_fail
+    - use_it_to_produce
+    - fortunecookie_1
+    - fortunecookie_2
+    - fortunecookie_3
+    - downloading
+    - have_chest_cooling_down
+    - new
+    - loading
+    - new_restaurants
+    - go_to_store
+    - need_to_upgrade
+    - name_cannot_empty
+    - energy_pack_desc
+    - tool_cook_cannot_add_self
+    - charging
+    - full_inventory
+    - id_copied
+    - level_up
+    - piggy_bank_des_2
+    - congratulations!
+    - des_expand_item
+    values:
+    - Salvadanaio pieno! Acquistalo subito per risparmiare un sacco di diamanti!
+    - "Pass per il caff\xE8"
+    - Acquista Booster
+    - Rimuovi pacchetto annunci
+    - Fascio d'oro
+    - Pacchetto Platino
+    - Pacchetto Diamante
+    - '{0}% valore'
+    - Rimuovi annunci
+    - Attivo
+    - Funzione di sblocco
+    - Gira x1
+    - Gira x1
+    - Aggiungi 1 giro extra
+    - Ricevere
+    - '{0} minuti'
+    - bonus Coffee Pass xp
+    - Online per ricevere premi!
+    - Richiedi tutto
+    - Valutare
+    - Non adesso
+    - Ti piace questo gioco? Lasciaci una recensione!
+    - Tocca per chiudere
+    - Richiesta immediata
+    - Prossimamente
+    - Oro bonus
+    - Dal livello 30 in poi, riceverai <color=#ffdf46>100</color> monete d'oro ogni
+      volta che sali di livello
+    - Casa
+    - Negozio
+    - Sblocca Booster
+    - Impostazioni
+    - Rimuovi annunci obbligatori e banner pubblicitari
+    - Fatto
+    - Raggiungi la fase {0}
+    - Grazie per la valutazione
+    - Risorse insufficienti
+    - Tocca per giocare
+    - Pacchi a catena
+    - Pacchetto ricompensa doppia
+    - Reclamo
+    - Livello {0}
+    - '{0}% Oro'
+    - Impostazioni
+    - Rigiocare
+    - Uscita
+    - Valutaci
+    - Completa {0} livelli!
+    - Livello
+    - Giocatori
+    - Ricompensa
+    - Pacchetto di rifornimenti
+    - Continua con
+    - Avatar
+    - Seleziona avatar
+    - Telaio
+    - Rimuovi gli annunci obbligatori
+    - Rimuovere gli annunci banner in basso
+    - Mantieni gli annunci facoltativi per i premi
+    - Gratuito
+    - Vibrare
+    - Suono
+    - Musica
+    - versione
+    - Bonus
+    - Cuori illimitati
+    - Oro
+    - Aumenta il livello del tuo Coffee Pass completando le missioni giornaliere
+      e scopri una miriade di fantastiche ricompense in arrivo!
+    - Confermare
+    - Aumenta il livello del tuo Coffee Pass completando le missioni giornaliere
+      e scopri una miriade di fantastiche ricompense in arrivo!
+    - Sblocca dopo il livello {0}!
+    - Sblocca dopo {0} livelli!
+    - Stai condividendo il premio con altri {0} vincitori!
+    - Apri il tesoro per ricevere tante ricompense gratuite
+    - "Nessuna pubblicit\xE0"
+    - "Nuova funzionalit\xE0"
+    - Perderai il bonus oro del <color=#6B3D29>{0}%</color>!
+    - Non supererai la Coppa d'Oro!
+    - Serie persa
+    - Hai vinto
+    - Stai condividendo il premio con altri {0} vincitori!
+    - Cancellare
+    - Salvadanaio
+    - Bonus {0}%
+    - Richiedi il precedente primo
+    - Per favore, connettiti a Internet
+    - Niente Internet!
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - Acquisto fallito!
+    - Se il gioco ti piace, ti preghiamo di darci 5 stelle!
+    - Aspetta che si raffreddi
+    - '#VALUE!'
+    - '#VALUE!'
+    - '#VALUE!'
+    - '#VALUE!'
+    - Acquisto riuscito
+    - Non posso girare
+    - Il totale corrente deve essere maggiore di 0
+    - Offerta Booster
+    - Infinito
+    - Compito
+    - "Attivit\xE0 di ristrutturazione"
+    - Cassa di stelle
+    - Rinnoviamo!
+    - Completato
+    - Vicino
+    - Bloccato
+    - Tocca un elemento per verificarne le informazioni.
+    - Inventario
+    - Giorno {0}
+    - Regalo giornaliero
+    - Accedi ogni giorno per scartare un regalo!
+    - OK
+    - Regalo misterioso!
+    - Nuova attrezzatura!
+    - 
+    - Confermare
+    - "Pi\xF9 energia?"
+    - Nuovo articolo!
+    - Livello
+    - Valutazione
+    - E
+    - 'Genera:'
+    - 'Generato da:'
+    - NO
+    - "\xC8 una scoperta rara! Vuoi davvero venderla?"
+    - Tabellone pieno!
+    - "Specialit\xE0 del giorno"
+    - Lingua
+    - Notifica
+    - Gestisci account
+    - Termini di utilizzo
+    - politica sulla riservatezza
+    - Supporto
+    - E-mail
+    - Nome modificato con successo!
+    - Modifica nome
+    - "Ch\xFAc m\u1EEBng"
+    - "S\xCC"
+    - Cancellare
+    - Guida alla realizzazione
+    - Tocca per continuare
+    - La cucina di Clara
+    - "Servi quanti pi\xF9 clienti puoi per ottenere fantastici premi!"
+    - Contiene
+    - Visualizzazione
+    - Sinistra
+    - Negozio
+    - Tocca per richiedere
+    - Unisciti al divertimento extra!
+    - Acquisto\nriuscito!
+    - GIOCARE
+    - "Ottieni pi\xF9 energia qui."
+    - 'Aggiorna in:'
+    - Gratuito
+    - 'Nome attuale: {0}'
+    - Inserisci il tuo nome...
+    - Da 3 a 20 caratteri, nessun carattere speciale
+    - Modifica
+    - 
+    - Come giocare
+    - Usa l'energia per raccogliere diamanti.
+    - Risparmia almeno 132 diamanti per aprire il salvadanaio.
+    - Continua a collezionare diamanti per usufruire di sconti maggiori!
+    - BONUS VIDEO
+    - PASSAGGIO DI LIVELLO
+    - Attivare
+    - Sbloccare
+    - Fasi di cottura
+    - Trascina gli ingredienti sull'elettrodomestico corretto.
+    - Tocca il pulsante per iniziare a cucinare.
+    - Una volta terminata la cottura, picchiettare nuovamente l'apparecchio per raccogliere
+      il prodotto.
+    - Annunci non pronti!
+    - Non abbastanza oro
+    - "Hai bisogno di pi\xF9 oro per continuare. Completa subito alcuni ordini!"
+    - Goditi i vantaggi
+    - rimuovere
+    - Rinnovare
+    - Come giocare
+    - Salva dati trovati
+    - "Sono stati trovati pi\xF9 file di salvataggio. Con quale vuoi continuare?"
+    - Salvataggio del dispositivo
+    - Salvataggio online
+    - "Vuoi davvero continuare con questo vecchio salvataggio? Questa azione non
+      pu\xF2 essere annullata!"
+    - "Confermi la sostituzione dei progressi sul cloud con il salvataggio del dispositivo?
+      Questa operazione non pu\xF2 essere annullata!"
+    - ANDARE
+    - Guarda il video per ricevere premi gratuiti!
+    - "Ottieni tutto senza pubblicit\xE0!"
+    - MIGLIORE OFFERTA
+    - AVVERTIMENTO
+    - "I dati dell'account vengono sincronizzati con altri dispositivi su {0}. Esci
+      dal gioco e assicurati di disconnetterti dagli altri dispositivi prima di accedere
+      qui per evitare la perdita di dati. Non offriamo supporto per il recupero dell'account
+      se utilizzi intenzionalmente pi\xF9 dispositivi contemporaneamente. Vuoi uscire?"
+    - Desideri accedere e ripristinare i dati dal cloud?
+    - Confermare
+    - "Stai per rimuovere l'elemento dalla bolla. Questa azione non pu\xF2 essere
+      annullata!"
+    - Ristrutturazione completata!
+    - Inizia ora!
+    - saltare
+    - Sincronizzazione dei dati in corso...
+    - Sincronizzazione dei dati avvenuta con successo!
+    - Sincronizzazione dati fallita!
+    - Usalo per produrre
+    - 
+    - 
+    - 
+    - Scaricamento
+    - "Si sta gi\xE0 aprendo uno scrigno."
+    - Nuovo
+    - Caricamento...
+    - Nuovi ristoranti
+    - Vai al negozio
+    - Necessario aggiornamento
+    - "Il nome non pu\xF2 essere vuoto"
+    - "Ottieni pi\xF9 Energia e Diamanti!"
+    - Finiamo di cucinare prima di unire!
+    - Addebito
+    - "L'inventario \xE8 pieno"
+    - ID copiato
+    - Passa al livello successivo
+    - Usa l'energia per raccogliere diamanti. Risparmia almeno {0} diamanti per aprire
+      il salvadanaio a un prezzo vantaggioso!
+    - Congratulazioni!
+    - Nessuno ha ordinato alcun articolo che riceverai da qui. Sei sicuro di voler
+      comunque toccarlo?

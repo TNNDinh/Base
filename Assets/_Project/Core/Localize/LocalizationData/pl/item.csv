@@ -1,0 +1,543 @@
+key~value
+700301_name~Kostka lodu
+700302_name~Butelka mleka
+700303_name~Jogurt
+700304_name~Świeża śmietana
+700305_name~Ser Cheddar
+700306_name~Masło
+700307_name~ser Mozzarella
+700308_name~Ser Brie
+700201_name~Szklanka wody
+700202_name~Soda cytrusowa
+700203_name~Herbata cytrynowa w butelce
+700204_name~Woda sodowa
+700205_name~Soda cytrynowo-limonkowa
+700206_name~Słodka Cola
+700207_name~Pomarańczowa soda
+700208_name~Klasyczna Cola
+700101_name~Ziarno kawy
+700102_name~Kawa mielona
+700103_name~Filiżanka kawy
+700104_name~Mrożona kawa
+700105_name~Kawa na wynos
+700106_name~Mrożona kawa na wynos
+700107_name~Cold Brew
+700108_name~Zalej kawę
+700401_name~Szklana butelka
+700402_name~Szklana miska
+700403_name~Szklany kubek
+700404_name~Talerz kryształowy
+700405_name~Wazon kryształowy
+700406_name~Kryształowy stojak na ciasto
+700501_name~Jagoda
+700502_name~Truskawka
+700503_name~Pomarańczowy
+700504_name~Jabłko
+700505_name~Banan
+700506_name~Orzech kokosowy
+700507_name~Cytrynowy
+700508_name~Marakuja
+700601_name~Cukrowiec
+700602_name~Cukier
+700603_name~Cukier brązowy
+700604_name~Karmel
+700605_name~Miód
+700606_name~Słodycze
+700607_name~Ptasie mleczko
+700608_name~Gałka lodów
+700701_name~Woda kokosowa
+700702_name~Mleko kokosowe
+700703_name~Galaretka kokosowa
+700704_name~Lody kokosowe
+700705_name~Napój kokosowy
+700706_name~Cukierki kokosowe
+700707_name~Budyń kokosowy
+700801_name~Skorupka kokosa
+700802_name~Talerz z łupiny kokosa
+700803_name~Łyżka z łupiny kokosa
+700804_name~Kubek z łupiny kokosa
+700805_name~Danie z łupin kokosa
+700806_name~Miska z łupiny kokosa
+700807_name~Garnek z łupiny kokosa
+700901_name~Mięso mielone
+700902_name~Świeża kiełbasa
+700903_name~Szynka
+700904_name~Boczek wieprzowy
+700905_name~Golonka wieprzowa
+700906_name~Żeberka wieprzowe
+700907_name~Polędwica wołowa
+701001_name~Jajko kurze
+701002_name~Pierś z kurczaka
+701003_name~Skrzydełko kurczaka
+701004_name~Pałka z kurczaka
+701005_name~Cały kurczak
+701006_name~Pierś z kaczki
+701007_name~Cała kaczka
+701101_name~Ogórek
+701102_name~Pomidor
+701103_name~\nCzerwona cebula
+701104_name~Marchew
+701105_name~Papryka
+701106_name~Ziemniak
+701107_name~Bakłażan
+701108_name~Asparagus
+701201_name~Kiełki
+701202_name~Sałata
+701203_name~Kapusta włoska
+701204_name~Kapusta
+701205_name~Czerwona kapusta
+701206_name~Brokuł
+701207_name~Kalafior
+701208_name~Szpinak
+701301_name~Anchois
+701302_name~Makrela
+701303_name~Tilapia
+701304_name~Dorada
+701305_name~Dorsz
+701306_name~Halibut
+701307_name~Łosoś
+701308_name~Sae Bass
+701401_name~Milczek
+701402_name~Omułek
+701403_name~Ostryga
+701404_name~Kałamarnica
+701405_name~Krewetka
+701406_name~Krab
+701407_name~Ośmiornica
+701408_name~Przegrzebek
+100101_name~Generator napojów
+100102_name~Generator napojów
+100103_name~Generator napojów
+100104_name~Generator napojów
+100105_name~Generator napojów
+100106_name~Generator napojów
+100107_name~Generator napojów
+100108_name~Generator napojów
+100109_name~Generator napojów
+100110_name~Generator napojów
+100201_name~Generator owoców i cukru
+100202_name~Generator owoców i cukru
+100203_name~Generator owoców i cukru
+100204_name~Generator owoców i cukru
+100205_name~Generator owoców i cukru
+100206_name~Generator owoców i cukru
+100207_name~Generator owoców i cukru
+100208_name~Generator owoców i cukru
+100209_name~Generator owoców i cukru
+100210_name~Generator owoców i cukru
+100301_name~Generator białka
+100302_name~Generator białka
+100303_name~Generator białka
+100304_name~Generator białka
+100305_name~Generator białka
+100306_name~Generator białka
+100307_name~Generator białka
+100308_name~Generator białka
+100309_name~Generator białka
+100310_name~Generator białka
+100401_name~Generator warzyw
+100402_name~Generator warzyw
+100403_name~Generator warzyw
+100404_name~Generator warzyw
+100405_name~Generator warzyw
+100406_name~Generator warzyw
+100407_name~Generator warzyw
+100408_name~Generator warzyw
+100409_name~Generator warzyw
+100410_name~Generator warzyw
+100501_name~Generator owoców morza
+100502_name~Generator owoców morza
+100503_name~Generator owoców morza
+100504_name~Generator owoców morza
+100505_name~Generator owoców morza
+100506_name~Generator owoców morza
+100507_name~Generator owoców morza
+100508_name~Generator owoców morza
+100509_name~Generator owoców morza
+100510_name~Generator owoców morza
+200101_name~Wyciskarka do soku
+200102_name~Wyciskarka do soku
+200103_name~Wyciskarka do soku
+200104_name~Wyciskarka do soku
+200105_name~Wyciskarka do soku
+200106_name~Wyciskarka do soku
+200107_name~Wyciskarka do soku
+200108_name~Wyciskarka do soku
+200109_name~Wyciskarka do soku
+200110_name~Wyciskarka do soku
+200201_name~Lada szefa kuchni
+200202_name~Lada szefa kuchni
+200203_name~Lada szefa kuchni
+200204_name~Lada szefa kuchni
+200205_name~Lada szefa kuchni
+200206_name~Lada szefa kuchni
+200207_name~Lada szefa kuchni
+200208_name~Lada szefa kuchni
+200209_name~Lada szefa kuchni
+200210_name~Lada szefa kuchni
+200301_name~Grill
+200302_name~Grill
+200303_name~Grill
+200304_name~Grill
+200305_name~Grill
+200306_name~Grill
+200307_name~Grill
+200308_name~Grill
+200309_name~Grill
+200310_name~Grill
+200401_name~Patelnia
+200402_name~Patelnia
+200403_name~Patelnia
+200404_name~Patelnia
+200405_name~Patelnia
+200406_name~Patelnia
+200407_name~Patelnia
+200408_name~Patelnia
+200409_name~Patelnia
+200410_name~Patelnia
+200501_name~Piekarnik
+200502_name~Piekarnik
+200503_name~Piekarnik
+200504_name~Piekarnik
+200505_name~Piekarnik
+200506_name~Piekarnik
+200507_name~Piekarnik
+200508_name~Piekarnik
+200509_name~Piekarnik
+200510_name~Piekarnik
+300101_name~Złoto
+300102_name~Złoto
+300103_name~Złoto
+300104_name~Złoto
+300105_name~Złoto
+300201_name~Energia
+300202_name~Energia
+300203_name~Energia
+300204_name~Energia
+300205_name~Energia
+300301_name~Diament
+300302_name~Diament
+300303_name~Diament
+300304_name~Diament
+300305_name~Diament
+400101_name~Dżem jagodowy
+400102_name~Dżem truskawkowy
+400103_name~Marmolada pomarańczowa
+400104_name~Dżem jabłkowy
+400105_name~Jogurt Truskawkowo-Jagodowy
+400106_name~Jogurt Banan Truskawka
+400107_name~Sunrise Mango Lassi
+400108_name~Mieszanka soku jogurtowego
+400109_name~Dżem cytrynowy
+400201_name~Sok jagodowy
+400202_name~Sok truskawkowy
+400203_name~Sok pomarańczowy
+400204_name~Sok jabłkowy
+400205_name~Sok ananasowy
+400206_name~Sok z arbuza
+400207_name~Sok z jagód i cytryny
+400208_name~Sok pomarańczowo-jabłkowy
+400209_name~Purpurowa Moc
+400210_name~Sok szpinakowo-jabłkowo-ananasowy
+400211_name~Detoks i czysta skóra
+400212_name~Wzmocnij odporność i olśniewaj
+400213_name~Sok marchewkowo-jabłkowy
+400214_name~Sok jabłkowo-pomarańczowy i cytrynowy
+400215_name~Tropikalny wschód słońca
+400216_name~Różowa lemoniada
+400301_name~Latte
+400302_name~Karmelowe Macchiato
+400303_name~Frappe
+400304_name~Mrożona kawa z kremem
+400305_name~Karmelowy frappe
+400401_name~Grillowana kiełbasa
+400402_name~Grillowana szynka
+400403_name~Grillowany brzuch wieprzowy
+400404_name~Grillowana golonka wieprzowa
+400405_name~\nGrillowane żeberka wieprzowe
+400406_name~Grillowane żeberka wołowe
+400407_name~Stek wołowy i ziemniaki
+400408_name~Grillowane skrzydełko kurczaka
+400409_name~Grillowany kurczak
+400410_name~Grillowana pierś z kurczaka
+400411_name~Grillowana pałka z kurczaka
+400412_name~Grillowana czerwona cebula i papryka
+400413_name~Grillowane ziemniaki z serem
+400414_name~Grillowany kalafior
+400415_name~Grillowany bakłażan
+400416_name~Grillowane kalmary
+400417_name~Grillowane krewetki
+400418_name~Grillowana ośmiornica
+400419_name~Grillowana dorada
+400420_name~Grillowana pierś z kurczaka i papryka
+400421_name~Grillowana makrela
+400422_name~Kaczka z grilla
+400423_name~Grillowana kukurydza
+400424_name~Surf & Turf
+400425_name~Grillowane przegrzebki z masłem cytrynowym i szparagami
+400426_name~Grillowana noga z indyka
+400501_name~Jajko smażone
+400502_name~Smażone małże
+400503_name~Przegrzebki z kalafiorem
+400504_name~Kremowa pierś z kurczaka
+400505_name~Smażone brokuły
+400506_name~Smażone szparagi
+400507_name~Dorsz smażony na patelni z jarmużem
+400508_name~Krewetki ze szparagami
+400509_name~Smażona wołowina ze szparagami
+400510_name~Smażony łosoś
+400511_name~Dorada cytrusowa
+400601_name~Plasterki pomidora
+400602_name~Plasterki cebuli
+400603_name~Plasterki ogórka
+400604_name~Poszatkowana sałata
+400605_name~Sałatka Caprese
+400606_name~Sałatka z jabłkiem i serem pleśniowym
+400607_name~Koktajl krewetkowy
+400608_name~Amerykańska sałatka ziemniaczana
+400609_name~Surówka z kapusty
+400701_name~Dekonstruowany sernik
+400702_name~Kompot jabłkowy
+400703_name~Deser jagodowo-kokosowy
+400704_name~Panna Cotta z Marakują
+400705_name~Banana split
+400706_name~Spalony krem
+400801_name~Kukurydza z serem
+500101_name~Karta Plus
+500102_name~Karta Plus
+500103_name~Karta Plus
+500201_name~Klepsydra
+500202_name~Klepsydra
+500203_name~Klepsydra
+500204_name~Klepsydra
+500205_name~Klepsydra
+500206_name~Klepsydra
+500207_name~Klepsydra
+500208_name~Klepsydra
+500301_name~Nożyczki
+500302_name~Nożyczki
+500303_name~Nożyczki
+500304_name~Nożyczki
+500401_name~Standardowa nieograniczona energia
+500501_name~Ulepszona nieograniczona energia
+500601_name~Niebieski aparat duplikujący
+500602_name~Fioletowy aparat duplikujący
+500603_name~Pomarańczowa kamera duplikująca
+500701_name~Magiczna różdżka
+500702_name~Magiczna różdżka
+500703_name~Magiczna różdżka
+500801_name~Niebieski krakers rakietowy
+500802_name~Fioletowy Cracker Rakietowy
+500803_name~Pomarańczowy Rocket Craker
+500901_name~Zegar szopowy
+500902_name~Wiewiórczy zegar
+500903_name~Minutnik małpy
+500904_name~Króliczy Timer
+500905_name~Lis Timer
+501001_name~Dzika Karta
+501101_name~Zwiększenie prędkości
+501102_name~Zwiększenie prędkości
+501103_name~Zwiększenie prędkości
+501104_name~Zwiększenie prędkości
+501105_name~Zwiększenie prędkości
+501106_name~Zwiększenie prędkości
+501107_name~Zwiększenie prędkości
+501108_name~Zwiększenie prędkości
+600101_name~Skrzynia energetyczna
+600201_name~Skrzynia szefa kuchni
+600301_name~Skrzynia na sprzęt
+600401_name~Skrzynia pomocnicza
+600501_name~Codzienny prezent
+600601_name~Torebka na szczęście
+600701_name~Pudełko szczęścia
+600801_name~Prezent
+600901_name~Skrzynia na sprzęt
+601001_name~Skrzynka na monety
+601101_name~Skrzynia wyboru
+601201_name~Pluszowy prezent
+601301_name~Skrzynka stażysty
+tools_des~Przeciągnij elementy, aby rozpocząć danie.
+generator_des~Kliknij, aby wyświetlić przedmioty: <color=#09bc00>{0}</color>.
+recipes_des~{0}
+item_des~Połącz, aby uzyskać: <color=#09bc00>{0}</color>.
+item_max_des~Ten przedmiot ma poziom MAX.
+expand_des~Kliknij, aby przekształcić się w: <color=#09bc00>{0}</color>.
+merge_des~Połącz się, aby osiągnąć następny poziom.
+currency_des~Dotknij, aby zebrać {0}
+tool_tap_to_collect_des~Dotknij urządzenia, aby otrzymać danie!
+generator_auto_spawn_des~Automatycznie generuje <color=#09bc00>{0}</color>.
+generator_cooldown_des~Przyspieszmy to.
+tool_done_des~Aby zebrać przedmioty, dotknij sprzętu.
+bowl_des~Tego sprzętu można użyć tylko raz.
+sealed~(zapieczętowany)
+item_resource_6~Wzmocnienie gotowania może przyspieszyć gotowanie o 5 sekund.
+resource_name_6~Wzmocnienie gotowania
+bubble_des~Wydaj diamenty, aby otrzymać przedmiot znajdujący się w środku.
+5011_501101_des~Osiągnij poziom 5, aby zwiększyć prędkość ładowania wszystkich generatorów na planszy. Połącz się, aby przejść na kolejny poziom.
+5011_501102_des~Osiągnij poziom 5, aby zwiększyć prędkość ładowania wszystkich generatorów na planszy. Połącz się, aby przejść na kolejny poziom.
+5011_501103_des~Osiągnij poziom 5, aby zwiększyć prędkość ładowania wszystkich generatorów na planszy. Połącz się, aby przejść na kolejny poziom.
+5011_501104_des~Osiągnij poziom 5, aby zwiększyć prędkość ładowania wszystkich generatorów na planszy. Połącz się, aby przejść na kolejny poziom.
+5011_501105_des~Kliknij, aby pominąć godzinę dla wszystkich generatorów na planszy. Połącz, aby przejść do następnego poziomu.
+5011_501106_des~Kliknij, aby pominąć 2 godziny dla wszystkich generatorów na planszy. Połącz, aby przejść do następnego poziomu.
+5011_501107_des~Kliknij, aby pominąć 4 godziny i zobaczyć wszystkie generatory na planszy. Połącz się, aby przejść do następnego poziomu.
+5011_501108_des~Kliknij, aby pominąć 8 godzin dla wszystkich generatorów na planszy. Ten element ma poziom MAX.
+5002_500201_des~Osiągnij poziom 5, aby zwiększyć prędkość przetwarzania całego sprzętu na planszy. Połącz się, aby przejść na kolejny poziom.
+5002_500202_des~Osiągnij poziom 5, aby zwiększyć prędkość przetwarzania całego sprzętu na planszy. Połącz się, aby przejść na kolejny poziom.
+5002_500203_des~Osiągnij poziom 5, aby zwiększyć prędkość przetwarzania całego sprzętu na planszy. Połącz się, aby przejść na kolejny poziom.
+5002_500204_des~Osiągnij poziom 5, aby zwiększyć prędkość przetwarzania całego sprzętu na planszy. Połącz się, aby przejść na kolejny poziom.
+5002_500205_des~Kliknij, aby pominąć 15 minut i przejść do następnego poziomu. Połącz się, aby przejść do następnego poziomu.
+5002_500206_des~Kliknij, aby pominąć 30 m dla całego sprzętu na planszy. Połącz się, aby przejść do następnego poziomu.
+5002_500207_des~Kliknij, aby pominąć 45 minut i zobaczyć cały sprzęt na planszy. Połącz się, aby przejść do następnego poziomu.
+5002_500208_des~Kliknij, aby pominąć 60 m dla wszystkich elementów wyposażenia na planszy. Ten element ma poziom MAX.
+5003_500301_des~Osiągnij poziom 4, aby przekształcić przedmiot w dwa przedmioty niższego poziomu. Połącz, aby osiągnąć kolejny poziom.
+5003_500302_des~Osiągnij poziom 4, aby przekształcić przedmiot w dwa przedmioty niższego poziomu. Połącz, aby osiągnąć kolejny poziom.
+5003_500303_des~Osiągnij poziom 4, aby przekształcić przedmiot w dwa przedmioty niższego poziomu. Połącz, aby osiągnąć kolejny poziom.
+5003_500304_des~Przeciągnij go na przedmiot, aby uzyskać dwa przedmioty niższego poziomu. Ten przedmiot ma poziom MAX.
+5004_500401_des~Dotknij, aby użyć. Za 5 m możesz zdobywać przedmioty z generatorów bez ponoszenia kosztów energii, ale tylko w trybie podstawowym lub zaawansowanym.
+5005_500501_des~Dotknij, aby użyć. Przez 10 minut możesz zdobywać przedmioty z generatorów bez ponoszenia kosztów energii, ale tylko w trybie podstawowym lub zaawansowanym.
+5006_500601_des~Duplikuj przedmiot poziomu 1-2
+5006_500602_des~Duplikuj przedmiot poziomu 1-3
+5006_500603_des~Duplikuj przedmiot poziomu 1-4
+5007_500701_des~Kliknij go, aby dodać 3 kliknięcia do generatora losowego na planszy. Połącz, aby przejść do następnego poziomu.
+5007_500702_des~Kliknij go, aby dodać 6 kliknięć do generatora losowego na planszy. Połącz, aby przejść do następnego poziomu.
+5007_500703_des~Kliknij go, aby dodać 12 kliknięć do generatora losowego na planszy. Ten przedmiot ma poziom MAX.
+5008_500801_des~Dotknij, aby użyć go na losowym przedmiocie poziomu 1–2 na planszy. Może ulepszyć przedmioty z generatorów o jeden poziom. Połącz, aby przejść na kolejny poziom.
+5008_500802_des~Dotknij, aby użyć go na losowym przedmiocie poziomu 2-3 na planszy. Może ulepszyć przedmioty z generatorów o jeden poziom. Połącz, aby przejść na kolejny poziom.
+5008_500803_des~Kliknij, aby użyć go na losowym przedmiocie poziomu 3-4 na planszy. Może ulepszyć przedmioty z generatorów o jeden poziom. Ten przedmiot ma poziom MAX.
+5009_500901_des~Przeciągnij go do generatora, aby przyspieszyć jego działanie o 5 minut. Połącz, aby przejść do następnego poziomu.
+5009_500902_des~Przeciągnij go do generatora, aby przyspieszyć jego działanie o 10 minut. Połącz, aby przejść do następnego poziomu.
+5009_500903_des~Przeciągnij go do generatora, aby przyspieszyć jego działanie o 20 minut. Połącz, aby przejść do następnego poziomu.
+5009_500904_des~Przeciągnij go do generatora, aby przyspieszyć jego działanie o 40 minut. Połącz, aby przejść do następnego poziomu.
+5009_500905_des~Przeciągnij go do generatora, aby przyspieszyć jego działanie o 80 minut. Połącz, aby przejść do następnego poziomu.
+5010_501001_des~Przeciągnij go na przedmiot, aby podnieść jego poziom. Nie można go użyć na żadnym generatorze, wyposażeniu ani przedmiocie najwyższego poziomu.
+5001_500101_des~Dodaj 8 odczepów do dowolnego generatora.
+5001_500102_des~Dodaj 16 odczepów do dowolnego generatora.
+5001_500103_des~Dodaj 32 odczepy do dowolnego generatora.
+3001_300101_des_screen_info~Dotknij, aby zebrać 1 monetę. Połącz się, aby przejść do następnego poziomu.
+3001_300102_des_screen_info~Dotknij, aby zebrać 3 monety. Połącz, aby przejść do następnego poziomu.
+3001_300103_des_screen_info~Dotknij, aby zebrać 7 monet. Połącz się, aby przejść do następnego poziomu.
+3001_300104_des_screen_info~Dotknij, aby zebrać 15 monet. Połącz się, aby przejść do następnego poziomu.
+3001_300105_des_screen_info~Kliknij, aby zebrać 31 monet. Ten przedmiot ma maksymalny poziom.
+3002_300201_des_screen_info~Dotknij, aby zebrać 1 energię. Połącz się, aby przejść na następny poziom.
+3002_300202_des_screen_info~Dotknij, aby zebrać 5 punktów energii. Połącz się, aby przejść na następny poziom.
+3002_300203_des_screen_info~Dotknij, aby zebrać 15 punktów energii. Połącz się, aby przejść na następny poziom.
+3002_300204_des_screen_info~Dotknij, aby zebrać 40 energii. Połącz się, aby przejść na następny poziom.
+3002_300205_des_screen_info~Kliknij, aby zebrać 100 energii. Ten przedmiot ma maksymalny poziom.\n
+3003_300301_des_screen_info~Dotknij, aby zebrać 1 diament. Połącz, aby przejść do następnego poziomu.
+3003_300302_des_screen_info~Dotknij, aby zebrać 3 diamenty. Połącz, aby przejść do następnego poziomu.
+3003_300303_des_screen_info~Dotknij, aby zebrać 7 diamentów. Połącz, aby przejść do następnego poziomu.
+3003_300304_des_screen_info~Dotknij, aby zebrać 15 diamentów. Połącz, aby przejść do następnego poziomu.
+3003_300305_des_screen_info~Kliknij, aby zebrać 31 diamentów. Ten przedmiot ma maksymalny poziom.
+5011_501101_des_screen_info~Osiągnij poziom 5, aby zwiększyć prędkość ładowania wszystkich generatorów na planszy. Połącz się, aby przejść na kolejny poziom.
+5011_501102_des_screen_info~Osiągnij poziom 5, aby zwiększyć prędkość ładowania wszystkich generatorów na planszy. Połącz się, aby przejść na kolejny poziom.
+5011_501103_des_screen_info~Osiągnij poziom 5, aby zwiększyć prędkość ładowania wszystkich generatorów na planszy. Połącz się, aby przejść na kolejny poziom.
+5011_501104_des_screen_info~Osiągnij poziom 5, aby zwiększyć prędkość ładowania wszystkich generatorów na planszy. Połącz się, aby przejść na kolejny poziom.
+5011_501105_des_screen_info~Kliknij, aby pominąć godzinę dla wszystkich generatorów na planszy. Połącz, aby przejść do następnego poziomu.
+5011_501106_des_screen_info~Kliknij, aby pominąć 2 godziny dla wszystkich generatorów na planszy. Połącz, aby przejść do następnego poziomu.
+5011_501107_des_screen_info~Kliknij, aby pominąć 4 godziny i zobaczyć wszystkie generatory na planszy. Połącz się, aby przejść do następnego poziomu.
+5011_501108_des_screen_info~Kliknij, aby pominąć 8 godzin dla wszystkich generatorów na planszy. Ten element ma poziom MAX.
+5002_500201_des_screen_info~Osiągnij poziom 5, aby zwiększyć prędkość przetwarzania całego sprzętu na planszy. Połącz się, aby przejść na kolejny poziom.
+5002_500202_des_screen_info~Osiągnij poziom 5, aby zwiększyć prędkość przetwarzania całego sprzętu na planszy. Połącz się, aby przejść na kolejny poziom.
+5002_500203_des_screen_info~Osiągnij poziom 5, aby zwiększyć prędkość przetwarzania całego sprzętu na planszy. Połącz się, aby przejść na kolejny poziom.
+5002_500204_des_screen_info~Osiągnij poziom 5, aby zwiększyć prędkość przetwarzania całego sprzętu na planszy. Połącz się, aby przejść na kolejny poziom.
+5002_500205_des_screen_info~Kliknij, aby pominąć 15 minut i przejść do następnego poziomu. Połącz się, aby przejść do następnego poziomu.
+5002_500206_des_screen_info~Kliknij, aby pominąć 30 m dla całego sprzętu na planszy. Połącz się, aby przejść do następnego poziomu.
+5002_500207_des_screen_info~Kliknij, aby pominąć 45 minut i zobaczyć cały sprzęt na planszy. Połącz się, aby przejść do następnego poziomu.
+5002_500208_des_screen_info~Kliknij, aby pominąć 60 m dla wszystkich elementów wyposażenia na planszy. Ten element ma poziom MAX.
+5003_500301_des_screen_info~Osiągnij poziom 4, aby przekształcić przedmiot w dwa przedmioty niższego poziomu. Połącz, aby osiągnąć kolejny poziom.
+5003_500302_des_screen_info~Osiągnij poziom 4, aby przekształcić przedmiot w dwa przedmioty niższego poziomu. Połącz, aby osiągnąć kolejny poziom.
+5003_500303_des_screen_info~Osiągnij poziom 4, aby przekształcić przedmiot w dwa przedmioty niższego poziomu. Połącz, aby osiągnąć kolejny poziom.
+5003_500304_des_screen_info~Przeciągnij go na przedmiot, aby uzyskać dwa przedmioty niższego poziomu. Ten przedmiot ma poziom MAX.
+5004_500401_des_screen_info~Dotknij, aby użyć. Za 5 m możesz zdobywać przedmioty z generatorów bez ponoszenia kosztów energii, ale tylko w trybie podstawowym lub zaawansowanym.
+5005_500501_des_screen_info~Dotknij, aby użyć. Przez 10 minut możesz zdobywać przedmioty z generatorów bez ponoszenia kosztów energii, ale tylko w trybie podstawowym lub zaawansowanym.
+5006_500601_des_screen_info~Duplikuj przedmiot poziomu 1-2
+5006_500602_des_screen_info~Duplikuj przedmiot poziomu 1-3
+5006_500603_des_screen_info~Duplikuj przedmiot poziomu 1-4
+5007_500701_des_screen_info~Kliknij go, aby dodać 3 kliknięcia do generatora losowego na planszy. Połącz, aby przejść do następnego poziomu.
+5007_500702_des_screen_info~Kliknij go, aby dodać 6 kliknięć do generatora losowego na planszy. Połącz, aby przejść do następnego poziomu.
+5007_500703_des_screen_info~Kliknij go, aby dodać 12 kliknięć do generatora losowego na planszy. Ten przedmiot ma poziom MAX.
+5008_500801_des_screen_info~Dotknij, aby użyć go na losowym przedmiocie poziomu 1–2 na planszy. Może ulepszyć przedmioty z generatorów o jeden poziom. Połącz, aby przejść na kolejny poziom.
+5008_500802_des_screen_info~Dotknij, aby użyć go na losowym przedmiocie poziomu 2-3 na planszy. Może ulepszyć przedmioty z generatorów o jeden poziom. Połącz, aby przejść na kolejny poziom.
+5008_500803_des_screen_info~Kliknij, aby użyć go na losowym przedmiocie poziomu 3-4 na planszy. Może ulepszyć przedmioty z generatorów o jeden poziom. Ten przedmiot ma poziom MAX.
+5009_500901_des_screen_info~Przeciągnij go do generatora, aby przyspieszyć jego działanie o 5 minut. Połącz, aby przejść do następnego poziomu.
+5009_500902_des_screen_info~Przeciągnij go do generatora, aby przyspieszyć jego działanie o 10 minut. Połącz, aby przejść do następnego poziomu.
+5009_500903_des_screen_info~Przeciągnij go do generatora, aby przyspieszyć jego działanie o 20 minut. Połącz, aby przejść do następnego poziomu.
+5009_500904_des_screen_info~Przeciągnij go do generatora, aby przyspieszyć jego działanie o 40 minut. Połącz, aby przejść do następnego poziomu.
+5009_500905_des_screen_info~Przeciągnij go do generatora, aby przyspieszyć jego działanie o 80 minut. Połącz, aby przejść do następnego poziomu.
+5010_501001_des_screen_info~Przeciągnij go na przedmiot, aby podnieść jego poziom. Nie można go użyć na żadnym generatorze, wyposażeniu ani przedmiocie najwyższego poziomu.
+5001_500101_des_screen_info~Dodaj 8 odczepów do dowolnego generatora.
+5001_500102_des_screen_info~Dodaj 16 odczepów do dowolnego generatora.
+5001_500103_des_screen_info~Dodaj 32 odczepy do dowolnego generatora.
+merge_item_types_1001~Generator napojów
+merge_item_types_1002~Generator owoców i cukru
+merge_item_types_1003~Generator białka
+merge_item_types_1004~Generator warzyw
+merge_item_types_1005~Generator owoców morza
+merge_item_types_1006~Generator ziarna
+merge_item_types_1007~Generator alkoholu
+merge_item_types_2001~Wyciskarka do soku
+merge_item_types_2002~Lada szefa kuchni
+merge_item_types_2003~Grill
+merge_item_types_2004~Patelnia
+merge_item_types_2005~Piekarnik
+merge_item_types_3001~Złoto
+merge_item_types_3002~Energia
+merge_item_types_3003~Diament
+merge_item_types_4001~Mieszanka dżemu i jogurtu
+merge_item_types_4002~Smoothie i sok
+merge_item_types_4003~Napoje kawowe
+merge_item_types_4004~Mix Grill
+merge_item_types_4005~Danie smażone
+merge_item_types_4006~Sałatka
+merge_item_types_4007~Desery
+merge_item_types_4008~Dania pieczone w piekarniku
+merge_item_types_5001~Karta Plus
+merge_item_types_5002~Klepsydra
+merge_item_types_5003~Nożyczki
+merge_item_types_5004~Standardowa nieograniczona energia
+merge_item_types_5005~Ulepszona nieograniczona energia
+merge_item_types_5006~Duplikat aparatu
+merge_item_types_5007~Magiczna różdżka
+merge_item_types_5008~Cracker rakietowy
+merge_item_types_5009~Zegar zwierzęcy
+merge_item_types_5010~Dzika Karta
+merge_item_types_5011~Zwiększenie prędkości
+merge_item_types_6001~Skrzynia energetyczna
+merge_item_types_6002~Skrzynia szefa kuchni
+merge_item_types_6003~Skrzynia na sprzęt
+merge_item_types_6004~Skrzynia asystenta
+merge_item_types_6005~Codzienny prezent
+merge_item_types_6006~Szczęśliwa torebka
+merge_item_types_6007~Pudełko szczęścia
+merge_item_types_6008~Prezent
+merge_item_types_6009~Skrzynia na sprzęt
+merge_item_types_6011~Skrzynka na monety
+merge_item_types_6012~Skrzynia wyboru
+merge_item_types_6013~Prezent na spłukanie
+merge_item_types_6014~Skrzynka stażysty
+merge_item_types_7001~Kawa
+merge_item_types_7002~Napoje bezalkoholowe
+merge_item_types_7003~Produkty mleczne
+merge_item_types_7004~Wyroby szklane
+merge_item_types_7005~Owoc
+merge_item_types_7006~Cukier i słodycze
+merge_item_types_7007~Produkty z wody kokosowej
+merge_item_types_7008~Produkty z łupin kokosa
+merge_item_types_7009~Czerwone mięso
+merge_item_types_7010~Jajka i drób
+merge_item_types_7011~Warzywa
+merge_item_types_7012~Warzywa liściaste
+merge_item_types_7013~Owoce morza
+merge_item_types_7014~Skorupiak
+5011_boost~Dotknij, aby zwiększyć prędkość ładowania wszystkich generatorów na planszy.
+5002_boost~Dotknij, aby zwiększyć prędkość przetwarzania wszystkich urządzeń na planszy.
+5003_boost~Aby użyć, przeciągnij go do elementu.
+5004_boost~Kliknij, aby uzyskać nieograniczoną energię na określony czas.
+5005_boost~Kliknij, aby uzyskać nieograniczoną energię na określony czas.
+5006_boost~Aby użyć, przeciągnij go do elementu.
+5007_boost~Kliknij, aby dodać kliknięcia do generatora liczb losowych.
+5008_boost~Kliknij, aby zwiększyć poziom losowego przedmiotu.
+5009_boost~Przeciągnij do generatora, aby go przyspieszyć.
+5010_boost~Aby użyć, przeciągnij go do elementu.
+5001_boost~Aby go użyć, przeciągnij go do generatora.
+des_recipes_done~Danie gotowe do podania.

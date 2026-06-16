@@ -1,0 +1,205 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: email
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - mail_title
+    - mail_title_general
+    - mail_system
+    - mail_day_ago
+    - mail_expired
+    - mail_cannot_delete
+    - mail_cannot_claim
+    - mail_delete
+    - mail_delete_confirm
+    - mail_empty
+    - mail_banned_title
+    - mail_banned_content
+    - mail_welcome_title
+    - mail_welcome_content
+    - mail_wait_refresh
+    - mail_wait_cannot_refresh
+    - mail_updated
+    - mail_title_temp_1
+    - mail_title_temp_2
+    - mail_title_temp_3
+    - mail_title_temp_4
+    - mail_title_temp_5
+    - mail_title_temp_6
+    - mail_title_temp_7
+    - mail_title_temp_8
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - mail_content_temp_1
+    - mail_content_temp_2
+    - mail_content_temp_3
+    - mail_content_temp_4
+    - mail_content_temp_5
+    - mail_content_temp_6
+    - mail_content_temp_7
+    - mail_content_temp_8
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - mail_travel_ranking_reward_title
+    - mail_travel_ranking_reward_content_1
+    - mail_travel_ranking_reward_content_2
+    - mail_travel_ranking_reward_content_3
+    - mail_travel_ranking_reward_content_4
+    - mail_travel_ranking_reward_content_5
+    - mail_travel_ranking_reward_content_6
+    - mail_travel_ranking_reward_content_7
+    - mail_travel_ranking_reward_content_8
+    - mail_travel_ranking_reward_content_9
+    - mail_travel_ranking_reward_content_10
+    - mail_travel_ranking_reward_content_11
+    - mail_travel_ranking_reward_content_21
+    - title_mail_open_arena
+    - title_mail_close_arena
+    - title_mail_open_dungeon
+    - title_mail_close_dungeon
+    - title_mail_open_travel
+    - title_mail_close_travel
+    - title_mail_open_adventure
+    - title_mail_close_adventure
+    - title_mail_open_luckydraw
+    - title_mail_close_luckydraw
+    - content_mail_open_arena
+    - content_mail_close_arena
+    - content_mail_open_dungeon
+    - content_mail_close_dungeon
+    - content_mail_open_travel
+    - content_mail_close_travel
+    - content_mail_open_adventure
+    - content_mail_close_adventure
+    - content_mail_open_luckydraw
+    - content_mail_close_luckydraw
+    values:
+    - Caixa de entrada
+    - "O \xDAltimo Sobrevivente"
+    - Sistema
+    - "{0} dia(s) atr\xE1s"
+    - Expira em {0} dia(s)
+    - "N\xE3o \xE9 poss\xEDvel excluir"
+    - "N\xE3o \xE9 poss\xEDvel reivindicar"
+    - Excluir e-mail
+    - Deseja excluir?
+    - Vazio
+    - Conta banida
+    - "O sistema detectou que seu comportamento \xE9 de hack/trapa\xE7a. Se voc\xEA"
+    - "Bem-vindo(a) ao \xDAltimo Sobrevivente"
+    - "Espero que voc\xEA tenha momentos relaxantes com o jogo, vamos l\xE1...!"
+    - Aguarde {0}
+    - "O e-mail est\xE1 sendo carregado...!"
+    - O e-mail foi atualizado.
+    - "Teste gr\xE1tis sem an\xFAncios"
+    - A aventura terminou!
+    - "O sorteio come\xE7ou!"
+    - "E-mail de compensa\xE7\xE3o de manuten\xE7\xE3o!"
+    - "O novo her\xF3i j\xE1 est\xE1 dispon\xEDvel!!!"
+    - "O evento de viagens desta semana come\xE7ou oficialmente!"
+    - "A nova temporada da Arena j\xE1 come\xE7ou!"
+    - "C\xF3digo de presente para a nova vers\xE3o do jogo!"
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - "Her\xF3i,\\nPor favor, experimente este pacote sem an\xFAncios que oferecemos.
+      Esperamos que voc\xEA tenha uma \xF3tima experi\xEAncia com ele."
+    - "Her\xF3i,\\nEspero que esta mensagem o encontre bem. Gostaria de compartilhar
+      a not\xEDcia de que nossa emocionante aventura chegou oficialmente ao fim!\\n\\nAtenciosamente."
+    - "O sorteio est\xE1 aberto! Participe para ter a chance de ganhar um novo her\xF3i!\\n\\nAtenciosamente."
+    - "Her\xF3i,\\nLamentamos qualquer inconveniente causado pela manuten\xE7\xE3o.
+      Por favor, aceite esta recompensa como compensa\xE7\xE3o."
+    - "Um novo her\xF3i est\xE1 chegando \xE0 cidade! N\xE3o perca a chance de experiment\xE1-lo
+      e vivenciar a emo\xE7\xE3o em primeira m\xE3o!\\n\\nAtenciosamente."
+    - "Her\xF3i,\\nEspero que esteja bem. Gostaria de informar que nosso evento de
+      viagens chegou oficialmente ao fim!\\n\\nAtenciosamente."
+    - "Her\xF3i,\\nEspero que esteja bem. Gostaria de informar que nossa temporada
+      na Arena chegou oficialmente ao fim!\\n\\nAtenciosamente."
+    - "Nova atualiza\xE7\xE3o dispon\xEDvel! Enviamos um c\xF3digo de presente para
+      voc\xEA. Divirta-se jogando: <color=yellow>{0}</color>"
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - "Recompensa por classifica\xE7\xE3o de viagens"
+    - "Parab\xE9ns! Esta \xE9 a sua recompensa final por ter alcan\xE7ado o <color=#ffdf46>TOP
+      1</color> do ranking de viagens. Agradecemos a sua participa\xE7\xE3o no nosso
+      evento; esperamos que tenha gostado da experi\xEAncia."
+    - "Parab\xE9ns! Esta \xE9 a sua recompensa final por ter alcan\xE7ado o <color=#ffdf46>TOP
+      2</color> no ranking de viagens. Agradecemos a sua participa\xE7\xE3o no nosso
+      evento; esperamos que tenha gostado da experi\xEAncia."
+    - "Parab\xE9ns! Esta \xE9 a sua recompensa final por ter alcan\xE7ado o <color=#ffdf46>TOP
+      3</color> do ranking de viagens. Agradecemos a sua participa\xE7\xE3o no nosso
+      evento; esperamos que tenha gostado da experi\xEAncia."
+    - "Parab\xE9ns! Esta \xE9 a sua recompensa final por ter alcan\xE7ado o <color=#ffdf46>TOP
+      4</color> do ranking de viagens. Agradecemos a sua participa\xE7\xE3o no nosso
+      evento; esperamos que tenha gostado da experi\xEAncia."
+    - "Parab\xE9ns! Esta \xE9 a sua recompensa final por ter alcan\xE7ado o <color=#ffdf46>TOP
+      5</color> do ranking de viagens. Agradecemos a sua participa\xE7\xE3o no nosso
+      evento; esperamos que tenha gostado da experi\xEAncia."
+    - "Parab\xE9ns! Esta \xE9 a sua recompensa final por ter alcan\xE7ado o <color=#ffdf46>TOP
+      6</color> do ranking de viagens. Agradecemos a sua participa\xE7\xE3o no nosso
+      evento; esperamos que tenha gostado da experi\xEAncia."
+    - "Parab\xE9ns! Esta \xE9 a sua recompensa final por ter alcan\xE7ado o <color=#ffdf46>TOP
+      7</color> do ranking de viagens. Agradecemos a sua participa\xE7\xE3o no nosso
+      evento; esperamos que tenha gostado da experi\xEAncia."
+    - "Parab\xE9ns! Esta \xE9 a sua recompensa final por ter alcan\xE7ado o <color=#ffdf46>TOP
+      8</color> do ranking de viagens. Agradecemos a sua participa\xE7\xE3o no nosso
+      evento; esperamos que tenha gostado da experi\xEAncia."
+    - "Parab\xE9ns! Esta \xE9 a sua recompensa final por ter alcan\xE7ado o <color=#ffdf46>TOP
+      9</color> do ranking de viagens. Agradecemos a sua participa\xE7\xE3o no nosso
+      evento; esperamos que tenha gostado da experi\xEAncia."
+    - "Parab\xE9ns! Esta \xE9 a sua recompensa final por ter alcan\xE7ado o <color=#ffdf46>TOP
+      10</color> do ranking de viagens. Agradecemos a sua participa\xE7\xE3o no nosso
+      evento; esperamos que tenha gostado da experi\xEAncia."
+    - "Parab\xE9ns! Esta \xE9 a sua recompensa final por ter alcan\xE7ado o <color=#ffdf46>TOP
+      11</color> do ranking de viagens. Agradecemos a sua participa\xE7\xE3o no nosso
+      evento; esperamos que tenha gostado da experi\xEAncia."
+    - "Parab\xE9ns! Esta \xE9 a sua recompensa final por ter alcan\xE7ado o <color=#ffdf46>TOP
+      21</color> do ranking de viagens. Agradecemos a sua participa\xE7\xE3o no nosso
+      evento; esperamos que tenha gostado da experi\xEAncia."
+    - "A nova temporada da Arena come\xE7ou oficialmente!"
+    - "A Arena encerrar\xE1 suas atividades em breve."
+    - "A nova temporada de Dungeon come\xE7ou oficialmente!"
+    - "A temporada de Dungeon est\xE1 quase no fim, n\xE3o deixe de participar!"
+    - "O novo evento de viagens j\xE1 est\xE1 dispon\xEDvel!"
+    - "A viagem est\xE1 chegando ao fim em breve!"
+    - "A nova Temporada de Aventuras come\xE7ou oficialmente!"
+    - "A aventura desta temporada est\xE1 chegando ao fim em breve!"
+    - "O novo sorteio come\xE7ou!"
+    - "A contagem regressiva para o sorteio est\xE1 quase no fim!"
+    - "Ol\xE1 Her\xF3i,\\nA nova temporada da Arena come\xE7ou, n\xE3o deixe de participar
+      para aumentar seu n\xEDvel de forja.\\n\\nAtenciosamente."
+    - "Ol\xE1 Her\xF3i,\\nEspero que esteja bem! Gostaria de lembr\xE1-lo de que
+      a temporada atual da Arena est\xE1 terminando em breve. N\xE3o perca a chance
+      de resgatar todas as recompensas.\\n\\nAtenciosamente."
+    - "Ol\xE1 Her\xF3i,\\nBom dia, nosso querido her\xF3i. Gostar\xEDamos de informar
+      que a temporada atual da Masmorra j\xE1 est\xE1 aberta. Junte-se \xE0 luta
+      e colete toneladas de recursos!\\n\\nAtenciosamente."
+    - "Ol\xE1 Her\xF3i,\\nEspero que esteja bem! Gostaria de informar que a temporada
+      atual de Masmorras est\xE1 chegando ao fim. N\xE3o se esque\xE7a de resgatar
+      suas recompensas antes do t\xE9rmino da temporada.\\n\\nAtenciosamente."
+    - "Ol\xE1, Her\xF3i!\\nBom dia, nosso querido her\xF3i! Quer\xEDamos avisar que
+      a nova temporada de viagens j\xE1 est\xE1 aberta. Junte-se \xE0 aventura e
+      tenha a chance de receber muitas recompensas. Desejamos-lhe muita sorte!\\n\\nAtenciosamente."
+    - "Ol\xE1 Her\xF3i,\\nGostar\xEDamos de avisar que o evento de viagens est\xE1
+      terminando em breve. N\xE3o perca a chance de chegar ao topo!\\n\\nAtenciosamente."
+    - "Ol\xE1 Her\xF3i,\\nDesejamos um \xF3timo dia, nosso querido her\xF3i! A nova
+      Aventura j\xE1 est\xE1 dispon\xEDvel. Participe da jornada e resgate novos
+      her\xF3is. Desejamos-lhe muita sorte!\\nAtenciosamente."
+    - "Ol\xE1 Her\xF3i,\\nGostar\xEDamos de informar que a aventura desta temporada
+      est\xE1 chegando ao fim. N\xE3o perca a chance de resgatar e ter um novo her\xF3i!\\n\\nAtenciosamente."
+    - "Ol\xE1 Her\xF3i,\\nBom dia! O novo Sorteio da Sorte est\xE1 aqui. Participe
+      agora para ter a chance de desbloquear novos her\xF3is, caso n\xE3o tenha conseguido
+      resgat\xE1-los na aventura. Boa sorte!\\n\\nAtenciosamente."
+    - "Ol\xE1 Her\xF3i,\\nGostar\xEDamos de informar que o Sorteio da Sorte est\xE1
+      terminando em breve. N\xE3o perca a chance de conseguir um novo her\xF3i. Desejamos
+      muita sorte!\\n\\nAtenciosamente,"

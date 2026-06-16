@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="03631be7-b806-42c1-ad10-fdcbc35759d2" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.puzzlebase/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.puzzlebase/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Editor/LevelDesignEditorWindow.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Editor/LevelDesignEditorWindow.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/DataLevels/LevelType2/Level_272.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/DataLevels/LevelType2/Level_272.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_00.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_00.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_01.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_01.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_02.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_02.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_03.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_03.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_04.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_04.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_05.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_05.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_06.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_06.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_07.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_07.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_08.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_08.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_09.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Blocks/block_09.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Grid/Border/Tile.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/Grid/Border/Tile.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/StatusBlock/scissor_layer.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Resources/Prefabs/Gameplay/StatusBlock/scissor_layer.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/ScriptableObject/GameFeelConfig.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/ScriptableObject/GameFeelConfig.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/ScriptableObject/WoodBoxData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/ScriptableObject/WoodBoxData.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Scripts/BattleEventName.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Scripts/BattleEventName.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Scripts/BlockBase.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Scripts/BlockBase.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Scripts/GameplayManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Scripts/GameplayManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Scripts/LevelLoader.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Scripts/LevelLoader.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Scripts/WoodBoxController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Scripts/WoodBoxController.cs" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DpaMonitoringSettings">
+    <option name="autoShow" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/3789ee403a53437cbb6b5d9ab6311f51573620/b1/98158cd1/KeyValuePair`2.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/6791156e88a54fb7b62fb511d501b5b02ce00/be/430b72ef/TransactionManagerProxy.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/e509afeff7384f24a8f0ac30527ff01c1cbe00/61/a2695089/Bounds.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/ecf276dcb8654fa5bed2c5ea1a4ad87046ae00/45/deb4c6c9/ExceptionDispatchInfo.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Core/Extensions/EditorExtensions.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Core/Extensions/UI/UI_CanvasGroupFade.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Core/Localize/GenAsset.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Core/Modules/FirebaseModule/FirebaseRemoteManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Core/Modules/FirebaseModule/FirebaseStorageManager.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Core/Modules/UI/CoinsManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/AdsManager/AdsManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/AdsManager/MaxAdsvertising.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/DataManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/GameConstant.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/GameInitialize.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/GameSystems.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/InAppPurchase/InAppManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/InAppPurchase/InAppPurchase.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/MobileNotifications/MobileNotificationManager.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/PlayerDataManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/Systems/Vibration/VibrateManager.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Battle/Scripts/Controller/PanelSettingGameplay.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Battle/Scripts/Controller/WarningDifficultController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Cheat/Scripts/Controller/ButtonChangeEnvironment.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/Cheat/Scripts/Controller/ButtonUIOnOff.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/HeartRemove/Scripts/Controller/ScreenHeartRemoveController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/HomeScene/Scripts/Controller/ScreenPreBattleController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/HomeScene/Scripts/Controller/ScreenStreakInfoController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/MapEditor/Scripts/Controller/ScreenMapEditorController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/PiggyBank/Scripts/Controller/PiggyBankIngameController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/QuickBreak/Scripts/Controller/ScreenQuickBreakController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/SplashScene/Scripts/Controller/SplashSceneController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/WinStreak/Scripts/Controller/StreakService.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/WinStreak/Scripts/Data/LoseStreakData.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Features/UI/WinStreak/Scripts/Data/PlayerStreakData.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Visual/ArtAsset/Prefabs/Icon_View_Template/IconFxView.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/_Project/Visual/ArtAsset/Prefabs/Reward_Shop_View/RewardsService.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.coffee.softmask-for-ugui@b870d64b57/Scripts/SoftMask.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@2.0.0/Runtime/UGUI/EventSystem/EventSystem.cs" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2v4WebiKK05AxqZiOY6G3nRkVnV" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Attach to Unity Editor.Attach to Unity Editor.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Android/P002/Release&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
+    <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
+      <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\2023.2.20f1\Editor\Unity.exe" />
+      <option name="PROGRAM_PARAMETERS" value="-projectPath C:\Users\Admin\UnityProject\puzzlebase -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\Admin\UnityProject\puzzlebase" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="USE_EXTERNAL_CONSOLE" value="0" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Unit Tests (batch mode)" type="RunUnityExe" factoryName="Unity Executable">
+      <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\2023.2.20f1\Editor\Unity.exe" />
+      <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath C:\Users\Admin\UnityProject\puzzlebase -testResults Logs/results.xml -logFile Logs/Editor.log -testPlatform EditMode -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\Admin\UnityProject\puzzlebase" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="USE_EXTERNAL_CONSOLE" value="0" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Attach to Unity Editor &amp; Play" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="UNITY_ATTACH_AND_PLAY" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost">
+      <option name="allowRunningInParallel" value="false" />
+      <option name="listenPortForConnections" value="false" />
+      <option name="pid" />
+      <option name="projectPathOnTarget" />
+      <option name="selectedOptions">
+        <list />
+      </option>
+      <method v="2" />
+    </configuration>
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" ignored-value-for-modified-check="14088">
+      <option name="allowRunningInParallel" value="false" />
+      <option name="listenPortForConnections" value="false" />
+      <option name="pid" value="14088" />
+      <option name="projectPathOnTarget" />
+      <option name="selectedOptions">
+        <list />
+      </option>
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="03631be7-b806-42c1-ad10-fdcbc35759d2" name="Changes" comment="" />
+      <created>1743404924064</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1743404924064</updated>
+      <workItem from="1743404926246" duration="597000" />
+      <workItem from="1743562108470" duration="219000" />
+      <workItem from="1743562348508" duration="22081000" />
+      <workItem from="1743647368595" duration="3094000" />
+      <workItem from="1743823291605" duration="13872000" />
+      <workItem from="1743866152714" duration="1867000" />
+      <workItem from="1744078598444" duration="368000" />
+      <workItem from="1744078990575" duration="2640000" />
+      <workItem from="1744291337973" duration="2869000" />
+      <workItem from="1744596984507" duration="1636000" />
+      <workItem from="1744770173036" duration="5606000" />
+      <workItem from="1744865569485" duration="3272000" />
+      <workItem from="1745044728346" duration="2067000" />
+      <workItem from="1745460820922" duration="607000" />
+      <workItem from="1746500204485" duration="2340000" />
+      <workItem from="1746756487470" duration="896000" />
+      <workItem from="1746757466831" duration="6243000" />
+      <workItem from="1747103006714" duration="1755000" />
+      <workItem from="1747189533871" duration="20603000" />
+      <workItem from="1747362684154" duration="711000" />
+      <workItem from="1747637364126" duration="1224000" />
+      <workItem from="1748330845267" duration="6962000" />
+      <workItem from="1748485575539" duration="4608000" />
+      <workItem from="1748526938795" duration="1274000" />
+      <workItem from="1748937943477" duration="2101000" />
+      <workItem from="1748960462138" duration="1000" />
+      <workItem from="1748960677540" duration="5833000" />
+      <workItem from="1749018689108" duration="2902000" />
+      <workItem from="1749133293819" duration="805000" />
+      <workItem from="1749217661590" duration="298000" />
+      <workItem from="1749385764660" duration="1471000" />
+      <workItem from="1749524747984" duration="3090000" />
+      <workItem from="1749556818622" duration="719000" />
+      <workItem from="1749558030561" duration="680000" />
+      <workItem from="1749559870811" duration="295000" />
+      <workItem from="1750126370410" duration="2749000" />
+      <workItem from="1750646577149" duration="6372000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnityProjectConfiguration" hasMinimizedUI="true" />
+  <component name="UnityProjectDiscoverer">
+    <option name="hasUnityReference" value="true" />
+    <option name="unityProject" value="true" />
+    <option name="unityProjectFolder" value="true" />
+  </component>
+  <component name="UnityUnitTestConfiguration" currentTestLauncher="Both" />
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/WinStreak/Scripts/Controller/WinStreakController.cs</url>
+          <line>52</line>
+          <properties documentPath="C:\Users\Admin\UnityProject\puzzlebase\Assets\_Project\Features\UI\WinStreak\Scripts\Controller\WinStreakController.cs" containingFunctionPresentation="Method 'OnEnable'">
+            <startOffsets>
+              <option value="1697" />
+            </startOffsets>
+            <endOffsets>
+              <option value="1777" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="65" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/GamePlay/Gameplay/BlockBase.cs</url>
+          <line>1578</line>
+          <properties documentPath="E:\UnityProject\puzzlebase\Assets\_Project\Features\GamePlay\Gameplay\BlockBase.cs" containingFunctionPresentation="Method 'PlayAnimationPack'" />
+          <option name="timeStamp" value="70" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/WinStreak/Scripts/Controller/ScreenLostWinStreakController.cs</url>
+          <line>73</line>
+          <properties documentPath="E:\UnityProject\puzzlebase\Assets\_Project\Features\UI\WinStreak\Scripts\Controller\ScreenLostWinStreakController.cs" containingFunctionPresentation="Method 'UpdateView'">
+            <startOffsets>
+              <option value="2319" />
+            </startOffsets>
+            <endOffsets>
+              <option value="2358" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="77" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/Account/Scripts/Controller/CampaignService.cs</url>
+          <line>27</line>
+          <properties documentPath="E:\UnityProject\puzzlebase\Assets\_Project\Features\UI\Account\Scripts\Controller\CampaignService.cs" containingFunctionPresentation="Method 'CalculateTotalBonus'">
+            <startOffsets>
+              <option value="866" />
+            </startOffsets>
+            <endOffsets>
+              <option value="882" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="80" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Scripts/GameplayManager.cs</url>
+          <line>343</line>
+          <properties documentPath="C:\Users\Admin\UnityProject\puzzlebase\Assets\_Project\Features\_Gameplay\Scripts\GameplayManager.cs" containingFunctionPresentation="Method 'PlayFallAnimations'">
+            <startOffsets>
+              <option value="11160" />
+            </startOffsets>
+            <endOffsets>
+              <option value="11161" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="82" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/Account/Scripts/Controller/CampaignService.cs</url>
+          <line>155</line>
+          <properties documentPath="C:\Users\Admin\UnityProject\puzzlebase\Assets\_Project\Features\UI\Account\Scripts\Controller\CampaignService.cs" containingFunctionPresentation="Method 'GetBonusTimeLoseStreak'">
+            <startOffsets>
+              <option value="5114" />
+            </startOffsets>
+            <endOffsets>
+              <option value="5164" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="91" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/UI/Account/Scripts/Controller/CampaignService.cs</url>
+          <line>138</line>
+          <properties documentPath="C:\Users\Admin\UnityProject\puzzlebase\Assets\_Project\Features\UI\Account\Scripts\Controller\CampaignService.cs" containingFunctionPresentation="Method 'GetTimeLevel'">
+            <startOffsets>
+              <option value="4491" />
+            </startOffsets>
+            <endOffsets>
+              <option value="4565" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="92" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Project/Features/_Gameplay/Scripts/GameplayManager.cs</url>
+          <line>224</line>
+          <properties documentPath="C:\Users\Admin\UnityProject\puzzlebase\Assets\_Project\Features\_Gameplay\Scripts\GameplayManager.cs" containingFunctionPresentation="Method 'Update'">
+            <startOffsets>
+              <option value="7231" />
+            </startOffsets>
+            <endOffsets>
+              <option value="7245" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="93" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

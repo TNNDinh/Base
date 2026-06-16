@@ -1,0 +1,19 @@
+Layer 490.png
+size:1433,1540
+filter:Linear,Linear
+pma:true
+Layer 490
+bounds:2,106,738,599
+offsets:1,1,741,601
+rotate:90
+Layer 492
+bounds:603,405,828,401
+offsets:1,1,830,403
+Layer 546
+bounds:739,808,730,692
+offsets:1,1,732,694
+rotate:90
+Layer 547
+bounds:603,2,828,401
+Layer 548
+bounds:2,846,735,692

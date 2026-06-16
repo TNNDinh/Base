@@ -1,0 +1,581 @@
+key~value
+700301_name~Cubito de hielo
+700302_name~Botella de leche
+700303_name~Yogur
+700304_name~Crema fresca
+700305_name~Queso cheddar
+700306_name~Manteca
+700307_name~queso Mozzarella
+700308_name~Queso Brie
+700309_name~
+700310_name~
+700201_name~Vaso de agua
+700202_name~Refresco de cítricos
+700203_name~Té de limón embotellado
+700204_name~Soda
+700205_name~Refresco de limón y lima
+700206_name~Cola dulce
+700207_name~Refresco de naranja
+700208_name~Cola clásica
+700209_name~
+700210_name~
+700101_name~Grano de café
+700102_name~Café molido
+700103_name~Taza de café
+700104_name~Café helado
+700105_name~Café para llevar
+700106_name~Café helado para llevar
+700107_name~Café frío
+700108_name~Vierta el café
+700109_name~
+700110_name~
+700111_name~
+700112_name~
+700401_name~Botella de vidrio
+700402_name~cuenco de cristal
+700403_name~Vaso de cristal
+700404_name~Placa de cristal
+700405_name~Jarrón de cristal
+700406_name~Soporte para pasteles de cristal
+700501_name~Arándano
+700502_name~Fresa
+700503_name~Naranja
+700504_name~Manzana
+700505_name~Banana
+700506_name~Coco
+700507_name~Limón
+700508_name~Granadilla
+700509_name~
+700510_name~
+700511_name~
+700512_name~
+700601_name~Caña de azúcar
+700602_name~Azúcar
+700603_name~Azúcar moreno
+700604_name~Caramelo
+700605_name~Miel
+700606_name~Dulce
+700607_name~Malvavisco
+700608_name~Bola de helado
+700701_name~Agua de coco
+700702_name~Leche de coco
+700703_name~Gelatina de coco
+700704_name~Helado de coco
+700705_name~Refresco de coco
+700706_name~Dulce de coco
+700707_name~Pudín de coco
+700801_name~cáscara de coco
+700802_name~Plato de cáscara de coco
+700803_name~cuchara de cáscara de coco
+700804_name~Vaso de cáscara de coco
+700805_name~Plato de cáscara de coco
+700806_name~cuenco de cáscara de coco
+700807_name~olla de cáscara de coco
+700901_name~Carne picada
+700902_name~Salchicha fresca
+700903_name~Jamón
+700904_name~Panceta de cerdo
+700905_name~Codillo de cerdo
+700906_name~Costillas de cerdo
+700907_name~Solomillo de ternera
+700908_name~
+700909_name~
+700910_name~
+700911_name~
+700912_name~
+701001_name~Huevo de gallina
+701002_name~Pechuga de pollo
+701003_name~Alitas de pollo
+701004_name~Muslo de pollo
+701005_name~Pollo entero
+701006_name~Pechuga de pato
+701007_name~Pato entero
+701008_name~
+701009_name~
+701010_name~
+701011_name~
+701101_name~Pepino
+701102_name~Tomate
+701103_name~Cebolla roja
+701104_name~Zanahoria
+701105_name~Pimiento morrón
+701106_name~Papa
+701107_name~Berenjena
+701108_name~Espárragos
+701109_name~
+701110_name~
+701111_name~
+701112_name~
+701201_name~Brotes
+701202_name~Lechuga
+701203_name~Col rizada
+701204_name~Repollo
+701205_name~Col lombarda
+701206_name~Brócoli
+701207_name~Coliflor
+701208_name~Espinaca
+701209_name~
+701210_name~
+701211_name~
+701212_name~
+701301_name~Anchoa
+701302_name~Caballa
+701303_name~Tilapia
+701304_name~Besugo
+701305_name~Bacalao
+701306_name~Hipogloso
+701307_name~Salmón
+701308_name~Sae Bass
+701309_name~
+701310_name~
+701311_name~
+701312_name~
+701401_name~Almeja
+701402_name~Mejillón
+701403_name~Ostra
+701404_name~Calamar
+701405_name~Camarón
+701406_name~Cangrejo
+701407_name~Pulpo
+701408_name~Vieira
+701409_name~
+701410_name~
+701411_name~
+100101_name~Generador de bebidas
+100102_name~Generador de bebidas
+100103_name~Generador de bebidas
+100104_name~Generador de bebidas
+100105_name~Generador de bebidas
+100106_name~Generador de bebidas
+100107_name~Generador de bebidas
+100108_name~Generador de bebidas
+100109_name~Generador de bebidas
+100110_name~Generador de bebidas
+100201_name~Generador de frutas y azúcar
+100202_name~Generador de frutas y azúcar
+100203_name~Generador de frutas y azúcar
+100204_name~Generador de frutas y azúcar
+100205_name~Generador de frutas y azúcar
+100206_name~Generador de frutas y azúcar
+100207_name~Generador de frutas y azúcar
+100208_name~Generador de frutas y azúcar
+100209_name~Generador de frutas y azúcar
+100210_name~Generador de frutas y azúcar
+100301_name~Generador de proteínas
+100302_name~Generador de proteínas
+100303_name~Generador de proteínas
+100304_name~Generador de proteínas
+100305_name~Generador de proteínas
+100306_name~Generador de proteínas
+100307_name~Generador de proteínas
+100308_name~Generador de proteínas
+100309_name~Generador de proteínas
+100310_name~Generador de proteínas
+100401_name~Generador de verduras
+100402_name~Generador de verduras
+100403_name~Generador de verduras
+100404_name~Generador de verduras
+100405_name~Generador de verduras
+100406_name~Generador de verduras
+100407_name~Generador de verduras
+100408_name~Generador de verduras
+100409_name~Generador de verduras
+100410_name~Generador de verduras
+100501_name~Generador de mariscos
+100502_name~Generador de mariscos
+100503_name~Generador de mariscos
+100504_name~Generador de mariscos
+100505_name~Generador de mariscos
+100506_name~Generador de mariscos
+100507_name~Generador de mariscos
+100508_name~Generador de mariscos
+100509_name~Generador de mariscos
+100510_name~Generador de mariscos
+200101_name~Licuadora
+200102_name~Licuadora
+200103_name~Licuadora
+200104_name~Licuadora
+200105_name~Licuadora
+200106_name~Licuadora
+200107_name~Licuadora
+200108_name~Licuadora
+200109_name~Licuadora
+200110_name~Licuadora
+200201_name~Mostrador del chef
+200202_name~Mostrador del chef
+200203_name~Mostrador del chef
+200204_name~Mostrador del chef
+200205_name~Mostrador del chef
+200206_name~Mostrador del chef
+200207_name~Mostrador del chef
+200208_name~Mostrador del chef
+200209_name~Mostrador del chef
+200210_name~Mostrador del chef
+200301_name~Parrilla
+200302_name~Parrilla
+200303_name~Parrilla
+200304_name~Parrilla
+200305_name~Parrilla
+200306_name~Parrilla
+200307_name~Parrilla
+200308_name~Parrilla
+200309_name~Parrilla
+200310_name~Parrilla
+200401_name~Cacerola
+200402_name~Cacerola
+200403_name~Cacerola
+200404_name~Cacerola
+200405_name~Cacerola
+200406_name~Cacerola
+200407_name~Cacerola
+200408_name~Cacerola
+200409_name~Cacerola
+200410_name~Cacerola
+200501_name~Horno
+200502_name~Horno
+200503_name~Horno
+200504_name~Horno
+200505_name~Horno
+200506_name~Horno
+200507_name~Horno
+200508_name~Horno
+200509_name~Horno
+200510_name~Horno
+300101_name~Oro
+300102_name~Oro
+300103_name~Oro
+300104_name~Oro
+300105_name~Oro
+300201_name~Energía
+300202_name~Energía
+300203_name~Energía
+300204_name~Energía
+300205_name~Energía
+300301_name~Diamante
+300302_name~Diamante
+300303_name~Diamante
+300304_name~Diamante
+300305_name~Diamante
+400101_name~Mermelada de arándanos
+400102_name~Mermelada de fresa
+400103_name~Mermelada de naranja
+400104_name~Mermelada de manzana
+400105_name~Yogur de fresa y arándano
+400106_name~Yogur de plátano y fresa
+400107_name~Lassi de mango al amanecer
+400108_name~Mezcla de yogur y zumo
+400109_name~Mermelada de limón
+400201_name~Jugo de arándanos
+400202_name~Jugo de fresa
+400203_name~Zumo de naranja
+400204_name~Zumo de manzana
+400205_name~Jugo de piña
+400206_name~Jugo de sandía
+400207_name~Jugo de limón y arándanos
+400208_name~Zumo de naranja y manzana
+400209_name~Poder púrpura
+400210_name~Jugo de espinacas, manzana y piña
+400211_name~Desintoxicación y piel radiante
+400212_name~Refuerza la inmunidad y luce radiante.
+400213_name~Jugo de zanahoria y manzana
+400214_name~Zumo de manzana, naranja y limón
+400215_name~Amanecer tropical
+400216_name~Limonada rosa
+400301_name~Latte
+400302_name~Macchiato de caramelo
+400303_name~Frapé
+400304_name~Crema de café helado
+400305_name~Frappé de caramelo
+400401_name~Salchicha a la parrilla
+400402_name~Jamón a la parrilla
+400403_name~Panceta de cerdo a la parrilla
+400404_name~Codillo de cerdo a la parrilla
+400405_name~Costillas de cerdo a la parrilla
+400406_name~Costillas de res a la parrilla
+400407_name~Filete de ternera con patatas
+400408_name~Alitas de pollo a la parrilla
+400409_name~Pollo a la parrilla
+400410_name~Pechuga de pollo a la parrilla
+400411_name~Muslo de pollo a la parrilla
+400412_name~Cebolla roja y pimiento morrón a la parrilla
+400413_name~Patatas asadas con queso
+400414_name~Coliflor a la parrilla
+400415_name~Berenjena a la parrilla
+400416_name~Calamares a la parrilla
+400417_name~Camarones a la parrilla
+400418_name~Pulpo a la parrilla
+400419_name~Dorada a la parrilla
+400420_name~Pechuga de pollo a la parrilla y pimiento morrón
+400421_name~Caballa a la parrilla
+400422_name~Pato a la barbacoa
+400423_name~Maíz a la parrilla
+400424_name~Surf & Turf
+400425_name~Vieiras y espárragos a la parrilla con mantequilla de limón
+400426_name~Muslo de pavo a la parrilla
+400501_name~Huevos salteados
+400502_name~Almejas salteadas
+400503_name~Vieiras con coliflor
+400504_name~Pechuga de pollo cremosa
+400505_name~Brócoli frito
+400506_name~Espárragos fritos
+400507_name~Bacalao a la plancha con col rizada
+400508_name~Gambas con espárragos
+400509_name~Salteado de ternera y espárragos
+400510_name~Salmón frito
+400511_name~Dorada cítrica
+400601_name~Rodajas de tomate
+400602_name~Rodajas de cebolla
+400603_name~Rodajas de pepino
+400604_name~Lechuga rallada
+400605_name~Ensalada Caprese
+400606_name~Ensalada de manzana y queso azul
+400607_name~Cóctel de camarones
+400608_name~Ensalada de patatas americana
+400609_name~Ensalada de col
+400701_name~Tarta de queso deconstruida
+400702_name~Compota de manzana
+400703_name~Trifle de frutos rojos y coco
+400704_name~Panna cotta de maracuyá
+400705_name~Banana split
+400706_name~Crema quemada
+400801_name~Maíz con queso
+500101_name~Tarjeta Plus
+500102_name~Tarjeta Plus
+500103_name~Tarjeta Plus
+500201_name~Reloj de arena
+500202_name~Reloj de arena
+500203_name~Reloj de arena
+500204_name~Reloj de arena
+500205_name~Reloj de arena
+500206_name~Reloj de arena
+500207_name~Reloj de arena
+500208_name~Reloj de arena
+500301_name~Tijeras
+500302_name~Tijeras
+500303_name~Tijeras
+500304_name~Tijeras
+500401_name~Energía ilimitada estándar
+500501_name~Energía ilimitada mejorada
+500601_name~Cámara duplicada azul
+500602_name~Cámara duplicada morada
+500603_name~Cámara duplicada naranja
+500701_name~Varita mágica
+500702_name~Varita mágica
+500703_name~Varita mágica
+500801_name~Galleta Blue Rocket
+500802_name~Galleta de cohete púrpura
+500803_name~Galleta cohete naranja
+500901_name~Temporizador de mapache
+500902_name~Temporizador de ardilla
+500903_name~Temporizador de mono
+500904_name~Temporizador de conejo
+500905_name~Fox Timer
+501001_name~Comodín
+501101_name~Impulso de velocidad
+501102_name~Impulso de velocidad
+501103_name~Impulso de velocidad
+501104_name~Impulso de velocidad
+501105_name~Impulso de velocidad
+501106_name~Impulso de velocidad
+501107_name~Impulso de velocidad
+501108_name~Impulso de velocidad
+600101_name~Cofre de energía
+600201_name~Cofre del chef
+600301_name~Caja de equipo
+600401_name~Asistencias en el pecho
+600501_name~Regalo diario
+600601_name~Bolso de mano de la suerte
+600701_name~Caja de la Suerte
+600801_name~Regalo
+600901_name~Caja de equipo
+601001_name~Caja de monedas
+601101_name~Cofre de elección
+601201_name~Regalo de peluche
+601301_name~Caja de aprendiz
+tools_des~Arrastra los elementos para empezar a preparar los platos.
+generator_des~Toca para generar elementos: <color=#09bc00>{0}</color>.
+recipes_des~{0}
+item_des~Combinar para producir: <color=#09bc00>{0}</color>.
+item_max_des~Este objeto es de nivel MÁXIMO.
+expand_des~Toca para transformar a: <color=#09bc00>{0}</color>.
+merge_des~Fusiona para alcanzar el siguiente nivel.
+currency_des~Toca para recoger {0}
+tool_tap_to_collect_des~¡Toca el equipo para obtener el plato!
+generator_auto_spawn_des~Genera <color=#09bc00>{0}</color> automáticamente.
+generator_cooldown_des~Acelerémoslo.
+tool_done_des~Toca el equipo para recogerlo.
+item_flush_gift_des~
+item_choice_chest_des~
+bowl_des~Este equipo solo se puede usar una vez.
+sealed~(sellado)
+item_resource_6~Un potenciador de cocción puede acelerar el proceso en 5 segundos.
+resource_name_6~Potenciador de cocina
+bubble_des~Gasta diamantes para conseguir el objeto que hay dentro.
+5011_501101_des~Alcanza el nivel 5 para aumentar la velocidad de carga de todos los generadores del tablero. Fusiona generadores para alcanzar el siguiente nivel.
+5011_501102_des~Alcanza el nivel 5 para aumentar la velocidad de carga de todos los generadores del tablero. Fusiona generadores para alcanzar el siguiente nivel.
+5011_501103_des~Alcanza el nivel 5 para aumentar la velocidad de carga de todos los generadores del tablero. Fusiona generadores para alcanzar el siguiente nivel.
+5011_501104_des~Alcanza el nivel 5 para aumentar la velocidad de carga de todos los generadores del tablero. Fusiona generadores para alcanzar el siguiente nivel.
+5011_501105_des~Toca para saltar 1 hora en todos los generadores del tablero. Combina para subir de nivel.
+5011_501106_des~Toca para saltar 2 horas en todos los generadores del tablero. Combina para subir de nivel.
+5011_501107_des~Toca para saltar 4 horas en todos los generadores del tablero. Combina para subir de nivel.
+5011_501108_des~Toca para saltar 8 horas para todos los generadores del tablero. Este objeto es de nivel MÁXIMO.
+5002_500201_des~Alcanza el nivel 5 para aumentar la velocidad de procesamiento de todos los equipos del tablero. Fusiona para alcanzar el siguiente nivel.
+5002_500202_des~Alcanza el nivel 5 para aumentar la velocidad de procesamiento de todos los equipos del tablero. Fusiona para alcanzar el siguiente nivel.
+5002_500203_des~Alcanza el nivel 5 para aumentar la velocidad de procesamiento de todos los equipos del tablero. Fusiona para alcanzar el siguiente nivel.
+5002_500204_des~Alcanza el nivel 5 para aumentar la velocidad de procesamiento de todos los equipos del tablero. Fusiona para alcanzar el siguiente nivel.
+5002_500205_des~Toca para avanzar 15 m y ver todo el equipo del tablero. Combina elementos para subir de nivel.
+5002_500206_des~Toca para avanzar 30 m y ver todo el equipo del tablero. Combina para subir de nivel.
+5002_500207_des~Toca para avanzar 45 m y ver todo el equipo del tablero. Combina para subir de nivel.
+5002_500208_des~Toca para saltar 60 m para todo el equipo en el tablero. Este objeto es de nivel MÁXIMO.
+5003_500301_des~Alcanza el nivel 4 para convertir un objeto en dos objetos de nivel inferior. Combínalos para alcanzar el siguiente nivel.
+5003_500302_des~Alcanza el nivel 4 para convertir un objeto en dos objetos de nivel inferior. Combínalos para alcanzar el siguiente nivel.
+5003_500303_des~Alcanza el nivel 4 para convertir un objeto en dos objetos de nivel inferior. Combínalos para alcanzar el siguiente nivel.
+5003_500304_des~Arrástralo hasta un objeto para obtener dos objetos de nivel inferior. Este objeto es de nivel MÁXIMO.
+5004_500401_des~Tócalo para usarlo. Por 5 m, puedes obtener objetos de los generadores sin coste de energía, pero solo en modo Básico o Avanzado.
+5005_500501_des~Tócalo para usarlo. Por 10 m, puedes obtener objetos de los generadores sin coste de energía, pero solo en modo básico o avanzado.
+5006_500601_des~Duplicar un objeto de nivel 1-2
+5006_500602_des~Duplica un objeto de nivel 1-3
+5006_500603_des~Duplica un objeto de nivel 1-4
+5007_500701_des~Tócalo para añadir 3 toques a un generador aleatorio en el tablero. Combina para subir de nivel.
+5007_500702_des~Tócalo para añadir 6 toques a un generador aleatorio en el tablero. Combina para subir de nivel.
+5007_500703_des~Tócalo para añadir 12 toques a un generador aleatorio en el tablero. Este objeto es de nivel MÁXIMO.
+5008_500801_des~Tócalo para usarlo en un objeto aleatorio de nivel 1 o 2 del tablero. Puede mejorar los objetos generados un nivel. Combínalos para alcanzar el siguiente nivel.
+5008_500802_des~Tócalo para usarlo en un objeto aleatorio de nivel 2 o 3 del tablero. Puede mejorar los objetos generados un nivel. Combínalos para alcanzar el siguiente nivel.
+5008_500803_des~Tócalo para usarlo en un objeto aleatorio de nivel 3-4 del tablero. Puede mejorar los objetos generados en un nivel. Este objeto es de nivel MÁXIMO.
+5009_500901_des~Arrástralo a un generador para acelerarlo 5 minutos. Combínalo para subir de nivel.
+5009_500902_des~Arrástralo a un generador para acelerarlo 10 minutos. Combínalo para subir de nivel.
+5009_500903_des~Arrástralo a un generador para acelerarlo 20 minutos. Combínalo para alcanzar el siguiente nivel.
+5009_500904_des~Arrástralo a un generador para acelerarlo 40 minutos. Combínalo para subir de nivel.
+5009_500905_des~Arrástralo a un generador para acelerarlo 80 minutos. Combínalo para alcanzar el siguiente nivel.
+5010_501001_des~Arrástralo a un objeto para subirlo de nivel. No se puede usar en generadores, equipos ni objetos de nivel máximo.
+5001_500101_des~Añade 8 tomas a cualquier generador.
+5001_500102_des~Añade 16 tomas a cualquier generador.
+5001_500103_des~Añade 32 tomas a cualquier generador.
+3001_300101_des_screen_info~Toca para recoger 1 moneda. Combina para pasar al siguiente nivel.
+3001_300102_des_screen_info~Toca para recoger 3 monedas. Combínalas para pasar al siguiente nivel.
+3001_300103_des_screen_info~Toca para recoger 7 monedas. Combínalas para pasar al siguiente nivel.
+3001_300104_des_screen_info~Toca para conseguir 15 monedas. Combínalas para pasar al siguiente nivel.
+3001_300105_des_screen_info~Toca para recoger 31 monedas. Este artículo está al nivel máximo.
+3002_300201_des_screen_info~Toca para obtener 1 punto de energía. Combina para alcanzar el siguiente nivel.
+3002_300202_des_screen_info~Toca para recolectar 5 de energía. Combina para pasar al siguiente nivel.
+3002_300203_des_screen_info~Toca para obtener 15 de energía. Combina para alcanzar el siguiente nivel.
+3002_300204_des_screen_info~Toca para obtener 40 de energía. Combina para alcanzar el siguiente nivel.
+3002_300205_des_screen_info~Toca para obtener 100 de energía. Este objeto está al nivel máximo.
+3003_300301_des_screen_info~Toca para recoger 1 diamante. Combina para pasar al siguiente nivel.
+3003_300302_des_screen_info~Toca para conseguir 3 diamantes. Combínalos para pasar al siguiente nivel.
+3003_300303_des_screen_info~Toca para conseguir 7 diamantes. Combínalos para pasar al siguiente nivel.
+3003_300304_des_screen_info~Toca para conseguir 15 diamantes. Combínalos para pasar al siguiente nivel.
+3003_300305_des_screen_info~Toca para obtener 31 diamantes. Este artículo está al nivel máximo.
+5011_501101_des_screen_info~Alcanza el nivel 5 para aumentar la velocidad de carga de todos los generadores del tablero. Fusiona generadores para alcanzar el siguiente nivel.
+5011_501102_des_screen_info~Alcanza el nivel 5 para aumentar la velocidad de carga de todos los generadores del tablero. Fusiona generadores para alcanzar el siguiente nivel.
+5011_501103_des_screen_info~Alcanza el nivel 5 para aumentar la velocidad de carga de todos los generadores del tablero. Fusiona generadores para alcanzar el siguiente nivel.
+5011_501104_des_screen_info~Alcanza el nivel 5 para aumentar la velocidad de carga de todos los generadores del tablero. Fusiona generadores para alcanzar el siguiente nivel.
+5011_501105_des_screen_info~Toca para saltar 1 hora en todos los generadores del tablero. Combina para subir de nivel.
+5011_501106_des_screen_info~Toca para saltar 2 horas en todos los generadores del tablero. Combina para subir de nivel.
+5011_501107_des_screen_info~Toca para saltar 4 horas en todos los generadores del tablero. Combina para subir de nivel.
+5011_501108_des_screen_info~Toca para saltar 8 horas para todos los generadores del tablero. Este objeto es de nivel MÁXIMO.
+5002_500201_des_screen_info~Alcanza el nivel 5 para aumentar la velocidad de procesamiento de todos los equipos del tablero. Fusiona para alcanzar el siguiente nivel.
+5002_500202_des_screen_info~Alcanza el nivel 5 para aumentar la velocidad de procesamiento de todos los equipos del tablero. Fusiona para alcanzar el siguiente nivel.
+5002_500203_des_screen_info~Alcanza el nivel 5 para aumentar la velocidad de procesamiento de todos los equipos del tablero. Fusiona para alcanzar el siguiente nivel.
+5002_500204_des_screen_info~Alcanza el nivel 5 para aumentar la velocidad de procesamiento de todos los equipos del tablero. Fusiona para alcanzar el siguiente nivel.
+5002_500205_des_screen_info~Toca para avanzar 15 m y ver todo el equipo del tablero. Combina elementos para subir de nivel.
+5002_500206_des_screen_info~Toca para avanzar 30 m y ver todo el equipo del tablero. Combina para subir de nivel.
+5002_500207_des_screen_info~Toca para avanzar 45 m y ver todo el equipo del tablero. Combina para subir de nivel.
+5002_500208_des_screen_info~Toca para saltar 60 m para todo el equipo en el tablero. Este objeto es de nivel MÁXIMO.
+5003_500301_des_screen_info~Alcanza el nivel 4 para convertir un objeto en dos objetos de nivel inferior. Combínalos para alcanzar el siguiente nivel.
+5003_500302_des_screen_info~Alcanza el nivel 4 para convertir un objeto en dos objetos de nivel inferior. Combínalos para alcanzar el siguiente nivel.
+5003_500303_des_screen_info~Alcanza el nivel 4 para convertir un objeto en dos objetos de nivel inferior. Combínalos para alcanzar el siguiente nivel.
+5003_500304_des_screen_info~Arrástralo hasta un objeto para obtener dos objetos de nivel inferior. Este objeto es de nivel MÁXIMO.
+5004_500401_des_screen_info~Tócalo para usarlo. Por 5 m, puedes obtener objetos de los generadores sin coste de energía, pero solo en modo Básico o Avanzado.
+5005_500501_des_screen_info~Tócalo para usarlo. Por 10 m, puedes obtener objetos de los generadores sin coste de energía, pero solo en modo básico o avanzado.
+5006_500601_des_screen_info~Duplicar un objeto de nivel 1-2
+5006_500602_des_screen_info~Duplica un objeto de nivel 1-3
+5006_500603_des_screen_info~Duplica un objeto de nivel 1-4
+5007_500701_des_screen_info~Tócalo para añadir 3 toques a un generador aleatorio en el tablero. Combina para subir de nivel.
+5007_500702_des_screen_info~Tócalo para añadir 6 toques a un generador aleatorio en el tablero. Combina para subir de nivel.
+5007_500703_des_screen_info~Tócalo para añadir 12 toques a un generador aleatorio en el tablero. Este objeto es de nivel MÁXIMO.
+5008_500801_des_screen_info~Tócalo para usarlo en un objeto aleatorio de nivel 1 o 2 del tablero. Puede mejorar los objetos generados un nivel. Combínalos para alcanzar el siguiente nivel.
+5008_500802_des_screen_info~Tócalo para usarlo en un objeto aleatorio de nivel 2 o 3 del tablero. Puede mejorar los objetos generados un nivel. Combínalos para alcanzar el siguiente nivel.
+5008_500803_des_screen_info~Tócalo para usarlo en un objeto aleatorio de nivel 3-4 del tablero. Puede mejorar los objetos generados en un nivel. Este objeto es de nivel MÁXIMO.
+5009_500901_des_screen_info~Arrástralo a un generador para acelerarlo 5 minutos. Combínalo para subir de nivel.
+5009_500902_des_screen_info~Arrástralo a un generador para acelerarlo 10 minutos. Combínalo para subir de nivel.
+5009_500903_des_screen_info~Arrástralo a un generador para acelerarlo 20 minutos. Combínalo para alcanzar el siguiente nivel.
+5009_500904_des_screen_info~Arrástralo a un generador para acelerarlo 40 minutos. Combínalo para subir de nivel.
+5009_500905_des_screen_info~Arrástralo a un generador para acelerarlo 80 minutos. Combínalo para alcanzar el siguiente nivel.
+5010_501001_des_screen_info~Arrástralo a un objeto para subirlo de nivel. No se puede usar en generadores, equipos ni objetos de nivel máximo.
+5001_500101_des_screen_info~Añade 8 tomas a cualquier generador.
+5001_500102_des_screen_info~Añade 16 tomas a cualquier generador.
+5001_500103_des_screen_info~Añade 32 tomas a cualquier generador.
+merge_item_types_1001~Generador de bebidas
+merge_item_types_1002~Generador de frutas y azúcar
+merge_item_types_1003~Generador de proteínas
+merge_item_types_1004~Generador de verduras
+merge_item_types_1005~Generador de mariscos
+merge_item_types_1006~Generador de granos
+merge_item_types_1007~Generador de alcohol
+merge_item_types_2001~Licuadora
+merge_item_types_2002~Mostrador del chef
+merge_item_types_2003~Parrilla
+merge_item_types_2004~Cacerola
+merge_item_types_2005~Horno
+merge_item_types_3001~Oro
+merge_item_types_3002~Energía
+merge_item_types_3003~Diamante
+merge_item_types_4001~Mezcla de mermelada y yogur
+merge_item_types_4002~Batidos y zumos
+merge_item_types_4003~Bebidas de café
+merge_item_types_4004~Parrillada mixta
+merge_item_types_4005~Plato salteado
+merge_item_types_4006~Ensalada
+merge_item_types_4007~Postres
+merge_item_types_4008~Platos horneados
+merge_item_types_5001~Tarjeta Plus
+merge_item_types_5002~Reloj de arena
+merge_item_types_5003~Tijeras
+merge_item_types_5004~Energía ilimitada estándar
+merge_item_types_5005~Energía ilimitada mejorada
+merge_item_types_5006~Cámara duplicada
+merge_item_types_5007~Varita mágica
+merge_item_types_5008~Cohete
+merge_item_types_5009~Temporizador de animales
+merge_item_types_5010~Comodín
+merge_item_types_5011~Impulso de velocidad
+merge_item_types_6001~Cofre de energía
+merge_item_types_6002~Cofre del chef
+merge_item_types_6003~Caja de equipo
+merge_item_types_6004~Asistentes cofre
+merge_item_types_6005~Regalo diario
+merge_item_types_6006~Bolso de la suerte
+merge_item_types_6007~Caja de la Suerte
+merge_item_types_6008~Regalo
+merge_item_types_6009~Caja de equipo
+merge_item_types_6011~Caja de monedas
+merge_item_types_6012~Cofre de elección
+merge_item_types_6013~Regalo de flujo
+merge_item_types_6014~Caja de aprendiz
+merge_item_types_7001~Café
+merge_item_types_7002~Refrescos
+merge_item_types_7003~Productos lácteos
+merge_item_types_7004~Cristalería
+merge_item_types_7005~Fruta
+merge_item_types_7006~Azúcar y caramelos
+merge_item_types_7007~Productos de agua de coco
+merge_item_types_7008~Productos de cáscara de coco
+merge_item_types_7009~Carne roja
+merge_item_types_7010~Huevos y aves de corral
+merge_item_types_7011~Verduras
+merge_item_types_7012~Verduras de hoja
+merge_item_types_7013~Mariscos
+merge_item_types_7014~Mariscos
+5011_boost~Toca para aumentar la velocidad de carga de todos los generadores del tablero.
+5002_boost~Toca para aumentar la velocidad de procesamiento de todos los equipos de la placa.
+5003_boost~Arrástralo hasta un objeto para usarlo.
+5004_boost~Toca para obtener energía ilimitada durante un período de tiempo determinado.
+5005_boost~Toca para obtener energía ilimitada durante un período de tiempo determinado.
+5006_boost~Arrástralo hasta un objeto para usarlo.
+5007_boost~Tócalo para añadir toques a un generador aleatorio.
+5008_boost~Tócalo para aumentar el nivel de un objeto aleatorio.
+5009_boost~Arrástralo hacia un generador para acelerarlo.
+5010_boost~Arrástralo hasta un objeto para usarlo.
+5001_boost~Arrástralo a un generador para usarlo.
+des_recipes_done~Un plato terminado, listo para servir.

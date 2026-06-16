@@ -1,0 +1,17 @@
+37-38.png
+size:940,248
+filter:Linear,Linear
+pma:true
+chair_yellow_3
+bounds:621,22,216,224
+offsets:1,2,226,227
+chair_yellow_4
+bounds:341,3,243,278
+offsets:1,1,250,280
+rotate:90
+menu_standee copy 7
+bounds:839,125,98,121
+offsets:1,1,105,123
+table_white
+bounds:2,2,337,244
+offsets:1,4,341,249

@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 597217d8683a63245912c8050b493b60, type: 3}
+  m_Name: ItemGeneratorDisposable
+  m_EditorClassIdentifier: Assembly-CSharp::ItemGeneratorDisposableCollection
+  dataGroup:
+  - id: 010717094
+    rateTypes:
+    - itemType: 0
+      rateType: 75
+      items:
+      - itemId: 6024
+        rate: 75
+    costEnergy: 1
+    minCount: 4
+    maxCount: 4
+    deductRate: 0
+  - id: 010717094
+    rateTypes:
+    - itemType: 0
+      rateType: 75
+      items:
+      - itemId: 1010
+        rate: 50
+    costEnergy: 1
+    minCount: 10
+    maxCount: 30
+    deductRate: 0
+  ItemGeneratorDisposableCache:
+    m_keys:
+    - 010717094
+    m_values:
+    - id: 010717094
+      rateTypes:
+      - itemType: 0
+        rateType: 75
+        items:
+        - itemId: 1010
+          rate: 50
+      costEnergy: 1
+      minCount: 10
+      maxCount: 30
+      deductRate: 0

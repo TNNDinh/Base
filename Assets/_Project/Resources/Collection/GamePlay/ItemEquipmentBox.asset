@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9945c16c2bbc2646a3c9cce6f8c6cca, type: 3}
+  m_Name: ItemEquipmentBox
+  m_EditorClassIdentifier: Assembly-CSharp::ItemEquipmentBoxCollection
+  dataGroup:
+  - id: 600901
+    manyGenerator: 3
+    timeUnlock: 300
+    itemBoxRates:
+    - itemChildId: 200101
+      rate: 1
+    - itemChildId: 200201
+      rate: 1
+    - itemChildId: 200301
+      rate: 1
+    - itemChildId: 200401
+      rate: 1
+    - itemChildId: 300101
+      rate: 1
+    - itemChildId: 300102
+      rate: 1
+    - itemChildId: 300301
+      rate: 1
+  - id: 60090111
+    manyGenerator: 3
+    timeUnlock: 300
+    itemBoxRates:
+    - itemChildId: 10000
+      rate: 1
+  ItemEquipmentBoxCache:
+    keys:
+    - 600901
+    - 60090111
+    values:
+    - id: 600901
+      manyGenerator: 3
+      timeUnlock: 300
+      itemBoxRates:
+      - itemChildId: 200101
+        rate: 1
+      - itemChildId: 200201
+        rate: 1
+      - itemChildId: 200301
+        rate: 1
+      - itemChildId: 200401
+        rate: 1
+      - itemChildId: 300101
+        rate: 1
+      - itemChildId: 300102
+        rate: 1
+      - itemChildId: 300301
+        rate: 1
+    - id: 60090111
+      manyGenerator: 3
+      timeUnlock: 300
+      itemBoxRates:
+      - itemChildId: 10000
+        rate: 1

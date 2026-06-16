@@ -1,0 +1,919 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc60bda10e04ae47b5ba7110b7dbdc4, type: 3}
+  m_Name: StarAndColorItem
+  m_EditorClassIdentifier: Assembly-CSharp::StarAndColorItemCollection
+  dataGroups:
+  - itemType: 1002
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 1001
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 1003
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 1004
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 1005
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 1006
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 1007
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 2004
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+    - index: 10
+      colorItem: 6
+      starItem: 5
+  - itemType: 2003
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 2002
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 2001
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 2005
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+    - index: 8
+      colorItem: 6
+      starItem: 4
+    - index: 9
+      colorItem: 6
+      starItem: 5
+    - index: 9
+      colorItem: 6
+      starItem: 5
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 3
+      colorItem: 2
+      starItem: 1
+    - index: 4
+      colorItem: 2
+      starItem: 2
+    - index: 5
+      colorItem: 3
+      starItem: 2
+    - index: 6
+      colorItem: 3
+      starItem: 3
+    - index: 7
+      colorItem: 6
+      starItem: 3
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 0
+      colorItem: 2
+      starItem: 1
+    - index: 1
+      colorItem: 2
+      starItem: 2
+    - index: 2
+      colorItem: 3
+      starItem: 2
+    - index: 3
+      colorItem: 3
+      starItem: 3
+    - index: 4
+      colorItem: 6
+      starItem: 3
+    - index: 5
+      colorItem: 6
+      starItem: 4
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 0
+      colorItem: 2
+      starItem: 1
+    - index: 1
+      colorItem: 2
+      starItem: 2
+    - index: 2
+      colorItem: 3
+      starItem: 2
+    - index: 3
+      colorItem: 3
+      starItem: 3
+    - index: 4
+      colorItem: 6
+      starItem: 3
+    - index: 5
+      colorItem: 6
+      starItem: 4
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 0
+      colorItem: 2
+      starItem: 1
+    - index: 1
+      colorItem: 2
+      starItem: 2
+    - index: 2
+      colorItem: 3
+      starItem: 2
+    - index: 3
+      colorItem: 3
+      starItem: 3
+    - index: 4
+      colorItem: 6
+      starItem: 3
+    - index: 5
+      colorItem: 6
+      starItem: 4
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 0
+      colorItem: 2
+      starItem: 1
+    - index: 1
+      colorItem: 2
+      starItem: 2
+    - index: 2
+      colorItem: 3
+      starItem: 2
+    - index: 3
+      colorItem: 3
+      starItem: 3
+    - index: 4
+      colorItem: 6
+      starItem: 3
+    - index: 5
+      colorItem: 6
+      starItem: 4
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 0
+      colorItem: 2
+      starItem: 1
+    - index: 1
+      colorItem: 2
+      starItem: 2
+    - index: 2
+      colorItem: 3
+      starItem: 2
+    - index: 3
+      colorItem: 3
+      starItem: 3
+    - index: 4
+      colorItem: 6
+      starItem: 3
+    - index: 5
+      colorItem: 6
+      starItem: 4
+  - itemType: 0
+    starAndColorConfigs:
+    - index: 0
+      colorItem: 2
+      starItem: 1
+    - index: 1
+      colorItem: 2
+      starItem: 2
+    - index: 2
+      colorItem: 3
+      starItem: 2
+    - index: 3
+      colorItem: 3
+      starItem: 3
+    - index: 4
+      colorItem: 6
+      starItem: 3
+    - index: 5
+      colorItem: 6
+      starItem: 4
+  StarAndColorItemCache:
+    keys: ea030000e9030000eb030000ec030000ed030000ee030000ef030000d4070000d3070000d2070000d1070000d507000000000000
+    values:
+    - configs:
+      - index: 3
+        colorItem: 2
+        starItem: 1
+      - index: 4
+        colorItem: 2
+        starItem: 2
+      - index: 5
+        colorItem: 3
+        starItem: 2
+      - index: 6
+        colorItem: 3
+        starItem: 3
+      - index: 7
+        colorItem: 6
+        starItem: 3
+      - index: 8
+        colorItem: 6
+        starItem: 4
+      - index: 9
+        colorItem: 6
+        starItem: 5
+    - configs:
+      - index: 3
+        colorItem: 2
+        starItem: 1
+      - index: 4
+        colorItem: 2
+        starItem: 2
+      - index: 5
+        colorItem: 3
+        starItem: 2
+      - index: 6
+        colorItem: 3
+        starItem: 3
+      - index: 7
+        colorItem: 6
+        starItem: 3
+      - index: 8
+        colorItem: 6
+        starItem: 4
+      - index: 9
+        colorItem: 6
+        starItem: 5
+    - configs:
+      - index: 3
+        colorItem: 2
+        starItem: 1
+      - index: 4
+        colorItem: 2
+        starItem: 2
+      - index: 5
+        colorItem: 3
+        starItem: 2
+      - index: 6
+        colorItem: 3
+        starItem: 3
+      - index: 7
+        colorItem: 6
+        starItem: 3
+      - index: 8
+        colorItem: 6
+        starItem: 4
+      - index: 9
+        colorItem: 6
+        starItem: 5
+    - configs:
+      - index: 3
+        colorItem: 2
+        starItem: 1
+      - index: 4
+        colorItem: 2
+        starItem: 2
+      - index: 5
+        colorItem: 3
+        starItem: 2
+      - index: 6
+        colorItem: 3
+        starItem: 3
+      - index: 7
+        colorItem: 6
+        starItem: 3
+      - index: 8
+        colorItem: 6
+        starItem: 4
+      - index: 9
+        colorItem: 6
+        starItem: 5
+    - configs:
+      - index: 3
+        colorItem: 2
+        starItem: 1
+      - index: 4
+        colorItem: 2
+        starItem: 2
+      - index: 5
+        colorItem: 3
+        starItem: 2
+      - index: 6
+        colorItem: 3
+        starItem: 3
+      - index: 7
+        colorItem: 6
+        starItem: 3
+      - index: 8
+        colorItem: 6
+        starItem: 4
+      - index: 9
+        colorItem: 6
+        starItem: 5
+    - configs:
+      - index: 3
+        colorItem: 2
+        starItem: 1
+      - index: 4
+        colorItem: 2
+        starItem: 2
+      - index: 5
+        colorItem: 3
+        starItem: 2
+      - index: 6
+        colorItem: 3
+        starItem: 3
+      - index: 7
+        colorItem: 6
+        starItem: 3
+      - index: 8
+        colorItem: 6
+        starItem: 4
+      - index: 9
+        colorItem: 6
+        starItem: 5
+    - configs:
+      - index: 3
+        colorItem: 2
+        starItem: 1
+      - index: 4
+        colorItem: 2
+        starItem: 2
+      - index: 5
+        colorItem: 3
+        starItem: 2
+      - index: 6
+        colorItem: 3
+        starItem: 3
+      - index: 7
+        colorItem: 6
+        starItem: 3
+      - index: 8
+        colorItem: 6
+        starItem: 4
+      - index: 9
+        colorItem: 6
+        starItem: 5
+    - configs:
+      - index: 3
+        colorItem: 2
+        starItem: 1
+      - index: 4
+        colorItem: 2
+        starItem: 2
+      - index: 5
+        colorItem: 3
+        starItem: 2
+      - index: 6
+        colorItem: 3
+        starItem: 3
+      - index: 7
+        colorItem: 6
+        starItem: 3
+      - index: 8
+        colorItem: 6
+        starItem: 4
+      - index: 9
+        colorItem: 6
+        starItem: 5
+      - index: 10
+        colorItem: 6
+        starItem: 5
+    - configs:
+      - index: 3
+        colorItem: 2
+        starItem: 1
+      - index: 4
+        colorItem: 2
+        starItem: 2
+      - index: 5
+        colorItem: 3
+        starItem: 2
+      - index: 6
+        colorItem: 3
+        starItem: 3
+      - index: 7
+        colorItem: 6
+        starItem: 3
+      - index: 8
+        colorItem: 6
+        starItem: 4
+      - index: 9
+        colorItem: 6
+        starItem: 5
+    - configs:
+      - index: 3
+        colorItem: 2
+        starItem: 1
+      - index: 4
+        colorItem: 2
+        starItem: 2
+      - index: 5
+        colorItem: 3
+        starItem: 2
+      - index: 6
+        colorItem: 3
+        starItem: 3
+      - index: 7
+        colorItem: 6
+        starItem: 3
+      - index: 8
+        colorItem: 6
+        starItem: 4
+      - index: 9
+        colorItem: 6
+        starItem: 5
+      - index: 9
+        colorItem: 6
+        starItem: 5
+    - configs:
+      - index: 3
+        colorItem: 2
+        starItem: 1
+      - index: 4
+        colorItem: 2
+        starItem: 2
+      - index: 5
+        colorItem: 3
+        starItem: 2
+      - index: 6
+        colorItem: 3
+        starItem: 3
+      - index: 7
+        colorItem: 6
+        starItem: 3
+      - index: 8
+        colorItem: 6
+        starItem: 4
+      - index: 9
+        colorItem: 6
+        starItem: 5
+      - index: 9
+        colorItem: 6
+        starItem: 5
+    - configs:
+      - index: 3
+        colorItem: 2
+        starItem: 1
+      - index: 4
+        colorItem: 2
+        starItem: 2
+      - index: 5
+        colorItem: 3
+        starItem: 2
+      - index: 6
+        colorItem: 3
+        starItem: 3
+      - index: 7
+        colorItem: 6
+        starItem: 3
+      - index: 8
+        colorItem: 6
+        starItem: 4
+      - index: 9
+        colorItem: 6
+        starItem: 5
+      - index: 9
+        colorItem: 6
+        starItem: 5
+    - configs:
+      - index: 0
+        colorItem: 2
+        starItem: 1
+      - index: 1
+        colorItem: 2
+        starItem: 2
+      - index: 2
+        colorItem: 3
+        starItem: 2
+      - index: 3
+        colorItem: 3
+        starItem: 3
+      - index: 4
+        colorItem: 6
+        starItem: 3
+      - index: 5
+        colorItem: 6
+        starItem: 4

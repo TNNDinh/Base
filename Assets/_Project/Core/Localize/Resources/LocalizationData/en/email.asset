@@ -1,0 +1,205 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: email
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - mail_title
+    - mail_title_general
+    - mail_system
+    - mail_day_ago
+    - mail_expired
+    - mail_cannot_delete
+    - mail_cannot_claim
+    - mail_delete
+    - mail_delete_confirm
+    - mail_empty
+    - mail_banned_title
+    - mail_banned_content
+    - mail_welcome_title
+    - mail_welcome_content
+    - mail_wait_refresh
+    - mail_wait_cannot_refresh
+    - mail_updated
+    - mail_title_temp_1
+    - mail_title_temp_2
+    - mail_title_temp_3
+    - mail_title_temp_4
+    - mail_title_temp_5
+    - mail_title_temp_6
+    - mail_title_temp_7
+    - mail_title_temp_8
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - mail_content_temp_1
+    - mail_content_temp_2
+    - mail_content_temp_3
+    - mail_content_temp_4
+    - mail_content_temp_5
+    - mail_content_temp_6
+    - mail_content_temp_7
+    - mail_content_temp_8
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - mail_travel_ranking_reward_title
+    - mail_travel_ranking_reward_content_1
+    - mail_travel_ranking_reward_content_2
+    - mail_travel_ranking_reward_content_3
+    - mail_travel_ranking_reward_content_4
+    - mail_travel_ranking_reward_content_5
+    - mail_travel_ranking_reward_content_6
+    - mail_travel_ranking_reward_content_7
+    - mail_travel_ranking_reward_content_8
+    - mail_travel_ranking_reward_content_9
+    - mail_travel_ranking_reward_content_10
+    - mail_travel_ranking_reward_content_11
+    - mail_travel_ranking_reward_content_21
+    - title_mail_open_arena
+    - title_mail_close_arena
+    - title_mail_open_dungeon
+    - title_mail_close_dungeon
+    - title_mail_open_travel
+    - title_mail_close_travel
+    - title_mail_open_adventure
+    - title_mail_close_adventure
+    - title_mail_open_luckydraw
+    - title_mail_close_luckydraw
+    - content_mail_open_arena
+    - content_mail_close_arena
+    - content_mail_open_dungeon
+    - content_mail_close_dungeon
+    - content_mail_open_travel
+    - content_mail_close_travel
+    - content_mail_open_adventure
+    - content_mail_close_adventure
+    - content_mail_open_luckydraw
+    - content_mail_close_luckydraw
+    values:
+    - Inbox
+    - The Last Survivor
+    - System
+    - '{0} day(s) ago'
+    - Expired in {0} day(s)
+    - Cannot delete
+    - Cannot claim
+    - Delete mail
+    - Are you want to delete?
+    - Empty
+    - Account banned
+    - 'System detected your behaviour is hack/cheat, if you '
+    - Welcome to The Last Survivor
+    - Hope you will have relaxing moments with the game, let's go...!
+    - Wait for {0}
+    - Mail is loading...!
+    - Mail is updated
+    - Free Trial No Ads
+    - The Adventure Ended!
+    - The Lucky Draw Started!
+    - Maintenance compensation email!
+    - The new hero is out now!!!
+    - The travel event for this week has officially started!
+    - The new season of the Arena has started now!
+    - Gift code for new game version!
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - Hero, \nPlease take this trial no ads package from us. Hope you have wonderful
+      experience time with this package.\n\nBest Regard.
+    - Hero,\nI hope this message finds you well. I wanted to share the news that
+      our thrilling adventure has officially come to an end!\n\nBest Regard.
+    - The Lucky Draw is now open! Join in for a chance to win a new hero!\n\nBest
+      Regard.
+    - Hero, \nWe regret any inconvenience caused by the maintenance. Please accept
+      this reward as compensation.
+    - "A new hero is arriving in town! Don\u2019t miss the chance to try them out
+      and experience the excitement firsthand!\\n\\nBest Regard."
+    - Hero,\nI hope you're doing well. I wanted to inform you that our travel event
+      has officially ended!\n\nBest regard.
+    - Hero,\nI hope you're doing well. I wanted to let you know that our Arena season
+      has officially come to a close!\n\nBest regard.
+    - 'New update is ready, we send you gift code, have fun playing the game: <color=yellow>{0}</color>'
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - Travel ranking reward
+    - Congratulations! This is your final reward for reaching <color=#ffdf46>TOP
+      1</color> of the travel leaderboard. Thank you for participating in our event;
+      we hope you enjoyed the experience.
+    - Congratulations! This is your final reward for reaching <color=#ffdf46>TOP
+      2</color> of the travel leaderboard. Thank you for participating in our event;
+      we hope you enjoyed the experience.
+    - Congratulations! This is your final reward for reaching <color=#ffdf46>TOP
+      3</color> of the travel leaderboard. Thank you for participating in our event;
+      we hope you enjoyed the experience.
+    - Congratulations! This is your final reward for reaching <color=#ffdf46>TOP
+      4</color> of the travel leaderboard. Thank you for participating in our event;
+      we hope you enjoyed the experience.
+    - Congratulations! This is your final reward for reaching <color=#ffdf46>TOP
+      5</color> of the travel leaderboard. Thank you for participating in our event;
+      we hope you enjoyed the experience.
+    - Congratulations! This is your final reward for reaching <color=#ffdf46>TOP
+      6</color> of the travel leaderboard. Thank you for participating in our event;
+      we hope you enjoyed the experience.
+    - Congratulations! This is your final reward for reaching <color=#ffdf46>TOP
+      7</color> of the travel leaderboard. Thank you for participating in our event;
+      we hope you enjoyed the experience.
+    - Congratulations! This is your final reward for reaching <color=#ffdf46>TOP
+      8</color> of the travel leaderboard. Thank you for participating in our event;
+      we hope you enjoyed the experience.
+    - Congratulations! This is your final reward for reaching <color=#ffdf46>TOP
+      9</color> of the travel leaderboard. Thank you for participating in our event;
+      we hope you enjoyed the experience.
+    - Congratulations! This is your final reward for reaching <color=#ffdf46>TOP
+      10</color> of the travel leaderboard. Thank you for participating in our event;
+      we hope you enjoyed the experience.
+    - Congratulations! This is your final reward for reaching <color=#ffdf46>TOP
+      11 - 20</color> of the travel leaderboard. Thank you for participating in our
+      event; we hope you enjoyed the experience.
+    - Congratulations! This is your final reward for reaching <color=#ffdf46>TOP
+      21 - 50</color> of the travel leaderboard. Thank you for participating in our
+      event; we hope you enjoyed the experience.
+    - The new Arena season has officially begun!
+    - The Arena is wrapping up soon
+    - The new Dungeon season has officially kicked off!
+    - The Dungeon season is almost over, make sure to join
+    - The new Travel event is now live!
+    - The Travel is Coming to an End Soon!
+    - The new Adventure Season has officially started!
+    - The Adventure this season is coming to a close soon!
+    - The New Lucky Draw Started!
+    - The countdown for the lucky draw is almost over!
+    - Hello Hero,\nArena new season has open, make sure to join to increase your
+      forge\n\nBest regards.
+    - "\\nHello Hero,\\nI hope you're doing well! I wanted to remind you that the
+      current Arena season is ending soon. Don\u2019t miss your chance to claim all
+      the rewards.\\n\\nBest regards."
+    - Hello Hero,\nGudday, our beloved hero. We wanted to inform you that the current
+      Dungeon season is now open. Join the fight and collect tons of resources!\n\nBest
+      regards.
+    - "Hello Hero,  \\nI hope you're doing well! I wanted to inform you that the
+      current Dungeon season is coming to an end soon. Don\u2019t forget to claim
+      your rewards before the season ends.  \\n\\nBest regards."
+    - Hello Hero,\nGood day, our beloved hero! We wanted to let you know that the
+      new travel season is now open. Join the adventure and get the chance to receive
+      tons of rewards. We wish you the best of luck!\n\nBest regards.
+    - "Hello Hero,\\nWe wanted to let you know that travel event is ending soon.
+      Don\u2019t miss your chance to reach the top!\\n\\nBest regards."
+    - Hello Hero,\nWishing you a great day, our beloved hero! The new Adventure is
+      now live. Participate in the journey and rescue new heroes. We wish you plenty
+      of luck\n\nBest regards.
+    - "Hello Hero,\\nWe wanted to inform you that the adventure this season is ending
+      soon. Don\u2019t miss your chance to rescue and own new hero!\\n\\nBest regards."
+    - "Hello Hero,\\nGood day to you! The new Lucky Draw is here. Join now for a
+      chance to roll out new heroes if you weren\u2019t able to rescue them in the
+      adventure. Best of luck to you!\\n\\nBest regards."
+    - "Hello Hero,\\nWe wanted to inform you that the Lucky Draw is ending soon.
+      Don\u2019t miss your chance to roll out new hero. Wishing you lots of luck!\\n\\nBest
+      regards"

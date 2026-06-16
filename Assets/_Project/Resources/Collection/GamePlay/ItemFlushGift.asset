@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e459572ab23f75d448e41747a8afa9a1, type: 3}
+  m_Name: ItemFlushGift
+  m_EditorClassIdentifier: 
+  datagroup:
+  - id: 014318072
+    resourcesChoice:
+    - resType: 2
+      resId: 1
+      resNumber: 1
+      customValue:
+      - 1015
+    - resType: 2
+      resId: 8
+      resNumber: 1
+      customValue:
+      - 2025
+    - resType: 2
+      resId: 16
+      resNumber: 1
+      customValue:
+      - 3025
+    - resType: 2
+      resId: 18
+      resNumber: 1
+      customValue:
+      - 4015
+    - resType: 2
+      resId: 21
+      resNumber: 1
+      customValue:
+      - 5015
+    - resType: 2
+      resId: 26
+      resNumber: 1
+      customValue:
+      - 6015
+    manyChoices: 4
+  - id: 014300
+    resourcesChoice:
+    - resType: 2
+      resId: 1
+      resNumber: 1
+      customValue:
+      - 1015
+    manyChoices: 4
+  ItemFlushGiftCache:
+    keys:
+    - 014318072
+    - 014300
+    values:
+    - id: 014318072
+      resourcesChoice:
+      - resType: 2
+        resId: 1
+        resNumber: 1
+        customValue:
+        - 1015
+      - resType: 2
+        resId: 8
+        resNumber: 1
+        customValue:
+        - 2025
+      - resType: 2
+        resId: 16
+        resNumber: 1
+        customValue:
+        - 3025
+      - resType: 2
+        resId: 18
+        resNumber: 1
+        customValue:
+        - 4015
+      - resType: 2
+        resId: 21
+        resNumber: 1
+        customValue:
+        - 5015
+      - resType: 2
+        resId: 26
+        resNumber: 1
+        customValue:
+        - 6015
+      manyChoices: 4
+    - id: 014300
+      resourcesChoice:
+      - resType: 2
+        resId: 1
+        resNumber: 1
+        customValue:
+        - 1015
+      manyChoices: 4

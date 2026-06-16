@@ -1,0 +1,32 @@
+20.png
+size:3517,1835
+filter:Linear,Linear
+pma:true
+Layer 15
+bounds:2,492,1353,1341
+Layer 16
+bounds:1357,493,1353,1340
+highlight
+bounds:2834,140,341,625
+offsets:30,27,401,679
+rotate:90
+smoke1/smoke1_01
+bounds:2343,7,489,474
+offsets:9,39,533,552
+smoke1/smoke1_02
+bounds:1357,2,489,491
+offsets:36,28,546,549
+rotate:90
+smoke1/smoke1_03
+bounds:1850,13,491,478
+offsets:34,39,560,558
+star1
+bounds:2990,53,85,107
+offsets:21,11,128,128
+rotate:90
+tile
+bounds:2834,28,154,110
+offsets:6,1,160,111
+wall2
+bounds:2712,483,1350,803
+rotate:90

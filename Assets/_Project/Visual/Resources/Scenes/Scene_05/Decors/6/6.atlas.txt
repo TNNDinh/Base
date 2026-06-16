@@ -1,0 +1,7 @@
+6.png
+size:952,416
+filter:Linear,Linear
+pma:true
+order_counter
+bounds:2,2,945,411
+offsets:0,2,949,413

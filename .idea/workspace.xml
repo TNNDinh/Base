@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c20c5de4-95e3-409b-a62e-a6a6122439c9" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.m1/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.m1/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AddressableAssetsData/link.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AddressableAssetsData/link.xml.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Infinity Code/Ultimate Editor Enhancer Settings/SceneHistory.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Plugins/Infinity Code/Ultimate Editor Enhancer Settings/SceneHistory.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/3rdParty/Unmask/Unmask.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/3rdParty/Unmask/Unmask.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Resources/AssetsGameplay/MergeItems/Atlas/Generator_1.spriteatlas" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Resources/AssetsGameplay/MergeItems/Atlas/Generator_1.spriteatlas" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Resources/AssetsGameplay/MergeItems/FruitNutGenerator/1000.psd.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Resources/AssetsGameplay/MergeItems/FruitNutGenerator/1000.psd.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Resources/AssetsGameplay/MergeItems/SoftDrinks/2021.psd.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/UI/GamePlay/Resources/AssetsGameplay/MergeItems/SoftDrinks/2021.psd.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Resources/screen_tut_home2.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Resources/screen_tut_home2.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutHome2View.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Project/Features/UI/Tutorials/Scripts/View/TutHome2View.cs" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="355OJq4T8HxBCcWFs5T2WSasdXA" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "develop",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Unity/m1",
+    "settings.editor.selected.configurable": "AndroidSdkUpdater"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c20c5de4-95e3-409b-a62e-a6a6122439c9" name="Changes" comment="" />
+      <created>1762396396957</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762396396957</updated>
+    </task>
+    <servers />
+  </component>
+</project>

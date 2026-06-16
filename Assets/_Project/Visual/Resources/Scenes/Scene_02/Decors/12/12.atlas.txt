@@ -1,0 +1,16 @@
+12.png
+size:975,591
+filter:Linear,Linear
+pma:true
+glow
+bounds:2,2,587,587
+offsets:50,50,687,687
+sig_chair
+bounds:591,283,373,306
+offsets:7,1,382,308
+sig_chair_shadow
+bounds:591,139,382,142
+offsets:3,6,434,162
+star1
+bounds:591,30,85,107
+offsets:21,11,128,128

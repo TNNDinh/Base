@@ -1,0 +1,21 @@
+﻿ID,Description,Action,Trigger Condition,Localize Key
+PN001,Energy Full,Application Pause,tính toán thời gian hồi full energy và hẹn giờ bắn notification,"Title: noti_energy_title
+Content: noti_energy_content"
+PN002,New day,Application Pause,"Ngày mai, theo device time, bắn 1 PN lúc 9:30","Title: noti_new_day
+Content: noti_new_day_content"
+PN003,Lunch time,Application Pause,"Ngày mai, theo device time, bắn 1 PN lúc 12:30","Title: noti_lunch_title
+Content: noti_lunch_content"
+PN004,Dinner time,Application Pause,"Ngày mai, theo device time, bắn 1 PN lúc 18:30","Title: noti_dinner_title
+Content: noti_dinner_content"
+PN005,Recall 3 days,Application Pause,"Nếu người chơi không đăng nhập trong 3 ngày liên tiếp, bắn 1 cái lúc 9h30 ở thời điểm ngày thứ 3","Title: noti_recall3_title
+Content: noti_recall3_content"
+PN006,Recall 7 days,Application Pause,"Nếu người chơi không đăng nhập trong 3 ngày liên tiếp, bắn 1 cái lúc 9h30 ở thời điểm ngày thứ 7","Title: noti_recall7_title
+Content: noti_recall7_content"
+PN007,Starter Pack Reminder,"Đăng ký notification khi starter pack được kích hoạt, và huỷ đăng ký nếu starter pack được purchase","Nếu người chơi không mua starter pack và đang được offer starter pack, bắn 1 PN remind trước khi pack expire 15 phút","Title: noti_starter_pack_title
+Content: noti_starter_pack_content"
+PN008,Special Offer Reminder,"Đăng ký notification khi Special Offer được kích hoạt, và huỷ đăng ký nếu Special Offer được purchase","Nếu người chơi không mua Special Offer và đang được offer Special pack, bắn 1 PN remind trước khi pack expire 15 phút","Title: noti_special_pack_title
+Content: noti_special_pack_content"
+PN009,Piggy Bank Reminder,"Đăng ký notification khi Piggy Bank được kích hoạt, và huỷ đăng ký nếu Piggy Bank được purchase","Nếu người chơi không mua Piggy Bank pack và đang được offer Piggy Bank pack, bắn 1 PN remind trước khi pack expire 15 phút","Title: noti_piggy_bank_title
+Content: noti_piggy_bank_content"
+PN010,Repcipe Complete,Application Pause,"Nếu người chơi sử dụng tool tạo một item theo repcipe và tgian tạo > 15', hẹn giờ bắn 1 PN để nhắc khi tool hoàn thành proceed.(task này là gameplay)","Title: noti_tool_done_title
+Content: noti_tool_done_content"

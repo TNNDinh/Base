@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73abd146f725a584da65ec301f860428, type: 3}
+  m_Name: BattleRoyalConfig
+  m_EditorClassIdentifier: 
+  dataGroups:
+    level: 7
+    totalPlayer: 100
+    duration: 86400
+    respawnTime: 86400
+    orders:
+    - orderId: 0
+      idNpc: 0
+      orders:
+      - itemId: 1010
+        amount: 1
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 12
+        customValue: []
+      timeLimit: 300
+    - orderId: 1
+      idNpc: 0
+      orders:
+      - itemId: 1011
+        amount: 1
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 10
+        customValue: []
+      timeLimit: 300
+    - orderId: 2
+      idNpc: 0
+      orders:
+      - itemId: 1011
+        amount: 1
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 10
+        customValue: []
+      timeLimit: 300
+    - orderId: 3
+      idNpc: 0
+      orders:
+      - itemId: 1011
+        amount: 1
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 10
+        customValue: []
+      timeLimit: 300
+    - orderId: 4
+      idNpc: 0
+      orders:
+      - itemId: 1011
+        amount: 1
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 10
+        customValue: []
+      timeLimit: 300
+    - orderId: 5
+      idNpc: 0
+      orders:
+      - itemId: 1011
+        amount: 1
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 10
+        customValue: []
+      timeLimit: 300
+    - orderId: 6
+      idNpc: 0
+      orders:
+      - itemId: 1011
+        amount: 1
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 10
+        customValue: []
+      timeLimit: 300
+    rewards:
+    - rwBattleResType: 1
+      rwBattleResId: 1
+      rwBattleResNumber: 200
+      rwBattleCustomValue: []
+    - rwBattleResType: 1
+      rwBattleResId: 2
+      rwBattleResNumber: 10
+      rwBattleCustomValue: []

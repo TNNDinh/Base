@@ -1,0 +1,143 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.6f2
+CRC: 242768267
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b4165630bf0bc794acd929d5e920a9d5
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: be8f39076b4999b7647d3967b5e20e88
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: f0dba05af34aa7aafe071a3f862071dd
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 49
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: ec8da9418a6bf493e93ef4c7b7575847, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c8ae40f5b9aeceb46a92021c6512c2f7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4d0390bd8b8ffd640b34fe25065ff1df, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f1b3b4b945939a54ea0b23d3396115fb, type: 3}
+- Class: 114
+  Script: {fileID: 40306178, guid: aa0b1eebb5db27a419fa4564bbe5c9c5, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 212
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: AddressBuildUpGoalModel
+- AssemblyName: Assembly-CSharp
+  ClassName: ThemeType
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.UnityEvent
+- AssemblyName: spine-unity
+  ClassName: Spine.Unity.BlendModeMaterials
+- AssemblyName: spine-unity
+  ClassName: Spine.Unity.SkeletonRenderer/SpriteMaskInteractionMaterials
+Assets:
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1_destroy/destroy_1_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/3/3_juicecar_apple_tray1_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/5/5.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1_destroy/destroy_1.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/7_destroy/7_destroy.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/10/10_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/10/10.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/10/10_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1_destroy/destroy_1.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1/1_car_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/9/9_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1/1_car_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1/1_car_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/2/3_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Scene_01_Variant.prefab
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1_destroy/destroy_1.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/6/6.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/8/8.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/3/3_juicecar_apple_tray1.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/6/6_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/5/5_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/4/4.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/8/8_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/5/5.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/4/4_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/6/6_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1/1_car.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/4/4.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/2/3_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/5/5.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/6/6.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/9/9.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/9/9_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/2/3_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/7_destroy/7_destroy_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/4/4.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/7_destroy/7_destroy_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/10/10.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1/1_car_Controller.controller
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/5/5_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/3/3_juicecar_apple_tray1.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/9/9.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Scene_01.psd
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/10/10.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/6/6.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/AddressBuildUpGoal_Scene_01.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/4/4_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1_destroy/destroy_1_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/5/5_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/3/3_juicecar_apple_tray1_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/7_destroy/7_destroy_SkeletonData.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/7_destroy/7_destroy.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/2/3.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/8/8_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/3/3_juicecar_apple_tray1_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1_destroy/destroy_1_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/9/9_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/8/8.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/8/8.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1/1_car.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/4/4_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/1/1_car.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/10/10_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/8/8_Material.mat
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/2/3.atlas.txt
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/3/3_juicecar_apple_tray1.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/2/3.png
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/6/6_Atlas.asset
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/9/9.skel.bytes
+- Assets/_Project/Visual/prefab_scenes/Scenes/Scene_01/Decors/7_destroy/7_destroy.skel.bytes
+Dependencies:
+- D:/Unity/m1/Assets/AssetBundles/Android/common

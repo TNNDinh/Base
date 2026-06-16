@@ -1,0 +1,13 @@
+30.png
+size:184,204
+filter:Linear,Linear
+pma:true
+Layer 50 copy 10
+bounds:2,2,177,199
+offsets:2,2,181,202
+Layer 50 copy 11
+bounds:2,2,177,199
+offsets:2,2,181,202
+Layer 50 copy 9
+bounds:2,2,177,199
+offsets:2,2,181,202

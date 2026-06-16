@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: shop
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - battle_pass_package
+    - chain_package
+    - golden_cup
+    - lucky_spin
+    - daily_free_rewards
+    - piggy_bank_package
+    - bundle
+    - coin
+    - remove_ads_purchased
+    - daily_deals
+    - daily_deals_2
+    - shop
+    - gem
+    - store
+    - get_more_enegry
+    - nice_boost
+    - supply_chests
+    - silver_weekly_pass
+    - golden_weekly_pass
+    - video_bonus
+    - weekly_pass
+    - weekly_pass_des_0
+    - weekly_pass_des_1
+    - weekly_pass_des_2
+    - weekly_pass_des_3
+    - weekly_pass_des_4
+    - level_pass
+    - level_pass_desc
+    - daily_rewards
+    - instant_rewards
+    - first_purchase
+    - standard_diamond
+    - luxurious
+    - last_chance
+    - des_piggy_bank_confirm
+    - soft_tut_piggy_bank_1
+    - soft_tut_piggy_bank_2
+    - soft_tut_piggy_bank_3
+    - energy_pack
+    - enjoy_the_benefits
+    - energy_trilogy
+    - energy_trilogy_des
+    - best_value
+    - buying_opportunity
+    - happiness_express_desc
+    - happiness_express_title
+    - openning_pack_title
+    - big_flash_sale
+    - diamond_discount_offer
+    - touch_to_scratch
+    - sold_out
+    - percent_discount
+    - energy_pack_desc
+    - value
+    values:
+    - "Pase de caf\xE9"
+    - Bonificaciones de video
+    - Copa de Oro
+    - Giro de la suerte
+    - Recompensas gratuitas
+    - Hucha
+    - Manojo
+    - "Acu\xF1ar"
+    - "\xC9xito en la compra"
+    - "Especiales del d\xEDa"
+    - Ofertas imperdibles
+    - Comercio
+    - Joya
+    - Almacenar
+    - 
+    - Buen impulso
+    - Cofres de suministros
+    - Pase Semanal Plata
+    - Pase Semanal Dorado
+    - "\xA1Cons\xEDguelo todo sin anuncios!"
+    - Pase semanal
+    - "1. Obtenga mayor energ\xEDa M\xC1XIMA."
+    - "2. Obtenga una mayor recuperaci\xF3n de energ\xEDa."
+    - "3. Obt\xE9n diamantes gratis todos los d\xEDas con un Pase Semanal v\xE1lido."
+    - "4. Obt\xE9n diamantes justo despu\xE9s de comprar un Pase Semanal."
+    - 5. Los pases semanales Plata y Oro se pueden comprar al mismo tiempo.
+    - Pase de nivel
+    - "\xA1Desbloquea para recolectar m\xE1s recompensas!"
+    - Recompensas diarias
+    - "Recompensas instant\xE1neas"
+    - Oferta de primera compra
+    - "Oferta de Diamante Est\xE1ndar"
+    - Oferta de lujo
+    - "\xDAltima oportunidad"
+    - "\xBFSeguro que quieres renunciar a esta oferta? \xA1Esta es tu \xFAltima oportunidad!"
+    - "Utilice energ\xEDa para recolectar diamantes."
+    - "Ahorra al menos {0} diamantes\\npara abrir la alcanc\xEDa."
+    - "\xA1Sigue recolectando diamantes para disfrutar de un mayor descuento!"
+    - "Paquete de energ\xEDa"
+    - Disfruta de los beneficios
+    - "Trilog\xEDa de la Energ\xEDa"
+    - "\xA1Elige un paquete de energ\xEDa para mejorar tu experiencia de juego!"
+    - "Mejor relaci\xF3n calidad-precio"
+    - Oportunidad de compra
+    - "\xA1Acaba de llegar un paquete expr\xE9s! Vamos a desenvolverlo."
+    - Joy Express
+    - Paquete de apertura
+    - "Gran venta rel\xE1mpago"
+    - Oferta de descuento en diamantes
+    - Tocar para rascar
+    - Agotado
+    - "{0}% M\xE1s"
+    - "\xA1Consigue m\xE1s energ\xEDa y diamantes!"
+    - Valor {0}x

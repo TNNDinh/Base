@@ -1,0 +1,19 @@
+46.png
+size:596,444
+filter:Linear,Linear
+pma:true
+barrirer_2 copy 3
+bounds:343,220,249,219
+offsets:1,1,255,221
+barrirer_2 copy 4
+bounds:343,220,249,219
+offsets:1,1,255,221
+barrirer_3 copy
+bounds:343,2,239,216
+offsets:1,1,250,218
+barrirer_3
+bounds:343,2,239,216
+offsets:1,1,250,218
+mascot
+bounds:2,83,339,356
+offsets:1,1,346,358

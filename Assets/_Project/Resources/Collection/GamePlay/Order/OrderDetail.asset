@@ -1,0 +1,2208 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc63e9bdfc4dd0440889f4926211f846, type: 3}
+  m_Name: OrderDetail
+  m_EditorClassIdentifier: Assembly-CSharp::OrderDetailCollection
+  dataGroup:
+  - orderId: 1
+    idNpc: 4
+    orders:
+    - itemId: 700102
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 4
+      customValue: []
+  - orderId: 2
+    idNpc: 2
+    orders:
+    - itemId: 700103
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 6
+      customValue: []
+  - orderId: 3
+    idNpc: 6
+    orders:
+    - itemId: 700105
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 12
+      customValue: []
+  - orderId: 4
+    idNpc: 7
+    orders:
+    - itemId: 700201
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 4
+      customValue: []
+  - orderId: 5
+    idNpc: 8
+    orders:
+    - itemId: 700105
+      amount: 1
+    - itemId: 700103
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 14
+      customValue: []
+  - orderId: 6
+    idNpc: 2
+    orders:
+    - itemId: 700203
+      amount: 1
+    - itemId: 700104
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 22
+      customValue: []
+  - orderId: 7
+    idNpc: 5
+    orders:
+    - itemId: 700102
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 4
+      customValue: []
+  - orderId: 8
+    idNpc: 2
+    orders:
+    - itemId: 700501
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 2
+      customValue: []
+  - orderId: 9
+    idNpc: 4
+    orders:
+    - itemId: 700502
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 4
+      customValue: []
+  - orderId: 10
+    idNpc: 2
+    orders:
+    - itemId: 700503
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 6
+      customValue: []
+  - orderId: 11
+    idNpc: 3
+    orders:
+    - itemId: 700105
+      amount: 1
+    - itemId: 700502
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 16
+      customValue: []
+  - orderId: 12
+    idNpc: 2
+    orders:
+    - itemId: 700503
+      amount: 1
+    - itemId: 700203
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 20
+      customValue: []
+  - orderId: 13
+    idNpc: 5
+    orders:
+    - itemId: 700505
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 12
+      customValue: []
+  - orderId: 14
+    idNpc: 6
+    orders:
+    - itemId: 700504
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 8
+      customValue: []
+  - orderId: 15
+    idNpc: 7
+    orders:
+    - itemId: 700603
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 16
+      customValue: []
+  - orderId: 16
+    idNpc: 1
+    orders:
+    - itemId: 700401
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 28
+      customValue: []
+  - orderId: 17
+    idNpc: 2
+    orders:
+    - itemId: 700701
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 24
+      customValue: []
+  - orderId: 18
+    idNpc: 8
+    orders:
+    - itemId: 700105
+      amount: 1
+    - itemId: 700506
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 24
+      customValue: []
+    - resType: 2
+      resId: 0
+      resNumber: 1
+      customValue:
+      - 200203
+  - orderId: 19
+    idNpc: 9
+    orders:
+    - itemId: 400101
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 30
+      customValue: []
+  - orderId: 20
+    idNpc: 9
+    orders:
+    - itemId: 700302
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 4
+      customValue: []
+  - orderId: 21
+    idNpc: 8
+    orders:
+    - itemId: 700402
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 10
+      customValue: []
+  - orderId: 22
+    idNpc: 2
+    orders:
+    - itemId: 400102
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 10
+      customValue: []
+  - orderId: 23
+    idNpc: 3
+    orders:
+    - itemId: 700105
+      amount: 1
+    - itemId: 700604
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 16
+      customValue: []
+  - orderId: 24
+    idNpc: 9
+    orders:
+    - itemId: 700204
+      amount: 1
+    - itemId: 700303
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 20
+      customValue: []
+  - orderId: 25
+    idNpc: 3
+    orders:
+    - itemId: 700104
+      amount: 1
+    - itemId: 400103
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 12
+      customValue: []
+  - orderId: 26
+    idNpc: 7
+    orders:
+    - itemId: 700103
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 6
+      customValue: []
+  - orderId: 27
+    idNpc: 1
+    orders:
+    - itemId: 400403
+      amount: 1
+    - itemId: 700202
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 17
+      customValue: []
+  - orderId: 28
+    idNpc: 8
+    orders:
+    - itemId: 400408
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 11
+      customValue: []
+  - orderId: 29
+    idNpc: 9
+    orders:
+    - itemId: 400410
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 6
+      customValue: []
+  - orderId: 30
+    idNpc: 2
+    orders:
+    - itemId: 700106
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 22
+      customValue: []
+  - orderId: 31
+    idNpc: 6
+    orders:
+    - itemId: 400103
+      amount: 1
+    - itemId: 700604
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 25
+      customValue: []
+  - orderId: 32
+    idNpc: 2
+    orders:
+    - itemId: 700205
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 89
+      customValue: []
+  - orderId: 33
+    idNpc: 1
+    orders:
+    - itemId: 700302
+      amount: 1
+    - itemId: 400104
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 16
+      customValue: []
+  - orderId: 34
+    idNpc: 9
+    orders:
+    - itemId: 400408
+      amount: 1
+    - itemId: 700604
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 33
+      customValue: []
+  - orderId: 35
+    idNpc: 3
+    orders:
+    - itemId: 700303
+      amount: 1
+    - itemId: 700103
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 25
+      customValue: []
+  - orderId: 36
+    idNpc: 1
+    orders:
+    - itemId: 700205
+      amount: 1
+    - itemId: 700505
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 100
+      customValue: []
+  - orderId: 37
+    idNpc: 3
+    orders:
+    - itemId: 700105
+      amount: 1
+    - itemId: 700504
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 17
+      customValue: []
+  - orderId: 38
+    idNpc: 5
+    orders:
+    - itemId: 400105
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 24
+      customValue: []
+  - orderId: 39
+    idNpc: 6
+    orders:
+    - itemId: 400410
+      amount: 1
+    - itemId: 700401
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 17
+      customValue: []
+  - orderId: 40
+    idNpc: 8
+    orders:
+    - itemId: 700106
+      amount: 1
+    - itemId: 400405
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 33
+      customValue: []
+  - orderId: 41
+    idNpc: 8
+    orders:
+    - itemId: 400201
+      amount: 1
+    - itemId: 400410
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 6
+      customValue: []
+  - orderId: 42
+    idNpc: 7
+    orders:
+    - itemId: 400203
+      amount: 1
+    - itemId: 400403
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 10
+      customValue: []
+  - orderId: 43
+    idNpc: 6
+    orders:
+    - itemId: 400301
+      amount: 1
+    - itemId: 700603
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 25
+      customValue: []
+  - orderId: 44
+    idNpc: 6
+    orders:
+    - itemId: 700106
+      amount: 1
+    - itemId: 700701
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 45
+      customValue: []
+  - orderId: 45
+    idNpc: 8
+    orders:
+    - itemId: 400105
+      amount: 1
+    - itemId: 700104
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 30
+      customValue: []
+  - orderId: 46
+    idNpc: 6
+    orders:
+    - itemId: 700105
+      amount: 1
+    - itemId: 700205
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 100
+      customValue: []
+  - orderId: 47
+    idNpc: 2
+    orders:
+    - itemId: 700203
+      amount: 1
+    - itemId: 400404
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 33
+      customValue: []
+  - orderId: 48
+    idNpc: 8
+    orders:
+    - itemId: 700701
+      amount: 2
+    - itemId: 400411
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 68
+      customValue: []
+  - orderId: 49
+    idNpc: 6
+    orders:
+    - itemId: 400405
+      amount: 1
+    - itemId: 400106
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 55
+      customValue: []
+  - orderId: 50
+    idNpc: 7
+    orders:
+    - itemId: 400410
+      amount: 1
+    - itemId: 400208
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 12
+      customValue: []
+  - orderId: 51
+    idNpc: 5
+    orders:
+    - itemId: 400302
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 36
+      customValue: []
+  - orderId: 52
+    idNpc: 7
+    orders:
+    - itemId: 700505
+      amount: 1
+    - itemId: 700105
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 22
+      customValue: []
+  - orderId: 53
+    idNpc: 9
+    orders:
+    - itemId: 700106
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 22
+      customValue: []
+  - orderId: 54
+    idNpc: 3
+    orders:
+    - itemId: 700204
+      amount: 1
+    - itemId: 700302
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 56
+      customValue: []
+  - orderId: 55
+    idNpc: 1
+    orders:
+    - itemId: 700803
+      amount: 1
+    - itemId: 400302
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 128
+      customValue: []
+  - orderId: 56
+    idNpc: 7
+    orders:
+    - itemId: 700403
+      amount: 1
+    - itemId: 400602
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 50
+      customValue: []
+  - orderId: 57
+    idNpc: 3
+    orders:
+    - itemId: 400408
+      amount: 1
+    - itemId: 400209
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 21
+      customValue: []
+  - orderId: 58
+    idNpc: 5
+    orders:
+    - itemId: 701103
+      amount: 1
+    - itemId: 700701
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 26
+      customValue: []
+  - orderId: 59
+    idNpc: 3
+    orders:
+    - itemId: 400403
+      amount: 1
+    - itemId: 400402
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 8
+      customValue: []
+  - orderId: 60
+    idNpc: 8
+    orders:
+    - itemId: 400604
+      amount: 1
+    - itemId: 700304
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 50
+      customValue: []
+  - orderId: 61
+    idNpc: 8
+    orders:
+    - itemId: 700106
+      amount: 1
+    - itemId: 701004
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 45
+      customValue: []
+  - orderId: 62
+    idNpc: 9
+    orders:
+    - itemId: 400412
+      amount: 1
+    - itemId: 400404
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 203
+      customValue: []
+  - orderId: 63
+    idNpc: 9
+    orders:
+    - itemId: 700106
+      amount: 1
+    - itemId: 701204
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 45
+      customValue: []
+  - orderId: 64
+    idNpc: 3
+    orders:
+    - itemId: 700603
+      amount: 1
+    - itemId: 700507
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 56
+      customValue: []
+  - orderId: 65
+    idNpc: 3
+    orders:
+    - itemId: 400213
+      amount: 1
+    - itemId: 700504
+      amount: 2
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 21
+      customValue: []
+  - orderId: 66
+    idNpc: 4
+    orders:
+    - itemId: 700403
+      amount: 1
+    - itemId: 400408
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 58
+      customValue: []
+  - orderId: 67
+    idNpc: 8
+    orders:
+    - itemId: 400409
+      amount: 1
+    - itemId: 400303
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 70
+      customValue: []
+  - orderId: 68
+    idNpc: 7
+    orders:
+    - itemId: 700205
+      amount: 1
+    - itemId: 400401
+      amount: 2
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 92
+      customValue: []
+  - orderId: 69
+    idNpc: 9
+    orders:
+    - itemId: 400419
+      amount: 1
+    - itemId: 700104
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 4
+      customValue: []
+  - orderId: 70
+    idNpc: 9
+    orders:
+    - itemId: 400411
+      amount: 2
+    - itemId: 400416
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 26
+      customValue: []
+  - orderId: 71
+    idNpc: 9
+    orders:
+    - itemId: 700107
+      amount: 1
+    - itemId: 400405
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 26
+      customValue: []
+  - orderId: 72
+    idNpc: 5
+    orders:
+    - itemId: 400410
+      amount: 1
+    - itemId: 700205
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 37
+      customValue: []
+  - orderId: 73
+    idNpc: 7
+    orders:
+    - itemId: 400303
+      amount: 1
+    - itemId: 400208
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 12
+      customValue: []
+  - orderId: 74
+    idNpc: 2
+    orders:
+    - itemId: 400412
+      amount: 1
+    - itemId: 700803
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 111
+      customValue: []
+  - orderId: 75
+    idNpc: 1
+    orders:
+    - itemId: 700106
+      amount: 1
+    - itemId: 700602
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 11
+      customValue: []
+  - orderId: 76
+    idNpc: 7
+    orders:
+    - itemId: 400417
+      amount: 1
+    - itemId: 400404
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 22
+      customValue: []
+  - orderId: 77
+    idNpc: 6
+    orders:
+    - itemId: 400304
+      amount: 1
+    - itemId: 400213
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 27
+      customValue: []
+  - orderId: 78
+    idNpc: 5
+    orders:
+    - itemId: 700203
+      amount: 1
+    - itemId: 400409
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 26
+      customValue: []
+  - orderId: 79
+    idNpc: 1
+    orders:
+    - itemId: 400602
+      amount: 1
+    - itemId: 400601
+      amount: 2
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 2
+      customValue: []
+  - orderId: 80
+    idNpc: 9
+    orders:
+    - itemId: 700507
+      amount: 1
+    - itemId: 400420
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 24
+      customValue: []
+  - orderId: 81
+    idNpc: 5
+    orders:
+    - itemId: 400416
+      amount: 1
+    - itemId: 400413
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 52
+      customValue: []
+  - orderId: 82
+    idNpc: 1
+    orders:
+    - itemId: 700702
+      amount: 1
+    - itemId: 400419
+      amount: 2
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 22
+      customValue: []
+  - orderId: 83
+    idNpc: 9
+    orders:
+    - itemId: 400105
+      amount: 1
+    - itemId: 400501
+      amount: 2
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 12
+      customValue: []
+  - orderId: 84
+    idNpc: 5
+    orders:
+    - itemId: 700107
+      amount: 1
+    - itemId: 400109
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 49
+      customValue: []
+  - orderId: 85
+    idNpc: 6
+    orders:
+    - itemId: 700106
+      amount: 1
+    - itemId: 400603
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 9
+      customValue: []
+  - orderId: 86
+    idNpc: 1
+    orders:
+    - itemId: 701205
+      amount: 1
+    - itemId: 400502
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 18
+      customValue: []
+  - orderId: 87
+    idNpc: 3
+    orders:
+    - itemId: 701106
+      amount: 1
+    - itemId: 400416
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 17
+      customValue: []
+  - orderId: 88
+    idNpc: 4
+    orders:
+    - itemId: 700802
+      amount: 1
+    - itemId: 700804
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 89
+      customValue: []
+  - orderId: 89
+    idNpc: 7
+    orders:
+    - itemId: 400420
+      amount: 1
+    - itemId: 700206
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 76
+      customValue: []
+  - orderId: 90
+    idNpc: 9
+    orders:
+    - itemId: 400412
+      amount: 1
+    - itemId: 400201
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 75
+      customValue: []
+  - orderId: 91
+    idNpc: 1
+    orders:
+    - itemId: 400505
+      amount: 1
+    - itemId: 400507
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 113
+      customValue: []
+  - orderId: 92
+    idNpc: 8
+    orders:
+    - itemId: 400405
+      amount: 1
+    - itemId: 400504
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 63
+      customValue: []
+  - orderId: 93
+    idNpc: 9
+    orders:
+    - itemId: 400211
+      amount: 1
+    - itemId: 400609
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 20
+      customValue: []
+  - orderId: 94
+    idNpc: 4
+    orders:
+    - itemId: 700605
+      amount: 1
+    - itemId: 400204
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 19
+      customValue: []
+  - orderId: 95
+    idNpc: 8
+    orders:
+    - itemId: 700403
+      amount: 1
+    - itemId: 700507
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 36
+      customValue: []
+  - orderId: 96
+    idNpc: 6
+    orders:
+    - itemId: 400507
+      amount: 1
+    - itemId: 400409
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 96
+      customValue: []
+  - orderId: 97
+    idNpc: 9
+    orders:
+    - itemId: 400507
+      amount: 1
+    - itemId: 400207
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 92
+      customValue: []
+  - orderId: 98
+    idNpc: 5
+    orders:
+    - itemId: 400409
+      amount: 1
+    - itemId: 400305
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 47
+      customValue: []
+  - orderId: 99
+    idNpc: 9
+    orders:
+    - itemId: 700605
+      amount: 1
+    - itemId: 701106
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 26
+      customValue: []
+  - orderId: 100
+    idNpc: 9
+    orders:
+    - itemId: 700207
+      amount: 1
+    - itemId: 700107
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 156
+      customValue: []
+  - orderId: 101
+    idNpc: 4
+    orders:
+    - itemId: 400101
+      amount: 1
+    - itemId: 700802
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 18
+      customValue: []
+  - orderId: 102
+    idNpc: 5
+    orders:
+    - itemId: 700602
+      amount: 1
+    - itemId: 700104
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 4
+      customValue: []
+  - orderId: 103
+    idNpc: 6
+    orders:
+    - itemId: 400510
+      amount: 1
+    - itemId: 400422
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 118
+      customValue: []
+  - orderId: 104
+    idNpc: 2
+    orders:
+    - itemId: 700107
+      amount: 1
+    - itemId: 400511
+      amount: 2
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 28
+      customValue: []
+  - orderId: 105
+    idNpc: 4
+    orders:
+    - itemId: 700206
+      amount: 1
+    - itemId: 400415
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 87
+      customValue: []
+  - orderId: 106
+    idNpc: 1
+    orders:
+    - itemId: 400421
+      amount: 2
+    - itemId: 400209
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 33
+      customValue: []
+  - orderId: 107
+    idNpc: 6
+    orders:
+    - itemId: 400510
+      amount: 1
+    - itemId: 700507
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 49
+      customValue: []
+  - orderId: 108
+    idNpc: 8
+    orders:
+    - itemId: 701105
+      amount: 1
+    - itemId: 400409
+      amount: 2
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 39
+      customValue: []
+  - orderId: 109
+    idNpc: 7
+    orders:
+    - itemId: 700507
+      amount: 1
+    - itemId: 400507
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 96
+      customValue: []
+  - orderId: 110
+    idNpc: 8
+    orders:
+    - itemId: 400609
+      amount: 1
+    - itemId: 400405
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 23
+      customValue: []
+  - orderId: 111
+    idNpc: 8
+    orders:
+    - itemId: 700106
+      amount: 1
+    - itemId: 400211
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 15
+      customValue: []
+  - orderId: 112
+    idNpc: 8
+    orders:
+    - itemId: 400607
+      amount: 1
+    - itemId: 400414
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 89
+      customValue: []
+  - orderId: 113
+    idNpc: 8
+    orders:
+    - itemId: 400505
+      amount: 1
+    - itemId: 700306
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 104
+      customValue: []
+  - orderId: 114
+    idNpc: 4
+    orders:
+    - itemId: 701103
+      amount: 1
+    - itemId: 400409
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 20
+      customValue: []
+  - orderId: 115
+    idNpc: 2
+    orders:
+    - itemId: 400407
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 35
+      customValue: []
+  - orderId: 116
+    idNpc: 9
+    orders:
+    - itemId: 700207
+      amount: 1
+    - itemId: 701205
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 156
+      customValue: []
+  - orderId: 117
+    idNpc: 3
+    orders:
+    - itemId: 400511
+      amount: 1
+    - itemId: 400304
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 28
+      customValue: []
+  - orderId: 118
+    idNpc: 7
+    orders:
+    - itemId: 400420
+      amount: 1
+    - itemId: 400212
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 30
+      customValue: []
+  - orderId: 119
+    idNpc: 8
+    orders:
+    - itemId: 700205
+      amount: 1
+    - itemId: 701107
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 52
+      customValue: []
+  - orderId: 120
+    idNpc: 4
+    orders:
+    - itemId: 400403
+      amount: 1
+    - itemId: 400511
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 7
+      customValue: []
+  - orderId: 121
+    idNpc: 1
+    orders:
+    - itemId: 701106
+      amount: 1
+    - itemId: 400405
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 17
+      customValue: []
+  - orderId: 122
+    idNpc: 4
+    orders:
+    - itemId: 400703
+      amount: 1
+    - itemId: 400702
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 104
+      customValue: []
+  - orderId: 123
+    idNpc: 8
+    orders:
+    - itemId: 400510
+      amount: 1
+    - itemId: 400418
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 101
+      customValue: []
+  - orderId: 124
+    idNpc: 6
+    orders:
+    - itemId: 400303
+      amount: 1
+    - itemId: 700305
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 54
+      customValue: []
+  - orderId: 125
+    idNpc: 6
+    orders:
+    - itemId: 400503
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 211
+      customValue: []
+  - orderId: 126
+    idNpc: 6
+    orders:
+    - itemId: 400510
+      amount: 1
+    - itemId: 400418
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 101
+      customValue: []
+  - orderId: 127
+    idNpc: 1
+    orders:
+    - itemId: 400202
+      amount: 1
+    - itemId: 400405
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 9
+      customValue: []
+  - orderId: 128
+    idNpc: 3
+    orders:
+    - itemId: 701308
+      amount: 1
+    - itemId: 400702
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 112
+      customValue: []
+  - orderId: 129
+    idNpc: 1
+    orders:
+    - itemId: 400422
+      amount: 1
+    - itemId: 400419
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 89
+      customValue: []
+  - orderId: 130
+    idNpc: 2
+    orders:
+    - itemId: 701105
+      amount: 1
+    - itemId: 400504
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 59
+      customValue: []
+  - orderId: 131
+    idNpc: 2
+    orders:
+    - itemId: 700108
+      amount: 1
+    - itemId: 400415
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 52
+      customValue: []
+  - orderId: 132
+    idNpc: 1
+    orders:
+    - itemId: 400605
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 140
+      customValue: []
+  - orderId: 133
+    idNpc: 4
+    orders:
+    - itemId: 700106
+      amount: 1
+    - itemId: 400419
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 11
+      customValue: []
+  - orderId: 134
+    idNpc: 1
+    orders:
+    - itemId: 700507
+      amount: 1
+    - itemId: 400404
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 22
+      customValue: []
+  - orderId: 135
+    idNpc: 3
+    orders:
+    - itemId: 400421
+      amount: 1
+    - itemId: 400403
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 17
+      customValue: []
+  - orderId: 136
+    idNpc: 3
+    orders:
+    - itemId: 400208
+      amount: 1
+    - itemId: 700703
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 38
+      customValue: []
+  - orderId: 137
+    idNpc: 8
+    orders:
+    - itemId: 700107
+      amount: 1
+    - itemId: 400109
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 49
+      customValue: []
+  - orderId: 138
+    idNpc: 5
+    orders:
+    - itemId: 700203
+      amount: 1
+    - itemId: 700403
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 27
+      customValue: []
+  - orderId: 139
+    idNpc: 5
+    orders:
+    - itemId: 400422
+      amount: 1
+    - itemId: 400211
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 93
+      customValue: []
+  - orderId: 140
+    idNpc: 5
+    orders:
+    - itemId: 400404
+      amount: 1
+    - itemId: 700605
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 22
+      customValue: []
+  - orderId: 141
+    idNpc: 4
+    orders:
+    - itemId: 400305
+      amount: 1
+    - itemId: 700107
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 47
+      customValue: []
+  - orderId: 142
+    idNpc: 1
+    orders:
+    - itemId: 400418
+      amount: 1
+    - itemId: 400702
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 147
+      customValue: []
+  - orderId: 143
+    idNpc: 2
+    orders:
+    - itemId: 400510
+      amount: 1
+    - itemId: 400405
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 40
+      customValue: []
+  - orderId: 144
+    idNpc: 1
+    orders:
+    - itemId: 700204
+      amount: 1
+    - itemId: 400421
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 32
+      customValue: []
+  - orderId: 145
+    idNpc: 5
+    orders:
+    - itemId: 400213
+      amount: 1
+    - itemId: 400403
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 6
+      customValue: []
+  - orderId: 146
+    idNpc: 8
+    orders:
+    - itemId: 400507
+      amount: 1
+    - itemId: 400425
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 335
+      customValue: []
+  - orderId: 147
+    idNpc: 2
+    orders:
+    - itemId: 400505
+      amount: 1
+    - itemId: 400419
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 37
+      customValue: []
+  - orderId: 148
+    idNpc: 5
+    orders:
+    - itemId: 700206
+      amount: 1
+    - itemId: 400414
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 139
+      customValue: []
+  - orderId: 149
+    idNpc: 2
+    orders:
+    - itemId: 400417
+      amount: 1
+    - itemId: 700106
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 26
+      customValue: []
+  - orderId: 150
+    idNpc: 5
+    orders:
+    - itemId: 400420
+      amount: 1
+    - itemId: 700604
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 15
+      customValue: []
+  - orderId: 151
+    idNpc: 2
+    orders:
+    - itemId: 400216
+      amount: 1
+    - itemId: 400609
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 33
+      customValue: []
+  - orderId: 152
+    idNpc: 5
+    orders:
+    - itemId: 400607
+      amount: 1
+    - itemId: 400408
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 24
+      customValue: []
+  - orderId: 153
+    idNpc: 6
+    orders:
+    - itemId: 700507
+      amount: 1
+    - itemId: 400609
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 31
+      customValue: []
+  - orderId: 154
+    idNpc: 7
+    orders:
+    - itemId: 400702
+      amount: 1
+    - itemId: 400501
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 79
+      customValue: []
+  - orderId: 155
+    idNpc: 5
+    orders:
+    - itemId: 700105
+      amount: 1
+    - itemId: 400420
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 11
+      customValue: []
+  - orderId: 156
+    idNpc: 3
+    orders:
+    - itemId: 400510
+      amount: 1
+    - itemId: 700207
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 170
+      customValue: []
+  - orderId: 157
+    idNpc: 4
+    orders:
+    - itemId: 400505
+      amount: 1
+    - itemId: 701305
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 39
+      customValue: []
+  - orderId: 158
+    idNpc: 6
+    orders:
+    - itemId: 400404
+      amount: 1
+    - itemId: 700604
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 13
+      customValue: []
+  - orderId: 159
+    idNpc: 3
+    orders:
+    - itemId: 400415
+      amount: 1
+    - itemId: 400511
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 23
+      customValue: []
+  - orderId: 160
+    idNpc: 4
+    orders:
+    - itemId: 700704
+      amount: 1
+    - itemId: 700603
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 76
+      customValue: []
+  - orderId: 161
+    idNpc: 9
+    orders:
+    - itemId: 400703
+      amount: 1
+    - itemId: 701108
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 61
+      customValue: []
+  - orderId: 162
+    idNpc: 1
+    orders:
+    - itemId: 400409
+      amount: 1
+    - itemId: 400412
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 92
+      customValue: []
+  - orderId: 163
+    idNpc: 3
+    orders:
+    - itemId: 400209
+      amount: 1
+    - itemId: 700306
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 73
+      customValue: []
+  - orderId: 164
+    idNpc: 1
+    orders:
+    - itemId: 700207
+      amount: 1
+    - itemId: 400511
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 144
+      customValue: []
+  - orderId: 165
+    idNpc: 2
+    orders:
+    - itemId: 400510
+      amount: 1
+    - itemId: 400106
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 44
+      customValue: []
+  - orderId: 166
+    idNpc: 7
+    orders:
+    - itemId: 700104
+      amount: 1
+    - itemId: 400213
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 6
+      customValue: []
+  - orderId: 167
+    idNpc: 3
+    orders:
+    - itemId: 700403
+      amount: 1
+    - itemId: 700507
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 36
+      customValue: []
+  - orderId: 168
+    idNpc: 7
+    orders:
+    - itemId: 700108
+      amount: 1
+    - itemId: 400412
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 110
+      customValue: []
+  - orderId: 169
+    idNpc: 4
+    orders:
+    - itemId: 400413
+      amount: 1
+    - itemId: 400411
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 52
+      customValue: []
+  - orderId: 170
+    idNpc: 1
+    orders:
+    - itemId: 400416
+      amount: 1
+    - itemId: 400507
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 87
+      customValue: []
+  - orderId: 171
+    idNpc: 9
+    orders:
+    - itemId: 400510
+      amount: 1
+    - itemId: 400508
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 83
+      customValue: []
+  - orderId: 172
+    idNpc: 6
+    orders:
+    - itemId: 400104
+      amount: 1
+    - itemId: 400207
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 16
+      customValue: []
+  - orderId: 173
+    idNpc: 2
+    orders:
+    - itemId: 400702
+      amount: 1
+    - itemId: 400511
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 83
+      customValue: []
+  - orderId: 174
+    idNpc: 9
+    orders:
+    - itemId: 400305
+      amount: 1
+    - itemId: 400511
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 35
+      customValue: []
+  - orderId: 175
+    idNpc: 7
+    orders:
+    - itemId: 400703
+      amount: 1
+    - itemId: 400605
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 166
+      customValue: []
+  - orderId: 176
+    idNpc: 6
+    orders:
+    - itemId: 700206
+      amount: 1
+    - itemId: 700107
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 87
+      customValue: []
+  - orderId: 177
+    idNpc: 2
+    orders:
+    - itemId: 400409
+      amount: 1
+    - itemId: 400414
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 87
+      customValue: []
+  - orderId: 178
+    idNpc: 4
+    orders:
+    - itemId: 400401
+      amount: 1
+    - itemId: 400505
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 35
+      customValue: []
+  - orderId: 179
+    idNpc: 3
+    orders:
+    - itemId: 400413
+      amount: 1
+    - itemId: 400510
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 75
+      customValue: []
+  - orderId: 180
+    idNpc: 5
+    orders:
+    - itemId: 700106
+      amount: 1
+    - itemId: 400403
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 11
+      customValue: []
+  - orderId: 181
+    idNpc: 9
+    orders:
+    - itemId: 400412
+      amount: 1
+    - itemId: 400417
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 92
+      customValue: []
+  - orderId: 182
+    idNpc: 2
+    orders:
+    - itemId: 400511
+      amount: 1
+    - itemId: 400505
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 40
+      customValue: []
+  - orderId: 183
+    idNpc: 4
+    orders:
+    - itemId: 400402
+      amount: 1
+    - itemId: 400605
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 141
+      customValue: []
+  - orderId: 184
+    idNpc: 6
+    orders:
+    - itemId: 700605
+      amount: 1
+    - itemId: 700803
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 53
+      customValue: []
+  - orderId: 185
+    idNpc: 9
+    orders:
+    - itemId: 400506
+      amount: 1
+    - itemId: 400304
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 58
+      customValue: []
+  - orderId: 186
+    idNpc: 7
+    orders:
+    - itemId: 700106
+      amount: 1
+    - itemId: 700205
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 43
+      customValue: []
+  - orderId: 187
+    idNpc: 8
+    orders:
+    - itemId: 700203
+      amount: 1
+    - itemId: 700505
+      amount: 1
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 13
+      customValue: []

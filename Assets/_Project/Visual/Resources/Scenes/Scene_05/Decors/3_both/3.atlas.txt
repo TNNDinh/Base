@@ -1,0 +1,6 @@
+3.png
+size:1320,1044
+filter:Linear,Linear
+pma:true
+wall_1_corner
+bounds:2,2,1316,1037

@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98032e01214277b4bb19ab4dd5f4cf71, type: 3}
+  m_Name: LevelInfor
+  m_EditorClassIdentifier: 
+  dataGroups:
+  - level: 1
+    exp: 42
+  - level: 2
+    exp: 77
+  - level: 3
+    exp: 98
+  - level: 4
+    exp: 186
+  - level: 5
+    exp: 365
+  - level: 6
+    exp: 480
+  - level: 7
+    exp: 551
+  - level: 8
+    exp: 720
+  - level: 9
+    exp: 963
+  - level: 10
+    exp: 1148
+  - level: 11
+    exp: 1241
+  - level: 12
+    exp: 1268
+  - level: 13
+    exp: 1308
+  - level: 14
+    exp: 1402
+  - level: 15
+    exp: 1500
+  - level: 16
+    exp: 1602
+  - level: 17
+    exp: 1708
+  - level: 18
+    exp: 1818
+  - level: 19
+    exp: 1932
+  - level: 20
+    exp: 1950
+  - level: 21
+    exp: 2072
+  - level: 22
+    exp: 2098
+  - level: 23
+    exp: 2178
+  - level: 24
+    exp: 2212
+  - level: 25
+    exp: 2250
+  - level: 26
+    exp: 2392
+  - level: 27
+    exp: 2438
+  - level: 28
+    exp: 2488
+  - level: 29
+    exp: 2492
+  - level: 30
+    exp: 2500
+  - level: 31
+    exp: 2562
+  - level: 32
+    exp: 2578
+  - level: 33
+    exp: 2698
+  - level: 34
+    exp: 2722
+  - level: 35
+    exp: 2800
+  - level: 36
+    exp: 2832
+  - level: 37
+    exp: 2918
+  - level: 38
+    exp: 2958
+  - level: 39
+    exp: 3002
+  - level: 40
+    exp: 3050
+  - level: 41
+    exp: 3102
+  - level: 42
+    exp: 3158
+  - level: 43
+    exp: 3218
+  - level: 44
+    exp: 3282
+  - level: 45
+    exp: 3350
+  - level: 46
+    exp: 3372
+  - level: 47
+    exp: 3398
+  - level: 48
+    exp: 3428
+  - level: 49
+    exp: 3462
+  - level: 50
+    exp: 3500
+  - level: 51
+    exp: 3592
+  - level: 52
+    exp: 3638
+  - level: 53
+    exp: 3688
+  - level: 54
+    exp: 3742
+  - level: 55
+    exp: 3800
+  - level: 56
+    exp: 3862
+  - level: 57
+    exp: 3978
+  - level: 58
+    exp: 4048
+  - level: 59
+    exp: 4122
+  - level: 60
+    exp: 4150
+  - level: 61
+    exp: 4232
+  - level: 62
+    exp: 4268
+  - level: 63
+    exp: 4308
+  - level: 64
+    exp: 5302
+  - level: 65
+    exp: 5600
+  - level: 66
+    exp: 5902
+  - level: 67
+    exp: 6208
+  - level: 68
+    exp: 6518
+  - level: 69
+    exp: 6832
+  - level: 70
+    exp: 7150
+  - level: 71
+    exp: 8122
+  - level: 72
+    exp: 8448
+  - level: 73
+    exp: 8778
+  - level: 74
+    exp: 9112
+  - level: 75
+    exp: 9450
+  - level: 76
+    exp: 9792
+  - level: 77
+    exp: 10138
+  - level: 78
+    exp: 10488
+  - level: 79
+    exp: 10842
+  - level: 80
+    exp: 11200
+  - level: 81
+    exp: 11562
+  - level: 82
+    exp: 11928
+  - level: 83
+    exp: 12298
+  - level: 84
+    exp: 12672
+  - level: 85
+    exp: 13050
+  - level: 86
+    exp: 13432
+  - level: 87
+    exp: 13818
+  - level: 88
+    exp: 14208
+  - level: 89
+    exp: 14602
+  - level: 90
+    exp: 15000
+  - level: 91
+    exp: 15402
+  - level: 92
+    exp: 15808
+  - level: 93
+    exp: 16218
+  - level: 94
+    exp: 16632
+  - level: 95
+    exp: 17050
+  - level: 96
+    exp: 17472
+  - level: 97
+    exp: 17898
+  - level: 98
+    exp: 18328
+  - level: 99
+    exp: 18762
+  - level: 100
+    exp: 19200

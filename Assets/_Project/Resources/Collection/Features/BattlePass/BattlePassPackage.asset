@@ -1,0 +1,258 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5cebcee4c3f4317bc8a003fe56537a3, type: 3}
+  m_Name: BattlePassPackage
+  m_EditorClassIdentifier: 
+  dataGroups:
+  - id: 1
+    rewards: []
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 9.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 0
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_2_6
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_2_6
+    packName: battle_pass_hero_2_6
+    isBestSeller: 0
+    packType: 1
+    coinBonus: 0
+    limitEnergyBonus: 0
+    dungeonTicketBonus: 0
+    upgradeOnStart: 0
+    loadoutSlotBonus: 0
+    coinRushSpeed: 0
+    energyRefillBonus: 0
+    fromLevel: 2
+    toLevel: 6
+  - id: 2
+    rewards: []
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 50.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 0
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_7_11
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_7_11
+    packName: battle_pass_hero_7_11
+    isBestSeller: 0
+    packType: 1
+    coinBonus: 0
+    limitEnergyBonus: 0
+    dungeonTicketBonus: 0
+    upgradeOnStart: 0
+    loadoutSlotBonus: 0
+    coinRushSpeed: 0
+    energyRefillBonus: 0
+    fromLevel: 7
+    toLevel: 11
+  - id: 3
+    rewards: []
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 91.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 0
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_12_16
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_12_16
+    packName: battle_pass_hero_12_16
+    isBestSeller: 0
+    packType: 1
+    coinBonus: 0
+    limitEnergyBonus: 0
+    dungeonTicketBonus: 0
+    upgradeOnStart: 0
+    loadoutSlotBonus: 0
+    coinRushSpeed: 0
+    energyRefillBonus: 0
+    fromLevel: 12
+    toLevel: 16
+  - id: 4
+    rewards: []
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 132.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 0
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_17_21
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_17_21
+    packName: battle_pass_hero_17_21
+    isBestSeller: 0
+    packType: 1
+    coinBonus: 0
+    limitEnergyBonus: 0
+    dungeonTicketBonus: 0
+    upgradeOnStart: 0
+    loadoutSlotBonus: 0
+    coinRushSpeed: 0
+    energyRefillBonus: 0
+    fromLevel: 17
+    toLevel: 21
+  - id: 5
+    rewards: []
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 173.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 0
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_22_26
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_22_26
+    packName: battle_pass_hero_22_26
+    isBestSeller: 0
+    packType: 1
+    coinBonus: 0
+    limitEnergyBonus: 0
+    dungeonTicketBonus: 0
+    upgradeOnStart: 0
+    loadoutSlotBonus: 0
+    coinRushSpeed: 0
+    energyRefillBonus: 0
+    fromLevel: 22
+    toLevel: 26
+  - id: 6
+    rewards: []
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 214.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 0
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_27_31
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_27_31
+    packName: battle_pass_hero_27_31
+    isBestSeller: 0
+    packType: 1
+    coinBonus: 0
+    limitEnergyBonus: 0
+    dungeonTicketBonus: 0
+    upgradeOnStart: 0
+    loadoutSlotBonus: 0
+    coinRushSpeed: 0
+    energyRefillBonus: 0
+    fromLevel: 27
+    toLevel: 31
+  - id: 7
+    rewards: []
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 255.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 0
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_32_36
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_32_36
+    packName: battle_pass_hero_32_36
+    isBestSeller: 0
+    packType: 1
+    coinBonus: 0
+    limitEnergyBonus: 0
+    dungeonTicketBonus: 0
+    upgradeOnStart: 0
+    loadoutSlotBonus: 0
+    coinRushSpeed: 0
+    energyRefillBonus: 0
+    fromLevel: 32
+    toLevel: 36
+  - id: 8
+    rewards: []
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 296.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 0
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_37_41
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_37_41
+    packName: battle_pass_hero_37_41
+    isBestSeller: 0
+    packType: 1
+    coinBonus: 0
+    limitEnergyBonus: 0
+    dungeonTicketBonus: 0
+    upgradeOnStart: 0
+    loadoutSlotBonus: 0
+    coinRushSpeed: 0
+    energyRefillBonus: 0
+    fromLevel: 37
+    toLevel: 41
+  - id: 9
+    rewards: []
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 337.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 0
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_42_46
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.level_pass_42_46
+    packName: battle_pass_hero_42_46
+    isBestSeller: 0
+    packType: 1
+    coinBonus: 0
+    limitEnergyBonus: 0
+    dungeonTicketBonus: 0
+    upgradeOnStart: 0
+    loadoutSlotBonus: 0
+    coinRushSpeed: 0
+    energyRefillBonus: 0
+    fromLevel: 42
+    toLevel: 46

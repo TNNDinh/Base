@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f29ca5d6bcacd54da7a00876ae8bd9f, type: 3}
+  m_Name: EnergyTrilogyPack
+  m_EditorClassIdentifier: Assembly-CSharp::EnergyTrilogyPackCollection
+  dataGroups:
+  - id: 0
+    rewards:
+    - resType: 1
+      resId: 3
+      resNumber: 250
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 1.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 100
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.energy_trilogy_pack_1
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.energy_trilogy_pack_1
+    packName: energy_trilogy_pack_1
+    isBestSeller: 0
+    energyTrilogyType: 1
+  - id: 0
+    rewards:
+    - resType: 1
+      resId: 3
+      resNumber: 650
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 4.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 200
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.energy_trilogy_pack_2
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.energy_trilogy_pack_2
+    packName: energy_trilogy_pack_2
+    isBestSeller: 0
+    energyTrilogyType: 2
+  - id: 0
+    rewards:
+    - resType: 1
+      resId: 3
+      resNumber: 1350
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 1
+    iapCost: 9.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 300
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.energy_trilogy_pack_3
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.energy_trilogy_pack_3
+    packName: energy_trilogy_pack_3
+    isBestSeller: 1
+    energyTrilogyType: 3

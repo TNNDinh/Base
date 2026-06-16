@@ -1,0 +1,268 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: email
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - mail_title
+    - mail_title_general
+    - mail_system
+    - mail_day_ago
+    - mail_expired
+    - mail_cannot_delete
+    - mail_cannot_claim
+    - mail_delete
+    - mail_delete_confirm
+    - mail_empty
+    - mail_banned_title
+    - mail_banned_content
+    - mail_welcome_title
+    - mail_welcome_content
+    - mail_wait_refresh
+    - mail_wait_cannot_refresh
+    - mail_updated
+    - mail_title_temp_1
+    - mail_title_temp_2
+    - mail_title_temp_3
+    - mail_title_temp_4
+    - mail_title_temp_5
+    - mail_title_temp_6
+    - mail_title_temp_7
+    - mail_title_temp_8
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - mail_content_temp_1
+    - mail_content_temp_2
+    - mail_content_temp_3
+    - mail_content_temp_4
+    - mail_content_temp_5
+    - mail_content_temp_6
+    - mail_content_temp_7
+    - mail_content_temp_8
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - mail_travel_ranking_reward_title
+    - mail_travel_ranking_reward_content_1
+    - mail_travel_ranking_reward_content_2
+    - mail_travel_ranking_reward_content_3
+    - mail_travel_ranking_reward_content_4
+    - mail_travel_ranking_reward_content_5
+    - mail_travel_ranking_reward_content_6
+    - mail_travel_ranking_reward_content_7
+    - mail_travel_ranking_reward_content_8
+    - mail_travel_ranking_reward_content_9
+    - mail_travel_ranking_reward_content_10
+    - mail_travel_ranking_reward_content_11
+    - mail_travel_ranking_reward_content_21
+    - title_mail_open_arena
+    - title_mail_close_arena
+    - title_mail_open_dungeon
+    - title_mail_close_dungeon
+    - title_mail_open_travel
+    - title_mail_close_travel
+    - title_mail_open_adventure
+    - title_mail_close_adventure
+    - title_mail_open_luckydraw
+    - title_mail_close_luckydraw
+    - content_mail_open_arena
+    - content_mail_close_arena
+    - content_mail_open_dungeon
+    - content_mail_close_dungeon
+    - content_mail_open_travel
+    - content_mail_close_travel
+    - content_mail_open_adventure
+    - content_mail_close_adventure
+    - content_mail_open_luckydraw
+    - content_mail_close_luckydraw
+    values:
+    - "H\xF2m th\u01B0"
+    - The Last Survivor
+    - "H\u1EC7 th\u1ED1ng"
+    - "{0} ng\xE0y tr\u01B0\u1EDBc"
+    - "H\u1EBFt h\u1EA1n sau {0} ng\xE0y"
+    - "Kh\xF4ng th\u1EC3 xo\xE1"
+    - "Kh\xF4ng th\u1EC3 nh\u1EADn"
+    - "Xo\xE1 th\u01B0"
+    - "X\xE1c nh\u1EADn xo\xE1 th\u01B0 n\xE0y?"
+    - "Ch\u01B0a c\xF3 th\u01B0"
+    - "Kho\xE1 t\xE0i kho\u1EA3n"
+    - "H\u1EC7 th\u1ED1ng ph\xE1t hi\u1EC7n t\xE0i kho\u1EA3n c\u1EE7a b\u1EA1n c\xF3
+      h\xE0nh vi gian l\u1EADn, h\xE3y li\xEAn h\u1EC7 b\u1ED9 ph\u1EADn h\u1ED7
+      tr\u1EE3 kh\xE1ch h\xE0ng n\u1EBFu b\u1EA1n cho r\u1EB1ng h\u1EC7 th\u1ED1ng
+      ph\xE1t hi\u1EC7n sai"
+    - "Ch\xE0o m\u1EEBng gia nh\u1EADp"
+    - "Hy v\u1ECDng b\u1EA1n s\u1EBD c\xF3 nh\u1EEFng gi\xE2y ph\xFAt th\u01B0 gi\xE3n
+      v\u1EDBi tr\xF2 ch\u01A1i, ti\u1EBFn l\xEAn n\xE0o...!"
+    - "Ch\u1EDD sau {0}"
+    - "\u0110ang l\xE0m m\u1EDBi h\xF2m th\u01B0...!"
+    - "H\xF2m th\u01B0 \u0111\xE3 \u0111\u01B0\u1EE3c c\u1EADp nh\u1EADt"
+    - "Th\u1EED nghi\u1EC7m mi\u1EC5n ph\xED kh\xF4ng qu\u1EA3ng c\xE1o!"
+    - "Th\xE1m Hi\u1EC3m \u0111\xE3 k\u1EBFt th\xFAc!"
+    - "R\xFAt th\u0103m tr\xFAng th\u01B0\u1EDFng!"
+    - "B\u1ED3i th\u01B0\u1EDDng b\u1EA3o tr\xEC!"
+    - "Anh h\xF9ng m\u1EDBi \u0111\xE3 xu\u1EA5t hi\u1EC7n!!!"
+    - "S\u1EF1 ki\u1EC7n ngao du trong tu\u1EA7n n\xE0y \u0111\xE3 ch\xEDnh th\u1EE9c
+      b\u1EAFt \u0111\u1EA7u!"
+    - "M\xF9a gi\u1EA3i m\u1EDBi c\u1EE7a \u0110\u1EA5u Tr\u01B0\u1EDDng \u0111\xE3
+      b\u1EAFt \u0111\u1EA7u!"
+    - "M\xE3 qu\xE0 t\u1EB7ng cho b\u1EA3n c\u1EADp nh\u1EADt m\u1EDBi!"
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - "H\u1EE1i anh h\xF9ng,\\nCh\xFAng t\xF4i g\u1EEDi t\u1EB7ng b\u1EA1n g\xF3i
+      th\u1EED nghi\u1EC7m kh\xF4ng qu\u1EA3ng c\xE1o mi\u1EC5n ph\xED. Hi v\u1ECDng
+      b\u1EA1n s\u1EBD c\xF3 th\u1EDDi gian tuy\u1EC7t v\u1EDDi v\u1EDBi g\xF3i mua
+      n\xE0y.\\n\\nTr\xE2n Tr\u1ECDng."
+    - "H\u1EE1i anh h\xF9ng,\\nCh\xFAng t\xF4i mu\u1ED1n th\xF4ng b\xE1o v\u1EDBi
+      b\u1EA1n r\u1EB1ng ch\u1EBF \u0111\u1ED9 th\xE1m hi\u1EC3m m\xF9a n\xE0y c\u1EE7a
+      ch\xFAng ta \u0111\xE3 ch\xEDnh th\u1EE9c k\u1EBFt th\xFAc. H\xE3y c\xF9ng
+      ch\u1EDD \u0111\xF3n anh h\xF9ng m\u1EDBi.\\n\\nTr\xE2n Tr\u1ECDng."
+    - "S\u1EF1 ki\u1EC7n r\xFAt th\u0103m tr\xFAng th\u01B0\u1EDFng hi\u1EC7n \u0111\xE3
+      b\u1EAFt \u0111\u1EA7u, tham gia ngay \u0111\u1EC3 c\xF3 c\u01A1 h\u1ED9i nh\u1EADn
+      anh h\xF9ng!"
+    - "H\u1EE1i anh h\xF9ng,\\nCh\xFAng t\xF4i xin l\u1ED7i v\xEC th\u1EDDi gian
+      b\u1EA3o tr\xEC v\u1EEBa r\u1ED3i. H\xE3y nh\u1EADn ph\u1EA7n th\u01B0\u1EDFng
+      n\xE0y nh\xE9!"
+    - "Anh h\xF9ng m\u1EDBi \u0111\xE3 \u0111\u1EBFn! \u0110\u1EEBng b\u1ECF l\u1EE1
+      c\u01A1 h\u1ED9i, tr\u1EA3i nghi\u1EC7m ngay th\xF4i.\\n\\nTr\xE2n tr\u1ECDng."
+    - "H\u1EE1i anh h\xF9ng,\\nHy v\u1ECDng b\u1EA1n \u0111ang kh\u1ECFe m\u1EA1nh.
+      T\xF4i mu\u1ED1n th\xF4ng b\xE1o r\u1EB1ng s\u1EF1 ki\u1EC7n ngao du c\u1EE7a
+      ch\xFAng ta \u0111\xE3 ch\xEDnh th\u1EE9c k\u1EBFt th\xFAc!\\n\\nTr\xE2n tr\u1ECDng."
+    - "H\u1EE1i anh h\xF9ng,\\nCh\xFAng t\xF4i mu\u1ED1n th\xF4ng b\xE1o v\u1EDBi
+      b\u1EA1n r\u1EB1ng m\xF9a gi\u1EA3i Arena c\u1EE7a ch\xFAng ta \u0111\xE3 ch\xEDnh
+      th\u1EE9c k\u1EBFt th\xFAc! Hi v\u1ECDng b\u1EA1n \u0111\xE3 g\u1EB7t h\xE1i
+      \u0111\u01B0\u1EE3c nhi\u1EC1u ph\u1EA7n th\u01B0\u1EDFng\\n\\nTr\xE2n Tr\u1ECDng."
+    - "B\u1EA3n c\u1EADp nh\u1EADt m\u1EDBi \u0111\xE3 s\u1EB5n s\xE0ng, ch\xFAng
+      t\xF4i g\u1EEDi cho b\u1EA1n m\xE3 qu\xE0 t\u1EB7ng, ch\xFAc b\u1EA1n ch\u01A1i
+      game vui v\u1EBB: <color=yellow>{0}</color>"
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - "Qu\xE0 x\u1EBFp h\u1EA1ng ngao du"
+    - "Xin ch\xFAc m\u1EEBng b\u1EA1n \u0111\xE3 \u0111\u1EA1t <color=#ffdf46>TOP
+      1</color>, \u0111\xE2y l\xE0 ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n tr\xEAn
+      b\u1EA3ng x\u1EBFp h\u1EA1ng ngao du. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3
+      tham gia s\u1EF1 ki\u1EC7n c\u1EE7a ch\xFAng t\xF4i, hy v\u1ECDng b\u1EA1n
+      \u0111\xE3 c\xF3 tr\u1EA3i nghi\u1EC7m th\xFA v\u1ECB."
+    - "Xin ch\xFAc m\u1EEBng b\u1EA1n \u0111\xE3 \u0111\u1EA1t <color=#ffdf46>TOP
+      2</color>, \u0111\xE2y l\xE0 ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n tr\xEAn
+      b\u1EA3ng x\u1EBFp h\u1EA1ng ngao du. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3
+      tham gia s\u1EF1 ki\u1EC7n c\u1EE7a ch\xFAng t\xF4i, hy v\u1ECDng b\u1EA1n
+      \u0111\xE3 c\xF3 tr\u1EA3i nghi\u1EC7m th\xFA v\u1ECB."
+    - "Xin ch\xFAc m\u1EEBng b\u1EA1n \u0111\xE3 \u0111\u1EA1t <color=#ffdf46>TOP
+      3</color>, \u0111\xE2y l\xE0 ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n tr\xEAn
+      b\u1EA3ng x\u1EBFp h\u1EA1ng ngao du. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3
+      tham gia s\u1EF1 ki\u1EC7n c\u1EE7a ch\xFAng t\xF4i, hy v\u1ECDng b\u1EA1n
+      \u0111\xE3 c\xF3 tr\u1EA3i nghi\u1EC7m th\xFA v\u1ECB."
+    - "Xin ch\xFAc m\u1EEBng b\u1EA1n \u0111\xE3 \u0111\u1EA1t <color=#ffdf46>TOP
+      4</color>, \u0111\xE2y l\xE0 ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n tr\xEAn
+      b\u1EA3ng x\u1EBFp h\u1EA1ng ngao du. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3
+      tham gia s\u1EF1 ki\u1EC7n c\u1EE7a ch\xFAng t\xF4i, hy v\u1ECDng b\u1EA1n
+      \u0111\xE3 c\xF3 tr\u1EA3i nghi\u1EC7m th\xFA v\u1ECB."
+    - "Xin ch\xFAc m\u1EEBng b\u1EA1n \u0111\xE3 \u0111\u1EA1t <color=#ffdf46>TOP
+      5</color>, \u0111\xE2y l\xE0 ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n tr\xEAn
+      b\u1EA3ng x\u1EBFp h\u1EA1ng ngao du. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3
+      tham gia s\u1EF1 ki\u1EC7n c\u1EE7a ch\xFAng t\xF4i, hy v\u1ECDng b\u1EA1n
+      \u0111\xE3 c\xF3 tr\u1EA3i nghi\u1EC7m th\xFA v\u1ECB."
+    - "Xin ch\xFAc m\u1EEBng b\u1EA1n \u0111\xE3 \u0111\u1EA1t <color=#ffdf46>TOP
+      6</color>, \u0111\xE2y l\xE0 ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n tr\xEAn
+      b\u1EA3ng x\u1EBFp h\u1EA1ng ngao du. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3
+      tham gia s\u1EF1 ki\u1EC7n c\u1EE7a ch\xFAng t\xF4i, hy v\u1ECDng b\u1EA1n
+      \u0111\xE3 c\xF3 tr\u1EA3i nghi\u1EC7m th\xFA v\u1ECB."
+    - "Xin ch\xFAc m\u1EEBng b\u1EA1n \u0111\xE3 \u0111\u1EA1t <color=#ffdf46>TOP
+      7</color>, \u0111\xE2y l\xE0 ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n tr\xEAn
+      b\u1EA3ng x\u1EBFp h\u1EA1ng ngao du. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3
+      tham gia s\u1EF1 ki\u1EC7n c\u1EE7a ch\xFAng t\xF4i, hy v\u1ECDng b\u1EA1n
+      \u0111\xE3 c\xF3 tr\u1EA3i nghi\u1EC7m th\xFA v\u1ECB."
+    - "Xin ch\xFAc m\u1EEBng b\u1EA1n \u0111\xE3 \u0111\u1EA1t <color=#ffdf46>TOP
+      8</color>, \u0111\xE2y l\xE0 ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n tr\xEAn
+      b\u1EA3ng x\u1EBFp h\u1EA1ng ngao du. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3
+      tham gia s\u1EF1 ki\u1EC7n c\u1EE7a ch\xFAng t\xF4i, hy v\u1ECDng b\u1EA1n
+      \u0111\xE3 c\xF3 tr\u1EA3i nghi\u1EC7m th\xFA v\u1ECB."
+    - "Xin ch\xFAc m\u1EEBng b\u1EA1n \u0111\xE3 \u0111\u1EA1t <color=#ffdf46>TOP
+      9</color>, \u0111\xE2y l\xE0 ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n tr\xEAn
+      b\u1EA3ng x\u1EBFp h\u1EA1ng ngao du. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3
+      tham gia s\u1EF1 ki\u1EC7n c\u1EE7a ch\xFAng t\xF4i, hy v\u1ECDng b\u1EA1n
+      \u0111\xE3 c\xF3 tr\u1EA3i nghi\u1EC7m th\xFA v\u1ECB."
+    - "Xin ch\xFAc m\u1EEBng b\u1EA1n \u0111\xE3 \u0111\u1EA1t <color=#ffdf46>TOP
+      10</color>, \u0111\xE2y l\xE0 ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n
+      tr\xEAn b\u1EA3ng x\u1EBFp h\u1EA1ng ngao du. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3
+      tham gia s\u1EF1 ki\u1EC7n c\u1EE7a ch\xFAng t\xF4i, hy v\u1ECDng b\u1EA1n
+      \u0111\xE3 c\xF3 tr\u1EA3i nghi\u1EC7m th\xFA v\u1ECB."
+    - "Xin ch\xFAc m\u1EEBng b\u1EA1n \u0111\xE3 \u0111\u1EA1t <color=#ffdf46>TOP
+      11 - 20</color>, \u0111\xE2y l\xE0 ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n
+      tr\xEAn b\u1EA3ng x\u1EBFp h\u1EA1ng ngao du. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3
+      tham gia s\u1EF1 ki\u1EC7n c\u1EE7a ch\xFAng t\xF4i, hy v\u1ECDng b\u1EA1n
+      \u0111\xE3 c\xF3 tr\u1EA3i nghi\u1EC7m th\xFA v\u1ECB."
+    - "Xin ch\xFAc m\u1EEBng b\u1EA1n \u0111\xE3 \u0111\u1EA1t <color=#ffdf46>TOP
+      21 - 50</color>, \u0111\xE2y l\xE0 ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n
+      tr\xEAn b\u1EA3ng x\u1EBFp h\u1EA1ng ngao du. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3
+      tham gia s\u1EF1 ki\u1EC7n c\u1EE7a ch\xFAng t\xF4i, hy v\u1ECDng b\u1EA1n
+      \u0111\xE3 c\xF3 tr\u1EA3i nghi\u1EC7m th\xFA v\u1ECB."
+    - "M\xF9a gi\u1EA3i m\u1EDBi c\u1EE7a \u0110\u1EA5u Tr\u01B0\u1EDDng \u0111\xE3
+      ch\xEDnh th\u1EE9c b\u1EAFt \u0111\u1EA7u!"
+    - "Arena s\u1EAFp k\u1EBFt th\xFAc r\u1ED3i! Nhanh tay l\xEAn th\xF4i!"
+    - "M\xF9a gi\u1EA3i m\u1EDBi c\u1EE7a H\u1EA7m Ng\u1EE5c \u0111\xE3 ch\xEDnh
+      th\u1EE9c b\u1EAFt \u0111\u1EA7u!"
+    - "H\u1EA7m Ng\u1EE5c s\u1EAFp k\u1EBFt th\xFAc, nh\u1EDB tham gia \u0111\u1EC3
+      nh\u1EADn qu\xE0 nh\xE9!"
+    - "S\u1EF1 ki\u1EC7n Ngao Du m\u1EDBi \u0111\xE3 ch\xEDnh th\u1EE9c b\u1EAFt
+      \u0111\u1EA7u!!!"
+    - "S\u1EF1 ki\u1EC7n Ngao Du s\u1EAFp \u0111\u1EBFn h\u1ED3i k\u1EBFt th\xFAc!"
+    - "M\xF9a Gi\u1EA3i Th\xE1m Hi\u1EC3m m\u1EDBi \u0111\xE3 ch\xEDnh th\u1EE9c
+      b\u1EAFt \u0111\u1EA7u!!!"
+    - "M\xF9a gi\u1EA3i th\xE1m hi\u1EC3m s\u1EAFp \u0111\u1EBFn h\u1ED3i k\u1EBFt!"
+    - "S\u1EF1 ki\u1EC7n r\xFAt th\u0103m tr\xFAng th\u01B0\u1EDFng m\u1EDBi \u0111\xE3
+      b\u1EAFt \u0111\u1EA7u"
+    - "S\u1EF1 ki\u1EC7n r\xFAt th\u0103m tr\xFAng th\u01B0\u1EDFng s\u1EAFp k\u1EBFt
+      th\xFAc."
+    - "Ch\xE0o Anh h\xF9ng,\\nM\xF9a gi\u1EA3i Arena m\u1EDBi \u0111\xE3 b\u1EAFt
+      \u0111\u1EA7u! H\xE3y tham gia ngay \u0111\u1EC3 c\u01B0\u1EDDng h\xF3a v\u0169
+      kh\xED.\\n\\nTr\xE2n tr\u1ECDng."
+    - "H\u1EE1i Anh h\xF9ng,\\nM\xF9a gi\u1EA3i Arena hi\u1EC7n t\u1EA1i s\u1EAFp
+      k\u1EBFt th\xFAc. \u0110\u1EEBng b\u1ECF l\u1EE1 c\u01A1 h\u1ED9i nh\u1EADn
+      t\u1EA5t c\u1EA3 ph\u1EA7n th\u01B0\u1EDFng qu\xFD gi\xE1\\n\\nTr\xE2n tr\u1ECDng."
+    - "H\u1EE1i Anh h\xF9ng,\\nCh\xFAc m\u1ED9t ng\xE0y t\u1ED1t l\xE0nh, anh h\xF9ng
+      \u0111\xE1ng m\u1EBFn c\u1EE7a ch\xFAng t\xF4i. M\xF9a gi\u1EA3i Dungeon hi\u1EC7n
+      t\u1EA1i \u0111\xE3 m\u1EDF, h\xE3y tham gia chi\u1EBFn \u0111\u1EA5u v\xE0
+      thu th\u1EADp v\xF4 s\u1ED1 t\xE0i nguy\xEAn \u0111\u1EC3 n\xE2ng c\u1EA5p
+      s\u1EE9c m\u1EA1nh th\xF4i!\\n\\nTr\xE2n tr\u1ECDng."
+    - "H\u1EE1i Anh h\xF9ng,\\nM\xF9a gi\u1EA3i H\u1EA7m Ng\u1EE5c hi\u1EC7n t\u1EA1i
+      s\u1EAFp k\u1EBFt th\xFAc. \u0110\u1EEBng qu\xEAn nh\u1EADn ph\u1EA7n th\u01B0\u1EDFng
+      tr\u01B0\u1EDBc khi m\xF9a gi\u1EA3i k\u1EBFt th\xFAc.\\n\\nTr\xE2n tr\u1ECDng."
+    - "H\u1EE1i Anh h\xF9ng,\\nCh\xFAc m\u1ED9t ng\xE0y t\u1ED1t l\xE0nh, anh h\xF9ng
+      \u0111\xE1ng m\u1EBFn c\u1EE7a ch\xFAng t\xF4i! Ch\xFAng t\xF4i mu\u1ED1n th\xF4ng
+      b\xE1o r\u1EB1ng m\xF9a gi\u1EA3i Ngao Du m\u1EDBi \u0111\xE3 b\u1EAFt \u0111\u1EA7u.
+      H\xE3y tham gia h\xE0nh tr\xECnh v\xE0 c\xF3 c\u01A1 h\u1ED9i nh\u1EADn v\xF4
+      s\u1ED1 ph\u1EA7n th\u01B0\u1EDFng. Ch\xFAc b\u1EA1n may m\u1EAFn tr\xEAn h\xE0nh
+      tr\xECnh Ngao Du\\n\\nTr\xE2n tr\u1ECDng"
+    - "H\u1EE1i anh h\xF9ng,\\nHy v\u1ECDng b\u1EA1n v\u1EABn kh\u1ECFe! S\u1EF1
+      ki\u1EC7n ngao du c\u1EE7a ch\xFAng ta s\u1EAFp k\u1EBFt th\xFAc. \u0110\u1EEBng
+      b\u1ECF l\u1EE1 c\u01A1 h\u1ED9i v\u01B0\u01A1n l\xEAn d\u1EABn \u0111\u1EA7u
+      nh\xE9!\\n\\nTr\xE2n tr\u1ECDng."
+    - "H\u1EE1i Anh h\xF9ng,\\nAnh h\xF9ng \u0111\xE1ng k\xEDnh c\u1EE7a ch\xFAng
+      t\xF4i! M\xF9a gi\u1EA3i Adventure m\u1EDBi \u0111\xE3 b\u1EAFt \u0111\u1EA7u.
+      H\xE3y tham gia h\xE0nh tr\xECnh v\xE0 c\u1EE9u nh\u1EEFng anh h\xF9ng m\u1EDBi
+      nh\xE9. Ch\xFAc b\u1EA1n th\u1EADt nhi\u1EC1u may m\u1EAFn!\\n\\nTr\xE2n tr\u1ECDng."
+    - "H\u1EE1i Anh h\xF9ng,\\nCh\xFAng t\xF4i mu\u1ED1n th\xF4ng b\xE1o r\u1EB1ng
+      m\xF9a gi\u1EA3i Adventure n\xE0y s\u1EAFp k\u1EBFt th\xFAc. \u0110\u1EEBng
+      b\u1ECF l\u1EE1 c\u01A1 h\u1ED9i gi\u1EA3i c\u1EE9u v\xE0 s\u1EDF h\u1EEFu
+      anh h\xF9ng m\u1EDBi!\\n\\nTr\xE2n tr\u1ECDng"
+    - "H\u1EE1i Anh h\xF9ng,\\nS\u1EF1 ki\u1EC7n r\xFAt th\u0103m tr\xFAng th\u01B0\u1EDFng
+      m\u1EDBi \u0111\xE3 \u0111\u1EBFn. H\xE3y tham gia ngay \u0111\u1EC3 c\xF3
+      c\u01A1 h\u1ED9i nh\u1EADn nh\u1EEFng anh h\xF9ng m\u1EDBi n\u1EBFu b\u1EA1n
+      ch\u01B0a k\u1ECBp gi\u1EA3i c\u1EE9u h\u1ECD trong ch\u1EBF \u0111\u1ED9 th\xE1m
+      hi\u1EC3m. Ch\xFAc b\u1EA1n nhi\u1EC1u may m\u1EAFn!\\n\\nTr\xE2n tr\u1ECDng."
+    - "Ch\xE0o Anh h\xF9ng,\\nCh\xFAng t\xF4i mu\u1ED1n th\xF4ng b\xE1o r\u1EB1ng
+      s\u1EF1 ki\u1EC7n r\xFAt th\u0103m tr\xFAng th\u01B0\u1EDFng s\u1EAFp k\u1EBFt
+      th\xFAc. \u0110\u1EEBng b\u1ECF l\u1EE1 c\u01A1 h\u1ED9i nh\u1EADn nh\u1EEFng
+      anh h\xF9ng m\u1EDBi. Ch\xFAc b\u1EA1n th\u1EADt nhi\u1EC1u may m\u1EAFn!\\n\\nTr\xE2n
+      tr\u1ECDng"

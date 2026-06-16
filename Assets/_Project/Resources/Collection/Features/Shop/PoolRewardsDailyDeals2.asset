@@ -1,0 +1,1145 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6c2c94080a7b9b46a3546a6afa77dce, type: 3}
+  m_Name: PoolRewardsDailyDeals2
+  m_EditorClassIdentifier: Assembly-CSharp::PoolRewardsDailyDeals2Collection
+  dataGroups:
+  - reward:
+      resType: 2
+      resId: 1001
+      resNumber: 1
+      customValue:
+      - 100101
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 1002
+      resNumber: 1
+      customValue:
+      - 100201
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 1003
+      resNumber: 1
+      customValue:
+      - 100301
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 1004
+      resNumber: 1
+      customValue:
+      - 100401
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 1005
+      resNumber: 1
+      customValue:
+      - 100501
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7001
+      resNumber: 1
+      customValue:
+      - 700101
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7001
+      resNumber: 1
+      customValue:
+      - 700102
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7001
+      resNumber: 1
+      customValue:
+      - 700103
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7001
+      resNumber: 1
+      customValue:
+      - 700104
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7001
+      resNumber: 1
+      customValue:
+      - 700105
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7001
+      resNumber: 1
+      customValue:
+      - 700106
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7001
+      resNumber: 1
+      customValue:
+      - 700107
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7001
+      resNumber: 1
+      customValue:
+      - 700108
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7001
+      resNumber: 1
+      customValue:
+      - 700109
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7001
+      resNumber: 1
+      customValue:
+      - 700110
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7002
+      resNumber: 1
+      customValue:
+      - 700201
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7002
+      resNumber: 1
+      customValue:
+      - 700202
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7002
+      resNumber: 1
+      customValue:
+      - 700203
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7002
+      resNumber: 1
+      customValue:
+      - 700204
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7002
+      resNumber: 1
+      customValue:
+      - 700205
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7002
+      resNumber: 1
+      customValue:
+      - 700206
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7002
+      resNumber: 1
+      customValue:
+      - 700207
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7002
+      resNumber: 1
+      customValue:
+      - 700208
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7003
+      resNumber: 1
+      customValue:
+      - 700301
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7003
+      resNumber: 1
+      customValue:
+      - 700302
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7003
+      resNumber: 1
+      customValue:
+      - 700303
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7003
+      resNumber: 1
+      customValue:
+      - 700304
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7003
+      resNumber: 1
+      customValue:
+      - 700305
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7003
+      resNumber: 1
+      customValue:
+      - 700306
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7003
+      resNumber: 1
+      customValue:
+      - 700307
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7003
+      resNumber: 1
+      customValue:
+      - 700308
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7004
+      resNumber: 1
+      customValue:
+      - 700401
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7004
+      resNumber: 1
+      customValue:
+      - 700402
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7004
+      resNumber: 1
+      customValue:
+      - 700403
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7004
+      resNumber: 1
+      customValue:
+      - 700404
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7005
+      resNumber: 1
+      customValue:
+      - 700501
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7005
+      resNumber: 1
+      customValue:
+      - 700502
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7005
+      resNumber: 1
+      customValue:
+      - 700503
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7005
+      resNumber: 1
+      customValue:
+      - 700504
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7005
+      resNumber: 1
+      customValue:
+      - 700505
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7005
+      resNumber: 1
+      customValue:
+      - 700506
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7005
+      resNumber: 1
+      customValue:
+      - 700507
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7005
+      resNumber: 1
+      customValue:
+      - 700508
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7006
+      resNumber: 1
+      customValue:
+      - 700601
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7006
+      resNumber: 1
+      customValue:
+      - 700602
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7006
+      resNumber: 1
+      customValue:
+      - 700603
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7006
+      resNumber: 1
+      customValue:
+      - 700604
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7006
+      resNumber: 1
+      customValue:
+      - 700605
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7006
+      resNumber: 1
+      customValue:
+      - 700606
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7006
+      resNumber: 1
+      customValue:
+      - 700607
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7006
+      resNumber: 1
+      customValue:
+      - 700608
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7007
+      resNumber: 1
+      customValue:
+      - 700701
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7007
+      resNumber: 1
+      customValue:
+      - 700702
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7007
+      resNumber: 1
+      customValue:
+      - 700703
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7007
+      resNumber: 1
+      customValue:
+      - 700704
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7007
+      resNumber: 1
+      customValue:
+      - 700705
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7007
+      resNumber: 1
+      customValue:
+      - 700706
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7007
+      resNumber: 1
+      customValue:
+      - 700707
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7008
+      resNumber: 1
+      customValue:
+      - 700801
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7008
+      resNumber: 1
+      customValue:
+      - 700802
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7008
+      resNumber: 1
+      customValue:
+      - 700803
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7008
+      resNumber: 1
+      customValue:
+      - 700804
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7008
+      resNumber: 1
+      customValue:
+      - 700805
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7008
+      resNumber: 1
+      customValue:
+      - 700806
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7008
+      resNumber: 1
+      customValue:
+      - 700807
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7009
+      resNumber: 1
+      customValue:
+      - 700901
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7009
+      resNumber: 1
+      customValue:
+      - 700902
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7009
+      resNumber: 1
+      customValue:
+      - 700903
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7009
+      resNumber: 1
+      customValue:
+      - 700904
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7009
+      resNumber: 1
+      customValue:
+      - 700905
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7009
+      resNumber: 1
+      customValue:
+      - 700906
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7009
+      resNumber: 1
+      customValue:
+      - 700907
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7009
+      resNumber: 1
+      customValue:
+      - 700908
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7010
+      resNumber: 1
+      customValue:
+      - 701001
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7010
+      resNumber: 1
+      customValue:
+      - 701002
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7010
+      resNumber: 1
+      customValue:
+      - 701003
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7010
+      resNumber: 1
+      customValue:
+      - 701004
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7010
+      resNumber: 1
+      customValue:
+      - 701005
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7010
+      resNumber: 1
+      customValue:
+      - 701006
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7010
+      resNumber: 1
+      customValue:
+      - 701007
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7010
+      resNumber: 1
+      customValue:
+      - 701008
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7011
+      resNumber: 1
+      customValue:
+      - 701101
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7011
+      resNumber: 1
+      customValue:
+      - 701102
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7011
+      resNumber: 1
+      customValue:
+      - 701103
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7011
+      resNumber: 1
+      customValue:
+      - 701104
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7011
+      resNumber: 1
+      customValue:
+      - 701105
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7011
+      resNumber: 1
+      customValue:
+      - 701106
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7011
+      resNumber: 1
+      customValue:
+      - 701107
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7011
+      resNumber: 1
+      customValue:
+      - 701108
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7012
+      resNumber: 1
+      customValue:
+      - 701201
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7012
+      resNumber: 1
+      customValue:
+      - 701202
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7012
+      resNumber: 1
+      customValue:
+      - 701203
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7012
+      resNumber: 1
+      customValue:
+      - 701204
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7012
+      resNumber: 1
+      customValue:
+      - 701205
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7012
+      resNumber: 1
+      customValue:
+      - 701206
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7013
+      resNumber: 1
+      customValue:
+      - 701301
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7013
+      resNumber: 1
+      customValue:
+      - 701302
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7013
+      resNumber: 1
+      customValue:
+      - 701303
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7013
+      resNumber: 1
+      customValue:
+      - 701304
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7013
+      resNumber: 1
+      customValue:
+      - 701305
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7013
+      resNumber: 1
+      customValue:
+      - 701306
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7013
+      resNumber: 1
+      customValue:
+      - 701307
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7013
+      resNumber: 1
+      customValue:
+      - 701308
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7014
+      resNumber: 1
+      customValue:
+      - 701401
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7014
+      resNumber: 1
+      customValue:
+      - 701402
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7014
+      resNumber: 1
+      customValue:
+      - 701403
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7014
+      resNumber: 1
+      customValue:
+      - 701404
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7014
+      resNumber: 1
+      customValue:
+      - 701405
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 7014
+      resNumber: 1
+      customValue:
+      - 701406
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 2001
+      resNumber: 1
+      customValue:
+      - 200101
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 2002
+      resNumber: 1
+      customValue:
+      - 200201
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 2003
+      resNumber: 1
+      customValue:
+      - 200301
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1
+  - reward:
+      resType: 2
+      resId: 2004
+      resNumber: 1
+      customValue:
+      - 200401
+    manyPurchase: 5
+    isEveryDay: 0
+    seat: 0
+    weight: 1

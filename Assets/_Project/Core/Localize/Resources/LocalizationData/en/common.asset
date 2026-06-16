@@ -1,0 +1,509 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: common
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - piggy_bank_des
+    - battle_pass_pack
+    - buy_booster
+    - remove_ads_bundle
+    - golden_bundle
+    - platinum_bundle
+    - diamond_bundle
+    - value
+    - remove_ads
+    - active
+    - unlock_feature
+    - spin_1x
+    - spin_10x
+    - add_one_spin_extra
+    - receive
+    - lucky_spin_minute
+    - battle_pass_bonus_exp
+    - online_reward_des
+    - claim_all
+    - rating_5_star
+    - rating_below_5_star
+    - rating_content_google
+    - rating_late
+    - lucky_spin_fill
+    - coming_soon
+    - bonus_silver_key
+    - bonus_silver_key_content
+    - home
+    - shop
+    - unlock_booster
+    - setting
+    - noads_content
+    - got_it
+    - require_reach_stage
+    - rating_thanks
+    - not_enough_resource
+    - tap_to_play
+    - chain_pack
+    - lucky_spin_x2
+    - claim
+    - level
+    - win_streak_bonus
+    - settings
+    - replay
+    - exit
+    - rate_us
+    - battle_royale_level_require
+    - levels
+    - players
+    - reward
+    - fail_pack
+    - continue_with
+    - avatar
+    - avatar_select
+    - frame
+    - decs_no_ads_1
+    - decs_no_ads_2
+    - decs_no_ads_3
+    - battle_pass_free
+    - vibrate
+    - sound
+    - music
+    - version
+    - bonus
+    - currency_11
+    - currency_1
+    - battle_pass_desc
+    - accept_button
+    - battle_pass_info
+    - unlock_new_feature
+    - unlock_new_features
+    - battle_royale_win_note
+    - chain_pack_desc
+    - no_ads
+    - new_feature
+    - warning_lost_streak
+    - warning_lost_streak_and_fail_event
+    - lost_streak
+    - you_win
+    - reward_share
+    - cancel_button
+    - piggy_bank
+    - bonus_reward
+    - claim_previous_first
+    - internet_please
+    - require_internet_title
+    - required_internet
+    - noti_energy_title
+    - noti_energy_content
+    - booster_pack_title
+    - energy_is_max
+    - heart_refill
+    - continue
+    - double_reward_desc
+    - get_plus_1
+    - refill
+    - dailyreward
+    - battle_pass
+    - watch_ads_claim_reward
+    - nothing_to_claim
+    - claim_now
+    - copy_to_clipboard
+    - activated
+    - purchased
+    - information
+    - quit_game_confirm
+    - total_reward
+    - remove_ads_pack
+    - purchase_fail
+    - rating_content_apple
+    - daily_reward_cooldown
+    - noti_daily_reward_title
+    - noti_daily_reward_content
+    - noti_next_day
+    - noti_next_day_content
+    - remove_ads_purchased
+    - cannot_spin
+    - piggy_bank_need_min_points
+    - booster_offer
+    - infinite_heart
+    - task
+    - renovation_task
+    - star_chest
+    - renovationtask
+    - done
+    - close
+    - locked
+    - check_its_infor
+    - inventory
+    - days
+    - daily_gift
+    - desc_daily_gift
+    - ok
+    - mystery_gift
+    - new_equipment
+    - new_generator
+    - confirm
+    - more_energy
+    - new_items
+    - lv
+    - rating
+    - and
+    - can_produce
+    - obtained_from
+    - no
+    - des_sell_rare_item
+    - do_not_have_empty_slot
+    - daily_deals
+    - language
+    - notification
+    - manage_account
+    - term_of_use
+    - privacy_policy
+    - support
+    - email
+    - change_name_success
+    - edit_name
+    - congratulations
+    - yes
+    - cancel
+    - how_to_make
+    - tap_to_continue
+    - order_mania
+    - order_mania_des
+    - contains
+    - view
+    - left
+    - store
+    - tap_to_claim
+    - merge_with_extra_fun
+    - purchase_succesful
+    - play
+    - get_more_currency
+    - refreshes_in
+    - free
+    - current_name
+    - enter_your_name
+    - should_be
+    - change
+    - daily_rewards
+    - sort_tut_tittle
+    - sort_tut_des_1
+    - sort_tut_des_2
+    - sort_tut_des_3
+    - video_bonuses
+    - level_pass
+    - activate
+    - unlock
+    - sort_tut_item_tool_tittle
+    - sort_tut_item_tool_des_1
+    - sort_tut_item_tool_des_2
+    - sort_tut_item_tool_des_3
+    - ads_not_ready
+    - not_enough
+    - not_enough_des
+    - enjoy_the_benefits
+    - remove
+    - renew
+    - how_to_play
+    - save_found
+    - save_found_des
+    - device_save
+    - online_save
+    - des_confirm_account
+    - des_confirm_data_server
+    - go
+    - video_bonuses_des
+    - get_all_without_ads
+    - best_offer
+    - backup_data_warning_title
+    - backup_data_warning
+    - login_restore_confirm
+    - title_confirm_sell_item
+    - confirm_remove_bubble
+    - renovation_completed_des
+    - start_now
+    - skip
+    - login_syncing_data
+    - login_sync_data_done
+    - login_sync_data_fail
+    - use_it_to_produce
+    - fortunecookie_1
+    - fortunecookie_2
+    - fortunecookie_3
+    - downloading
+    - have_chest_cooling_down
+    - new
+    - loading
+    - new_restaurants
+    - go_to_store
+    - need_to_upgrade
+    - name_cannot_empty
+    - energy_pack_desc
+    - tool_cook_cannot_add_self
+    - charging
+    - full_inventory
+    - id_copied
+    - level_up
+    - piggy_bank_des_2
+    - congratulations!
+    - des_expand_item
+    values:
+    - Piggy bank full! Buy now for big diamond savings!
+    - Coffee Pass
+    - Buy Booster
+    - Remove Ads Bundle
+    - Golden Bundle
+    - Platinum Bundle
+    - Diamond Bundle
+    - '{0}% value'
+    - Remove Ads
+    - Active
+    - Unlock Feature
+    - Spin x1
+    - Spin x10
+    - Add 1 extra spin
+    - Receive
+    - '{0} minutes'
+    - bonus Coffee Pass xp
+    - Online to receive rewards!
+    - Claim All
+    - Rate
+    - Not now
+    - Do you enjoy this game? Please leave a review for us.
+    - Tap to close
+    - Instant Claim
+    - Coming soon
+    - Bonus gold
+    - From level 30 onwards, you'll receive <color=#ffdf46>100</color> gold every
+      time you level up
+    - Home
+    - Shop
+    - Unlock Booster
+    - Settings
+    - Remove Obligatory Ads and Banner Ads
+    - Got It
+    - Reach stage {0}
+    - Thanks for rating
+    - Not enough resource
+    - Tap to play
+    - Chain Packs
+    - Double Reward Pack
+    - Claim
+    - Level {0}
+    - '{0}% Gold'
+    - Settings
+    - Replay
+    - Exit
+    - Rate Us
+    - Complete {0} levels!
+    - Level
+    - Players
+    - Reward
+    - Supply Pack
+    - Continue With
+    - Avatar
+    - Select avatar
+    - Frame
+    - Remove Obligatory Ads
+    - Remove bottom banner ads
+    - Keep optional ads for rewards
+    - Free
+    - Vibrate
+    - Sound
+    - Music
+    - version
+    - Bonus
+    - Unlimited Hearts
+    - Gold
+    - Level up your Coffee Pass by completing daily quest, and discover a wealth
+      of amazing rewards ahead!
+    - Confirm
+    - Level up your Coffee Pass by completing daily quest, and discover a wealth
+      of amazing rewards ahead!
+    - Unlock after {0} level!
+    - Unlock after {0} levels!
+    - You are sharing the reward with {0} other winners!
+    - Open treasure to receive many free rewards
+    - No Ads
+    - New Feature
+    - You will lose <color=#6B3D29>{0}%</color> gold bonus!
+    - You will fail the Golden Cup!
+    - Lost Streak
+    - You Win
+    - You are sharing the reward with {0} other winners!
+    - Cancel
+    - Piggy Bank
+    - Bonus {0}%
+    - Claim previous first
+    - Connect internet please
+    - No Internet!
+    - Please connect internet to continue
+    - Energy is full
+    - Energy is full, play now
+    - Booster Pack
+    - Heart is full
+    - Refill you lifes
+    - Continue
+    - Double your reward forever!!!
+    - Get +1
+    - Refill
+    - Daily Reward
+    - Coffee Pass
+    - Watch a video to receive your prize!
+    - Nothing To Claim
+    - Claim Now
+    - Copy to clipboard
+    - Activated
+    - Purchased
+    - Information
+    - Are you sure to exit game?
+    - Total Reward
+    - Remove ads pack
+    - Purchase Fail!
+    - Please give us 5 stars if you're enjoying the game!
+    - Wait to cooldown
+    - 
+    - 
+    - noti_next_day
+    - noti_next_day
+    - Purchase Success
+    - Cannot Spin
+    - The running total must be greater than 0
+    - Booster Offer
+    - Infinite
+    - Task
+    - Renovation Task
+    - Star Chest
+    - Let's renovate!
+    - Completed
+    - Close
+    - Locked
+    - Tap on an item to check its info.
+    - Inventory
+    - Day {0}
+    - Daily Gift
+    - Login everyday to unwrap a gift!
+    - Ok
+    - Mystery gift!
+    - New Equipment!
+    - New Generator!
+    - Confirm
+    - More Energy?
+    - New Item!
+    - Lv.
+    - Rating
+    - and
+    - 'Generates:'
+    - 'Generated by:'
+    - No
+    - "That\u2019s a rare find! Do you really want to sell it?"
+    - Board full!
+    - Daily Specials
+    - Language
+    - Notification
+    - Manage Account
+    - Term of Use
+    - Privacy Policy
+    - Support
+    - Email
+    - "\u0110\u1ED5i t\xEAn th\xE0nh c\xF4ng"
+    - Edit Name
+    - CONGRATULATIONS
+    - Yes
+    - Cancel
+    - Making Guide
+    - Tap to continue
+    - "Clara\u2019s Kitchen"
+    - Serve as many customers as you can to get great rewards!
+    - Contains
+    - View
+    - left
+    - Store
+    - Tap to claim
+    - Merge with extra fun!
+    - Purchase\nSuccessful!
+    - PLAY
+    - Get more energy here.
+    - 'Refreshes in: '
+    - Free
+    - 'Current name: {0}'
+    - Enter your name...
+    - 3-20 characters, no special characters
+    - Change
+    - Daily Rewards
+    - How to Play
+    - Use energy to collect diamonds.
+    - Save at least 132 diamonds to open the piggy bank.
+    - Keep collecting diamonds to enjoy a bigger discount!
+    - VIDEO BONUSES
+    - LEVEL PASS
+    - Activate
+    - Unlock
+    - Cooking Steps
+    - Drag ingredients to the correct appliance.
+    - Tap the button to start cooking.
+    - When finished cooking, tap the appliance again to collect the product.
+    - Ads not ready!
+    - Not Enough Golds
+    - You need more golds to continue. Complete some orders now!
+    - Enjoy the benefits
+    - Remove
+    - Renew
+    - How to play
+    - Save Data Found
+    - Multiple save files were found. Which one would you like to continue with?
+    - Device Save
+    - Online Save
+    - Are you sure you want to continue with this old save? This action cannot be
+      undone!
+    - Confirm replacing your cloud progress with your device save? This cannot be
+      reverted!
+    - GO
+    - 'Watch video for free rewards! '
+    - Get all without ads!
+    - BEST OFFER
+    - WARNING
+    - Account data is being synced to other devices at {0}. Please exit the game
+      and ensure you log out of other devices before logging in here to avoid data
+      loss. We do not support account recovery if you intentionally use multiple
+      devices simultaneously. Do you want to quit?
+    - Do you want to login and restore data from cloud?
+    - Confirm
+    - You're going to remove the bubble item. This action cannot be undone!
+    - Renovation Completed!
+    - Start Now!
+    - Skip
+    - Data synchronizing...
+    - Data synchronization successfully!
+    - Data synchronization failed!
+    - Use it to produce
+    - asdsadsadasdasda1
+    - asdsadsadasdasda2
+    - asdsadsadasdasda3
+    - Downloading
+    - A chest is already opening.
+    - New
+    - Loading...
+    - New Restaurants
+    - Go to store
+    - Need to upgrade
+    - Name cannot empty
+    - Get more Energy and Diamonds!
+    - Let's finish cooking before merging!
+    - Charging
+    - Inventory is full
+    - ID Copied
+    - Level Up
+    - Use energy to collect diamonds. Save at least {0} diamonds to open the piggy
+      bank at a bargain price!
+    - Congratulations!
+    - No one has ordered any item you'll get from this. Are you sure you want to
+      tap on it anyway?

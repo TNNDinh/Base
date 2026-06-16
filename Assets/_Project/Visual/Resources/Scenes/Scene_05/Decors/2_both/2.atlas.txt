@@ -1,0 +1,32 @@
+2.png
+size:2676,2144
+filter:Linear,Linear
+pma:true
+Layer 1
+bounds:1131,47,2094,1103
+offsets:1,1,2096,1105
+rotate:90
+Layer 1 copy 10
+bounds:2236,1679,462,266
+offsets:1,1,464,268
+rotate:90
+Layer 1 copy 9
+bounds:2236,188,462,226
+offsets:1,2,464,229
+rotate:90
+Layer 2
+bounds:2236,652,433,252
+offsets:1,1,435,254
+Layer 3
+bounds:2236,906,432,254
+offsets:1,1,434,256
+Layer 4
+bounds:2236,1421,438,256
+offsets:1,1,440,258
+Layer 5
+bounds:2236,1162,434,257
+offsets:1,1,436,259
+Levels 1
+bounds:2,2,2139,1127
+offsets:1,1,2141,1129
+rotate:90

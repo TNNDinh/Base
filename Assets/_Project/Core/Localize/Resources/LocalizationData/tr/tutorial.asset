@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - tut_1
+    - tut_2
+    - tut_3
+    - tut_4
+    - tut_5
+    - tut_6
+    - tut_7
+    - tut_8
+    - tut_9
+    - tut_10
+    - tut_11
+    - tut_13
+    - tut_14
+    - tut_17
+    - tut_19
+    - tut_20
+    - tut_30
+    - tut_31
+    - tut_33
+    - tut_34
+    - tut_37
+    - tut_38
+    - tut_39
+    - tut_42
+    - tut_69
+    - tut_76
+    - tut_77
+    - tut_79
+    - tut_83
+    - tut_85
+    - tut_86
+    - tut_87
+    - tut_expand_f1015
+    - tuttes1
+    - tuttes2
+    - tut_drag_item_1010_to_tool
+    - tut_select_bubble
+    - tut_explode_bubble
+    - tut_booster_plus
+    - tut_shop_get_daily_gift
+    - tut_unlock_level_pass
+    - screentut11_2
+    - tut_click_card_tool
+    values:
+    - "Tan\u0131\u015Ft\u0131\u011F\u0131m\u0131za memnun oldum! Ben Clara. Gelin,
+      g\xFCzel mutfa\u011F\u0131m\u0131za bir g\xF6z atal\u0131m!"
+    - "Bu da\u011F\u0131n\u0131k mutfa\u011F\u0131 d\xFCzenleyelim. <color=#09bc00>E\u015Fle\u015Fen</color>
+      \xF6\u011Feleri bir araya s\xFCr\xFCkleyerek <color=#09bc00>birle\u015Ftirin</color>!"
+    - "E\u015Fle\u015Ftirmeye devam edin! Bir sonraki seviye e\u015Fya nedir?"
+    - "Kutular\u0131n kilidini a\xE7\u0131n! \u0130\xE7indeki malzemeleri serbest
+      b\u0131rakmak i\xE7in paketlenmi\u015F \xFCr\xFCn\xFC birle\u015Ftirin."
+    - "Yeni bir jenerat\xF6r! Ondan <color=#09bc00>Kahve \xC7ekirde\u011Fi</color>
+      elde edebiliriz."
+    - "<color=#09bc00>\u0130lk sipari\u015Finiz i\xE7in malzemeleri almak \xFCzere
+      jenerat\xF6re dokunun</color>!"
+    - "M\xFCkemmel! Ama daha fazla Coffee Bean'e ihtiyac\u0131m\u0131z var, de\u011Fil
+      mi? Bir musluk daha l\xFCtfen!"
+    - "<color=#09bc00>\u0130lk sipari\u015Finizi tamamlamak i\xE7in bunlar\u0131
+      s\xFCr\xFCkleyip birle\u015Ftirin</color>!"
+    - "Muhte\u015Fem! M\xFC\u015Fteriye hizmet vermek ve alt\u0131n \xF6d\xFCllerinizi
+      toplamak i\xE7in sipari\u015Fe dokunun!"
+    - "Tebrikler! Sipari\u015Fleri tamamlamak i\xE7in e\u015Fle\u015Fen \xF6\u011Feleri
+      birle\u015Ftirmeye devam edin!"
+    - "Sipari\u015F haz\u0131r! M\xFC\u015Fteriye servis yapmak i\xE7in dokunun!"
+    - "Para haz\u0131r! Hadi mekan\u0131 temizleyip dekore edelim, muhte\u015Fem
+      g\xF6r\xFCnmesini sa\u011Flayal\u0131m!"
+    - "Temizlik zaman\u0131! Buradan ba\u015Flayal\u0131m!"
+    - "Harika! Bir jenerat\xF6r daha! Bunlar\u0131 birle\u015Ftirip daha \xFCst bir
+      modele ge\xE7elim!"
+    - "Yeni bir sipari\u015Fimiz var! Nas\u0131l yapabilece\u011Fimizi g\xF6rmek
+      i\xE7in dokunal\u0131m."
+    - "\u0130\u015Fte malzemeleri nas\u0131l temin edebilece\u011Finiz!"
+    - "Oh be! Bir s\xFCr\xFC sipari\u015Fi bitirdik. Hadi restorana geri d\xF6nelim!"
+    - "Bu muhte\u015Fem tabela kafemizi ger\xE7ekten g\xF6z al\u0131c\u0131 hale
+      getirecek!"
+    - "Harika i\u015F! <color=#09bc00>Seviye atlad\u0131k</color>! \xD6d\xFCllerinizi
+      g\xF6rmek i\xE7in buraya dokunun!"
+    - "<color=#09bc00>Dokunun</color> ve <color=#09bc00>\xF6d\xFCl\xFCn\xFCz\xFC</color>
+      talep edin!"
+    - "\u0130\u015Fte \xF6d\xFClleriniz! Onlar\u0131 panoya yerle\u015Ftirmek ve
+      yepyeni bir jenerat\xF6rde birle\u015Ftirmek i\xE7in dokunun!"
+    - "Bak\u0131n, bir jenerat\xF6r daha! <color=#09bc00>Meyve</color> ve <color=#09bc00>\u015Eeker
+      ve \u015Eekerleme</color> \xFCretiyor."
+    - "M\xFC\u015Fterimize taze su sunmak i\xE7in i\xE7ecek jenerat\xF6r\xFCne dokunun!"
+    - "Vay can\u0131na! <color=#09bc00>Serve Mania</color> geldi. \xD6zel \xF6d\xFCller
+      i\xE7in m\xFC\u015Fterilerimize hizmet edelim!"
+    - "Enerjiniz bitti! Daha fazla enerji almak i\xE7in buraya dokunun."
+    - "Bir m\xFC\u015Fteri az \xF6nce meyve suyu sipari\u015Fi verdi! Nas\u0131l
+      yap\u0131ld\u0131\u011F\u0131n\u0131 g\xF6rmek i\xE7in buraya dokunun."
+    - "Bir m\xFC\u015Fteri az \xF6nce re\xE7el sipari\u015Fi verdi! Nas\u0131l yap\u0131ld\u0131\u011F\u0131n\u0131
+      g\xF6rmek i\xE7in buraya t\u0131klay\u0131n."
+    - "Nas\u0131l yap\u0131ld\u0131\u011F\u0131n\u0131 g\xF6rmek i\xE7in buraya dokunun."
+    - "Ekipman\u0131n i\xE7indeki t\xFCm \xF6\u011Feleri burada g\xF6rebilirsiniz.
+      Etkinle\u015Ftirmek i\xE7in 'Ba\u015Flat' d\xFC\u011Fmesine bas\u0131n!"
+    - "Pi\u015Firme s\xFCresini k\u0131saltmak i\xE7in <color=#09bc00>Pi\u015Firme
+      H\u0131zland\u0131r\u0131c\u0131</color> kullanabilirsiniz. Bu sefer \xFCcretsiz!"
+    - "Yaban mersini re\xE7eli haz\u0131r. Almak i\xE7in \u015Eef Tezgah\u0131na
+      dokunun."
+    - "Jenerat\xF6r <color=#09bc00>\u015Farj oluyor</color>. Merak etmeyin, beklemeyi
+      <color=#09bc00>atlamak</color> i\xE7in buraya dokunabilirsiniz!"
+    - "Bir cam \u015Fi\u015Fe almak i\xE7in s\xFCt \u015Fi\u015Fesine dokunun!"
+    - "Kakao \xE7ekirdeklerine dokunarak <color=#09bc00>Kakao Tozu</color> elde edin!"
+    - "Ekipmanlar\u0131n nas\u0131l kullan\u0131laca\u011F\u0131n\u0131 g\xF6rmek
+      i\xE7in buraya dokunun!"
+    - "Yaban mersini re\xE7eli yapmak i\xE7in yaban mersinini \u015Fef tezgah\u0131na
+      koyun!"
+    - "Aa, bak\u0131n! Balonun i\xE7inde bir malzeme hapsolmu\u015F."
+    - "Bunlar <color=#09bc00>s\u0131n\u0131rl\u0131 s\xFCreli</color>! Kaybolmadan
+      \xF6nce onlar\u0131 almak i\xE7in <color=#09bc00>elmas kullan\u0131n</color>.
+      Bu sefer \xFCcretsiz!"
+    - "Bu g\xFC\xE7lendiriciyi jenerat\xF6re s\xFCr\xFCkleyin ve \xFCzerine musluklar
+      ekleyin."
+    - "G\xFCnl\xFCk f\u0131rsatlar ve \xFCcretsiz hediyeniz i\xE7in ma\u011Fazay\u0131
+      her g\xFCn kontrol edin!"
+    - "Daha da fazla \xF6d\xFCl i\xE7in Seviye Ge\xE7i\u015Fini a\xE7\u0131n!"
+    - "\xD6d\xFCllerinizi almak i\xE7in hediye kutular\u0131na dokunun!"
+    - "\u015Eef tezgah\u0131n\u0131n bir b\xF6l\xFCm\xFCn\xFC talep etmek i\xE7in
+      buraya dokunun."

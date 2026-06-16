@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: notification
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - noti_energy_title
+    - noti_energy_content
+    - noti_new_day_title
+    - noti_new_day_content
+    - noti_lunch_title
+    - noti_lunch_content
+    - noti_dinner_title
+    - noti_dinner_content
+    - noti_recall3_title
+    - noti_recall3_content
+    - noti_recall7_title
+    - noti_recall7_content
+    - noti_starter_pack_title
+    - noti_starter_pack_content
+    - noti_special_pack_title
+    - noti_special_pack_content
+    - noti_piggy_bank_title
+    - noti_piggy_bank_content
+    - noti_tool_done_title
+    - noti_tool_done_content
+    values:
+    - Energia total
+    - "Sua energia est\xE1 totalmente recuperada. Vamos ao trabalho!"
+    - Um novo dia chegou.
+    - Um novo dia chegou. Hora de abrir o restaurante!
+    - "Nosso cliente est\xE1 aguardando."
+    - "Os clientes est\xE3o com muita fome e aguardando o almo\xE7o. Vamos come\xE7ar!"
+    - O que devemos fazer esta noite?
+    - "Vamos come\xE7ar o turno da noite e servir esses est\xF4magos famintos!"
+    - "O cliente ainda est\xE1 aguardando voc\xEA."
+    - "Vamos voltar ao restaurante! Os clientes precisam de voc\xEA, e n\xF3s tamb\xE9m!"
+    - Por favor, volte!
+    - "O restaurante n\xE3o pode funcionar sem voc\xEA. Por favor, volte."
+    - "A oferta est\xE1 prestes a expirar."
+    - Aproveite estas ofertas rapidamente antes que expirem em 15 minutos!
+    - "A oportunidade est\xE1 escapando por entre os dedos."
+    - "N\xE3o perca estas ofertas incr\xEDveis. \xDAltima chance, restam apenas 15
+      minutos!"
+    - "Piggy est\xE1 prestes a desaparecer."
+    - "As gemas do cofrinho est\xE3o prestes a expirar. Garanta as suas enquanto
+      ainda est\xE3o dispon\xEDveis a um \xF3timo pre\xE7o!"
+    - "O prato est\xE1 pronto."
+    - "O prato est\xE1 pronto para servir. Confira!"

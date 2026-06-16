@@ -1,0 +1,38 @@
+39-40.png
+size:556,540
+filter:Linear,Linear
+pma:true
+Layer 147
+bounds:335,223,314,188
+offsets:1,63,316,253
+rotate:90
+Layer 148
+bounds:335,223,314,188
+offsets:1,63,316,253
+rotate:90
+Layer 74 copy
+bounds:465,2,87,97
+offsets:1,1,89,99
+chair_yellow_1
+bounds:2,10,238,276
+offsets:1,2,243,279
+chair_yellow_3
+bounds:2,10,238,276
+offsets:1,2,243,279
+chair_yellow_2
+bounds:242,11,210,221
+offsets:1,1,293,223
+rotate:90
+chair_yellow_4
+bounds:242,11,210,221
+offsets:1,1,293,223
+rotate:90
+menu_standee copy 7
+bounds:465,101,76,120
+offsets:1,1,79,122
+table_white copy
+bounds:2,288,331,249
+offsets:1,2,333,252
+table_white copy2
+bounds:2,288,331,249
+offsets:1,2,333,252

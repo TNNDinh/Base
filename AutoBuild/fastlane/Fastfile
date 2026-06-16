@@ -1,0 +1,202 @@
+default_platform(:android)
+
+# ==============================================================================
+# Global Configuration Variables
+# ==============================================================================
+
+BACKUP_PATH = "C:\\BackupLibs\\M1\\Library"
+BUILD_AAB = "true"
+BUILD_PATH = "AutoBuild/Build/"
+PLAY_STORE_TRACK = "internal"
+
+SKIP_UPLOAD_METADATA = true
+SKIP_UPLOAD_IMAGES = true
+SKIP_UPLOAD_SCREENSHOTS = true
+SKIP_UPLOAD_CHANGELOGS = true
+
+# ==============================================================================
+# Helper Methods (replicate logic from .cmd scripts entirely in Ruby)
+# ==============================================================================
+
+def project_root
+  File.expand_path("../..", __dir__)  # project root
+end
+
+def workspace_library
+  File.join(project_root, "Library")
+end
+
+# Read bundleName (Android package name) from ProjectSettings.asset
+def read_bundle_name
+  settings_file = File.join(project_root, "ProjectSettings", "ProjectSettings.asset")
+  UI.user_error!("ProjectSettings.asset not found at #{settings_file}") unless File.exist?(settings_file)
+
+  found = false
+  bundle_name = nil
+  File.readlines(settings_file).each do |line|
+    if line =~ /^\s+Android:\s+(\S+)/i && !found
+      bundle_name = $1
+      found = true
+    end
+  end
+
+  UI.user_error!("Could not read Android bundle name from ProjectSettings.asset") unless bundle_name
+  UI.message("Bundle name: #{bundle_name}")
+  bundle_name
+end
+
+# Read Unity editor version from ProjectVersion.txt
+def read_unity_version
+  version_file = File.join(project_root, "ProjectSettings", "ProjectVersion.txt")
+  UI.user_error!("ProjectVersion.txt not found at #{version_file}") unless File.exist?(version_file)
+
+  unity_version = nil
+  File.readlines(version_file).each do |line|
+    if line =~ /m_EditorVersion:\s+(\S+)/
+      unity_version = $1
+      break
+    end
+  end
+
+  UI.user_error!("Could not read Unity version from ProjectVersion.txt") unless unity_version
+  UI.message("Unity version: #{unity_version}")
+  unity_version
+end
+
+# Find Unity.exe path from Windows Registry
+def find_unity_path(unity_version)
+  unity_path = nil
+
+  # Try HKLM first (used by AutoBuild-build.cmd / 0.AndroidBuildAndUpload.cmd)
+  ["HKLM", "HKCU"].each do |hive|
+    reg_key = "#{hive}\\SOFTWARE\\Unity Technologies\\Installer\\Unity #{unity_version}"
+    begin
+      result = `reg query "#{reg_key}" /v "Location x64" 2>nul`
+      if result =~ /Location x64\s+REG_SZ\s+(.+)/
+        candidate = File.join($1.strip, "Editor", "Unity.exe")
+        if File.exist?(candidate)
+          unity_path = candidate
+          break
+        end
+      end
+    rescue => e
+      UI.message("Registry lookup failed for #{hive}: #{e.message}")
+    end
+  end
+ 
+  UI.user_error!("Unity installation path not found in registry for version #{unity_version}") unless unity_path
+  UI.message("Unity path: #{unity_path}")
+  unity_path
+end
+
+platform :android do
+
+  # ============================================================================
+  # Lane: restore_library
+  # Replaces: RestoreLibrary.cmd
+  # ============================================================================
+  desc "Restore Unity Library from backup (replaces RestoreLibrary.cmd)"
+  lane :restore_library do
+    if Dir.exist?(BACKUP_PATH)
+      if Dir.exist?(workspace_library)
+        UI.message("Removing existing Library folder...")
+        FileUtils.rm_rf(workspace_library)
+      end
+      UI.message("Restoring Library from backup...")
+      FileUtils.mv(BACKUP_PATH, workspace_library)
+      UI.success("Restored Library from backup.")
+    else
+      UI.important("No Library backup found at #{BACKUP_PATH}. Starting fresh build.")
+    end
+  end
+
+  # ============================================================================
+  # Lane: build_unity
+  # Replaces: AutoBuild-build.cmd
+  # ============================================================================
+  desc "Build Unity Android AAB (replaces AutoBuild-build.cmd)"
+  lane :build_unity do |options|
+    version = options[:version] || ENV["ANDROID_VERSION"] || UI.user_error!("Missing version")
+    version_code = options[:version_code] || ENV["ANDROID_VERSION_CODE"] || UI.user_error!("Missing version_code")
+
+    unity_version = read_unity_version
+    unity_path = find_unity_path(unity_version)
+
+    build_file_name = version
+
+    # Delete old AAB if exists
+    old_aab = File.join(project_root, BUILD_PATH, "#{build_file_name}.aab")
+    File.delete(old_aab) if File.exist?(old_aab)
+
+    # Step 1: Switch to Android platform
+    UI.header("Step 1: Switching to Android platform...")
+    switch_cmd = "\"#{unity_path}\" -quit -batchmode -nographics -projectpath \"#{project_root}\" -buildTarget android -logfile -"
+    Actions.sh(switch_cmd)
+
+    # Step 2: Build
+    UI.header("Step 2: Building AAB...")
+    build_cmd = [
+      "\"#{unity_path}\"",
+      "-quit -batchmode -nographics",
+      "-projectpath \"#{project_root}\"",
+      "-buildTarget android",
+      "-executeMethod AutoBuild.PerformBuild",
+      "-buildType #{BUILD_AAB}",
+      "-buildFileName \"#{build_file_name}\"",
+      "-buildPath \"#{BUILD_PATH}\"",
+      "-buildVersion #{version}",
+      "-bundleVersionCode #{version_code}",
+      "-logfile -"
+    ].join(" ")
+    Actions.sh(build_cmd)
+
+    UI.success("Build completed: #{BUILD_PATH}#{build_file_name}.aab")
+  end
+
+  # ============================================================================
+  # Lane: backup_library
+  # Replaces: BackupLibrary.cmd
+  # ============================================================================
+  desc "Backup Unity Library after successful build (replaces BackupLibrary.cmd)"
+  lane :backup_library do
+    if Dir.exist?(workspace_library)
+      if Dir.exist?(BACKUP_PATH)
+        UI.message("Removing old backup...")
+        FileUtils.rm_rf(BACKUP_PATH)
+      end
+      # Ensure parent directory exists
+      FileUtils.mkdir_p(File.dirname(BACKUP_PATH))
+      UI.message("Backing up Library...")
+      FileUtils.mv(workspace_library, BACKUP_PATH)
+      UI.success("Backed up Library to #{BACKUP_PATH}.")
+    else
+      UI.important("No Library folder to backup.")
+    end
+  end
+
+  # ============================================================================
+  # Lane: upload_google_play
+  # Replaces: AutoBuild-upload.cmd
+  # ============================================================================
+  desc "Upload AAB to Google Play Internal (replaces AutoBuild-upload.cmd)"
+  lane :upload_google_play do |options|
+    version = options[:version] || ENV["ANDROID_VERSION"] || UI.user_error!("Missing version")
+
+    # Use project_root to ensure an absolute path to the build folder
+    aab_path = File.join(project_root, BUILD_PATH, "#{version}.aab")
+    UI.user_error!("AAB file not found: #{aab_path}") unless File.exist?(aab_path)
+
+    upload_to_play_store(
+      aab: aab_path,
+      track: PLAY_STORE_TRACK,
+      skip_upload_metadata: SKIP_UPLOAD_METADATA,
+      skip_upload_images: SKIP_UPLOAD_IMAGES,
+      skip_upload_screenshots: SKIP_UPLOAD_SCREENSHOTS,
+      skip_upload_changelogs: SKIP_UPLOAD_CHANGELOGS
+    )
+
+    UI.success("Uploaded #{version}.aab to Google Play Internal track.")
+  end
+
+
+end

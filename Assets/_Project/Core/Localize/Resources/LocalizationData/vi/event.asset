@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: event
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - start
+    - new_round_speed_feast
+    - speed_feast_race_title
+    - speed_feast_desc
+    - speed_feast_desc_2
+    - order
+    - speed_feast_softtut_title
+    - sort_tut_speed_feast_des_1
+    - sort_tut_speed_feast_des_2
+    - sort_tut_speed_feast_des_3
+    values:
+    - "B\u1EAFt \u0111\u1EA7u !"
+    - "V\xF2ng ch\u01A1i m\u1EDBi \u0111\xE3 s\u1EB5n s\xE0ng!"
+    - "\u0110\u1EA1i Ti\u1EC7c T\u1ED1c \u0110\u1ED9"
+    - "Th\u1EED th\xE1ch ph\u1EE5c v\u1EE5 nhanh! \u0110\u1EA1t m\u1ED1c \u0111\u01A1n
+      h\xE0ng \u0111\u1EC3 nh\u1EADn th\u01B0\u1EDFng l\u1EDBn!"
+    - "H\xE3y ho\xE0n th\xE0nh {0} \u0111\u01A1n h\xE0ng tr\u01B0\u1EDBc m\u1ECDi
+      ng\u01B0\u1EDDi \u0111\u1EC3 nh\u1EADn ph\u1EA7n th\u01B0\u1EDFng h\u1EA5p
+      d\u1EABn!"
+    - "\u0110\u01A1n h\xE0ng"
+    - "C\xE1ch ch\u01A1i"
+    - "Ho\xE0n th\xE0nh c\xE1c \u0111\u01A1n h\xE0ng \u0111\u1EC3 t\xEDch l\u0169y
+      token."
+    - "Thu th\u1EADp \u0111\u1EE7 token nhanh nh\u1EA5t \u0111\u1EC3 d\u1EABn \u0111\u1EA7u
+      \u0111\u01B0\u1EDDng \u0111ua."
+    - "V\u1EC1 \u0111\xEDch trong Top 3 \u0111\u1EC3 nh\u1EADn ph\u1EA7n th\u01B0\u1EDFng
+      h\u1EA5p d\u1EABn!"

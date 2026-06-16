@@ -1,0 +1,10 @@
+34.png
+size:1900,660
+filter:Linear,Linear
+pma:true
+appear
+bounds:954,5,943,650
+offsets:1,1,945,652
+destroy
+bounds:2,2,950,653
+offsets:1,1,953,655

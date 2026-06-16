@@ -1,0 +1,7 @@
+15.png
+size:576,668
+filter:Linear,Linear
+pma:true
+glass_wall
+bounds:2,2,572,662
+offsets:12,1,598,664

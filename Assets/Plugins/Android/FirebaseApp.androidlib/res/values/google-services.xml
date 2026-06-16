@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id,@string/default_android_client_id,@string/default_web_client_id">
+  <string name="gcm_defaultSenderId" translatable="false">48645287999</string>
+  <string name="google_storage_bucket" translatable="false">m1-food-merge.firebasestorage.app</string>
+  <string name="project_id" translatable="false">m1-food-merge</string>
+  <string name="google_api_key" translatable="false">AIzaSyAcs0EZsuExHT21pxnm_CoRp3WSZ7Ody_c</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAcs0EZsuExHT21pxnm_CoRp3WSZ7Ody_c</string>
+  <string name="google_app_id" translatable="false">1:48645287999:android:159ee1b56eee3dc0d9888a</string>
+  <string name="default_android_client_id" translatable="false">48645287999-r2q025lcsa5trjt3ersvfbub1a7h7std.apps.googleusercontent.com</string>
+  <string name="default_web_client_id" translatable="false">48645287999-5l1memoud80q2b2h3emnahcd3s5cugat.apps.googleusercontent.com</string>
+</resources>

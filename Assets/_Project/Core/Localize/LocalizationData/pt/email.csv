@@ -1,0 +1,71 @@
+key~value
+mail_title~Caixa de entrada
+mail_title_general~O Último Sobrevivente
+mail_system~Sistema
+mail_day_ago~{0} dia(s) atrás
+mail_expired~Expira em {0} dia(s)
+mail_cannot_delete~Não é possível excluir
+mail_cannot_claim~Não é possível reivindicar
+mail_delete~Excluir e-mail
+mail_delete_confirm~Deseja excluir?
+mail_empty~Vazio
+mail_banned_title~Conta banida
+mail_banned_content~O sistema detectou que seu comportamento é de hack/trapaça. Se você
+mail_welcome_title~Bem-vindo(a) ao Último Sobrevivente
+mail_welcome_content~Espero que você tenha momentos relaxantes com o jogo, vamos lá...!
+mail_wait_refresh~Aguarde {0}
+mail_wait_cannot_refresh~O e-mail está sendo carregado...!
+mail_updated~O e-mail foi atualizado.
+mail_title_temp_1~Teste grátis sem anúncios
+mail_title_temp_2~A aventura terminou!
+mail_title_temp_3~O sorteio começou!
+mail_title_temp_4~E-mail de compensação de manutenção!
+mail_title_temp_5~O novo herói já está disponível!!!
+mail_title_temp_6~O evento de viagens desta semana começou oficialmente!
+mail_title_temp_7~A nova temporada da Arena já começou!
+mail_title_temp_8~Código de presente para a nova versão do jogo!
+mail_title_temp_9~mail_title_temp_9
+mail_title_temp_10~mail_title_temp_10
+mail_content_temp_1~Herói,\nPor favor, experimente este pacote sem anúncios que oferecemos. Esperamos que você tenha uma ótima experiência com ele.
+mail_content_temp_2~Herói,\nEspero que esta mensagem o encontre bem. Gostaria de compartilhar a notícia de que nossa emocionante aventura chegou oficialmente ao fim!\n\nAtenciosamente.
+mail_content_temp_3~O sorteio está aberto! Participe para ter a chance de ganhar um novo herói!\n\nAtenciosamente.
+mail_content_temp_4~Herói,\nLamentamos qualquer inconveniente causado pela manutenção. Por favor, aceite esta recompensa como compensação.
+mail_content_temp_5~Um novo herói está chegando à cidade! Não perca a chance de experimentá-lo e vivenciar a emoção em primeira mão!\n\nAtenciosamente.
+mail_content_temp_6~Herói,\nEspero que esteja bem. Gostaria de informar que nosso evento de viagens chegou oficialmente ao fim!\n\nAtenciosamente.
+mail_content_temp_7~Herói,\nEspero que esteja bem. Gostaria de informar que nossa temporada na Arena chegou oficialmente ao fim!\n\nAtenciosamente.
+mail_content_temp_8~Nova atualização disponível! Enviamos um código de presente para você. Divirta-se jogando: <color=yellow>{0}</color>
+mail_content_temp_9~mail_content_temp_9
+mail_content_temp_10~mail_content_temp_10
+mail_travel_ranking_reward_title~Recompensa por classificação de viagens
+mail_travel_ranking_reward_content_1~Parabéns! Esta é a sua recompensa final por ter alcançado o <color=#ffdf46>TOP 1</color> do ranking de viagens. Agradecemos a sua participação no nosso evento; esperamos que tenha gostado da experiência.
+mail_travel_ranking_reward_content_2~Parabéns! Esta é a sua recompensa final por ter alcançado o <color=#ffdf46>TOP 2</color> no ranking de viagens. Agradecemos a sua participação no nosso evento; esperamos que tenha gostado da experiência.
+mail_travel_ranking_reward_content_3~Parabéns! Esta é a sua recompensa final por ter alcançado o <color=#ffdf46>TOP 3</color> do ranking de viagens. Agradecemos a sua participação no nosso evento; esperamos que tenha gostado da experiência.
+mail_travel_ranking_reward_content_4~Parabéns! Esta é a sua recompensa final por ter alcançado o <color=#ffdf46>TOP 4</color> do ranking de viagens. Agradecemos a sua participação no nosso evento; esperamos que tenha gostado da experiência.
+mail_travel_ranking_reward_content_5~Parabéns! Esta é a sua recompensa final por ter alcançado o <color=#ffdf46>TOP 5</color> do ranking de viagens. Agradecemos a sua participação no nosso evento; esperamos que tenha gostado da experiência.
+mail_travel_ranking_reward_content_6~Parabéns! Esta é a sua recompensa final por ter alcançado o <color=#ffdf46>TOP 6</color> do ranking de viagens. Agradecemos a sua participação no nosso evento; esperamos que tenha gostado da experiência.
+mail_travel_ranking_reward_content_7~Parabéns! Esta é a sua recompensa final por ter alcançado o <color=#ffdf46>TOP 7</color> do ranking de viagens. Agradecemos a sua participação no nosso evento; esperamos que tenha gostado da experiência.
+mail_travel_ranking_reward_content_8~Parabéns! Esta é a sua recompensa final por ter alcançado o <color=#ffdf46>TOP 8</color> do ranking de viagens. Agradecemos a sua participação no nosso evento; esperamos que tenha gostado da experiência.
+mail_travel_ranking_reward_content_9~Parabéns! Esta é a sua recompensa final por ter alcançado o <color=#ffdf46>TOP 9</color> do ranking de viagens. Agradecemos a sua participação no nosso evento; esperamos que tenha gostado da experiência.
+mail_travel_ranking_reward_content_10~Parabéns! Esta é a sua recompensa final por ter alcançado o <color=#ffdf46>TOP 10</color> do ranking de viagens. Agradecemos a sua participação no nosso evento; esperamos que tenha gostado da experiência.
+mail_travel_ranking_reward_content_11~Parabéns! Esta é a sua recompensa final por ter alcançado o <color=#ffdf46>TOP 11</color> do ranking de viagens. Agradecemos a sua participação no nosso evento; esperamos que tenha gostado da experiência.
+mail_travel_ranking_reward_content_21~Parabéns! Esta é a sua recompensa final por ter alcançado o <color=#ffdf46>TOP 21</color> do ranking de viagens. Agradecemos a sua participação no nosso evento; esperamos que tenha gostado da experiência.
+title_mail_open_arena~A nova temporada da Arena começou oficialmente!
+title_mail_close_arena~A Arena encerrará suas atividades em breve.
+title_mail_open_dungeon~A nova temporada de Dungeon começou oficialmente!
+title_mail_close_dungeon~A temporada de Dungeon está quase no fim, não deixe de participar!
+title_mail_open_travel~O novo evento de viagens já está disponível!
+title_mail_close_travel~A viagem está chegando ao fim em breve!
+title_mail_open_adventure~A nova Temporada de Aventuras começou oficialmente!
+title_mail_close_adventure~A aventura desta temporada está chegando ao fim em breve!
+title_mail_open_luckydraw~O novo sorteio começou!
+title_mail_close_luckydraw~A contagem regressiva para o sorteio está quase no fim!
+content_mail_open_arena~Olá Herói,\nA nova temporada da Arena começou, não deixe de participar para aumentar seu nível de forja.\n\nAtenciosamente.
+content_mail_close_arena~Olá Herói,\nEspero que esteja bem! Gostaria de lembrá-lo de que a temporada atual da Arena está terminando em breve. Não perca a chance de resgatar todas as recompensas.\n\nAtenciosamente.
+content_mail_open_dungeon~Olá Herói,\nBom dia, nosso querido herói. Gostaríamos de informar que a temporada atual da Masmorra já está aberta. Junte-se à luta e colete toneladas de recursos!\n\nAtenciosamente.
+content_mail_close_dungeon~Olá Herói,\nEspero que esteja bem! Gostaria de informar que a temporada atual de Masmorras está chegando ao fim. Não se esqueça de resgatar suas recompensas antes do término da temporada.\n\nAtenciosamente.
+content_mail_open_travel~Olá, Herói!\nBom dia, nosso querido herói! Queríamos avisar que a nova temporada de viagens já está aberta. Junte-se à aventura e tenha a chance de receber muitas recompensas. Desejamos-lhe muita sorte!\n\nAtenciosamente.
+content_mail_close_travel~Olá Herói,\nGostaríamos de avisar que o evento de viagens está terminando em breve. Não perca a chance de chegar ao topo!\n\nAtenciosamente.
+content_mail_open_adventure~Olá Herói,\nDesejamos um ótimo dia, nosso querido herói! A nova Aventura já está disponível. Participe da jornada e resgate novos heróis. Desejamos-lhe muita sorte!\nAtenciosamente.
+content_mail_close_adventure~Olá Herói,\nGostaríamos de informar que a aventura desta temporada está chegando ao fim. Não perca a chance de resgatar e ter um novo herói!\n\nAtenciosamente.
+content_mail_open_luckydraw~Olá Herói,\nBom dia! O novo Sorteio da Sorte está aqui. Participe agora para ter a chance de desbloquear novos heróis, caso não tenha conseguido resgatá-los na aventura. Boa sorte!\n\nAtenciosamente.
+content_mail_close_luckydraw~Olá Herói,\nGostaríamos de informar que o Sorteio da Sorte está terminando em breve. Não perca a chance de conseguir um novo herói. Desejamos muita sorte!\n\nAtenciosamente,

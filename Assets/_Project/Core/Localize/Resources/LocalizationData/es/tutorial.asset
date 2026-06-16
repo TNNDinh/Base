@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - tut_1
+    - tut_2
+    - tut_3
+    - tut_4
+    - tut_5
+    - tut_6
+    - tut_7
+    - tut_8
+    - tut_9
+    - tut_10
+    - tut_11
+    - tut_13
+    - tut_14
+    - tut_17
+    - tut_19
+    - tut_20
+    - tut_30
+    - tut_31
+    - tut_33
+    - tut_34
+    - tut_37
+    - tut_38
+    - tut_39
+    - tut_42
+    - tut_69
+    - tut_76
+    - tut_77
+    - tut_79
+    - tut_83
+    - tut_85
+    - tut_86
+    - tut_87
+    - tut_expand_f1015
+    - tuttes1
+    - tuttes2
+    - tut_drag_item_1010_to_tool
+    - tut_select_bubble
+    - tut_explode_bubble
+    - tut_booster_plus
+    - tut_shop_get_daily_gift
+    - tut_unlock_level_pass
+    - screentut11_2
+    - tut_click_card_tool
+    values:
+    - "\xA1Encantada de conocerte! Soy Clara. \xA1Vamos a ver nuestra preciosa cocina!"
+    - Vamos a ordenar esta cocina desordenada. <color=#09bc00>Arrastra los elementos
+      que coincidan</color> para <color=#09bc00>fusionarlos</color>!
+    - "\xA1Sigue emparejando! \xBFCu\xE1l es el siguiente nivel de elementos?"
+    - "<color=#09bc00>\xA1Desbloquea las cajas!</color> Combina el <color=#09bc00>art\xEDculo
+      empaquetado</color> para liberar los ingredientes que hay dentro."
+    - "\xA1Un nuevo generador! Podemos obtener <color=#09bc00>Grano de caf\xE9</color>
+      de \xE9l."
+    - "<color=#09bc00>\xA1Toca</color> el generador para obtener los ingredientes
+      para tu primer pedido!"
+    - "\xA1Perfecto! Pero necesitamos m\xE1s Coffee Bean, \xBFverdad? \xA1Otro grifo,
+      por favor!"
+    - "<color=#09bc00>\xA1Arrastra y combina</color> para finalizar tu primer pedido!"
+    - "\xA1Incre\xEDble! <color=#09bc00>Toca el pedido</color> para atender al cliente
+      y obtener tu <color=#09bc00>oro</color>!"
+    - "\xA1Bien hecho! \xA1Sigue combinando los art\xEDculos que coincidan para completar
+      esos pedidos!"
+    - "\xA1El pedido est\xE1 listo! \xA1Toca para atender al cliente!"
+    - "\xA1El dinero est\xE1 listo! \xA1Limpiemos y decoremos el lugar para que luzca
+      incre\xEDble!"
+    - "\xA1Es hora de limpiar! \xA1Empecemos por este lugar!"
+    - "\xA1Genial! \xA1Otro generador! \xA1Vamos a fusionarlos para mejorarlo!"
+    - "\xA1Tenemos un nuevo pedido! Toca para ver c\xF3mo podemos hacerlo."
+    - "\xA1Aqu\xED te explicamos c\xF3mo conseguir los ingredientes!"
+    - "\xA1Uf! Hemos terminado con muchos pedidos. \xA1Volvamos al restaurante!"
+    - "\xA1Este impresionante letrero har\xE1 que nuestra cafeter\xEDa destaque de
+      verdad!"
+    - "\xA1Buen trabajo! \xA1Hemos <color=#09bc00>subido de nivel</color>! \xA1Toca
+      aqu\xED para ver tus recompensas!"
+    - <color=#09bc00>Toca</color> y <color=#09bc00>reclama</color> tu recompensa!
+    - "\xA1Aqu\xED est\xE1n tus recompensas! \xA1Toca para colocarlas en el tablero
+      y combinarlas en un generador completamente nuevo!"
+    - "\xA1Mira, otro generador! Hace <color=#09bc00>Fruta</color> y <color=#09bc00>Az\xFAcar
+      y caramelos</color>."
+    - "\xA1Pulsa el generador de bebidas para servirle agua fresca a nuestro cliente!"
+    - "\xA1Guau! <color=#09bc00>Serve Mania</color> ha llegado. \xA1Atendamos a nuestros
+      clientes y obtengamos recompensas especiales!"
+    - "\xA1Te has quedado sin energ\xEDa! Pulsa aqu\xED para obtener m\xE1s."
+    - "\xA1Un cliente acaba de pedir un zumo! Haz clic aqu\xED para ver c\xF3mo prepararlo."
+    - "\xA1Un cliente acaba de pedir mermelada! Haz clic aqu\xED para ver c\xF3mo
+      prepararla."
+    - "Haz clic aqu\xED para ver c\xF3mo hacerlo."
+    - "Aqu\xED puedes ver todos los elementos que contiene el equipo. \xA1Pulsa 'Iniciar'
+      para activarlo!"
+    - "Usar un <color=#09bc00>Cooking Boost</color> puede acortar el tiempo de cocci\xF3n.
+      \xA1Esta vez es gratis!"
+    - "La mermelada de ar\xE1ndanos est\xE1 lista. Toca el mostrador del chef para
+      recogerla."
+    - "El generador se est\xE1 <color=#09bc00>recargando</color>. \xA1No te preocupes,
+      puedes tocar aqu\xED para <color=#09bc00>saltarte la espera</color>!"
+    - "\xA1Toca la botella de leche para recibir una botella de vidrio!"
+    - "\xA1Toca los granos de cacao para obtener <color=#09bc00>Cacao en polvo</color>!"
+    - "\xA1Pulsa aqu\xED para ver c\xF3mo usar el equipo!"
+    - "\xA1Coloca los ar\xE1ndanos en la encimera del chef para hacer mermelada de
+      ar\xE1ndanos!"
+    - "\xA1Oh, mira! Hay un ingrediente atrapado dentro de la burbuja."
+    - "\xA1Son por tiempo limitado! Usa diamantes para reclamarlos antes de que desaparezcan.
+      \xA1Esta vez es gratis!"
+    - "Arrastra este potenciador al generador y a\xF1\xE1dele conexiones."
+    - "\xA1Visita la tienda todos los d\xEDas para descubrir las ofertas diarias
+      y conseguir tu regalo gratis!"
+    - "\xA1Desbloquea el Pase de Nivel para obtener a\xFAn m\xE1s recompensas!"
+    - "\xA1Toca las cajas de regalo para reclamar tus recompensas!"
+    - "Haz clic aqu\xED para reclamar una parte del mostrador del chef."

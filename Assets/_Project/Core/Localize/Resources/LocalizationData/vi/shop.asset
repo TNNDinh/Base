@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: shop
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - battle_pass_package
+    - chain_package
+    - golden_cup
+    - lucky_spin
+    - daily_free_rewards
+    - piggy_bank_package
+    - bundle
+    - coin
+    - remove_ads_purchased
+    - daily_deals
+    - daily_deals_2
+    - shop
+    - gem
+    - store
+    - get_more_enegry
+    - nice_boost
+    - supply_chests
+    - silver_weekly_pass
+    - golden_weekly_pass
+    - video_bonus
+    - weekly_pass
+    - weekly_pass_des_0
+    - weekly_pass_des_1
+    - weekly_pass_des_2
+    - weekly_pass_des_3
+    - weekly_pass_des_4
+    - level_pass
+    - level_pass_desc
+    - daily_rewards
+    - instant_rewards
+    - first_purchase
+    - standard_diamond
+    - luxurious
+    - last_chance
+    - des_piggy_bank_confirm
+    - soft_tut_piggy_bank_1
+    - soft_tut_piggy_bank_2
+    - soft_tut_piggy_bank_3
+    - energy_pack
+    - enjoy_the_benefits
+    - energy_trilogy
+    - energy_trilogy_des
+    - best_value
+    - buying_opportunity
+    - happiness_express_desc
+    - happiness_express_title
+    - openning_pack_title
+    - big_flash_sale
+    - diamond_discount_offer
+    - touch_to_scratch
+    - sold_out
+    - percent_discount
+    - energy_pack_desc
+    - value
+    values:
+    - 
+    - "Video Th\u01B0\u1EDFng"
+    - 
+    - 
+    - 
+    - "Heo \u0110\u1EA5t "
+    - 
+    - 
+    - 
+    - "\u01AFu \u0111\xE3i h\xF4m nay"
+    - "Si\xEAu \u01B0u \u0111\xE3i"
+    - "C\u1EEDa h\xE0ng"
+    - "Kim C\u01B0\u01A1ng"
+    - "C\u1EEDa h\xE0ng"
+    - 
+    - "T\u0103ng t\u1ED1c tuy\u1EC7t v\u1EDDi"
+    - "R\u01B0\u01A1ng cung c\u1EA5p"
+    - "Th\u1EBB h\xE0ng tu\u1EA7n b\u1EA1c"
+    - "Th\u1EBB h\xE0ng tu\u1EA7n v\xE0ng"
+    - "Nh\u1EADn t\u1EA5t c\u1EA3 m\xE0 kh\xF4ng c\u1EA7n xem qu\u1EA3ng c\xE1o!"
+    - "Th\u1EBB tu\u1EA7n"
+    - "1. T\u0103ng m\u1EE9c n\u0103ng l\u01B0\u1EE3ng t\u1ED1i \u0111a (T\u1ED0I
+      \u0110A n\u0103ng l\u01B0\u1EE3ng)."
+    - "2. T\u0103ng t\u1ED1c \u0111\u1ED9 h\u1ED3i ph\u1EE5c n\u0103ng l\u01B0\u1EE3ng."
+    - "3. Nh\u1EADn kim c\u01B0\u01A1ng mi\u1EC5n ph\xED m\u1ED7i ng\xE0y khi Th\u1EBB
+      Tu\u1EA7n c\xF2n hi\u1EC7u l\u1EF1c."
+    - "4. Nh\u1EADn ngay kim c\u01B0\u01A1ng sau khi mua Th\u1EBB Tu\u1EA7n."
+    - "5. Th\u1EBB Tu\u1EA7n B\u1EA1c v\xE0 Th\u1EBB Tu\u1EA7n V\xE0ng c\xF3 th\u1EC3
+      mua \u0111\u1ED3ng th\u1EDDi."
+    - "Th\u1EBB c\u1EA5p \u0111\u1ED9 "
+    - "M\u1EDF kh\xF3a \u0111\u1EC3 nh\u1EADn th\xEAm ph\u1EA7n th\u01B0\u1EDFng!"
+    - "Ph\u1EA7n th\u01B0\u1EDFng h\xE0ng ng\xE0y"
+    - "Ph\u1EA7n th\u01B0\u1EDFng t\u1EE9c th\xEC"
+    - "\u01AFu \u0111\xE3i l\u1EA7n mua \u0111\u1EA7u ti\xEAn"
+    - "\u01AFu \u0111\xE3i kim c\u01B0\u01A1ng"
+    - "\u01AFu \u0110\xE3i Cao C\u1EA5p"
+    - "C\u01A1 h\u1ED9i cu\u1ED1i c\xF9ng"
+    - "B\u1EA1n c\xF3 ch\u1EAFc ch\u1EAFn mu\u1ED1n t\u1EEB b\u1ECF \u01B0u \u0111\xE3i
+      n\xE0y kh\xF4ng? \u0110\xE2y l\xE0 c\u01A1 h\u1ED9i cu\u1ED1i c\xF9ng c\u1EE7a
+      b\u1EA1n!"
+    - "D\xF9ng n\u0103ng l\u01B0\u1EE3ng \u0111\u1EC3 thu th\u1EADp kim c\u01B0\u01A1ng."
+    - "T\xEDch l\u0169y \xEDt nh\u1EA5t {0} kim c\u01B0\u01A1ng \u0111\u1EC3 m\u1EDF
+      heo \u0111\u1EA5t."
+    - "Ti\u1EBFp t\u1EE5c thu th\u1EADp kim c\u01B0\u01A1ng \u0111\u1EC3 nh\u1EADn
+      \u01B0u \u0111\xE3i l\u1EDBn h\u01A1n!"
+    - "G\xF3i N\u0103ng L\u01B0\u1EE3ng"
+    - "T\u1EADn h\u01B0\u1EDFng l\u1EE3i \xEDch"
+    - "B\u1ED9 ba n\u0103ng l\u01B0\u1EE3ng"
+    - "Ch\u1ECDn m\u1ED9t g\xF3i n\u0103ng l\u01B0\u1EE3ng \u0111\u1EC3 t\u0103ng
+      c\u01B0\u1EDDng tr\u1EA3i nghi\u1EC7m ch\u01A1i c\u1EE7a b\u1EA1n!"
+    - "Gi\xE1 tr\u1ECB t\u1ED1t nh\u1EA5t"
+    - "C\u01A1 h\u1ED9i mua"
+    - "H\xE0ng giao nhanh v\u1EEBa \u0111\u1EBFn! C\xF9ng m\u1EDF ra n\xE0o."
+    - "Giao h\xE0ng nhanh h\u1EA1nh ph\xFAc"
+    - "G\xF3i Ch\xE0o M\u1EEBng"
+    - "Si\xEAu \u01AFu \u0110\xE3i"
+    - "\u01AFu \u0111\xE3i gi\u1EA3m gi\xE1 kim c\u01B0\u01A1ng"
+    - "Ch\u1EA1m \u0111\u1EC3 c\xE0o"
+    - "H\u1EBFt h\xE0ng"
+    - "{0}% H\u01A1n"
+    - "Nh\u1EADn th\xEAm N\u0103ng l\u01B0\u1EE3ng v\xE0 Kim c\u01B0\u01A1ng!"
+    - "{0}x Gi\xE1 tr\u1ECB"

@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a75ed3724395d840a84dca6ef2b996b, type: 3}
+  m_Name: PetalPlateParty
+  m_EditorClassIdentifier: Assembly-CSharp::PetalPlatePartyCollection
+  petalPlateParties:
+  - stageId: 0
+    iconBoxId: 0
+    boardSize:
+      width: 3
+      height: 3
+    objsFind:
+    - iconId: 0
+      lendth: 2
+    - iconId: 1
+      lendth: 3
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 1
+      customValue: []
+    mod: 2
+  - stageId: 1
+    iconBoxId: 1
+    boardSize:
+      width: 4
+      height: 4
+    objsFind:
+    - iconId: 0
+      lendth: 3
+    - iconId: 1
+      lendth: 4
+    rewards:
+    - resType: 1
+      resId: 1
+      resNumber: 1
+      customValue: []
+    mod: 1

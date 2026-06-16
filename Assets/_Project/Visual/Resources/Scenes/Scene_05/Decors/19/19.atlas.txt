@@ -1,0 +1,32 @@
+19.png
+size:520,248
+filter:Linear,Linear
+pma:true
+Layer 149
+bounds:422,118,96,125
+offsets:1,1,98,127
+Layer 39 copy
+bounds:422,118,96,125
+offsets:1,1,98,127
+Layer 39 copy 2
+bounds:422,118,96,125
+offsets:1,1,98,127
+lamp
+bounds:422,118,96,125
+offsets:1,1,98,127
+window copy 2
+bounds:2,2,241,418
+offsets:1,1,243,420
+rotate:90
+window copy
+bounds:2,2,241,418
+offsets:1,1,243,420
+rotate:90
+window copy 3
+bounds:2,2,241,418
+offsets:1,1,243,420
+rotate:90
+window copy 4
+bounds:2,2,241,418
+offsets:1,1,243,420
+rotate:90

@@ -1,0 +1,528 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: common
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - piggy_bank_des
+    - battle_pass_pack
+    - buy_booster
+    - remove_ads_bundle
+    - golden_bundle
+    - platinum_bundle
+    - diamond_bundle
+    - value
+    - remove_ads
+    - active
+    - unlock_feature
+    - spin_1x
+    - spin_10x
+    - add_one_spin_extra
+    - receive
+    - lucky_spin_minute
+    - battle_pass_bonus_exp
+    - online_reward_des
+    - claim_all
+    - rating_5_star
+    - rating_below_5_star
+    - rating_content_google
+    - rating_late
+    - lucky_spin_fill
+    - coming_soon
+    - bonus_silver_key
+    - bonus_silver_key_content
+    - home
+    - shop
+    - unlock_booster
+    - setting
+    - noads_content
+    - got_it
+    - require_reach_stage
+    - rating_thanks
+    - not_enough_resource
+    - tap_to_play
+    - chain_pack
+    - lucky_spin_x2
+    - claim
+    - level
+    - win_streak_bonus
+    - settings
+    - replay
+    - exit
+    - rate_us
+    - battle_royale_level_require
+    - levels
+    - players
+    - reward
+    - fail_pack
+    - continue_with
+    - avatar
+    - avatar_select
+    - frame
+    - decs_no_ads_1
+    - decs_no_ads_2
+    - decs_no_ads_3
+    - battle_pass_free
+    - vibrate
+    - sound
+    - music
+    - version
+    - bonus
+    - currency_11
+    - currency_1
+    - battle_pass_desc
+    - accept_button
+    - battle_pass_info
+    - unlock_new_feature
+    - unlock_new_features
+    - battle_royale_win_note
+    - chain_pack_desc
+    - no_ads
+    - new_feature
+    - warning_lost_streak
+    - warning_lost_streak_and_fail_event
+    - lost_streak
+    - you_win
+    - reward_share
+    - cancel_button
+    - piggy_bank
+    - bonus_reward
+    - claim_previous_first
+    - internet_please
+    - require_internet_title
+    - required_internet
+    - noti_energy_title
+    - noti_energy_content
+    - booster_pack_title
+    - energy_is_max
+    - heart_refill
+    - continue
+    - double_reward_desc
+    - get_plus_1
+    - refill
+    - dailyreward
+    - battle_pass
+    - watch_ads_claim_reward
+    - nothing_to_claim
+    - claim_now
+    - copy_to_clipboard
+    - activated
+    - purchased
+    - information
+    - quit_game_confirm
+    - total_reward
+    - remove_ads_pack
+    - purchase_fail
+    - rating_content_apple
+    - daily_reward_cooldown
+    - noti_daily_reward_title
+    - noti_daily_reward_content
+    - noti_next_day
+    - noti_next_day_content
+    - remove_ads_purchased
+    - cannot_spin
+    - piggy_bank_need_min_points
+    - booster_offer
+    - infinite_heart
+    - task
+    - renovation_task
+    - star_chest
+    - renovationtask
+    - done
+    - close
+    - locked
+    - check_its_infor
+    - inventory
+    - days
+    - daily_gift
+    - desc_daily_gift
+    - ok
+    - mystery_gift
+    - new_equipment
+    - new_generator
+    - confirm
+    - more_energy
+    - new_items
+    - lv
+    - rating
+    - and
+    - can_produce
+    - obtained_from
+    - no
+    - des_sell_rare_item
+    - do_not_have_empty_slot
+    - daily_deals
+    - language
+    - notification
+    - manage_account
+    - term_of_use
+    - privacy_policy
+    - support
+    - email
+    - change_name_success
+    - edit_name
+    - congratulations
+    - yes
+    - cancel
+    - how_to_make
+    - tap_to_continue
+    - order_mania
+    - order_mania_des
+    - contains
+    - view
+    - left
+    - store
+    - tap_to_claim
+    - merge_with_extra_fun
+    - purchase_succesful
+    - play
+    - get_more_currency
+    - refreshes_in
+    - free
+    - current_name
+    - enter_your_name
+    - should_be
+    - change
+    - daily_rewards
+    - sort_tut_tittle
+    - sort_tut_des_1
+    - sort_tut_des_2
+    - sort_tut_des_3
+    - video_bonuses
+    - level_pass
+    - activate
+    - unlock
+    - sort_tut_item_tool_tittle
+    - sort_tut_item_tool_des_1
+    - sort_tut_item_tool_des_2
+    - sort_tut_item_tool_des_3
+    - ads_not_ready
+    - not_enough
+    - not_enough_des
+    - enjoy_the_benefits
+    - remove
+    - renew
+    - how_to_play
+    - save_found
+    - save_found_des
+    - device_save
+    - online_save
+    - des_confirm_account
+    - des_confirm_data_server
+    - go
+    - video_bonuses_des
+    - get_all_without_ads
+    - best_offer
+    - backup_data_warning_title
+    - backup_data_warning
+    - login_restore_confirm
+    - title_confirm_sell_item
+    - confirm_remove_bubble
+    - renovation_completed_des
+    - start_now
+    - skip
+    - login_syncing_data
+    - login_sync_data_done
+    - login_sync_data_fail
+    - use_it_to_produce
+    - fortunecookie_1
+    - fortunecookie_2
+    - fortunecookie_3
+    - downloading
+    - have_chest_cooling_down
+    - new
+    - loading
+    - new_restaurants
+    - go_to_store
+    - need_to_upgrade
+    - name_cannot_empty
+    - energy_pack_desc
+    - tool_cook_cannot_add_self
+    - charging
+    - full_inventory
+    - id_copied
+    - level_up
+    - piggy_bank_des_2
+    - congratulations!
+    - des_expand_item
+    values:
+    - "Heo \u0111\xE3 \u0111\u1EA7y! Mua ngay \u0111\u1EC3 ti\u1EBFt ki\u1EC7m l\u1EDBn
+      khi nh\u1EADn kim c\u01B0\u01A1ng!"
+    - "Th\u1EBB Nhi\u1EC7m V\u1EE5"
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - "\u0110\xE1nh gi\xE1"
+    - "L\xFAc kh\xE1c"
+    - "B\u1EA1n c\xF3 th\xEDch tr\xF2 ch\u01A1i n\xE0y kh\xF4ng? H\xE3y \u0111\u1EC3
+      l\u1EA1i \u0111\xE1nh gi\xE1 cho ch\xFAng t\xF4i nh\xE9."
+    - 
+    - 
+    - 
+    - 
+    - 
+    - "M\xE0n ch\xEDnh"
+    - "C\u1EEDa h\xE0ng"
+    - 
+    - "C\xE0i \u0111\u1EB7t"
+    - 
+    - 
+    - 
+    - "C\u1EA3m \u01A1n \u0111\xE1nh gi\xE1 c\u1EE7a b\u1EA1n!"
+    - "Kh\xF4ng \u0111\u1EE7 t\xE0i nguy\xEAn"
+    - "Ch\u1EA1m \u0111\u1EC3 ch\u01A1i"
+    - 
+    - 
+    - "Nh\u1EADn"
+    - "C\u1EA5p {0}"
+    - 
+    - "C\xE0i \u0111\u1EB7t"
+    - 
+    - "Tho\xE1t"
+    - "\u0110\xE1nh gi\xE1"
+    - 
+    - 
+    - 
+    - "Ph\u1EA7n th\u01B0\u1EDFng"
+    - 
+    - 
+    - "H\xECnh \u0111\u1EA1i di\u1EC7n"
+    - "H\u1ED3 s\u01A1"
+    - Khung
+    - 
+    - 
+    - 
+    - 
+    - Rung
+    - "\xC2m thanh"
+    - "Nh\u1EA1c n\u1EC1n"
+    - "Phi\xEAn b\u1EA3n"
+    - 
+    - 
+    - 
+    - 
+    - "\u0110\u1ED3ng \xFD"
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - "Hu\u1EF7"
+    - "L\u1EE3n \u0111\u1EA5t"
+    - 
+    - 
+    - 
+    - "Kh\xF4ng k\u1EBFt n\u1ED1i m\u1EA1ng!"
+    - "K\u1EBFt n\u1ED1i m\u1EA1ng \u0111\u1EC3 ti\u1EBFp t\u1EE5c"
+    - 
+    - 
+    - 
+    - 
+    - 
+    - "Ti\u1EBFp t\u1EE5c"
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - "\u0110\xE3 thanh to\xE1n"
+    - "Th\xF4ng tin"
+    - "B\u1EA1n c\xF3 mu\u1ED1n tho\xE1t game kh\xF4ng?"
+    - 
+    - 
+    - "Thanh to\xE1n kh\xF4ng th\xE0nh c\xF4ng!"
+    - "H\xE3y \u0111\xE1nh gi\xE1 5 sao n\u1EBFu b\u1EA1n c\u1EA3m th\u1EA5y h\xE0i
+      l\xF2ng v\u1EDBi tr\xF2 ch\u01A1i!"
+    - 
+    - 
+    - 
+    - noti_next_day
+    - noti_next_day
+    - 
+    - 
+    - 
+    - 
+    - 
+    - "Nhi\u1EC7m v\u1EE5"
+    - "Nhi\u1EC7m v\u1EE5 c\u1EA3i t\u1EA1o"
+    - "R\u01B0\u01A1ng sao"
+    - "H\xE3y b\u1EAFt \u0111\u1EA7u c\u1EA3i t\u1EA1o n\xE0o!"
+    - "Ho\xE0n th\xE0nh"
+    - "\u0110\xF3ng"
+    - "Ch\u01B0a \u0111\u1EE7 \u0111i\u1EC1u ki\u1EC7n \u0111\u1EC3 m\u1EDF kh\xF3a"
+    - "Ch\u1EA1m v\xE0o m\u1ED9t m\xF3n \u0111\u1ED3 \u0111\u1EC3 xem th\xF4ng tin."
+    - "Kho \u0111\u1ED3"
+    - "Ng\xE0y {0}"
+    - "Qu\xE0 h\xE0ng ng\xE0y"
+    - "\u0110\u0103ng nh\u1EADp h\u1EB1ng ng\xE0y \u0111\u1EC3 nh\u1EADn qu\xE0!"
+    - "\u0110\u1ED3ng \xFD"
+    - "Qu\xE0 \u0111\u1EB7c bi\u1EC7t!"
+    - "Thi\u1EBFt b\u1ECB m\u1EDBi!"
+    - "M\xE1y t\u1EA1o \u0111\u1ED3 m\u1EDBi!"
+    - "\u0110\u1ED3ng \xFD"
+    - "Th\xEAm n\u0103ng l\u01B0\u1EE3ng?"
+    - "M\xF3n \u0111\u1ED3 m\u1EDBi!"
+    - "C\u1EA5p "
+    - "C\u1EA5p"
+    - "v\xE0"
+    - "C\xF3 th\u1EC3 t\u1EA1o"
+    - "C\xF3 \u0111\u01B0\u1EE3c t\u1EEB"
+    - "Kh\xF4ng"
+    - "B\u1EA1n s\u1EAFp b\xE1n m\u1ED9t m\xF3n hi\u1EBFm. Ti\u1EBFp t\u1EE5c ch\u1EE9?"
+    - "B\u1EA3ng \u0111\u1EA7y!"
+    - "Deal h\xE0ng ng\xE0y"
+    - "Ng\xF4n ng\u1EEF"
+    - "Th\xF4ng b\xE1o"
+    - "Qu\u1EA3n l\xFD t\xE0i kho\u1EA3n"
+    - "\u0110i\u1EC1u kho\u1EA3n s\u1EED d\u1EE5ng"
+    - "Ch\xEDnh s\xE1ch b\u1EA3o m\u1EADt"
+    - "H\u1ED7 tr\u1EE3"
+    - Email
+    - "\u0110\u1ED5i t\xEAn th\xE0nh c\xF4ng"
+    - "Ch\u1EC9nh s\u1EEDa t\xEAn"
+    - "Ch\xFAc m\u1EEBng"
+    - "\u0110\u1ED3ng \xFD"
+    - "H\u1EE7y"
+    - "H\u01B0\u1EDBng d\u1EABn l\xE0m m\xF3n"
+    - "Ch\u1EA1m \u0111\u1EC3 ti\u1EBFp t\u1EE5c"
+    - "B\u1EBFp c\u1EE7a Clara"
+    - "H\xE3y ph\u1EE5c v\u1EE5 th\u1EADt nhi\u1EC1u kh\xE1ch \u0111\u1EC3 nh\u1EADn
+      ph\u1EA7n th\u01B0\u1EDFng tuy\u1EC7t v\u1EDDi!"
+    - "Bao g\u1ED3m"
+    - Xem
+    - "L\u01B0\u1EE3t"
+    - "C\u1EEDa h\xE0ng"
+    - "Ch\u1EA1m \u0111\u1EC3 nh\u1EADn"
+    - "Gh\xE9p vui h\u01A1n g\u1EA5p b\u1ED9i!"
+    - "Mua h\xE0ng th\xE0nh c\xF4ng!"
+    - "CH\u01A0I"
+    - "Nh\u1EADn nhi\u1EC1u n\u0103ng l\u01B0\u1EE3ng h\u01A1n t\u1EA1i \u0111\xE2y."
+    - "L\xE0m m\u1EDBi trong: "
+    - "Mi\u1EC5n ph\xED"
+    - "T\xEAn hi\u1EC7n t\u1EA1i: {0}"
+    - "Nh\u1EADp t\xEAn c\u1EE7a b\u1EA1n"
+    - "3-20 k\xFD t\u1EF1, kh\xF4ng k\xFD t\u1EF1 \u0111\u1EB7c bi\u1EC7t."
+    - "\u0110\u1ED5i"
+    - "Qu\xE0 h\xE0ng ng\xE0y"
+    - "C\xE1ch ch\u01A1i"
+    - "S\u1EED d\u1EE5ng n\u0103ng l\u01B0\u1EE3ng \u0111\u1EC3 thu th\u1EADp kim
+      c\u01B0\u01A1ng."
+    - "Ti\u1EBFt ki\u1EC7m \xEDt nh\u1EA5t 132 kim c\u01B0\u01A1ng \u0111\u1EC3 m\u1EDF
+      heo \u0111\u1EA5t."
+    - "Ti\u1EBFp t\u1EE5c thu th\u1EADp kim c\u01B0\u01A1ng \u0111\u1EC3 nh\u1EADn
+      \u0111\u01B0\u1EE3c m\u1EE9c gi\u1EA3m gi\xE1 l\u1EDBn h\u01A1n!"
+    - "Video th\u01B0\u1EDFng"
+    - "Th\u1EBB c\u1EA5p \u0111\u1ED9 "
+    - "K\xEDch ho\u1EA1t"
+    - "M\u1EDF kh\xF3a"
+    - "C\xE1c b\u01B0\u1EDBc n\u1EA5u \u0103n"
+    - "K\xE9o c\xE1c nguy\xEAn li\u1EC7u v\xE0o \u0111\xFAng thi\u1EBFt b\u1ECB."
+    - "Ch\u1EA1m v\xE0o n\xFAt \u0111\u1EC3 b\u1EAFt \u0111\u1EA7u n\u1EA5u \u0103n."
+    - "Khi n\u1EA5u xong, ch\u1EA1m l\u1EA1i v\xE0o thi\u1EBFt b\u1ECB \u0111\u1EC3
+      l\u1EA5y th\xE0nh ph\u1EA9m."
+    - "Qu\u1EA3ng c\xE1o ch\u01B0a s\u1EB5n s\xE0ng!"
+    - "Kh\xF4ng \u0111\u1EE7 v\xE0ng"
+    - "B\u1EA1n c\u1EA7n th\xEAm v\xE0ng \u0111\u1EC3 ti\u1EBFp t\u1EE5c. H\xE3y
+      ho\xE0n th\xE0nh m\u1ED9t s\u1ED1 \u0111\u01A1n h\xE0ng ngay!"
+    - "T\u1EADn h\u01B0\u1EDFng l\u1EE3i \xEDch"
+    - "X\xF3a"
+    - "Gia h\u1EA1n"
+    - "H\u01B0\u1EDBng d\u1EABn ch\u01A1i"
+    - "\u0110\xE3 t\xECm th\u1EA5y ph\u1EA7n l\u01B0u"
+    - "Ch\xFAng t\xF4i \u0111\xE3 t\xECm th\u1EA5y nhi\u1EC1u ph\u1EA7n l\u01B0u.
+      B\u1EA1n mu\u1ED1n ti\u1EBFp t\u1EE5c v\u1EDBi ph\u1EA7n n\xE0o?"
+    - "L\u01B0u tr\xEAn thi\u1EBFt b\u1ECB"
+    - "L\u01B0u tr\u1EF1c tuy\u1EBFn"
+    - "B\u1EA1n c\xF3 ch\u1EAFc ch\u1EAFn mu\u1ED1n ti\u1EBFp t\u1EE5c v\u1EDBi ph\u1EA7n
+      l\u01B0u c\u0169 n\xE0y kh\xF4ng? H\xE0nh \u0111\u1ED9ng n\xE0y kh\xF4ng th\u1EC3
+      ho\xE0n t\xE1c!"
+    - "B\u1EA1n c\xF3 ch\u1EAFc ch\u1EAFn mu\u1ED1n thay th\u1EBF ti\u1EBFn tr\xECnh
+      tr\u1EF1c tuy\u1EBFn b\u1EB1ng ph\u1EA7n l\u01B0u tr\xEAn thi\u1EBFt b\u1ECB
+      c\u1EE7a m\xECnh kh\xF4ng? H\xE0nh \u0111\u1ED9ng n\xE0y kh\xF4ng th\u1EBF
+      ho\xE0n t\xE1c!"
+    - "\u0110I"
+    - "Xem video \u0111\u1EC3 nh\u1EADn ph\u1EA7n th\u01B0\u1EDFng mi\u1EC5n ph\xED!"
+    - "Nh\u1EADn t\u1EA5t c\u1EA3 m\xE0 kh\xF4ng c\u1EA7n xem qu\u1EA3ng c\xE1o!"
+    - "\u01AFU \u0110\xC3I T\u1ED0T NH\u1EA4T"
+    - "C\u1EA2NH B\xC1O"
+    - "D\u1EEF li\u1EC7u t\xE0i kho\u1EA3n \u0111\u01B0\u1EE3c \u0111\u1ED3ng b\u1ED9
+      tr\xEAn thi\u1EBFt b\u1ECB kh\xE1c v\xE0o l\xFAc {0}, h\xE3y tho\xE1t tr\xF2
+      ch\u01A1i v\xE0 \u0111\u1EA3m b\u1EA3o \u0111\u0103ng xu\u1EA5t kh\u1ECFi thi\u1EBFt
+      b\u1ECB kh\xE1c tr\u01B0\u1EDBc khi \u0111\u0103ng nh\u1EADp \u1EDF \u0111\xE2y
+      \u0111\u1EC3 tr\xE1nh m\u1EA5t d\u1EEF li\u1EC7u, ch\xFAng t\xF4i kh\xF4ng
+      h\u1ED7 tr\u1EE3 kh\xF4i ph\u1EE5c t\xE0i kho\u1EA3n n\u1EBFu b\u1EA1n c\u1ED1
+      t\xECnh s\u1EED d\u1EE5ng nhi\u1EC1u thi\u1EBFt b\u1ECB c\xF9ng l\xFAc. B\u1EA1n
+      c\xF3 mu\u1ED1n tho\xE1t kh\xF4ng?"
+    - "B\u1EA1n c\xF3 mu\u1ED1n \u0111\u0103ng nh\u1EADp v\xE0 kh\xF4i ph\u1EE5c
+      d\u1EEF li\u1EC7u t\u1EEB \u0111\xE1m m\xE2y?"
+    - "X\xE1c nh\u1EADn"
+    - "B\u1EA1n s\u1EBD x\xF3a m\xF3n \u0111\u1ED3 bong b\xF3ng n\xE0y. H\xE0nh \u0111\u1ED9ng
+      n\xE0y kh\xF4ng th\u1EC3 ho\xE0n t\xE1c!"
+    - "C\u1EA3i t\u1EA1o th\xE0nh c\xF4ng!"
+    - "B\u1EAFt \u0111\u1EA7u!"
+    - "B\u1ECF qua"
+    - "\u0110ang \u0111\u1ED3ng b\u1ED9 ho\xE1 d\u1EEF li\u1EC7u"
+    - "\u0110\u1ED3ng b\u1ED9 h\xF3a d\u1EEF li\u1EC7u th\xE0nh c\xF4ng!"
+    - "\u0110\u1ED3ng b\u1ED9 h\xF3a d\u1EEF li\u1EC7u th\u1EA5t b\u1EA1i!"
+    - "D\xF9ng \u0111\u1EC3 t\u1EA1o"
+    - 
+    - 
+    - 
+    - "\u0110ang t\u1EA3i"
+    - "C\xF3 m\u1ED9t chi\u1EBFc r\u01B0\u01A1ng \u0111ang \u0111\u01B0\u1EE3c m\u1EDF."
+    - "M\u1EDBi"
+    - "\u0110ang t\u1EA3i..."
+    - "Nh\xE0 H\xE0ng M\u1EDBi"
+    - "\u0110i \u0111\u1EBFn c\u1EEDa h\xE0ng"
+    - "C\u1EA7n n\xE2ng c\u1EA5p"
+    - "T\xEAn kh\xF4ng \u0111\u01B0\u1EE3c \u0111\u1EC3 tr\u1ED1ng"
+    - "Nh\u1EADn th\xEAm N\u0103ng l\u01B0\u1EE3ng v\xE0 Kim c\u01B0\u01A1ng!"
+    - "Vui l\xF2ng \u0111\u1EE3i n\u1EA5u xong \u0111\u1EC3 gh\xE9p nh\xE9!"
+    - "\u0110ang s\u1EA1c"
+    - "Kho \u0111\u1ED3 \u0111\xE3 \u0111\u1EA7y"
+    - "\u0110\xE3 sao ch\xE9p"
+    - "L\xEAn C\u1EA5p"
+    - "D\xF9ng n\u0103ng l\u01B0\u1EE3ng \u0111\u1EC3 thu th\u1EADp kim c\u01B0\u01A1ng.
+      T\xEDch l\u0169y \xEDt nh\u1EA5t {0} kim c\u01B0\u01A1ng \u0111\u1EC3 m\u1EDF
+      heo \u0111\u1EA5t v\u1EDBi gi\xE1 \u01B0u \u0111\xE3i!"
+    - "Ch\xFAc M\u1EEBng!"
+    - "Kh\xF4ng c\xF3 kh\xE1ch h\xE0ng n\xE0o \u0111\u1EB7t mua b\u1EA5t k\u1EF3
+      m\xF3n h\xE0ng n\xE0o b\u1EA1n s\u1EBD nh\u1EADn \u0111\u01B0\u1EE3c t\u1EEB
+      \u0111\xE2y. B\u1EA1n c\xF3 ch\u1EAFc ch\u1EAFn mu\u1ED1n nh\u1EA5n v\xE0o
+      n\xF3 kh\xF4ng?"

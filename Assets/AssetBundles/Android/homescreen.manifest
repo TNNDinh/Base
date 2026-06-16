@@ -1,0 +1,235 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.6f2
+CRC: 3198363164
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 80a83e124d786607ca021dd294f24b0a
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 266e6ef90f5377efd381231788d2ad00
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2b46f919edb96de8497403fe9b71f597
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 33b4e3591501c60448d6f8d25756ad36, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9c9b58e8fc5a3d044b41c9dac3bc5736, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 51bc3146ebad9db40802b9fbf57b84d3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 421e81c57a4840038ba70d8704be0e69, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7880b922502399d44afa2a47b765384a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 21746f036cfb1a2498c9876ce3bf86f1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 91f47c5fb9b703845a0fe6893f260f0a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 41f73d878891b614ab5581c8008b294d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 66bd0d4476e241428fb799a84f0d43ee, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 21f467208879d7c43b22573be47dfe12, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 568d102fcd39d7c4093ff27883fd7f05, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 862bb1e47e6e67a419517fe216fe0970, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 51ec1f6bb307a3e46a9e7e58de23f025, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 62b2bb64803e9d946b0fb974dd65c7d9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0848bff101191904ead4bb831f7084db, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d85b887af7e6c3f45a2e2d2920d641bc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 16f0b0b6d0b7542bfbd20a3e05b04ff1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ec8da9418a6bf493e93ef4c7b7575847, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9fb7b718692220e4cab3b99087d5d2a9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: aecaf5dd864973143be3869ed7b93066, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 23cfe1c7b698c7341b8472f3d2507130, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9a4c84102c65b7249b2795722bea80da, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 86710e43de46f6f4bac7c8e50813a599, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 56eeb03e1c16bd945b4e186dfb1e5a9d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 391d2b642a5988a47a0248f343c71e13, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d987cd28fbd899b4f84e95b3d2062751, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 96f775437eb5c5b409ee8c563889fea1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3fb48d82dc0e94a2b9246d17d04f8748, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 751c8480b05d6af48920461088fd5e35, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0ccf6501464b9bb418c101795ca7ba99, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cfabb0440166ab443bba8876756fdfa9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 932c2b0f9e63776488128861acbdb974, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 817ce5c470f190448bbd6be37f022a5d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c2d16d0373fc87642a14bf39ec66fc17, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a15e03c92cbb24c4794b9035d2c030ca, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 45177b66989c18f4fab120a566190270, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0671953a9c649e5438e4d961d1983915, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4d0390bd8b8ffd640b34fe25065ff1df, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f8b2ed11d675446c5a49da1ea296d490, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6c44b3043e994030b8b2e168dffff57d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fa9bb3a1cfec8f147914398262e06c95, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f19b7e2285c104f6ca47d583f3e5444f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 15c2e3ce722a9aa4885e84fc2d02a2b6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 31a19414c41e5ae4aae2af33fee712f6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 88682024e6e1a29478d0a0c6006ad3f9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f1b3b4b945939a54ea0b23d3396115fb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ce8db9d782f9037479616efad3d90b5e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d515b03a40265a644b9c82d2bcb756c3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 92504fd64666f9b4bb6bdfa483555a80, type: 3}
+- Class: 114
+  Script: {fileID: 40306178, guid: aa0b1eebb5db27a419fa4564bbe5c9c5, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 212
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 223
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+- Class: 225
+  Script: {instanceID: 0}
+- Class: 687078895
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: EventTimeType
+- AssemblyName: Assembly-CSharp
+  ClassName: Resource
+- AssemblyName: Assembly-CSharp
+  ClassName: ResourceMoneyPos
+- AssemblyName: Assembly-CSharp
+  ClassName: TotalCreations.UI.MinMaxHelper
+- AssemblyName: Assembly-CSharp
+  ClassName: _2.BUS.Models.Sound.SoundPlayCustomModel
+- AssemblyName: UIEffect
+  ClassName: Coffee.UIEffects.EffectPlayer
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.ArgumentCache
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentListenerMode
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.UnityEvent
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.RectOffset
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.EventSystems.EventTrigger/Entry
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.EventSystems.EventTrigger/TriggerEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.AnimationTriggers
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Button/ButtonClickedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.ColorBlock
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.FontData
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Navigation
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Slider/SliderEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.SpriteState
+- AssemblyName: spine-unity
+  ClassName: Spine.Unity.MeshGenerator
+- AssemblyName: spine-unity
+  ClassName: Spine.Unity.MeshGenerator/Settings
+Assets:
+- Assets/_Project/Features/UI/HomeScene/Prefabs/screen_streak_info.prefab
+- Assets/_Project/Features/UI/HomeScene/Prefabs/main_function_button.prefab
+- Assets/_Project/Features/UI/HomeScene/Prefabs/screen_home_screen.prefab
+- Assets/_Project/Features/UI/HomeScene/HomeScene.spriteatlas
+- Assets/_Project/Features/UI/HomeScene/Prefabs/IconButtonHome/icon_home.psd
+- Assets/_Project/Features/UI/HomeScene/Prefabs/screen_pre_battle.prefab
+- Assets/_Project/Features/UI/HomeScene/Prefabs/IconButtonHome/icon_home_setting.psd
+- Assets/_Project/Features/UI/HomeScene/Prefabs/IconButtonHome/icon_home_shop.psd
+- Assets/_Project/Features/UI/HomeScene/Prefabs/mode_element.prefab
+- Assets/_Project/Features/UI/HomeScene/Prefabs/TopView.prefab
+Dependencies:
+- D:/Unity/m1/Assets/AssetBundles/Android/common

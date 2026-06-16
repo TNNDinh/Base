@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bd4d9a205bd8434da69544e03d18225, type: 3}
+  m_Name: ItemLuckyBox
+  m_EditorClassIdentifier: Assembly-CSharp::ItemLuckyBoxCollection
+  dataGroup:
+  - id: 600701
+    manyGenerator: 5
+    timeUnlock: 0
+    itemBoxRates:
+    - itemChildId: 700505
+      rate: 2
+    - itemChildId: 700506
+      rate: 1
+    - itemChildId: 700604
+      rate: 2
+    - itemChildId: 700605
+      rate: 1
+    - itemChildId: 700302
+      rate: 1
+    - itemChildId: 700205
+      rate: 2
+    - itemChildId: 700206
+      rate: 1
+    - itemChildId: 700104
+      rate: 2
+    - itemChildId: 700105
+      rate: 1
+    - itemChildId: 700905
+      rate: 2
+    - itemChildId: 700906
+      rate: 1
+    - itemChildId: 701004
+      rate: 2
+    - itemChildId: 701005
+      rate: 1
+    - itemChildId: 701105
+      rate: 2
+    - itemChildId: 701106
+      rate: 1
+    - itemChildId: 701204
+      rate: 2
+    - itemChildId: 701205
+      rate: 1
+    - itemChildId: 701305
+      rate: 2
+    - itemChildId: 701306
+      rate: 1
+    - itemChildId: 701404
+      rate: 2
+    - itemChildId: 701405
+      rate: 1
+  - id: 600701
+    manyGenerator: 5
+    timeUnlock: 0
+    itemBoxRates:
+    - itemChildId: 700505
+      rate: 2
+    - itemChildId: 700506
+      rate: 1
+    - itemChildId: 700604
+      rate: 2
+    - itemChildId: 700605
+      rate: 1
+    - itemChildId: 700302
+      rate: 1
+    - itemChildId: 700205
+      rate: 2
+    - itemChildId: 700206
+      rate: 1
+    - itemChildId: 700104
+      rate: 2
+    - itemChildId: 700105
+      rate: 1
+    - itemChildId: 700905
+      rate: 2
+    - itemChildId: 700906
+      rate: 1
+    - itemChildId: 701004
+      rate: 2
+    - itemChildId: 701005
+      rate: 1
+    - itemChildId: 701105
+      rate: 2
+    - itemChildId: 701106
+      rate: 1
+    - itemChildId: 701204
+      rate: 2
+    - itemChildId: 701205
+      rate: 1
+    - itemChildId: 701305
+      rate: 2
+    - itemChildId: 701306
+      rate: 1
+    - itemChildId: 701404
+      rate: 2
+    - itemChildId: 701405
+      rate: 1
+  ItemLuckyBoxCache:
+    keys:
+    - 600701
+    values:
+    - id: 600701
+      manyGenerator: 5
+      timeUnlock: 0
+      itemBoxRates:
+      - itemChildId: 700505
+        rate: 2
+      - itemChildId: 700506
+        rate: 1
+      - itemChildId: 700604
+        rate: 2
+      - itemChildId: 700605
+        rate: 1
+      - itemChildId: 700302
+        rate: 1
+      - itemChildId: 700205
+        rate: 2
+      - itemChildId: 700206
+        rate: 1
+      - itemChildId: 700104
+        rate: 2
+      - itemChildId: 700105
+        rate: 1
+      - itemChildId: 700905
+        rate: 2
+      - itemChildId: 700906
+        rate: 1
+      - itemChildId: 701004
+        rate: 2
+      - itemChildId: 701005
+        rate: 1
+      - itemChildId: 701105
+        rate: 2
+      - itemChildId: 701106
+        rate: 1
+      - itemChildId: 701204
+        rate: 2
+      - itemChildId: 701205
+        rate: 1
+      - itemChildId: 701305
+        rate: 2
+      - itemChildId: 701306
+        rate: 1
+      - itemChildId: 701404
+        rate: 2
+      - itemChildId: 701405
+        rate: 1

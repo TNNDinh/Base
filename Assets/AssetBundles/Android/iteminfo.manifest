@@ -1,0 +1,207 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.6f2
+CRC: 1460645879
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: ed2baf81621cfbdfa9028be975176722
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: a0573f8ac252f5fa5cb5fea963c7a51d
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 3f8f66876b50d31272bbca098a26e707
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9c9b58e8fc5a3d044b41c9dac3bc5736, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 97de1d368fd75494280742084d7fd6b2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: db50b75f25b55bd44b053b9b2ad482a8, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 88a5f4b2ba287594089f70fb7dffd9a4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9a9fe4355867f584aac349744e1aa46f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 21746f036cfb1a2498c9876ce3bf86f1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 568d102fcd39d7c4093ff27883fd7f05, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 862bb1e47e6e67a419517fe216fe0970, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 982aac0e50e19e74b97847d5e268c4a7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8a7fcbdbb6f40674e812229f36eb32ee, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 00cad765c902b3b44a0cff729198fbc8, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0848bff101191904ead4bb831f7084db, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9a4c84102c65b7249b2795722bea80da, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 86710e43de46f6f4bac7c8e50813a599, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 34025e048b1c2fa4aba7b245387dd6e5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 88ae716d04cabef4fb70ee727b9f14b2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 391d2b642a5988a47a0248f343c71e13, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 28a1b5054ce43c549989056af295c9a0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cfabb0440166ab443bba8876756fdfa9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c2d16d0373fc87642a14bf39ec66fc17, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2a4db7a114972834c8e4117be1d82ba3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4d0390bd8b8ffd640b34fe25065ff1df, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f8b2ed11d675446c5a49da1ea296d490, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 505a875241f054241ab994fe4136b7cb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fa9bb3a1cfec8f147914398262e06c95, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f752d3a51152f4e44a3ebe45ae24abcc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1aa08ab6e0800fa44ae55d278d1423e3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 31a19414c41e5ae4aae2af33fee712f6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 88682024e6e1a29478d0a0c6006ad3f9, type: 3}
+- Class: 114
+  Script: {fileID: 40306178, guid: aa0b1eebb5db27a419fa4564bbe5c9c5, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 223
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+- Class: 225
+  Script: {instanceID: 0}
+- Class: 687078895
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Assembly-CSharp
+  ClassName: TotalCreations.UI.MinMaxHelper
+- AssemblyName: Assembly-CSharp
+  ClassName: _2.BUS.Models.Sound.SoundPlayCustomModel
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.ArgumentCache
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentListenerMode
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.UnityEvent
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.RectOffset
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.EventSystems.EventTrigger/Entry
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.EventSystems.EventTrigger/TriggerEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.AnimationTriggers
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Button/ButtonClickedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.ColorBlock
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.FontData
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Navigation
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.ScrollRect/ScrollRectEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.Scrollbar/ScrollEvent
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.SpriteState
+Assets:
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/PrefabsDetail/StandardUnlimitedEnergy/StandardUnlimitedEnergy.prefab
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/PrefabsDetail/SpeedBoost/SpeedBoost.prefab
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Re_blue.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/rectangle_12.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/re_green.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/ListItemInfo.prefab
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/re_rone.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/table.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Iocn_Restore.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/layer.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/SD_Re_blue_In.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/screen_item_info.prefab
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Re_default.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/re_in.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/oclock.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Icon_info.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Re_Arrow.psd
+- Assets/_Project/Features/UI/ItemInfo/item_info.spriteatlas
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/el_icon.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/arrow.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/PrefabsDetail/DuplicateCamera/DuplicateCamera.prefab
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Re_Green.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Icon_.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Grill.prefab
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/demo.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/ellipse_3_copy.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/layer_101_copy.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/PrefabsDetail/Sandglass/Sandglass.prefab
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/layer_143.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/icon_blue.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/rectangle_12_copy.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Hight line_green.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/PrefabsDetail/UpgradedUnlimitedEnergy/UpgradedUnlimitedEnergy.prefab
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Icon_!_cyan.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/PrefabsDetail/CardPlus/CardPlus.prefab
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item.prefab
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/re_brown.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/Item Frames/Grill/rectangle_7_copy_6.psd
+- Assets/_Project/Features/UI/ItemInfo/Prefabs/PrefabsDetail/Scissors/Scissors.prefab
+Dependencies:
+- D:/Unity/m1/Assets/AssetBundles/Android/common
+- D:/Unity/m1/Assets/AssetBundles/Android/gameplay

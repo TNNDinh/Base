@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: 3_both_Atlas
+  m_EditorClassIdentifier: spine-unity::Spine.Unity.SpineAtlasAsset
+  textureLoadingMode: 0
+  onDemandTextureLoader: {fileID: 0}
+  atlasFile: {fileID: 4900000, guid: 673ad430cfcdaa044a55c8b4423c80fd, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 5e698cdb77860f24fbcf1e0ce0c5cd02, type: 2}
+  - {fileID: 2100000, guid: 130cf5c748d12b149a4ed778f72d0a81, type: 2}
+  - {fileID: 2100000, guid: e3dae649bc3fd8f40ba11d2f78d559b2, type: 2}

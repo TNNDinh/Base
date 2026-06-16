@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: notification
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - noti_energy_title
+    - noti_energy_content
+    - noti_new_day_title
+    - noti_new_day_content
+    - noti_lunch_title
+    - noti_lunch_content
+    - noti_dinner_title
+    - noti_dinner_content
+    - noti_recall3_title
+    - noti_recall3_content
+    - noti_recall7_title
+    - noti_recall7_content
+    - noti_starter_pack_title
+    - noti_starter_pack_content
+    - noti_special_pack_title
+    - noti_special_pack_content
+    - noti_piggy_bank_title
+    - noti_piggy_bank_content
+    - noti_tool_done_title
+    - noti_tool_done_content
+    values:
+    - Energie is vol
+    - Je energie is weer helemaal terug. Laten we aan de slag gaan!
+    - Een nieuwe dag is aangebroken.
+    - Een nieuwe dag is aangebroken. Tijd om het restaurant te openen!
+    - Onze klant wacht.
+    - De klanten hebben enorme honger en wachten tot we ze de lunch serveren. Laten
+      we beginnen!
+    - Wat zullen we vanavond doen?
+    - Laten we aan de nachtdienst beginnen en die hongerige magen bedienen!
+    - De klant wacht nog steeds op u.
+    - Laten we teruggaan naar het restaurant! De klanten hebben je nodig, en wij
+      hebben je ook nodig!
+    - Kom alsjeblieft terug!
+    - Het restaurant kan niet zonder u. Kom alstublieft terug.
+    - De aanbieding verloopt binnenkort.
+    - Grijp deze aanbiedingen snel, want ze verlopen over 15 minuten!
+    - De kans glipt weg.
+    - Mis deze fantastische aanbiedingen niet! Laatste kans, nog maar 15 minuten!
+    - Piggy staat op het punt te verdwijnen.
+    - De edelstenen in de spaarpot verlopen binnenkort. Grijp je kans nu ze nog voor
+      een geweldige prijs verkrijgbaar zijn!
+    - Het gerecht is klaar.
+    - Het gerecht is klaar om geserveerd te worden. Kom gerust kijken!

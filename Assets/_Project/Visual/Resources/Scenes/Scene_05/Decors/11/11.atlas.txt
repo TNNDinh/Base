@@ -1,0 +1,7 @@
+11.png
+size:672,792
+filter:Linear,Linear
+pma:true
+wall_1_decor_2
+bounds:2,2,666,786
+offsets:1,1,668,788

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: event
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - start
+    - new_round_speed_feast
+    - speed_feast_race_title
+    - speed_feast_desc
+    - speed_feast_desc_2
+    - order
+    - speed_feast_softtut_title
+    - sort_tut_speed_feast_des_1
+    - sort_tut_speed_feast_des_2
+    - sort_tut_speed_feast_des_3
+    values:
+    - Start !
+    - "Eine neue Runde ist verf\xFCgbar!"
+    - "Speed \u200B\u200BFeast"
+    - "Liefere so schnell wie m\xF6glich! Schlie\xDFe Bestellungen ab und sichere
+      dir tolle Preise!"
+    - Erledigen Sie die Bestellung {0} vor allen anderen, um einen fantastischen
+      Preis zu gewinnen!
+    - Bestellungen
+    - Spielanleitung
+    - "Schlie\xDFe Bestellungen ab, um Token zu sammeln."
+    - Sammle Token, um in der Rangliste aufzusteigen.
+    - "Schlie\xDFe alle Runden ab, um fantastische Belohnungen zu gewinnen!"

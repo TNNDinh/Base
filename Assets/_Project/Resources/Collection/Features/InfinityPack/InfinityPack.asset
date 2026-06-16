@@ -1,0 +1,324 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8f1c19272e922442ba58fcca67272d9, type: 3}
+  m_Name: InfinityPack
+  m_EditorClassIdentifier: Assembly-CSharp::InfinityPackCollection
+  dataGroups:
+    duration: 259200
+    respawnTime: 86400
+    packs:
+    - id: 1
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 100
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      purchaseList:
+      - purchaseType: 0
+        purchaseCount: 0
+      iapCost: 0
+      costRequire:
+        costType: 0
+        costId: 0
+        costNumber: 0
+      firstTimePurchaseBonus: 0
+      sale: 0
+      googleProductId: 
+      googleProductIdPremium: 
+      appleProductId: 
+      packName: chain_pack_package_1
+      isBestSeller: 0
+    - id: 2
+      rewards:
+      - resType: 1
+        resId: 10
+        resNumber: 10
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      purchaseList:
+      - purchaseType: 0
+        purchaseCount: 0
+      iapCost: 0
+      costRequire:
+        costType: 0
+        costId: 0
+        costNumber: 0
+      firstTimePurchaseBonus: 0
+      sale: 0
+      googleProductId: 
+      googleProductIdPremium: 
+      appleProductId: 
+      packName: chain_pack_package_2
+      isBestSeller: 0
+    - id: 3
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 800
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      - resType: 1
+        resId: 7
+        resNumber: 1
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      purchaseList:
+      - purchaseType: 3
+        purchaseCount: 0
+      iapCost: 3.99
+      costRequire:
+        costType: 0
+        costId: 0
+        costNumber: 0
+      firstTimePurchaseBonus: 0
+      sale: 4
+      googleProductId: com.ezg013.coffeepack.unblock.puzzle.game.chain_pack_3_new
+      googleProductIdPremium: com.ezg013.coffeepack.unblock.puzzle.game.chain_pack_3_new
+      appleProductId: com.ezg013.coffeepack.unblock.puzzle.game.chain_pack_3_new
+      packName: chain_pack_package_3
+      isBestSeller: 0
+    - id: 4
+      rewards:
+      - resType: 1
+        resId: 10
+        resNumber: 5
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      purchaseList:
+      - purchaseType: 0
+        purchaseCount: 0
+      iapCost: 0
+      costRequire:
+        costType: 0
+        costId: 0
+        costNumber: 0
+      firstTimePurchaseBonus: 0
+      sale: 0
+      googleProductId: 
+      googleProductIdPremium: 
+      appleProductId: 
+      packName: chain_pack_package_4
+      isBestSeller: 0
+    - id: 5
+      rewards:
+      - resType: 1
+        resId: 5
+        resNumber: 1
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      - resType: 1
+        resId: 6
+        resNumber: 1
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      purchaseList:
+      - purchaseType: 0
+        purchaseCount: 0
+      iapCost: 0
+      costRequire:
+        costType: 0
+        costId: 0
+        costNumber: 0
+      firstTimePurchaseBonus: 0
+      sale: 0
+      googleProductId: 
+      googleProductIdPremium: 
+      appleProductId: 
+      packName: chain_pack_package_5
+      isBestSeller: 0
+    - id: 6
+      rewards:
+      - resType: 1
+        resId: 8
+        resNumber: 1
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      purchaseList:
+      - purchaseType: 0
+        purchaseCount: 0
+      iapCost: 0
+      costRequire:
+        costType: 0
+        costId: 0
+        costNumber: 0
+      firstTimePurchaseBonus: 0
+      sale: 0
+      googleProductId: 
+      googleProductIdPremium: 
+      appleProductId: 
+      packName: chain_pack_package_6
+      isBestSeller: 0
+    - id: 7
+      rewards:
+      - resType: 1
+        resId: 7
+        resNumber: 1
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      purchaseList:
+      - purchaseType: 0
+        purchaseCount: 0
+      iapCost: 0
+      costRequire:
+        costType: 0
+        costId: 0
+        costNumber: 0
+      firstTimePurchaseBonus: 0
+      sale: 0
+      googleProductId: 
+      googleProductIdPremium: 
+      appleProductId: 
+      packName: chain_pack_package_7
+      isBestSeller: 0
+    - id: 8
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 1600
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      - resType: 1
+        resId: 8
+        resNumber: 1
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      purchaseList:
+      - purchaseType: 3
+        purchaseCount: 0
+      iapCost: 6.99
+      costRequire:
+        costType: 0
+        costId: 0
+        costNumber: 0
+      firstTimePurchaseBonus: 0
+      sale: 4
+      googleProductId: com.ezg013.coffeepack.unblock.puzzle.game.chain_pack_8_new
+      googleProductIdPremium: com.ezg013.coffeepack.unblock.puzzle.game.chain_pack_8_new
+      appleProductId: com.ezg013.coffeepack.unblock.puzzle.game.chain_pack_8_new
+      packName: chain_pack_package_8
+      isBestSeller: 0
+    - id: 9
+      rewards:
+      - resType: 1
+        resId: 10
+        resNumber: 5
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      purchaseList:
+      - purchaseType: 0
+        purchaseCount: 0
+      iapCost: 0
+      costRequire:
+        costType: 0
+        costId: 0
+        costNumber: 0
+      firstTimePurchaseBonus: 0
+      sale: 0
+      googleProductId: 
+      googleProductIdPremium: 
+      appleProductId: 
+      packName: chain_pack_package_9
+      isBestSeller: 0
+    - id: 10
+      rewards:
+      - resType: 1
+        resId: 5
+        resNumber: 1
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      - resType: 1
+        resId: 6
+        resNumber: 1
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      purchaseList:
+      - purchaseType: 0
+        purchaseCount: 0
+      iapCost: 0
+      costRequire:
+        costType: 0
+        costId: 0
+        costNumber: 0
+      firstTimePurchaseBonus: 0
+      sale: 0
+      googleProductId: 
+      googleProductIdPremium: 
+      appleProductId: 
+      packName: chain_pack_package_10
+      isBestSeller: 0
+    - id: 11
+      rewards:
+      - resType: 1
+        resId: 8
+        resNumber: 1
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      purchaseList:
+      - purchaseType: 0
+        purchaseCount: 0
+      iapCost: 0
+      costRequire:
+        costType: 0
+        costId: 0
+        costNumber: 0
+      firstTimePurchaseBonus: 0
+      sale: 0
+      googleProductId: 
+      googleProductIdPremium: 
+      appleProductId: 
+      packName: chain_pack_package_11
+      isBestSeller: 0
+    - id: 12
+      rewards:
+      - resType: 1
+        resId: 1
+        resNumber: 2000
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      - resType: 1
+        resId: 8
+        resNumber: 2
+        customValue: []
+        bonus: 0
+        stageBonus: 0
+      purchaseList:
+      - purchaseType: 3
+        purchaseCount: 0
+      iapCost: 9.99
+      costRequire:
+        costType: 0
+        costId: 0
+        costNumber: 0
+      firstTimePurchaseBonus: 0
+      sale: 6
+      googleProductId: com.ezg013.coffeepack.unblock.puzzle.game.chain_pack_12_new
+      googleProductIdPremium: com.ezg013.coffeepack.unblock.puzzle.game.chain_pack_12_new
+      appleProductId: com.ezg013.coffeepack.unblock.puzzle.game.chain_pack_12_new
+      packName: chain_pack_package_12
+      isBestSeller: 0

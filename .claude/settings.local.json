@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep:*)",
+      "Bash(find Assets/_Project -type f -name *Test*.cs -o -name *Tests.cs)",
+      "Bash(grep -r \"Zenject\\\\|VContainer\\\\|DIContainer\\\\|GetComponent.*Service\\\\|ServiceLocator\" Assets/_Project --include=*.cs)",
+      "Bash(grep -E \"\\\\.cs$\")",
+      "Bash(find /c/Projects/m1/Assets/_Project/Features/UI/GamePlay -name *.cs -type f)",
+      "PowerShell(Get-ChildItem -Path \"D:\\\\Projects\\\\m1\" -Recurse -Directory -Depth 2 | Select-Object -First 30 | ForEach-Object { $_.FullName })",
+      "Bash(find *)",
+      "PowerShell(python --version 2>&1; python3 --version 2>&1)",
+      "PowerShell([System.IO.Directory]::GetDirectories\\(\"d:\\\\Unity\\\\m1\\\\Assets\\\\_Project\"\\))",
+      "PowerShell([System.IO.Directory]::GetDirectories\\(\"d:\\\\Unity\\\\m1\\\\Assets\\\\_Project\\\\Features\"\\))",
+      "PowerShell([System.IO.Directory]::GetDirectories\\(\"d:\\\\Unity\\\\m1\\\\Assets\\\\_Project\\\\Features\\\\UI\"\\))",
+      "PowerShell([System.IO.Directory]::GetDirectories\\(\"d:\\\\Unity\\\\m1\\\\Assets\\\\_Project\\\\Features\\\\UI\\\\GamePlay\"\\))",
+      "PowerShell([System.IO.Directory]::GetDirectories\\(\"d:\\\\Unity\\\\m1\\\\Assets\\\\_Project\\\\Features\\\\UI\\\\GamePlay\\\\Scripts\"\\))",
+      "PowerShell([System.IO.Directory]::GetFiles\\(\"d:\\\\Unity\\\\m1\\\\Assets\\\\_Project\\\\Features\\\\UI\\\\GamePlay\\\\Scripts\\\\Data\"\\) | ForEach-Object { [System.IO.Path]::GetFileName\\($_\\) })"
+    ]
+  }
+}

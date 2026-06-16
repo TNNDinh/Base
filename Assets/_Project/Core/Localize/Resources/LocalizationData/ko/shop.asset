@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: shop
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - battle_pass_package
+    - chain_package
+    - golden_cup
+    - lucky_spin
+    - daily_free_rewards
+    - piggy_bank_package
+    - bundle
+    - coin
+    - remove_ads_purchased
+    - daily_deals
+    - daily_deals_2
+    - shop
+    - gem
+    - store
+    - get_more_enegry
+    - nice_boost
+    - supply_chests
+    - silver_weekly_pass
+    - golden_weekly_pass
+    - video_bonus
+    - weekly_pass
+    - weekly_pass_des_0
+    - weekly_pass_des_1
+    - weekly_pass_des_2
+    - weekly_pass_des_3
+    - weekly_pass_des_4
+    - level_pass
+    - level_pass_desc
+    - daily_rewards
+    - instant_rewards
+    - first_purchase
+    - standard_diamond
+    - luxurious
+    - last_chance
+    - des_piggy_bank_confirm
+    - soft_tut_piggy_bank_1
+    - soft_tut_piggy_bank_2
+    - soft_tut_piggy_bank_3
+    - energy_pack
+    - enjoy_the_benefits
+    - energy_trilogy
+    - energy_trilogy_des
+    - best_value
+    - buying_opportunity
+    - happiness_express_desc
+    - happiness_express_title
+    - openning_pack_title
+    - big_flash_sale
+    - diamond_discount_offer
+    - touch_to_scratch
+    - sold_out
+    - percent_discount
+    - energy_pack_desc
+    - value
+    values:
+    - "\uCEE4\uD53C \uD328\uC2A4"
+    - "\uBE44\uB514\uC624 \uBCF4\uB108\uC2A4"
+    - "\uACE8\uB4E0\uCEF5"
+    - "\uB7ED\uD0A4 \uC2A4\uD540"
+    - "\uBB34\uB8CC \uBCF4\uC0C1"
+    - "\uB3FC\uC9C0 \uC800\uAE08\uD1B5"
+    - "\uBB36\uC74C"
+    - "\uB3D9\uC804"
+    - "\uAD6C\uB9E4 \uC131\uACF5"
+    - "\uC77C\uC77C \uD2B9\uAC00 \uC0C1\uD488"
+    - "\uD56B\uB51C"
+    - "\uAC00\uAC8C"
+    - "\uBCF4\uC11D"
+    - "\uAC00\uAC8C"
+    - 
+    - "\uC88B\uC740 \uBD80\uC2A4\uD2B8"
+    - "\uBCF4\uAE09 \uC0C1\uC790"
+    - "\uC2E4\uBC84 \uC8FC\uAC04 \uD328\uC2A4"
+    - "\uACE8\uB4E0 \uC704\uD074\uB9AC \uD328\uC2A4"
+    - "\uAD11\uACE0 \uC5C6\uC774 \uBAA8\uB4E0 \uCF58\uD150\uCE20\uB97C \uC774\uC6A9\uD558\uC138\uC694!"
+    - "\uC8FC\uAC04 \uC774\uC6A9\uAD8C"
+    - "1. MAX \uC5D0\uB108\uC9C0\uB97C \uC99D\uAC00\uC2DC\uD0B5\uB2C8\uB2E4."
+    - "2. \uC5D0\uB108\uC9C0 \uD68C\uBCF5\uB7C9\uC774 \uC99D\uAC00\uD569\uB2C8\uB2E4."
+    - "3. \uC720\uD6A8\uD55C \uC8FC\uAC04 \uD328\uC2A4\uB85C \uB9E4\uC77C \uB2E4\uC774\uC544\uBAAC\uB4DC\uB97C
+      \uBB34\uB8CC\uB85C \uBC1B\uC73C\uC138\uC694."
+    - "4. \uC8FC\uAC04 \uD328\uC2A4\uB97C \uAD6C\uB9E4\uD55C \uD6C4 \uBC14\uB85C
+      \uB2E4\uC774\uC544\uBAAC\uB4DC\uB97C \uBC1B\uC73C\uC138\uC694."
+    - "5. \uC2E4\uBC84\uC640 \uACE8\uB4E0 \uC8FC\uAC04 \uD328\uC2A4\uB294 \uB3D9\uC2DC\uC5D0
+      \uAD6C\uB9E4 \uAC00\uB2A5\uD569\uB2C8\uB2E4."
+    - "\uB808\uBCA8 \uD328\uC2A4"
+    - "\uC7A0\uAE08 \uD574\uC81C\uD558\uC5EC \uB354 \uB9CE\uC740 \uBCF4\uC0C1\uC744
+      \uBC1B\uC73C\uC138\uC694!"
+    - "\uC77C\uC77C \uBCF4\uC0C1"
+    - "\uC989\uC2DC \uBCF4\uC0C1"
+    - "\uCCAB \uAD6C\uB9E4 \uD61C\uD0DD"
+    - "\uC2A4\uD0E0\uB2E4\uB4DC \uB2E4\uC774\uC544\uBAAC\uB4DC \uC624\uD37C"
+    - "\uD638\uD654\uB85C\uC6B4 \uC81C\uC548"
+    - "\uB9C8\uC9C0\uB9C9 \uAE30\uD68C"
+    - "\uC815\uB9D0 \uC774 \uC81C\uC548\uC744 \uD3EC\uAE30\uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?
+      \uC774\uBC88\uC774 \uB9C8\uC9C0\uB9C9 \uAE30\uD68C\uC785\uB2C8\uB2E4!"
+    - "\uC5D0\uB108\uC9C0\uB97C \uC0AC\uC6A9\uD574 \uB2E4\uC774\uC544\uBAAC\uB4DC\uB97C
+      \uC218\uC9D1\uD558\uC138\uC694."
+    - "\uB3FC\uC9C0 \uC800\uAE08\uD1B5\uC744 \uC5F4\uB824\uBA74 \uCD5C\uC18C {0}\uAC1C\uC758
+      \uB2E4\uC774\uC544\uBAAC\uB4DC\uB97C\\n\uBAA8\uC544\uB450\uC138\uC694."
+    - "\uB2E4\uC774\uC544\uBAAC\uB4DC\uB97C \uACC4\uC18D \uBAA8\uC544 \uB354 \uD070
+      \uD560\uC778 \uD61C\uD0DD\uC744 \uB204\uB9AC\uC138\uC694!"
+    - "\uC5D0\uB108\uC9C0 \uD329"
+    - "\uD61C\uD0DD\uC744 \uB204\uB9AC\uC138\uC694"
+    - "\uC5D0\uB108\uC9C0 3\uBD80\uC791"
+    - "\uAC8C\uC784 \uACBD\uD5D8\uC744 \uD5A5\uC0C1\uC2DC\uCF1C\uC904 \uC5D0\uB108\uC9C0
+      \uD329\uC744 \uC120\uD0DD\uD558\uC138\uC694!"
+    - "\uCD5C\uACE0\uC758 \uAC00\uC131\uBE44"
+    - "\uB9E4\uC218 \uAE30\uD68C"
+    - "\uD2B9\uAE09 \uBC30\uC1A1\uD488\uC774 \uB3C4\uCC29\uD588\uC5B4\uC694! \uD3EC\uC7A5\uC744
+      \uD480\uC5B4\uBCFC\uAE4C\uC694?"
+    - "\uC870\uC774 \uC775\uC2A4\uD504\uB808\uC2A4"
+    - "\uAC1C\uBD09\uC6A9 \uD329"
+    - "\uB300\uADDC\uBAA8 \uD50C\uB798\uC2DC \uC138\uC77C"
+    - "\uB2E4\uC774\uC544\uBAAC\uB4DC \uD560\uC778 \uD589\uC0AC"
+    - "\uD130\uCE58\uD574\uC11C \uAE01\uC5B4\uBCF4\uC138\uC694"
+    - "\uB9E4\uC9C4\uB418\uC5C8\uC2B5\uB2C8\uB2E4"
+    - "{0}% \uB354"
+    - "\uB354 \uB9CE\uC740 \uC5D0\uB108\uC9C0\uC640 \uB2E4\uC774\uC544\uBAAC\uB4DC\uB97C
+      \uD68D\uB4DD\uD558\uC138\uC694!"
+    - "{0}x \uAC12"

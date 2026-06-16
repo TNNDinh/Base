@@ -1,0 +1,209 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: email
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - mail_title
+    - mail_title_general
+    - mail_system
+    - mail_day_ago
+    - mail_expired
+    - mail_cannot_delete
+    - mail_cannot_claim
+    - mail_delete
+    - mail_delete_confirm
+    - mail_empty
+    - mail_banned_title
+    - mail_banned_content
+    - mail_welcome_title
+    - mail_welcome_content
+    - mail_wait_refresh
+    - mail_wait_cannot_refresh
+    - mail_updated
+    - mail_title_temp_1
+    - mail_title_temp_2
+    - mail_title_temp_3
+    - mail_title_temp_4
+    - mail_title_temp_5
+    - mail_title_temp_6
+    - mail_title_temp_7
+    - mail_title_temp_8
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - mail_content_temp_1
+    - mail_content_temp_2
+    - mail_content_temp_3
+    - mail_content_temp_4
+    - mail_content_temp_5
+    - mail_content_temp_6
+    - mail_content_temp_7
+    - mail_content_temp_8
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - mail_travel_ranking_reward_title
+    - mail_travel_ranking_reward_content_1
+    - mail_travel_ranking_reward_content_2
+    - mail_travel_ranking_reward_content_3
+    - mail_travel_ranking_reward_content_4
+    - mail_travel_ranking_reward_content_5
+    - mail_travel_ranking_reward_content_6
+    - mail_travel_ranking_reward_content_7
+    - mail_travel_ranking_reward_content_8
+    - mail_travel_ranking_reward_content_9
+    - mail_travel_ranking_reward_content_10
+    - mail_travel_ranking_reward_content_11
+    - mail_travel_ranking_reward_content_21
+    - title_mail_open_arena
+    - title_mail_close_arena
+    - title_mail_open_dungeon
+    - title_mail_close_dungeon
+    - title_mail_open_travel
+    - title_mail_close_travel
+    - title_mail_open_adventure
+    - title_mail_close_adventure
+    - title_mail_open_luckydraw
+    - title_mail_close_luckydraw
+    - content_mail_open_arena
+    - content_mail_close_arena
+    - content_mail_open_dungeon
+    - content_mail_close_dungeon
+    - content_mail_open_travel
+    - content_mail_close_travel
+    - content_mail_open_adventure
+    - content_mail_close_adventure
+    - content_mail_open_luckydraw
+    - content_mail_close_luckydraw
+    values:
+    - Kotak Masuk
+    - Penyintas Terakhir
+    - Sistem
+    - '{0} hari yang lalu'
+    - Kadaluarsa dalam {0} hari
+    - Tidak dapat menghapus
+    - Tidak dapat mengklaim
+    - Hapus email
+    - Apakah Anda ingin menghapus?
+    - Kosong
+    - Akun diblokir
+    - Sistem mendeteksi perilaku Anda sebagai peretasan/kecurangan, jika Anda
+    - Selamat datang di The Last Survivor
+    - Semoga kamu bisa menikmati momen-momen santai saat bermain game ini, ayo kita
+      mulai...!
+    - Tunggu selama {0}
+    - Email sedang dimuat...!
+    - Email telah diperbarui
+    - Uji Coba Gratis Tanpa Iklan
+    - Petualangan Berakhir!
+    - Pengundian Berhadiah Telah Dimulai!
+    - Email pemberitahuan kompensasi perawatan!
+    - Hero baru sudah tersedia!!!
+    - Acara wisata untuk minggu ini telah resmi dimulai!
+    - Musim baru Arena telah dimulai!
+    - Kode hadiah untuk versi game terbaru!
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - Hero,\nSilakan coba paket uji coba tanpa iklan dari kami. Semoga Anda mendapatkan
+      pengalaman yang menyenangkan dengan paket ini.
+    - Hero,\nSemoga pesan ini menemukanmu dalam keadaan sehat. Aku ingin berbagi
+      kabar bahwa petualangan seru kita telah resmi berakhir!\n\nSalam hangat.
+    - Undian Berhadiah kini dibuka! Ikuti undian untuk kesempatan memenangkan hero
+      baru!\n\nSalam Hormat.
+    - Hero,\nKami mohon maaf atas ketidaknyamanan yang disebabkan oleh pemeliharaan
+      ini. Mohon terima hadiah ini sebagai kompensasi.
+    - Seorang pahlawan baru akan tiba di kota! Jangan lewatkan kesempatan untuk mencobanya
+      dan merasakan keseruannya secara langsung!\n\nSalam Hormat.
+    - Hero,\nSemoga kamu baik-baik saja. Aku ingin memberitahumu bahwa acara perjalanan
+      kita telah resmi berakhir!\n\nSalam hangat.
+    - Hero,\nSemoga kamu baik-baik saja. Aku ingin memberitahumu bahwa musim Arena
+      kita telah resmi berakhir!\n\nSalam hangat.
+    - 'Pembaruan baru sudah siap, kami kirimkan kode hadiahnya, selamat bermain:
+      <color=yellow>{0}</color>'
+    - mail_content_temp_9
+    - konten surat sementara 10
+    - Hadiah peringkat perjalanan
+    - Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP
+      1</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi
+      dalam acara kami; kami harap Anda menikmati pengalaman ini.
+    - Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP
+      2</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi
+      dalam acara kami; kami harap Anda menikmati pengalaman ini.
+    - Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP
+      3</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi
+      dalam acara kami; kami harap Anda menikmati pengalaman ini.
+    - Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP
+      4</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi
+      dalam acara kami; kami harap Anda menikmati pengalaman ini.
+    - Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP
+      5</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi
+      dalam acara kami; kami harap Anda menikmati pengalaman ini.
+    - Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP
+      6</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi
+      dalam acara kami; kami harap Anda menikmati pengalaman ini.
+    - Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>7
+      TERATAS</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi
+      dalam acara kami; kami harap Anda menikmati pengalaman ini.
+    - Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP
+      8</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi
+      dalam acara kami; kami harap Anda menikmati pengalaman ini.
+    - Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP
+      9</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi
+      dalam acara kami; kami harap Anda menikmati pengalaman ini.
+    - Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>10
+      Besar</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi
+      dalam acara kami; kami harap Anda menikmati pengalaman ini.
+    - Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>11
+      Besar</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi
+      dalam acara kami; kami harap Anda menikmati pengalaman ini.
+    - Selamat! Ini adalah hadiah terakhir Anda karena telah mencapai <color=#ffdf46>TOP
+      21</color> di papan peringkat perjalanan. Terima kasih telah berpartisipasi
+      dalam acara kami; kami harap Anda menikmati pengalaman ini.
+    - Musim Arena yang baru telah resmi dimulai!
+    - Arena akan segera berakhir.
+    - Musim Dungeon yang baru telah resmi dimulai!
+    - Musim Dungeon hampir berakhir, pastikan untuk bergabung.
+    - Acara perjalanan baru kini telah dimulai!
+    - Perjalanan akan segera berakhir!
+    - Musim Petualangan baru telah resmi dimulai!
+    - Petualangan musim ini akan segera berakhir!
+    - Undian Berhadiah Baru Telah Dimulai!
+    - Hitungan mundur untuk undian berhadiah hampir berakhir!
+    - Halo Hero,\nArena musim baru telah dibuka, pastikan untuk bergabung agar meningkatkan
+      kemampuanmu.\n\nSalam hangat.
+    - Halo Hero,\nSemoga kamu baik-baik saja! Aku ingin mengingatkanmu bahwa musim
+      Arena saat ini akan segera berakhir. Jangan lewatkan kesempatanmu untuk mengklaim
+      semua hadiah.\n\nSalam hangat.
+    - Halo Pahlawan,\nSelamat pagi, pahlawan kesayangan kami. Kami ingin memberitahukan
+      bahwa musim Dungeon saat ini telah dibuka. Bergabunglah dalam pertempuran dan
+      kumpulkan banyak sumber daya!\n\nSalam hangat.
+    - Halo Hero,\nSemoga kamu baik-baik saja! Aku ingin memberitahumu bahwa musim
+      Dungeon saat ini akan segera berakhir. Jangan lupa untuk mengklaim hadiahmu
+      sebelum musim berakhir.\n\nSalam hangat.
+    - Halo Pahlawan,\nSelamat siang, pahlawan kesayangan kami! Kami ingin memberi
+      tahu Anda bahwa musim perjalanan baru telah dibuka. Bergabunglah dalam petualangan
+      dan dapatkan kesempatan untuk menerima banyak hadiah. Kami berharap Anda beruntung!\n\nSalam
+      hangat.
+    - Halo Hero,\nKami ingin memberi tahu Anda bahwa acara perjalanan akan segera
+      berakhir. Jangan lewatkan kesempatan Anda untuk mencapai puncak!\n\nSalam hangat.
+    - Halo Pahlawan,\nSemoga harimu menyenangkan, pahlawan kesayangan kami! Petualangan
+      baru kini telah dimulai. Ikuti perjalanan dan selamatkan para pahlawan baru.
+      Kami doakan semoga kamu beruntung.\n\nSalam hangat.
+    - Halo Pahlawan,\nKami ingin memberitahukan bahwa petualangan musim ini akan
+      segera berakhir. Jangan lewatkan kesempatanmu untuk menyelamatkan dan memiliki
+      pahlawan baru!\n\nSalam hangat.
+    - Halo Pahlawan,\nSelamat siang! Undian Beruntung terbaru telah hadir. Bergabunglah
+      sekarang untuk kesempatan mendapatkan pahlawan baru jika Anda tidak berhasil
+      menyelamatkan mereka dalam petualangan. Semoga beruntung!\n\nSalam hangat.
+    - Halo Hero,\nKami ingin memberitahukan bahwa Undian Beruntung akan segera berakhir.
+      Jangan lewatkan kesempatanmu untuk mendapatkan hero baru. Semoga beruntung!\n\nSalam
+      hangat

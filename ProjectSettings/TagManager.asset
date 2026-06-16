@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Block
+  - IgnoreScroll
+  - Missile
+  - Mask
+  - button_play
+  - button_claim_order
+  - button_done_gem
+  - button_cook
+  - button_confirm_new_equipment
+  - button_close_order_mania
+  - button_click_order_mania
+  - button_close_battle_pass
+  - button_claim_tut_battle_pass
+  - button_level_to_level_pass
+  - button_build_up_goal_in_task
+  - button_build_in_game_play
+  - ItemTemplate
+  - CardBonus
+  - cards_container
+  - button_purchase_curency
+  - button_info_screen_gameplay
+  - button_shop
+  - bg_highlight_level_pass
+  - button_level_pass_package
+  - button_done_bubble
+  - button_chefs_book
+  - button_done_charging
+  - obj_scroll_gameplay
+  - button_build_up_goal_home
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Block
+  - Gate
+  - Conveyor
+  - Wall
+  - Tile
+  - Plane
+  - BlockFake
+  - WoodBox
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Main
+    uniqueID: 911830399
+    locked: 0
+  - name: Modal
+    uniqueID: 844041987
+    locked: 0
+  - name: UI
+    uniqueID: 2743570629
+    locked: 0
+  - name: CurrencyBar
+    uniqueID: 1561060021
+    locked: 0
+  - name: Overlays
+    uniqueID: 3928202029
+    locked: 0
+  - name: Tutorial
+    uniqueID: 1727228145
+    locked: 0
+  - name: Toast
+    uniqueID: 1713850853
+    locked: 0
+  m_RenderingLayers:
+  - Default

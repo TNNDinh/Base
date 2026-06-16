@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 978773fb8fbf11a4186130a31a88164c, type: 3}
+  m_Name: PiggyBank
+  m_EditorClassIdentifier: 
+  dataGroups:
+  - id: 0
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 240
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 3.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 100
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.piggy_bank_1
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.piggy_bank_1
+    packName: piggy_bank_package_1
+    isBestSeller: 0
+    minPointsToPurchase: 45
+    pointsPerStage: 10
+    maxPoints: 100
+    moneyType: 2
+  - id: 1
+    rewards:
+    - resType: 1
+      resId: 2
+      resNumber: 240
+      customValue: []
+      bonus: 0
+      stageBonus: 0
+    purchaseList:
+    - purchaseType: 3
+      purchaseCount: 0
+    iapCost: 3.99
+    costRequire:
+      costType: 0
+      costId: 0
+      costNumber: 0
+    firstTimePurchaseBonus: 0
+    sale: 100
+    googleProductId: com.deviloper.m1.food.merge.cooking.puzzle.piggy_bank_2
+    googleProductIdPremium: 
+    appleProductId: com.deviloper.m1.food.merge.cooking.puzzle.piggy_bank_2
+    packName: piggy_bank_package_2
+    isBestSeller: 0
+    minPointsToPurchase: 55
+    pointsPerStage: 10
+    maxPoints: 200
+    moneyType: 2

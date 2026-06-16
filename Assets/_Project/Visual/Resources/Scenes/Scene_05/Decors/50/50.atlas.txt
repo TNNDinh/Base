@@ -1,0 +1,7 @@
+50.png
+size:2076,908
+filter:Linear,Linear
+pma:true
+graffiti
+bounds:2,2,2071,902
+offsets:1,1,2073,904

@@ -1,0 +1,42 @@
+27.png
+size:1456,624
+filter:Linear,Linear
+pma:true
+Layer 404
+bounds:921,230,391,329
+offsets:1,1,393,331
+rotate:90
+Layer 404_shadow
+bounds:591,227,394,328
+offsets:2,2,398,332
+rotate:90
+Layer 405
+bounds:965,118,146,110
+offsets:4,4,154,117
+Layer 406
+bounds:1243,19,81,62
+offsets:3,3,87,68
+Layer 407
+bounds:1156,161,92,67
+offsets:3,4,98,74
+Layer 408
+bounds:1072,9,82,72
+offsets:3,4,89,79
+Layer 409
+bounds:1252,83,150,147
+offsets:3,4,156,154
+Layer 410
+bounds:965,8,105,73
+offsets:3,4,112,80
+glow
+bounds:2,34,587,587
+offsets:50,50,687,687
+potted_plants_2
+bounds:591,2,223,372
+rotate:90
+potted_plants_2_shadow
+bounds:1252,232,199,389
+offsets:7,6,212,400
+star1
+bounds:1156,52,85,107
+offsets:21,11,128,128

@@ -1,0 +1,210 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: email
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - mail_title
+    - mail_title_general
+    - mail_system
+    - mail_day_ago
+    - mail_expired
+    - mail_cannot_delete
+    - mail_cannot_claim
+    - mail_delete
+    - mail_delete_confirm
+    - mail_empty
+    - mail_banned_title
+    - mail_banned_content
+    - mail_welcome_title
+    - mail_welcome_content
+    - mail_wait_refresh
+    - mail_wait_cannot_refresh
+    - mail_updated
+    - mail_title_temp_1
+    - mail_title_temp_2
+    - mail_title_temp_3
+    - mail_title_temp_4
+    - mail_title_temp_5
+    - mail_title_temp_6
+    - mail_title_temp_7
+    - mail_title_temp_8
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - mail_content_temp_1
+    - mail_content_temp_2
+    - mail_content_temp_3
+    - mail_content_temp_4
+    - mail_content_temp_5
+    - mail_content_temp_6
+    - mail_content_temp_7
+    - mail_content_temp_8
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - mail_travel_ranking_reward_title
+    - mail_travel_ranking_reward_content_1
+    - mail_travel_ranking_reward_content_2
+    - mail_travel_ranking_reward_content_3
+    - mail_travel_ranking_reward_content_4
+    - mail_travel_ranking_reward_content_5
+    - mail_travel_ranking_reward_content_6
+    - mail_travel_ranking_reward_content_7
+    - mail_travel_ranking_reward_content_8
+    - mail_travel_ranking_reward_content_9
+    - mail_travel_ranking_reward_content_10
+    - mail_travel_ranking_reward_content_11
+    - mail_travel_ranking_reward_content_21
+    - title_mail_open_arena
+    - title_mail_close_arena
+    - title_mail_open_dungeon
+    - title_mail_close_dungeon
+    - title_mail_open_travel
+    - title_mail_close_travel
+    - title_mail_open_adventure
+    - title_mail_close_adventure
+    - title_mail_open_luckydraw
+    - title_mail_close_luckydraw
+    - content_mail_open_arena
+    - content_mail_close_arena
+    - content_mail_open_dungeon
+    - content_mail_close_dungeon
+    - content_mail_open_travel
+    - content_mail_close_travel
+    - content_mail_open_adventure
+    - content_mail_close_adventure
+    - content_mail_open_luckydraw
+    - content_mail_close_luckydraw
+    values:
+    - Posteingang
+    - "Der letzte \xDCberlebende"
+    - System
+    - '{0} Tage zuvor'
+    - Abgelaufen in {0} Tagen
+    - "Kann nicht gel\xF6scht werden"
+    - Kann nicht geltend machen
+    - "E-Mail l\xF6schen"
+    - "M\xF6chten Sie l\xF6schen?"
+    - Leer
+    - Konto gesperrt
+    - Das System hat festgestellt, dass Ihr Verhalten als Hacking/Cheaten einzustufen
+      ist. Wenn Sie
+    - Willkommen bei The Last Survivor
+    - Ich hoffe, du hast entspannende Momente mit dem Spiel, los geht's...!
+    - Warte auf {0}
+    - Die E-Mail wird geladen...!
+    - E-Mails werden aktualisiert
+    - Kostenlose Testversion, keine Werbung
+    - Das Abenteuer ist zu Ende!
+    - Die Ziehung hat begonnen!
+    - "E-Mail zur Wartungsentsch\xE4digung!"
+    - Der neue Held ist jetzt da!!!
+    - Die Reiseveranstaltung dieser Woche hat offiziell begonnen!
+    - Die neue Saison der Arena hat jetzt begonnen!
+    - "Gutscheincode f\xFCr die neue Spielversion!"
+    - mail_title_temp_9
+    - mail_title_temp_10
+    - "Hallo, bitte testen Sie unser werbefreies Probepaket. Wir w\xFCnschen Ihnen
+      viel Freude damit."
+    - "Held,\\nich hoffe, es geht dir gut. Ich wollte dir mitteilen, dass unser aufregendes
+      Abenteuer nun offiziell zu Ende ist!\\n\\nHerzliche Gr\xFC\xDFe"
+    - "Die Verlosung ist er\xF6ffnet! Mach mit und gewinne einen neuen Helden!\\n\\nViele
+      Gr\xFC\xDFe"
+    - "Held,\\nwir bedauern die durch die Wartungsarbeiten entstandenen Unannehmlichkeiten.
+      Bitte nehmen Sie diese Belohnung als Entsch\xE4digung an."
+    - "Ein neuer Held kommt in die Stadt! Verpasse nicht die Gelegenheit, ihn auszuprobieren
+      und die Begeisterung selbst zu erleben!\\n\\nMit freundlichen Gr\xFC\xDFen"
+    - "Hallo, ich hoffe, es geht dir gut. Ich wollte dich dar\xFCber informieren,
+      dass unsere Reiseveranstaltung nun offiziell beendet ist!\\n\\nViele Gr\xFC\xDFe"
+    - "Held, ich hoffe, es geht dir gut. Ich wollte dir nur kurz Bescheid geben,
+      dass unsere Arena-Saison offiziell beendet ist!\\n\\nViele Gr\xFC\xDFe"
+    - "Das neue Update ist da! Wir senden dir einen Geschenkcode. Viel Spa\xDF beim
+      Spielen! <color=yellow>{0}</color>"
+    - mail_content_temp_9
+    - mail_content_temp_10
+    - Reise-Ranking-Auszeichnung
+    - "Herzlichen Gl\xFCckwunsch! Dies ist Ihre Belohnung f\xFCr das Erreichen des
+      ersten Platzes in der Reise-Rangliste. Vielen Dank f\xFCr Ihre Teilnahme an
+      unserem Event; wir hoffen, Sie hatten viel Spa\xDF."
+    - "Herzlichen Gl\xFCckwunsch! Dies ist Ihre Belohnung f\xFCr das Erreichen der
+      <color=#ffdf46>TOP 2</color> der Reise-Rangliste. Vielen Dank f\xFCr Ihre Teilnahme
+      an unserer Veranstaltung; wir hoffen, Sie hatten viel Spa\xDF."
+    - "Herzlichen Gl\xFCckwunsch! Dies ist Ihre Belohnung f\xFCr das Erreichen der
+      <color=#ffdf46>TOP 3</color> der Reise-Rangliste. Vielen Dank f\xFCr Ihre Teilnahme
+      an unserer Veranstaltung; wir hoffen, Sie hatten viel Spa\xDF."
+    - "Herzlichen Gl\xFCckwunsch! Dies ist Ihre Belohnung f\xFCr das Erreichen der
+      <color=#ffdf46>TOP 4</color> der Reise-Rangliste. Vielen Dank f\xFCr Ihre Teilnahme
+      an unserer Veranstaltung; wir hoffen, Sie hatten viel Spa\xDF."
+    - "Herzlichen Gl\xFCckwunsch! Dies ist Ihre Belohnung f\xFCr das Erreichen der
+      <color=#ffdf46>TOP 5</color> der Reise-Rangliste. Vielen Dank f\xFCr Ihre Teilnahme
+      an unserer Veranstaltung; wir hoffen, Sie hatten viel Spa\xDF."
+    - "Herzlichen Gl\xFCckwunsch! Dies ist Ihre Belohnung f\xFCr das Erreichen der
+      <color=#ffdf46>TOP 6</color> der Reise-Rangliste. Vielen Dank f\xFCr Ihre Teilnahme
+      an unserer Veranstaltung; wir hoffen, Sie hatten viel Spa\xDF."
+    - "Herzlichen Gl\xFCckwunsch! Dies ist Ihre Belohnung f\xFCr das Erreichen der
+      <color=#ffdf46>TOP 7</color> der Reise-Rangliste. Vielen Dank f\xFCr Ihre Teilnahme
+      an unserem Event; wir hoffen, Sie hatten viel Spa\xDF."
+    - "Herzlichen Gl\xFCckwunsch! Dies ist Ihre Belohnung f\xFCr das Erreichen der
+      <color=#ffdf46>TOP 8</color> der Reise-Rangliste. Vielen Dank f\xFCr Ihre Teilnahme
+      an unserem Event; wir hoffen, Sie hatten viel Spa\xDF."
+    - "Herzlichen Gl\xFCckwunsch! Dies ist Ihre Belohnung f\xFCr das Erreichen der
+      <color=#ffdf46>TOP 9</color> der Reise-Rangliste. Vielen Dank f\xFCr Ihre Teilnahme
+      an unserer Veranstaltung; wir hoffen, Sie hatten viel Spa\xDF."
+    - "Herzlichen Gl\xFCckwunsch! Dies ist Ihre Belohnung f\xFCr das Erreichen der
+      <color=#ffdf46>TOP 10</color> der Reise-Rangliste. Vielen Dank f\xFCr Ihre
+      Teilnahme an unserer Veranstaltung; wir hoffen, Sie hatten viel Spa\xDF."
+    - "Herzlichen Gl\xFCckwunsch! Dies ist Ihre Belohnung f\xFCr das Erreichen der
+      <color=#ffdf46>TOP 11</color> der Reise-Rangliste. Vielen Dank f\xFCr Ihre
+      Teilnahme an unserer Veranstaltung; wir hoffen, Sie hatten viel Spa\xDF."
+    - "Herzlichen Gl\xFCckwunsch! Dies ist Ihre Belohnung f\xFCr das Erreichen der
+      <color=#ffdf46>TOP 21</color> der Reise-Rangliste. Vielen Dank f\xFCr Ihre
+      Teilnahme an unserer Veranstaltung; wir hoffen, Sie hatten viel Spa\xDF."
+    - Die neue Arena-Saison hat offiziell begonnen!
+    - "Die Arena schlie\xDFt bald."
+    - Die neue Dungeon-Saison hat offiziell begonnen!
+    - Die Dungeon-Saison neigt sich dem Ende zu, also unbedingt mitmachen!
+    - Das neue Reiseevent ist jetzt live!
+    - Die Reise neigt sich bald dem Ende zu!
+    - Die neue Abenteuersaison hat offiziell begonnen!
+    - Das Abenteuer dieser Saison neigt sich bald dem Ende zu!
+    - "Die neue Gl\xFCcksziehung hat begonnen!"
+    - "Der Countdown f\xFCr die Verlosung ist fast vorbei!"
+    - "Hallo Held, die neue Arena-Saison ist er\xF6ffnet! Mach mit und verbessere
+      deine Schmiede!\\n\\nViele Gr\xFC\xDFe"
+    - "Hallo Held, ich hoffe, es geht dir gut! Ich wollte dich nur daran erinnern,
+      dass die aktuelle Arena-Saison bald endet. Verpasse nicht deine Chance, dir
+      alle Belohnungen zu sichern.\\n\\nViele Gr\xFC\xDFe"
+    - "Hallo Held,\\nGudday, unser geliebter Held. Wir m\xF6chten dich dar\xFCber
+      informieren, dass die aktuelle Dungeon-Saison er\xF6ffnet ist. St\xFCrze dich
+      in den Kampf und sammle jede Menge Ressourcen!\\n\\nViele Gr\xFC\xDFe"
+    - "Hallo Held, ich hoffe, es geht dir gut! Ich wollte dich dar\xFCber informieren,
+      dass die aktuelle Dungeon-Saison bald endet. Vergiss nicht, deine Belohnungen
+      abzuholen, bevor die Saison vorbei ist.\\n\\nViele Gr\xFC\xDFe"
+    - "Hallo Held,\\nGuten Tag, lieber Held! Wir m\xF6chten dich dar\xFCber informieren,
+      dass die neue Reisesaison er\xF6ffnet ist. St\xFCrze dich ins Abenteuer und
+      sichere dir die Chance auf tolle Belohnungen. Wir w\xFCnschen dir viel Gl\xFCck!\\n\\nHerzliche
+      Gr\xFC\xDFe"
+    - "Hallo Held,\\nwir wollten dich dar\xFCber informieren, dass die Reiseaktion
+      bald endet. Verpasse nicht deine Chance, ganz oben mitzuspielen!\\n\\nViele
+      Gr\xFC\xDFe"
+    - "Hallo Held,\\nwir w\xFCnschen dir einen wundersch\xF6nen Tag! Das neue Abenteuer
+      ist jetzt live. Nimm an der Reise teil und rette neue Helden. Wir w\xFCnschen
+      dir viel Gl\xFCck!\\n\\nHerzliche Gr\xFC\xDFe"
+    - "Hallo Held,\\nwir m\xF6chten dich dar\xFCber informieren, dass das Abenteuer
+      dieser Saison bald endet. Verpasse nicht deine Chance, einen neuen Helden zu
+      retten und ihn dir zu sichern!\\n\\nViele Gr\xFC\xDFe"
+    - "Hallo Held,\\nguten Tag! Die neue Gl\xFCcksziehung ist da. Mach jetzt mit
+      und sichere dir die Chance auf neue Helden, falls du sie im Abenteuer nicht
+      retten konntest. Viel Gl\xFCck!\\n\\nBeste Gr\xFC\xDFe"
+    - "Hallo Held,\\nWir m\xF6chten dich dar\xFCber informieren, dass die Gl\xFCcksziehung
+      bald endet. Verpasse nicht deine Chance, einen neuen Helden zu erhalten. Viel
+      Gl\xFCck!\\n\\nBeste Gr\xFC\xDFe"

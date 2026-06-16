@@ -1,0 +1,7 @@
+44.png
+size:668,716
+filter:Linear,Linear
+pma:true
+Layer 97
+bounds:2,2,662,711
+offsets:1,14,664,727

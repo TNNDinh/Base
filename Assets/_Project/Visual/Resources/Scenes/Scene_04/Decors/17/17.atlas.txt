@@ -1,0 +1,16 @@
+17.png
+size:804,593
+filter:Linear,Linear
+pma:true
+glass wall_shadow
+bounds:591,2,264,124
+offsets:2,1,270,126
+rotate:90
+glass_wall
+bounds:591,268,211,323
+glow
+bounds:2,4,587,587
+offsets:50,50,687,687
+star1
+bounds:717,159,85,107
+offsets:21,11,128,128

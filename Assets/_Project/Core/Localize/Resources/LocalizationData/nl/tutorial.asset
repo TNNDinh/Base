@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - tut_1
+    - tut_2
+    - tut_3
+    - tut_4
+    - tut_5
+    - tut_6
+    - tut_7
+    - tut_8
+    - tut_9
+    - tut_10
+    - tut_11
+    - tut_13
+    - tut_14
+    - tut_17
+    - tut_19
+    - tut_20
+    - tut_30
+    - tut_31
+    - tut_33
+    - tut_34
+    - tut_37
+    - tut_38
+    - tut_39
+    - tut_42
+    - tut_69
+    - tut_76
+    - tut_77
+    - tut_79
+    - tut_83
+    - tut_85
+    - tut_86
+    - tut_87
+    - tut_expand_f1015
+    - tuttes1
+    - tuttes2
+    - tut_drag_item_1010_to_tool
+    - tut_select_bubble
+    - tut_explode_bubble
+    - tut_booster_plus
+    - tut_shop_get_daily_gift
+    - tut_unlock_level_pass
+    - screentut11_2
+    - tut_click_card_tool
+    values:
+    - Leuk je te ontmoeten! Ik ben Clara. Laten we eens een kijkje nemen in onze
+      mooie keuken!
+    - Laten we deze rommelige keuken opruimen. Sleep bijpassende items naar elkaar
+      toe om ze samen te voegen!
+    - Blijf matchen! Wat is het volgende item?
+    - "Ontgrendel de dozen! Voeg het verpakte item samen om de ingredi\xEBnten erin
+      vrij te maken."
+    - Een nieuwe generator! We kunnen er <color=#09bc00>koffiebonen</color> mee maken.
+    - "Tik op de generator om ingredi\xEBnten voor je eerste bestelling te krijgen!"
+    - Perfect! Maar we hebben meer Coffee Bean nodig, toch? Nog een keer tappen,
+      alstublieft!
+    - Sleep ze samen om je eerste bestelling af te ronden!
+    - Geweldig! Tik op de bestelling om de klant te bedienen en je goud te innen!
+    - "Goed gedaan! Blijf bijpassende artikelen samenvoegen om de bestellingen af
+      \u200B\u200Bte ronden!"
+    - Bestelling klaar! Tik om de klant te bedienen!
+    - Het geld is klaar! Laten we de boel schoonmaken en versieren zodat het er fantastisch
+      uitziet!
+    - Tijd om op te ruimen! Laten we beginnen met deze plek!
+    - Geweldig! Nog een generator! Laten we ze samenvoegen voor een upgrade!
+    - We hebben een nieuwe bestelling! Tik erop om te zien hoe we die kunnen uitvoeren.
+    - "Zo kom je aan de ingredi\xEBnten!"
+    - Poeh! We hebben zoveel bestellingen afgehandeld. Laten we teruggaan naar het
+      restaurant!
+    - "Dit prachtige uithangbord zal ons caf\xE9 echt laten opvallen!"
+    - Goed gedaan! We zijn <color=#09bc00>een level omhoog gegaan</color>! Tik hier
+      om je beloningen te bekijken!
+    - <color=#09bc00>Tik</color> en <color=#09bc00>claim</color> je beloning!
+    - Hier zijn je beloningen! Tik erop om ze op het bord te plaatsen en samen te
+      voegen tot een gloednieuwe generator!
+    - Kijk, nog een generator! Hij maakt <color=#09bc00>Fruit</color> en <color=#09bc00>Suiker
+      en snoep</color>.
+    - Tik op de drankgenerator om onze klant van vers water te voorzien!
+    - Wauw! <color=#09bc00>Serve Mania</color> is gearriveerd. Laten we onze klanten
+      bedienen en speciale beloningen verdienen!
+    - Je energie is op! Tik hier voor meer.
+    - Een klant heeft zojuist sap besteld! Tik hier om te zien hoe je het maakt.
+    - Een klant heeft zojuist jam besteld! Tik hier om te zien hoe je het maakt.
+    - Tik hier om te zien hoe je het maakt.
+    - Je kunt hier alle onderdelen van het apparaat zien. Druk op 'Start' om het
+      te activeren!
+    - Met een <color=#09bc00>Kookboost</color> kun je de kooktijd verkorten. Deze
+      keer is het gratis!
+    - De bosbessenjam is klaar. Tik op de chef-kokbalie om hem te pakken.
+    - De generator is aan het opladen. Geen zorgen, je kunt hier tikken om het wachten
+      over te slaan!
+    - "Tik op de melkfles om een \u200B\u200Bglazen fles te ontvangen!"
+    - Tik op de cacaobonen om <color=#09bc00>cacaopoeder</color> te krijgen!
+    - Tik hier om te zien hoe je de apparatuur gebruikt!
+    - Leg de bosbessen in de keukenmachine om bosbessenjam te maken!
+    - "Oh, kijk! Er zit een ingredi\xEBnt gevangen in de bubbel."
+    - Ze zijn <color=#09bc00>tijdelijk</color>! <color=#09bc00>Gebruik diamanten</color>
+      om ze te claimen voordat ze verdwijnen. Deze keer is het gratis!
+    - Sleep deze booster naar de generator en voeg er aansluitingen aan toe.
+    - Kijk elke dag in de webshop voor de dagelijkse aanbiedingen en ontvang een
+      gratis cadeautje!
+    - Ontgrendel de Level Pass voor nog meer beloningen!
+    - Tik op de cadeauboxen om je beloningen te claimen!
+    - "Tik hier om een \u200B\u200Bplekje aan de chef-kokstafel te reserveren."

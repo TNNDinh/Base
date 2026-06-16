@@ -1,0 +1,20 @@
+27.png
+size:756,528
+filter:Linear,Linear
+pma:true
+27
+bounds:2,2,592,521
+offsets:1,1,595,523
+cactus
+bounds:596,350,156,173
+offsets:1,1,160,175
+menu_standee copy 10
+bounds:596,227,98,121
+offsets:1,1,105,123
+sauce
+bounds:596,37,80,82
+offsets:1,1,89,84
+tissue_paper 3
+bounds:596,121,104,78
+offsets:6,17,114,96
+rotate:90

@@ -1,0 +1,581 @@
+key~value
+700301_name~Es batu
+700302_name~Botol Susu
+700303_name~Yogurt
+700304_name~Krim Segar
+700305_name~Keju Cheddar
+700306_name~Mentega
+700307_name~Keju Mozzarella
+700308_name~Keju Brie
+700309_name~
+700310_name~
+700201_name~Segelas Air
+700202_name~Soda Jeruk
+700203_name~Teh Lemon dalam Botol
+700204_name~Air soda
+700205_name~Soda Lemon-Lime
+700206_name~Cola Manis
+700207_name~Soda Jeruk
+700208_name~Cola Klasik
+700209_name~
+700210_name~
+700101_name~Biji kopi
+700102_name~Kopi Bubuk
+700103_name~Secangkir Kopi
+700104_name~Kopi Dingin
+700105_name~Kopi untuk dibawa pulang
+700106_name~Kopi Dingin untuk Dibawa Pulang
+700107_name~Cold Brew
+700108_name~Tuang kopi
+700109_name~
+700110_name~
+700111_name~
+700112_name~
+700401_name~Botol Kaca
+700402_name~Mangkuk Kaca
+700403_name~Gelas kaca
+700404_name~Piring Kristal
+700405_name~Vas Kristal
+700406_name~Tempat Kue Kristal
+700501_name~Bluberi
+700502_name~Stroberi
+700503_name~Oranye
+700504_name~Apel
+700505_name~Pisang
+700506_name~Kelapa
+700507_name~Jeruk nipis
+700508_name~Buah Markisa
+700509_name~
+700510_name~
+700511_name~
+700512_name~
+700601_name~Tebu
+700602_name~Gula
+700603_name~Gula merah
+700604_name~Karamel
+700605_name~Sayang
+700606_name~Permen
+700607_name~Marshmallow
+700608_name~Satu sendok es krim
+700701_name~Air Kelapa
+700702_name~Santan
+700703_name~Jeli Kelapa
+700704_name~Es Krim Kelapa
+700705_name~Soda Kelapa
+700706_name~Permen Kelapa
+700707_name~Puding Kelapa
+700801_name~Batok kelapa
+700802_name~Piring Tempurung Kelapa
+700803_name~Sendok Tempurung Kelapa
+700804_name~Cangkir Tempurung Kelapa
+700805_name~Hidangan dari Tempurung Kelapa
+700806_name~Mangkuk Tempurung Kelapa
+700807_name~Panci dari Tempurung Kelapa
+700901_name~Daging Giling
+700902_name~Sosis Segar
+700903_name~Ham
+700904_name~Perut Babi
+700905_name~Kaki Babi
+700906_name~Iga Babi
+700907_name~Daging Tenderloin Sapi
+700908_name~
+700909_name~
+700910_name~
+700911_name~
+700912_name~
+701001_name~Telur Ayam
+701002_name~Dada ayam
+701003_name~Sayap Ayam
+701004_name~Paha Ayam
+701005_name~Ayam Utuh
+701006_name~Dada Bebek
+701007_name~Bebek Utuh
+701008_name~
+701009_name~
+701010_name~
+701011_name~
+701101_name~Timun
+701102_name~Tomat
+701103_name~\nBawang merah
+701104_name~Wortel
+701105_name~Paprika
+701106_name~Kentang
+701107_name~Terung
+701108_name~Asparagus
+701109_name~
+701110_name~
+701111_name~
+701112_name~
+701201_name~Kecambah
+701202_name~Selada
+701203_name~Kubis
+701204_name~Kubis
+701205_name~Kubis Merah
+701206_name~Brokoli
+701207_name~Kembang kol
+701208_name~Bayam
+701209_name~
+701210_name~
+701211_name~
+701212_name~
+701301_name~Ikan teri
+701302_name~Ikan kembung
+701303_name~Ikan nila
+701304_name~Ikan Kakap Laut
+701305_name~Ikan kod
+701306_name~Ikan halibut
+701307_name~Ikan salmon
+701308_name~Sae Bass
+701309_name~
+701310_name~
+701311_name~
+701312_name~
+701401_name~Kerang
+701402_name~Remis
+701403_name~Tiram
+701404_name~Cumi-cumi
+701405_name~Udang
+701406_name~Kepiting
+701407_name~Gurita
+701408_name~Kerang
+701409_name~
+701410_name~
+701411_name~
+100101_name~Generator Minuman
+100102_name~Generator Minuman
+100103_name~Generator Minuman
+100104_name~Generator Minuman
+100105_name~Generator Minuman
+100106_name~Generator Minuman
+100107_name~Generator Minuman
+100108_name~Generator Minuman
+100109_name~Generator Minuman
+100110_name~Generator Minuman
+100201_name~Generator Buah dan Gula
+100202_name~Generator Buah dan Gula
+100203_name~Generator Buah dan Gula
+100204_name~Generator Buah dan Gula
+100205_name~Generator Buah dan Gula
+100206_name~Generator Buah dan Gula
+100207_name~Generator Buah dan Gula
+100208_name~Generator Buah dan Gula
+100209_name~Generator Buah dan Gula
+100210_name~Generator Buah dan Gula
+100301_name~Generator Protein
+100302_name~Generator Protein
+100303_name~Generator Protein
+100304_name~Generator Protein
+100305_name~Generator Protein
+100306_name~Generator Protein
+100307_name~Generator Protein
+100308_name~Generator Protein
+100309_name~Generator Protein
+100310_name~Generator Protein
+100401_name~Generator Sayuran
+100402_name~Generator Sayuran
+100403_name~Generator Sayuran
+100404_name~Generator Sayuran
+100405_name~Generator Sayuran
+100406_name~Generator Sayuran
+100407_name~Generator Sayuran
+100408_name~Generator Sayuran
+100409_name~Generator Sayuran
+100410_name~Generator Sayuran
+100501_name~Generator Makanan Laut
+100502_name~Generator Makanan Laut
+100503_name~Generator Makanan Laut
+100504_name~Generator Makanan Laut
+100505_name~Generator Makanan Laut
+100506_name~Generator Makanan Laut
+100507_name~Generator Makanan Laut
+100508_name~Generator Makanan Laut
+100509_name~Generator Makanan Laut
+100510_name~Generator Makanan Laut
+200101_name~Alat pemeras jus
+200102_name~Alat pemeras jus
+200103_name~Alat pemeras jus
+200104_name~Alat pemeras jus
+200105_name~Alat pemeras jus
+200106_name~Alat pemeras jus
+200107_name~Alat pemeras jus
+200108_name~Alat pemeras jus
+200109_name~Alat pemeras jus
+200110_name~Alat pemeras jus
+200201_name~Meja Koki
+200202_name~Meja Koki
+200203_name~Meja Koki
+200204_name~Meja Koki
+200205_name~Meja Koki
+200206_name~Meja Koki
+200207_name~Meja Koki
+200208_name~Meja Koki
+200209_name~Meja Koki
+200210_name~Meja Koki
+200301_name~Memanggang
+200302_name~Memanggang
+200303_name~Memanggang
+200304_name~Memanggang
+200305_name~Memanggang
+200306_name~Memanggang
+200307_name~Memanggang
+200308_name~Memanggang
+200309_name~Memanggang
+200310_name~Memanggang
+200401_name~Panci
+200402_name~Panci
+200403_name~Panci
+200404_name~Panci
+200405_name~Panci
+200406_name~Panci
+200407_name~Panci
+200408_name~Panci
+200409_name~Panci
+200410_name~Panci
+200501_name~Oven
+200502_name~Oven
+200503_name~Oven
+200504_name~Oven
+200505_name~Oven
+200506_name~Oven
+200507_name~Oven
+200508_name~Oven
+200509_name~Oven
+200510_name~Oven
+300101_name~Emas
+300102_name~Emas
+300103_name~Emas
+300104_name~Emas
+300105_name~Emas
+300201_name~Energi
+300202_name~Energi
+300203_name~Energi
+300204_name~Energi
+300205_name~Energi
+300301_name~Berlian
+300302_name~Berlian
+300303_name~Berlian
+300304_name~Berlian
+300305_name~Berlian
+400101_name~Selai Blueberry
+400102_name~Selai Stroberi
+400103_name~Selai Jeruk
+400104_name~Selai Apel
+400105_name~Yogurt Stroberi Blueberry
+400106_name~Yogurt Pisang Stroberi
+400107_name~Lassi Mangga Matahari Terbit
+400108_name~Campuran Jus Yogurt
+400109_name~Selai Lemon
+400201_name~Jus Blueberry
+400202_name~Jus Stroberi
+400203_name~Jus jeruk
+400204_name~Jus Apel
+400205_name~Jus Nanas
+400206_name~Jus Semangka
+400207_name~Jus Blueberry Lemon
+400208_name~Jus Jeruk Apel
+400209_name~Kekuatan Ungu
+400210_name~Jus Bayam Apel Nanas
+400211_name~Detoksifikasi & Kulit Bersih
+400212_name~Meningkatkan Imunitas & Mencerahkan Kulit
+400213_name~Jus Wortel Apel
+400214_name~Jus Apel, Jeruk & Lemon
+400215_name~Matahari Terbit Tropis
+400216_name~Limun Merah Muda
+400301_name~Latte
+400302_name~Caramel Macchiato
+400303_name~Frape
+400304_name~Krim Kopi Dingin
+400305_name~Frappe Karamel
+400401_name~Sosis Panggang
+400402_name~Ham Panggang
+400403_name~Perut Babi Panggang
+400404_name~Kaki Babi Panggang
+400405_name~Iga Babi Panggang
+400406_name~Iga Sapi Panggang
+400407_name~Steak Daging Sapi & Kentang
+400408_name~Sayap Ayam Panggang
+400409_name~Ayam Panggang
+400410_name~Dada Ayam Panggang
+400411_name~Paha Ayam Panggang
+400412_name~Bawang Merah dan Paprika Panggang
+400413_name~Kentang Panggang Keju
+400414_name~Kembang Kol Panggang
+400415_name~Terong Panggang
+400416_name~Cumi Bakar
+400417_name~Udang Bakar
+400418_name~Gurita Panggang
+400419_name~Ikan Kakap Panggang
+400420_name~Dada Ayam Panggang & Paprika
+400421_name~Ikan Makarel Panggang
+400422_name~Bebek Panggang BBQ
+400423_name~Jagung Bakar
+400424_name~Surf & Turf
+400425_name~Kerang Panggang dengan Saus Mentega Lemon dan Asparagus
+400426_name~Kaki Kalkun Panggang
+400501_name~Telur Goreng
+400502_name~Kerang Tumis
+400503_name~Kerang dengan Kembang Kol
+400504_name~Dada Ayam Krim
+400505_name~Brokoli Goreng
+400506_name~Asparagus Goreng
+400507_name~Ikan Kod Panggang dengan Kale
+400508_name~Udang dengan Asparagus
+400509_name~Tumis Daging Sapi dan Asparagus
+400510_name~Salmon Goreng
+400511_name~Ikan Kakap Jeruk
+400601_name~Irisan Tomat
+400602_name~Irisan Bawang
+400603_name~Irisan Mentimun
+400604_name~Selada Iris
+400605_name~Salad Caprese
+400606_name~Salad Apel Keju Biru
+400607_name~Koktail Udang
+400608_name~Salad Kentang Amerika
+400609_name~Salad Kol
+400701_name~Cheesecake yang Diuraikan
+400702_name~Kompot Apel
+400703_name~Trifle Beri dan Kelapa
+400704_name~Panna Cotta Buah Markisa
+400705_name~Banana split
+400706_name~Krim Terbakar
+400801_name~Jagung dengan Keju
+500101_name~Kartu Plus
+500102_name~Kartu Plus
+500103_name~Kartu Plus
+500201_name~Jam pasir
+500202_name~Jam pasir
+500203_name~Jam pasir
+500204_name~Jam pasir
+500205_name~Jam pasir
+500206_name~Jam pasir
+500207_name~Jam pasir
+500208_name~Jam pasir
+500301_name~Gunting
+500302_name~Gunting
+500303_name~Gunting
+500304_name~Gunting
+500401_name~Energi Tak Terbatas Standar
+500501_name~Energi Tak Terbatas yang Ditingkatkan
+500601_name~Kamera Duplikat Biru
+500602_name~Kamera Duplikat Ungu
+500603_name~Kamera Duplikat Oranye
+500701_name~Tongkat Ajaib
+500702_name~Tongkat Ajaib
+500703_name~Tongkat Ajaib
+500801_name~Kerupuk Roket Biru
+500802_name~Kerupuk Roket Ungu
+500803_name~Pemecah Roket Jeruk
+500901_name~Pengatur Waktu Rakun
+500902_name~Pengatur Waktu Tupai
+500903_name~Pengatur Waktu Monyet
+500904_name~Pengatur Waktu Kelinci
+500905_name~Pengatur Waktu Rubah
+501001_name~Kartu Liar
+501101_name~Peningkatan Kecepatan
+501102_name~Peningkatan Kecepatan
+501103_name~Peningkatan Kecepatan
+501104_name~Peningkatan Kecepatan
+501105_name~Peningkatan Kecepatan
+501106_name~Peningkatan Kecepatan
+501107_name~Peningkatan Kecepatan
+501108_name~Peningkatan Kecepatan
+600101_name~Kotak Energi
+600201_name~Kotak Koki
+600301_name~Kotak Peralatan
+600401_name~Dada Asisten
+600501_name~Hadiah Harian
+600601_name~Tas Tangan Keberuntungan
+600701_name~Kotak Keberuntungan
+600801_name~Hadiah
+600901_name~Kotak Peralatan
+601001_name~Kotak Koin
+601101_name~Kotak Pilihan
+601201_name~Hadiah Mewah
+601301_name~Kotak Peserta Pelatihan
+tools_des~Seret item untuk memulai hidangan.
+generator_des~Ketuk untuk memunculkan item: <color=#09bc00>{0}</color>.
+recipes_des~{0}
+item_des~Gabungkan untuk menghasilkan: <color=#09bc00>{0}</color>.
+item_max_des~Item ini berada pada level MAX.
+expand_des~Ketuk untuk mengubah ke: <color=#09bc00>{0}</color>.
+merge_des~Gabungkan untuk mencapai level berikutnya.
+currency_des~Ketuk untuk mengumpulkan {0}
+tool_tap_to_collect_des~Ketuk peralatan untuk mendapatkan hidangan!
+generator_auto_spawn_des~Memunculkan <color=#09bc00>{0}</color> secara otomatis.
+generator_cooldown_des~Mari kita percepat.
+tool_done_des~Ketuk peralatan untuk mengumpulkan.
+item_flush_gift_des~
+item_choice_chest_des~
+bowl_des~Peralatan ini hanya dapat digunakan satu kali.
+sealed~(tertutup)
+item_resource_6~Cooking Boost dapat mempercepat proses memasak hingga 5 detik.
+resource_name_6~Peningkatan Memasak
+bubble_des~Gunakan berlian untuk mendapatkan item di dalamnya.
+5011_501101_des~Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501102_des~Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501103_des~Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501104_des~Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501105_des~Ketuk untuk melewati 1 jam untuk semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501106_des~Ketuk untuk melewati 2 jam untuk semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501107_des~Ketuk untuk melewati 4 jam untuk semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501108_des~Ketuk untuk melewati 8 jam untuk semua generator di papan. Item ini level MAKS.
+5002_500201_des~Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500202_des~Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500203_des~Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500204_des~Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500205_des~Ketuk untuk melewati 15 menit untuk semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500206_des~Ketuk untuk melewati 30 menit untuk semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500207_des~Ketuk untuk melewati 45 menit untuk semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500208_des~Ketuk untuk melewati 60 menit untuk semua peralatan di papan. Item ini level MAKS.
+5003_500301_des~Capai level 4 untuk mengubah satu item menjadi dua item dengan level lebih rendah. Gabungkan untuk mencapai level berikutnya.
+5003_500302_des~Capai level 4 untuk mengubah satu item menjadi dua item dengan level lebih rendah. Gabungkan untuk mencapai level berikutnya.
+5003_500303_des~Capai level 4 untuk mengubah satu item menjadi dua item dengan level lebih rendah. Gabungkan untuk mencapai level berikutnya.
+5003_500304_des~Seret ke suatu item untuk mendapatkan dua item level lebih rendah. Item ini level MAKSIMAL.
+5004_500401_des~Ketuk untuk menggunakannya. Selama 5 menit, Anda bisa mendapatkan item dari generator tanpa biaya energi, tetapi hanya dalam Mode Dasar atau Mode Lanjutan.
+5005_500501_des~Ketuk untuk menggunakannya. Selama 10 menit, Anda bisa mendapatkan item dari generator tanpa biaya energi, tetapi hanya dalam Mode Dasar atau Mode Lanjutan.
+5006_500601_des~Gandakan item level 1-2
+5006_500602_des~Gandakan item level 1-3
+5006_500603_des~Gandakan item level 1-4
+5007_500701_des~Ketuk untuk menambahkan 3 ketukan ke generator acak di papan. Gabungkan untuk mencapai level berikutnya.
+5007_500702_des~Ketuk untuk menambahkan 6 ketukan ke generator acak di papan. Gabungkan untuk mencapai level berikutnya.
+5007_500703_des~Ketuk untuk menambahkan 12 ketukan ke generator acak di papan. Item ini level MAKS.
+5008_500801_des~Ketuk untuk menggunakannya pada item level 1–2 acak di papan. Item dari generator dapat ditingkatkan satu level. Gabungkan untuk mencapai level berikutnya.
+5008_500802_des~Ketuk untuk menggunakannya pada item acak level 2-3 di papan. Item dari generator dapat ditingkatkan satu level. Gabungkan untuk mencapai level berikutnya.
+5008_500803_des~Ketuk untuk menggunakannya pada item acak level 3-4 di papan. Item ini dapat ditingkatkan satu levelnya dari generator. Item ini berada pada level MAKS.
+5009_500901_des~Seret ke generator untuk mempercepat generator selama 5 menit. Gabungkan untuk mencapai level berikutnya.
+5009_500902_des~Seret ke generator untuk mempercepat generator 10 menit. Gabungkan untuk mencapai level berikutnya.
+5009_500903_des~Seret ke generator untuk mempercepat generator selama 20 menit. Gabungkan untuk mencapai level berikutnya.
+5009_500904_des~Seret ke generator untuk mempercepat generator selama 40 menit. Gabungkan untuk mencapai level berikutnya.
+5009_500905_des~Seret ke generator untuk mempercepat generator selama 80 menit. Gabungkan untuk mencapai level berikutnya.
+5010_501001_des~Seret ke item untuk menaikkan levelnya. Tidak bisa digunakan pada generator, peralatan, atau item level maksimum apa pun.
+5001_500101_des~Tambahkan 8 keran ke generator mana pun.
+5001_500102_des~Tambahkan 16 keran ke generator mana pun.
+5001_500103_des~Tambahkan 32 keran ke generator mana pun.
+3001_300101_des_screen_info~Ketuk untuk mengumpulkan 1 koin. Gabungkan untuk mencapai level berikutnya.
+3001_300102_des_screen_info~Ketuk untuk mengumpulkan 3 koin. Gabungkan untuk mencapai level berikutnya.
+3001_300103_des_screen_info~Ketuk untuk mengumpulkan 7 koin. Gabungkan untuk mencapai level berikutnya.
+3001_300104_des_screen_info~Ketuk untuk mengumpulkan 15 koin. Gabungkan untuk mencapai level berikutnya.
+3001_300105_des_screen_info~Ketuk untuk mengumpulkan 31 koin. Item ini berada di level maksimal.
+3002_300201_des_screen_info~Ketuk untuk mengumpulkan 1 energi. Gabungkan untuk mencapai level berikutnya.
+3002_300202_des_screen_info~Ketuk untuk mengumpulkan 5 energi. Gabungkan untuk mencapai level berikutnya.
+3002_300203_des_screen_info~Ketuk untuk mengumpulkan 15 energi. Gabungkan untuk mencapai level berikutnya.
+3002_300204_des_screen_info~Ketuk untuk mengumpulkan 40 energi. Gabungkan untuk mencapai level berikutnya.
+3002_300205_des_screen_info~Ketuk untuk mengumpulkan 100 energi. Item ini berada di level maksimal.\n\n
+3003_300301_des_screen_info~Ketuk untuk mengumpulkan 1 berlian. Gabungkan untuk mencapai level berikutnya.
+3003_300302_des_screen_info~Ketuk untuk mengumpulkan 3 berlian. Gabungkan untuk mencapai level berikutnya.
+3003_300303_des_screen_info~Ketuk untuk mengumpulkan 7 berlian. Gabungkan untuk mencapai level berikutnya.
+3003_300304_des_screen_info~Ketuk untuk mengumpulkan 15 berlian. Gabungkan untuk mencapai level berikutnya.
+3003_300305_des_screen_info~Ketuk untuk mengumpulkan 31 berlian. Item ini berada di level maksimal.
+5011_501101_des_screen_info~Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501102_des_screen_info~Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501103_des_screen_info~Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501104_des_screen_info~Capai level 5 untuk meningkatkan kecepatan pengisian semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501105_des_screen_info~Ketuk untuk melewati 1 jam untuk semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501106_des_screen_info~Ketuk untuk melewati 2 jam untuk semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501107_des_screen_info~Ketuk untuk melewati 4 jam untuk semua generator di papan. Gabungkan untuk mencapai level berikutnya.
+5011_501108_des_screen_info~Ketuk untuk melewati 8 jam untuk semua generator di papan. Item ini level MAKS.
+5002_500201_des_screen_info~Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500202_des_screen_info~Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500203_des_screen_info~Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500204_des_screen_info~Capai level 5 untuk meningkatkan kecepatan pemrosesan semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500205_des_screen_info~Ketuk untuk melewati 15 menit untuk semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500206_des_screen_info~Ketuk untuk melewati 30 menit untuk semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500207_des_screen_info~Ketuk untuk melewati 45 menit untuk semua peralatan di papan. Gabungkan untuk mencapai level berikutnya.
+5002_500208_des_screen_info~Ketuk untuk melewati 60 menit untuk semua peralatan di papan. Item ini level MAKS.
+5003_500301_des_screen_info~Capai level 4 untuk mengubah satu item menjadi dua item dengan level lebih rendah. Gabungkan untuk mencapai level berikutnya.
+5003_500302_des_screen_info~Capai level 4 untuk mengubah satu item menjadi dua item dengan level lebih rendah. Gabungkan untuk mencapai level berikutnya.
+5003_500303_des_screen_info~Capai level 4 untuk mengubah satu item menjadi dua item dengan level lebih rendah. Gabungkan untuk mencapai level berikutnya.
+5003_500304_des_screen_info~Seret ke suatu item untuk mendapatkan dua item level lebih rendah. Item ini level MAKSIMAL.
+5004_500401_des_screen_info~Ketuk untuk menggunakannya. Selama 5 menit, Anda bisa mendapatkan item dari generator tanpa biaya energi, tetapi hanya dalam Mode Dasar atau Mode Lanjutan.
+5005_500501_des_screen_info~Ketuk untuk menggunakannya. Selama 10 menit, Anda bisa mendapatkan item dari generator tanpa biaya energi, tetapi hanya dalam Mode Dasar atau Mode Lanjutan.
+5006_500601_des_screen_info~Gandakan item level 1-2
+5006_500602_des_screen_info~Gandakan item level 1-3
+5006_500603_des_screen_info~Gandakan item level 1-4
+5007_500701_des_screen_info~Ketuk untuk menambahkan 3 ketukan ke generator acak di papan. Gabungkan untuk mencapai level berikutnya.
+5007_500702_des_screen_info~Ketuk untuk menambahkan 6 ketukan ke generator acak di papan. Gabungkan untuk mencapai level berikutnya.
+5007_500703_des_screen_info~Ketuk untuk menambahkan 12 ketukan ke generator acak di papan. Item ini level MAKS.
+5008_500801_des_screen_info~Ketuk untuk menggunakannya pada item level 1–2 acak di papan. Item dari generator dapat ditingkatkan satu level. Gabungkan untuk mencapai level berikutnya.
+5008_500802_des_screen_info~Ketuk untuk menggunakannya pada item acak level 2-3 di papan. Item dari generator dapat ditingkatkan satu level. Gabungkan untuk mencapai level berikutnya.
+5008_500803_des_screen_info~Ketuk untuk menggunakannya pada item acak level 3-4 di papan. Item ini dapat ditingkatkan satu levelnya dari generator. Item ini berada pada level MAKS.
+5009_500901_des_screen_info~Seret ke generator untuk mempercepat generator selama 5 menit. Gabungkan untuk mencapai level berikutnya.
+5009_500902_des_screen_info~Seret ke generator untuk mempercepat generator 10 menit. Gabungkan untuk mencapai level berikutnya.
+5009_500903_des_screen_info~Seret ke generator untuk mempercepat generator selama 20 menit. Gabungkan untuk mencapai level berikutnya.
+5009_500904_des_screen_info~Seret ke generator untuk mempercepat generator selama 40 menit. Gabungkan untuk mencapai level berikutnya.
+5009_500905_des_screen_info~Seret ke generator untuk mempercepat generator selama 80 menit. Gabungkan untuk mencapai level berikutnya.
+5010_501001_des_screen_info~Seret ke item untuk menaikkan levelnya. Tidak bisa digunakan pada generator, peralatan, atau item level maksimum apa pun.
+5001_500101_des_screen_info~Tambahkan 8 keran ke generator mana pun.
+5001_500102_des_screen_info~Tambahkan 16 keran ke generator mana pun.
+5001_500103_des_screen_info~Tambahkan 32 keran ke generator mana pun.
+merge_item_types_1001~Generator Minuman
+merge_item_types_1002~Generator Buah dan Gula
+merge_item_types_1003~Generator Protein
+merge_item_types_1004~Generator Sayuran
+merge_item_types_1005~Generator Makanan Laut
+merge_item_types_1006~Generator Biji-bijian
+merge_item_types_1007~Generator Alkohol
+merge_item_types_2001~Alat pemeras jus
+merge_item_types_2002~Meja Koki
+merge_item_types_2003~Memanggang
+merge_item_types_2004~Panci
+merge_item_types_2005~Oven
+merge_item_types_3001~Emas
+merge_item_types_3002~Energi
+merge_item_types_3003~Berlian
+merge_item_types_4001~Campuran Selai dan Yogurt
+merge_item_types_4002~Smoothie dan Jus
+merge_item_types_4003~Minuman Kopi
+merge_item_types_4004~Panggangan Campur
+merge_item_types_4005~Masakan Tumis
+merge_item_types_4006~Salad
+merge_item_types_4007~Makanan penutup
+merge_item_types_4008~Hidangan yang Dipanggang dalam Oven
+merge_item_types_5001~Kartu Plus
+merge_item_types_5002~Jam pasir
+merge_item_types_5003~Gunting
+merge_item_types_5004~Energi Tak Terbatas Standar
+merge_item_types_5005~Energi Tak Terbatas yang Ditingkatkan
+merge_item_types_5006~Kamera Duplikat
+merge_item_types_5007~Tongkat Ajaib
+merge_item_types_5008~Roket Cracker
+merge_item_types_5009~Pengatur Waktu Hewan
+merge_item_types_5010~Kartu Liar
+merge_item_types_5011~Peningkatan Kecepatan
+merge_item_types_6001~Kotak Energi
+merge_item_types_6002~Kotak Koki
+merge_item_types_6003~Kotak Peralatan
+merge_item_types_6004~Asisten Dada
+merge_item_types_6005~Hadiah Harian
+merge_item_types_6006~Tas Keberuntungan
+merge_item_types_6007~Kotak Keberuntungan
+merge_item_types_6008~Hadiah
+merge_item_types_6009~Kotak Peralatan
+merge_item_types_6011~Kotak Koin
+merge_item_types_6012~Kotak Pilihan
+merge_item_types_6013~Hadiah Siram
+merge_item_types_6014~Kotak Peserta Pelatihan
+merge_item_types_7001~Kopi
+merge_item_types_7002~Minuman Ringan
+merge_item_types_7003~Produk Susu
+merge_item_types_7004~Barang pecah belah
+merge_item_types_7005~Buah
+merge_item_types_7006~Gula dan Permen
+merge_item_types_7007~Produk Air Kelapa
+merge_item_types_7008~Produk Tempurung Kelapa
+merge_item_types_7009~Daging Merah
+merge_item_types_7010~Telur dan Unggas
+merge_item_types_7011~Sayuran
+merge_item_types_7012~Sayuran Daun
+merge_item_types_7013~Hidangan laut
+merge_item_types_7014~Kerang
+5011_boost~Ketuk untuk meningkatkan kecepatan pengisian semua generator di papan.
+5002_boost~Ketuk untuk meningkatkan kecepatan pemrosesan semua peralatan di papan.
+5003_boost~Seret ke suatu item untuk menggunakannya.
+5004_boost~Ketuk untuk mendapatkan energi tak terbatas selama jangka waktu tertentu.
+5005_boost~Ketuk untuk mendapatkan energi tak terbatas selama jangka waktu tertentu.
+5006_boost~Seret ke suatu item untuk menggunakannya.
+5007_boost~Ketuk di atasnya untuk menambahkan ketukan ke generator acak.
+5008_boost~Ketuk untuk meningkatkan level item acak.
+5009_boost~Seret ke generator untuk mempercepat generator.
+5010_boost~Seret ke suatu item untuk menggunakannya.
+5001_boost~Seret ke generator untuk menggunakannya.
+des_recipes_done~Hidangan yang sudah jadi dan siap disajikan.

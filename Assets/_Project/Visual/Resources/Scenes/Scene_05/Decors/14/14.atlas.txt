@@ -1,0 +1,13 @@
+14.png
+size:332,368
+filter:Linear,Linear
+pma:true
+pos_selforder copy 5
+bounds:2,2,326,361
+offsets:1,1,328,363
+pos_selforder
+bounds:2,2,326,361
+offsets:1,1,328,363
+pos_selforder copy 6
+bounds:2,2,326,361
+offsets:1,1,328,363

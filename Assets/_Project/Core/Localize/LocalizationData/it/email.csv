@@ -1,0 +1,71 @@
+key~value
+mail_title~Posta in arrivo
+mail_title_general~L'ultimo sopravvissuto
+mail_system~Sistema
+mail_day_ago~{0} giorni fa
+mail_expired~Scaduto tra {0} giorni
+mail_cannot_delete~Impossibile eliminare
+mail_cannot_claim~Non è possibile presentare reclamo
+mail_delete~Elimina la posta
+mail_delete_confirm~Vuoi eliminarlo?
+mail_empty~Vuoto
+mail_banned_title~Account bloccato
+mail_banned_content~Il sistema ha rilevato che il tuo comportamento è un hack/trucco, se
+mail_welcome_title~Benvenuti a The Last Survivor
+mail_welcome_content~Spero che tu possa trascorrere momenti di relax con il gioco, andiamo...!
+mail_wait_refresh~Attendi {0}
+mail_wait_cannot_refresh~Caricamento della posta in corso...!
+mail_updated~La posta viene aggiornata
+mail_title_temp_1~Prova gratuita senza pubblicità
+mail_title_temp_2~L'avventura è finita!
+mail_title_temp_3~L'estrazione a premi è iniziata!
+mail_title_temp_4~Email di richiesta di rimborso per la manutenzione!
+mail_title_temp_5~Il nuovo eroe è finalmente disponibile!!!
+mail_title_temp_6~L'evento dedicato ai viaggi di questa settimana è ufficialmente iniziato!
+mail_title_temp_7~La nuova stagione dell'Arena è iniziata!
+mail_title_temp_8~Codice regalo per la nuova versione del gioco!
+mail_title_temp_9~titolo_posta_temp_9
+mail_title_temp_10~titolo_posta_temp_10
+mail_content_temp_1~Hero, ti invitiamo ad approfittare di questa prova gratuita senza pubblicità. Speriamo che tu possa vivere un'esperienza fantastica con questo pacchetto.
+mail_content_temp_2~Hero,\nspero che questo messaggio ti trovi bene. Volevo condividere con te la notizia che la nostra entusiasmante avventura è ufficialmente giunta al termine!\n\nUn caro saluto.
+mail_content_temp_3~L'estrazione a premi è aperta! Partecipa per avere la possibilità di vincere un nuovo eroe!\n\nCordiali saluti.
+mail_content_temp_4~Eroe, ci scusiamo per il disagio causato dalla manutenzione. Accetta questo premio come risarcimento.
+mail_content_temp_5~Un nuovo eroe sta arrivando in città! Non perdete l'occasione di provarlo e vivere l'emozione in prima persona!\n\nCordiali saluti.
+mail_content_temp_6~Hero,\nspero che tu stia bene. Volevo informarti che il nostro evento di viaggio si è ufficialmente concluso!\n\nUn caro saluto.
+mail_content_temp_7~Hero,\nspero che tu stia bene. Volevo informarti che la nostra stagione dell'Arena si è ufficialmente conclusa!\n\nUn caro saluto.
+mail_content_temp_8~Il nuovo aggiornamento è pronto, ti inviamo un codice regalo, buon divertimento con il gioco: <color=yellow>{0}</color>
+mail_content_temp_9~mail_content_temp_9
+mail_content_temp_10~mail_content_temp_10
+mail_travel_ranking_reward_title~Premio per la classifica dei viaggi
+mail_travel_ranking_reward_content_1~Congratulazioni! Questo è il tuo premio finale per aver raggiunto il <color=#ffdf46>PRIMO POSTO</color> della classifica viaggi. Grazie per aver partecipato al nostro evento; speriamo che ti sia piaciuto.
+mail_travel_ranking_reward_content_2~Congratulazioni! Questo è il tuo premio finale per aver raggiunto i <color=#ffdf46>2° posto</color> nella classifica dei viaggi. Grazie per aver partecipato al nostro evento; speriamo che ti sia piaciuto.
+mail_travel_ranking_reward_content_3~Congratulazioni! Questo è il tuo premio finale per aver raggiunto la <color=#ffdf46>TOP 3</color> della classifica viaggi. Grazie per aver partecipato al nostro evento; speriamo che ti sia piaciuto.
+mail_travel_ranking_reward_content_4~Congratulazioni! Questo è il tuo premio finale per aver raggiunto la <color=#ffdf46>TOP 4</color> della classifica viaggi. Grazie per aver partecipato al nostro evento; speriamo che ti sia piaciuto.
+mail_travel_ranking_reward_content_5~Congratulazioni! Questo è il tuo premio finale per aver raggiunto la <color=#ffdf46>TOP 5</color> della classifica viaggi. Grazie per aver partecipato al nostro evento; speriamo che ti sia piaciuto.
+mail_travel_ranking_reward_content_6~Congratulazioni! Questo è il tuo premio finale per aver raggiunto la <color=#ffdf46>TOP 6</color> della classifica viaggi. Grazie per aver partecipato al nostro evento; speriamo che ti sia piaciuto.
+mail_travel_ranking_reward_content_7~Congratulazioni! Questo è il tuo premio finale per aver raggiunto la <color=#ffdf46>TOP 7</color> della classifica viaggi. Grazie per aver partecipato al nostro evento; speriamo che ti sia piaciuto.
+mail_travel_ranking_reward_content_8~Congratulazioni! Questo è il tuo premio finale per aver raggiunto la <color=#ffdf46>TOP 8</color> della classifica viaggi. Grazie per aver partecipato al nostro evento; speriamo che ti sia piaciuto.
+mail_travel_ranking_reward_content_9~Congratulazioni! Questo è il tuo premio finale per aver raggiunto la <color=#ffdf46>TOP 9</color> della classifica viaggi. Grazie per aver partecipato al nostro evento; speriamo che ti sia piaciuto.
+mail_travel_ranking_reward_content_10~Congratulazioni! Questo è il tuo premio finale per aver raggiunto la <color=#ffdf46>TOP 10</color> della classifica viaggi. Grazie per aver partecipato al nostro evento; speriamo che ti sia piaciuto.
+mail_travel_ranking_reward_content_11~Congratulazioni! Questo è il tuo premio finale per aver raggiunto la <color=#ffdf46>TOP 11</color> della classifica viaggi. Grazie per aver partecipato al nostro evento; speriamo che ti sia piaciuto.
+mail_travel_ranking_reward_content_21~Congratulazioni! Questo è il tuo premio finale per aver raggiunto la <color=#ffdf46>TOP 21</color> della classifica viaggi. Grazie per aver partecipato al nostro evento; speriamo che ti sia piaciuto.
+title_mail_open_arena~La nuova stagione dell'Arena è ufficialmente iniziata!
+title_mail_close_arena~L'Arena chiuderà presto
+title_mail_open_dungeon~La nuova stagione dei dungeon è ufficialmente iniziata!
+title_mail_close_dungeon~La stagione dei dungeon è quasi finita, assicurati di unirti
+title_mail_open_travel~Il nuovo evento di viaggio è ora attivo!
+title_mail_close_travel~Il viaggio sta per finire!
+title_mail_open_adventure~La nuova stagione delle avventure è ufficialmente iniziata!
+title_mail_close_adventure~L'avventura di questa stagione sta per concludersi!
+title_mail_open_luckydraw~È iniziata la nuova estrazione a premi!
+title_mail_close_luckydraw~Il conto alla rovescia per l'estrazione a premi è quasi terminato!
+content_mail_open_arena~Ciao Eroe,\nLa nuova stagione dell'Arena è iniziata, assicurati di partecipare per potenziare la tua forgia.\n\nCordiali saluti.
+content_mail_close_arena~Ciao Eroe,\nspero che tu stia bene! Volevo ricordarti che l'attuale stagione dell'Arena sta per terminare. Non perdere l'occasione di riscattare tutte le ricompense.\n\nCordiali saluti.
+content_mail_open_dungeon~Ciao Eroe,\nBuongiorno, nostro amato eroe. Volevamo informarti che la stagione attuale dei Dungeon è ora aperta. Unisciti alla lotta e raccogli tantissime risorse!\n\nCordiali saluti.
+content_mail_close_dungeon~Ciao Eroe,\nspero che tu stia bene! Volevo informarti che l'attuale stagione del Dungeon sta per terminare. Non dimenticare di riscattare le tue ricompense prima della fine della stagione.\n\nCordiali saluti.
+content_mail_open_travel~Ciao Eroe,\nBuona giornata, nostro amato eroe! Volevamo informarti che la nuova stagione di viaggio è ora aperta. Unisciti all'avventura e avrai la possibilità di ricevere tantissime ricompense. Ti auguriamo buona fortuna!\n\nCordiali saluti.
+content_mail_close_travel~Ciao Eroe,\nVolevamo informarti che l'evento di viaggio sta per terminare. Non perdere l'occasione di raggiungere la vetta!\n\nCordiali saluti.
+content_mail_open_adventure~Ciao Eroe,\nTi auguriamo una splendida giornata, nostro amato eroe! La nuova Avventura è ora disponibile. Partecipa al viaggio e salva nuovi eroi. Ti auguriamo tanta fortuna.\n\nCordiali saluti.
+content_mail_close_adventure~Ciao Eroe,\nVolevamo informarti che l'avventura di questa stagione sta per terminare. Non perdere l'occasione di salvare e avere un nuovo eroe!\n\nCordiali saluti.
+content_mail_open_luckydraw~Ciao Eroe,\nBuona giornata! È arrivata la nuova Estrazione a premi. Partecipa ora per avere la possibilità di ottenere nuovi eroi se non sei riuscito a salvarli durante l'avventura. Buona fortuna!\n\nCordiali saluti.
+content_mail_close_luckydraw~Ciao Eroe,\nVolevamo informarti che l'Estrazione a premi sta per terminare. Non perdere l'occasione di ottenere un nuovo eroe. Ti auguriamo tanta fortuna!\n\nCordiali saluti

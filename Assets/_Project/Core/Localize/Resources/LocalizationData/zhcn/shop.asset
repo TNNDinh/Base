@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89e19c0109d646644add6c0016ea5829, type: 3}
+  m_Name: shop
+  m_EditorClassIdentifier: Assembly-CSharp::MergeTwo._Project.Core.Localize.Localization.LanguageData
+  data:
+    keys:
+    - battle_pass_package
+    - chain_package
+    - golden_cup
+    - lucky_spin
+    - daily_free_rewards
+    - piggy_bank_package
+    - bundle
+    - coin
+    - remove_ads_purchased
+    - daily_deals
+    - daily_deals_2
+    - shop
+    - gem
+    - store
+    - get_more_enegry
+    - nice_boost
+    - supply_chests
+    - silver_weekly_pass
+    - golden_weekly_pass
+    - video_bonus
+    - weekly_pass
+    - weekly_pass_des_0
+    - weekly_pass_des_1
+    - weekly_pass_des_2
+    - weekly_pass_des_3
+    - weekly_pass_des_4
+    - level_pass
+    - level_pass_desc
+    - daily_rewards
+    - instant_rewards
+    - first_purchase
+    - standard_diamond
+    - luxurious
+    - last_chance
+    - des_piggy_bank_confirm
+    - soft_tut_piggy_bank_1
+    - soft_tut_piggy_bank_2
+    - soft_tut_piggy_bank_3
+    - energy_pack
+    - enjoy_the_benefits
+    - energy_trilogy
+    - energy_trilogy_des
+    - best_value
+    - buying_opportunity
+    - happiness_express_desc
+    - happiness_express_title
+    - openning_pack_title
+    - big_flash_sale
+    - diamond_discount_offer
+    - touch_to_scratch
+    - sold_out
+    - percent_discount
+    - energy_pack_desc
+    - value
+    values:
+    - "\u5496\u5561\u901A\u884C\u8BC1"
+    - "\u89C6\u9891\u5956\u52B1"
+    - "\u91D1\u676F"
+    - "\u5E78\u8FD0\u8F6C\u76D8"
+    - "\u514D\u8D39\u5956\u52B1"
+    - "\u5C0F\u732A\u5B58\u94B1\u7F50"
+    - "\u6346"
+    - "\u786C\u5E01"
+    - "\u8D2D\u4E70\u6210\u529F"
+    - "\u6BCF\u65E5\u7279\u4EF7"
+    - "\u8D85\u503C\u4F18\u60E0"
+    - "\u5E97\u94FA"
+    - "\u5B9D\u77F3"
+    - "\u5E97\u94FA"
+    - 
+    - "\u4E0D\u9519\u7684\u63D0\u5347"
+    - "\u8865\u7ED9\u7BB1"
+    - "\u94F6\u5468\u7968"
+    - "\u9EC4\u91D1\u5468\u7968"
+    - "\u65E0\u5E7F\u544A\u7545\u4EAB\u6240\u6709\u5185\u5BB9\uFF01"
+    - "\u5468\u7968"
+    - "1. \u83B7\u5F97\u66F4\u9AD8\u7684\u6700\u5927\u80FD\u91CF\u3002"
+    - "2. \u63D0\u9AD8\u80FD\u91CF\u6062\u590D\u901F\u5EA6\u3002"
+    - "3. \u6301\u6709\u6709\u6548\u5468\u901A\u884C\u8BC1\uFF0C\u6BCF\u5929\u53EF\u514D\u8D39\u83B7\u5F97\u94BB\u77F3\u3002"
+    - "4. \u8D2D\u4E70\u5468\u7968\u540E\u5373\u53EF\u83B7\u5F97\u94BB\u77F3\u3002"
+    - "5. \u767D\u94F6\u5468\u7968\u548C\u9EC4\u91D1\u5468\u7968\u53EF\u4EE5\u540C\u65F6\u8D2D\u4E70\u3002"
+    - "\u7B49\u7EA7\u901A\u884C\u8BC1"
+    - "\u89E3\u9501\u5373\u53EF\u83B7\u5F97\u66F4\u591A\u5956\u52B1\uFF01"
+    - "\u6BCF\u65E5\u5956\u52B1"
+    - "\u5373\u65F6\u5956\u52B1"
+    - "\u9996\u6B21\u8D2D\u4E70\u4F18\u60E0"
+    - "\u6807\u51C6\u94BB\u77F3\u62A5\u4EF7"
+    - "\u5962\u534E\u4F18\u60E0"
+    - "\u6700\u540E\u673A\u4F1A"
+    - "\u4F60\u786E\u5B9A\u8981\u653E\u5F03\u8FD9\u4E2A\u673A\u4F1A\u5417\uFF1F\u8FD9\u662F\u4F60\u6700\u540E\u7684\u673A\u4F1A\u4E86\uFF01"
+    - "\u5229\u7528\u80FD\u6E90\u91C7\u96C6\u94BB\u77F3\u3002"
+    - "\u81F3\u5C11\u6512\u591F{0}\u9897\u94BB\u77F3\\n\\n\u5373\u53EF\u6253\u5F00\u5B58\u94B1\u7F50\u3002"
+    - "\u6301\u7EED\u6536\u96C6\u94BB\u77F3\uFF0C\u5373\u53EF\u4EAB\u53D7\u66F4\u5927\u6298\u6263\uFF01"
+    - "\u80FD\u91CF\u5305"
+    - "\u4EAB\u53D7\u8FD9\u4E9B\u597D\u5904"
+    - "\u80FD\u91CF\u4E09\u90E8\u66F2"
+    - "\u9009\u62E9\u80FD\u91CF\u5305\uFF0C\u63D0\u5347\u60A8\u7684\u6E38\u620F\u4F53\u9A8C\uFF01"
+    - "\u6027\u4EF7\u6BD4\u6700\u9AD8"
+    - "\u8D2D\u4E70\u826F\u673A"
+    - "\u5FEB\u9012\u521A\u5230\uFF01\u6211\u4EEC\u6765\u62C6\u5F00\u770B\u770B\u3002"
+    - "\u6B22\u4E50\u5FEB\u8F66"
+    - "\u5F00\u5305"
+    - "\u9650\u65F6\u62A2\u8D2D"
+    - "\u94BB\u77F3\u6298\u6263\u4F18\u60E0"
+    - "\u89E6\u6478\u522E\u64E6"
+    - "\u552E\u7F44"
+    - "0% \u66F4\u591A"
+    - "\u83B7\u53D6\u66F4\u591A\u80FD\u91CF\u548C\u94BB\u77F3\uFF01"
+    - "{0}x \u503C"

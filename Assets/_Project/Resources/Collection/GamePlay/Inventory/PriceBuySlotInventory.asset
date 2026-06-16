@@ -1,0 +1,135 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 313d7fdb25dd9554d8c4793b3e53363a, type: 3}
+  m_Name: PriceBuySlotInventory
+  m_EditorClassIdentifier: 
+  dataGroups:
+  - index: 0
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 5
+      customValue: []
+  - index: 1
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 10
+      customValue: []
+  - index: 2
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 15
+      customValue: []
+  - index: 3
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 20
+      customValue: []
+  - index: 4
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 25
+      customValue: []
+  - index: 5
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 30
+      customValue: []
+  - index: 6
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 35
+      customValue: []
+  - index: 7
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 40
+      customValue: []
+  - index: 8
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 45
+      customValue: []
+  - index: 9
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 50
+      customValue: []
+  - index: 10
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 55
+      customValue: []
+  - index: 11
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 60
+      customValue: []
+  - index: 12
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 65
+      customValue: []
+  - index: 13
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 70
+      customValue: []
+  - index: 14
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 75
+      customValue: []
+  - index: 15
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 80
+      customValue: []
+  - index: 16
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 85
+      customValue: []
+  - index: 17
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 90
+      customValue: []
+  - index: 18
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 95
+      customValue: []
+  - index: 19
+    resource:
+      resType: 1
+      resId: 2
+      resNumber: 100
+      customValue: []
