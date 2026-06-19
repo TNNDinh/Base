@@ -44,6 +44,14 @@ namespace MergeTwo
             set => _unlockFeature = value;
         }
 
+        private static ColorLockJam.PlayerWallet _wallet;
+
+        public static ColorLockJam.PlayerWallet Wallet
+        {
+            get { return _wallet ??= DataPlayer.GetModule<ColorLockJam.PlayerWallet>(); }
+            set => _wallet = value;
+        }
+
         public static void ClearCachedModules()
         {
             const BindingFlags flags = BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
