@@ -1,0 +1,72 @@
+using System.Collections.Generic;
+using System.Linq;
+using UnityEngine;
+
+namespace ColorLockJam
+{
+    /// <summary>
+    /// Owns the active keys and locks of the current level. Tracks clear state and answers
+    /// color/slot queries used by boosters. Prefab spawning from level data is wired in the scene
+    /// (see <see cref="LoadLevel"/> — prefab map pending art assets).
+    /// </summary>
+    public class BoardController : MonoBehaviour
+    {
+        private readonly List<Key> _keys = new();
+        private readonly List<Lock> _locks = new();
+
+        public IReadOnlyList<Key> Keys => _keys;
+        public IReadOnlyList<Lock> Locks => _locks;
+
+        /// <summary>Board is cleared when no keys and no unopened locks remain.</summary>
+        public bool IsCleared => _keys.Count == 0 && _locks.All(l => l == null || l.IsOpen);
+
+        public void RegisterKey(Key key)
+        {
+            if (key == null || _keys.Contains(key)) return;
+            key.Board = this;
+            _keys.Add(key);
+        }
+
+        public void RegisterLock(Lock lockObj)
+        {
+            if (lockObj == null || _locks.Contains(lockObj)) return;
+            lockObj.Board = this;
+            _locks.Add(lockObj);
+        }
+
+        public void OnKeyConsumed(Key key)
+        {
+            _keys.Remove(key);
+            if (key != null) Destroy(key.gameObject);
+        }
+
+        public void OnLockOpened(Lock lockObj)
+        {
+            _locks.Remove(lockObj);
+            if (lockObj != null) Destroy(lockObj.gameObject);
+        }
+
+        #region Queries (used by boosters)
+
+        public int CountKeysOfColor(int colorId) => _keys.Count(k => k != null && k.MatchColorId == colorId);
+
+        /// <summary>Total free slots across unopened locks of a color (keys still needed to open them all).</summary>
+        public int CountLockSlotsOfColor(int colorId) =>
+            _locks.Where(l => l != null && !l.IsOpen && l.ColorId == colorId).Sum(l => l.FreeSlots);
+
+        /// <summary>Locks that currently have enough matching keys on the board to be fully opened.</summary>
+        public IEnumerable<Lock> LocksOpenableNow() =>
+            _locks.Where(l => l != null && !l.IsOpen && CountKeysOfColor(l.ColorId) >= l.FreeSlots);
+
+        #endregion
+
+        /// <summary>
+        /// Spawn the board for a level. Actual prefab instantiation depends on art prefabs + a prefab map,
+        /// wired in the scene; this base records intent and is overridden/extended there.
+        /// </summary>
+        public virtual void LoadLevel(LevelConfigModel level)
+        {
+            // Prefab spawning pending art assets (task: import-wire-3d-assets) and scene wiring.
+        }
+    }
+}
