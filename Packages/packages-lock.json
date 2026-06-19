@@ -1,5 +1,12 @@
 {
   "dependencies": {
+    "com.anklebreaker.unity-mcp": {
+      "version": "https://github.com/AnkleBreaker-Studio/unity-mcp-plugin.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "55cd393fe53c4ed7ee9a38124b4d8e5f05f5a323"
+    },
     "com.autodesk.fbx": {
       "version": "5.1.1",
       "depth": 1,
@@ -30,15 +37,6 @@
         "com.unity.modules.particlesystem": "1.0.0"
       },
       "hash": "4b98abd7469b10d55c9c623830cb6e1518f72731"
-    },
-    "com.coplaydev.unity-mcp": {
-      "version": "https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity",
-      "depth": 0,
-      "source": "git",
-      "dependencies": {
-        "com.unity.nuget.newtonsoft-json": "3.0.2"
-      },
-      "hash": "4c9beaffdefadee03c07f00eb3e3b6c5294fc99d"
     },
     "com.cysharp.unitask": {
       "version": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
