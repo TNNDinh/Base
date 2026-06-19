@@ -58,6 +58,36 @@ namespace ColorLockJam
         public IEnumerable<Lock> LocksOpenableNow() =>
             _locks.Where(l => l != null && !l.IsOpen && CountKeysOfColor(l.ColorId) >= l.FreeSlots);
 
+        /// <summary>True if there are enough keys of a color to fully open every lock of that color.</summary>
+        public bool HasEnoughKeysForColor(int colorId) =>
+            CountKeysOfColor(colorId) >= CountLockSlotsOfColor(colorId);
+
+        /// <summary>
+        /// Magnet effect: suck away all keys of a color; open as many locks of that color as the available
+        /// keys allow (smallest first). Locks that still lack keys are left untouched.
+        /// </summary>
+        public void ApplyMagnet(int colorId)
+        {
+            int available = CountKeysOfColor(colorId);
+
+            var colorLocks = _locks
+                .Where(l => l != null && !l.IsOpen && l.ColorId == colorId)
+                .OrderBy(l => l.FreeSlots)
+                .ToList();
+
+            foreach (var lockObj in colorLocks)
+            {
+                if (available < lockObj.FreeSlots) continue;
+                available -= lockObj.FreeSlots;
+                lockObj.ForceOpen();
+            }
+
+            foreach (var key in _keys.Where(k => k != null && k.MatchColorId == colorId).ToList())
+            {
+                OnKeyConsumed(key);
+            }
+        }
+
         #endregion
 
         /// <summary>
