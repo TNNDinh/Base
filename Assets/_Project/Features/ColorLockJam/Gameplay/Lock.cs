@@ -50,6 +50,14 @@ namespace ColorLockJam
             return true;
         }
 
+        /// <summary>Open this lock regardless of keys (used by the Unlock booster).</summary>
+        public void ForceOpen()
+        {
+            if (_isOpen) return;
+            _filled = _capacity;
+            Open();
+        }
+
         private void Open()
         {
             _isOpen = true;
