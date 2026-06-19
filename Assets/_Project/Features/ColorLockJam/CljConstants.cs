@@ -13,5 +13,8 @@ namespace ColorLockJam
         public const long COIN_PER_LEVEL = 40;
         public const long PAY_TO_CONTINUE_COIN = 900;
         public const int PAY_TO_CONTINUE_EXTRA_SECONDS = 20;
+
+        // Boosters
+        public const int FREEZE_DURATION_SECONDS = 30;
     }
 }
