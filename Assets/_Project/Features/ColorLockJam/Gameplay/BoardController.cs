@@ -68,5 +68,15 @@ namespace ColorLockJam
         {
             // Prefab spawning pending art assets (task: import-wire-3d-assets) and scene wiring.
         }
+
+        /// <summary>
+        /// Spawn a plain key of the given color at a world position and register it (used by Linked Key).
+        /// Returns null until a key prefab map is wired in the scene (override there).
+        /// </summary>
+        public virtual Key SpawnKey(int colorId, Vector3 worldPosition)
+        {
+            // Prefab instantiation pending art assets + scene wiring.
+            return null;
+        }
     }
 }
