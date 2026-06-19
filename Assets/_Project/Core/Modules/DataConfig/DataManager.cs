@@ -40,4 +40,7 @@ public partial class DataManager
 	public static PsdToUnityConfigCollection PsdToUnityConfig => Get<PsdToUnityConfigCollection>();
 
 	public static UIDontDestroyCollection UIDontDestroy => Get<UIDontDestroyCollection>();
+
+	// === Color Lock Jam ===
+	public static ColorLockJam.ColorConfigCollection ColorConfig => Get<ColorLockJam.ColorConfigCollection>();
 }

@@ -128,4 +128,10 @@ public const string GoldWeeklyPass = "Collection/Features/Shop/WeeklyPass/GoldWe
 public const string SilverWeeklyPass = "Collection/Features/Shop/WeeklyPass/SilverWeeklyPass";
 public const string DynamicGeneratorSpawning = "Collection/GamePlay/Items/Generator/DynamicGeneratorSpawning";
 public const string ItemTouristBaggage = "Collection/GamePlay/Items/Generator/ItemTouristBaggage";
+
+// === Color Lock Jam ===
+public const string ColorConfig = "Collection/ColorLockJam/ColorConfig";
+public const string LevelConfig = "Collection/ColorLockJam/LevelConfig";
+public const string FeatureUnlock = "Collection/ColorLockJam/FeatureUnlock";
+public const string BoosterPrice = "Collection/ColorLockJam/BoosterPrice";
 }
