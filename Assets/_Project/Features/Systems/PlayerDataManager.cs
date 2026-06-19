@@ -60,6 +60,14 @@ namespace MergeTwo
             set => _progression = value;
         }
 
+        private static ColorLockJam.PlayerBooster _booster;
+
+        public static ColorLockJam.PlayerBooster Booster
+        {
+            get { return _booster ??= DataPlayer.GetModule<ColorLockJam.PlayerBooster>(); }
+            set => _booster = value;
+        }
+
         public static void ClearCachedModules()
         {
             const BindingFlags flags = BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;

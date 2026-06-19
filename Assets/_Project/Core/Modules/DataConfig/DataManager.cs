@@ -45,4 +45,5 @@ public partial class DataManager
 	public static ColorLockJam.ColorConfigCollection ColorConfig => Get<ColorLockJam.ColorConfigCollection>();
 	public static ColorLockJam.LevelConfigCollection LevelConfig => Get<ColorLockJam.LevelConfigCollection>();
 	public static ColorLockJam.FeatureUnlockCollection FeatureUnlock => Get<ColorLockJam.FeatureUnlockCollection>();
+	public static ColorLockJam.BoosterPriceCollection BoosterPrice => Get<ColorLockJam.BoosterPriceCollection>();
 }
