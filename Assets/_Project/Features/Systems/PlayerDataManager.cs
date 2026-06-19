@@ -52,6 +52,14 @@ namespace MergeTwo
             set => _wallet = value;
         }
 
+        private static ColorLockJam.PlayerProgression _progression;
+
+        public static ColorLockJam.PlayerProgression Progression
+        {
+            get { return _progression ??= DataPlayer.GetModule<ColorLockJam.PlayerProgression>(); }
+            set => _progression = value;
+        }
+
         public static void ClearCachedModules()
         {
             const BindingFlags flags = BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
