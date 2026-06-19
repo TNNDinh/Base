@@ -43,4 +43,5 @@ public partial class DataManager
 
 	// === Color Lock Jam ===
 	public static ColorLockJam.ColorConfigCollection ColorConfig => Get<ColorLockJam.ColorConfigCollection>();
+	public static ColorLockJam.LevelConfigCollection LevelConfig => Get<ColorLockJam.LevelConfigCollection>();
 }
