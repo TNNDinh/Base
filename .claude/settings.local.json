@@ -16,5 +16,10 @@
       "PowerShell([System.IO.Directory]::GetDirectories\\(\"d:\\\\Unity\\\\m1\\\\Assets\\\\_Project\\\\Features\\\\UI\\\\GamePlay\\\\Scripts\"\\))",
       "PowerShell([System.IO.Directory]::GetFiles\\(\"d:\\\\Unity\\\\m1\\\\Assets\\\\_Project\\\\Features\\\\UI\\\\GamePlay\\\\Scripts\\\\Data\"\\) | ForEach-Object { [System.IO.Path]::GetFileName\\($_\\) })"
     ]
-  }
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "unity",
+    "codegraph"
+  ]
 }
