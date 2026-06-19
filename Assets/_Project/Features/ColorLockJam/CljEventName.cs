@@ -10,6 +10,7 @@ public static partial class EventName
     // Gameplay
     public const string CljKeyMatched = "CljKeyMatched";
     public const string CljLockOpened = "CljLockOpened";
+    public const string CljBoardChanged = "CljBoardChanged";
     public const string CljLevelWin = "CljLevelWin";
     public const string CljLevelLose = "CljLevelLose";
 

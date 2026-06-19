@@ -24,14 +24,14 @@ namespace ColorLockJam
 
         private void OnEnable()
         {
-            EventManager.StartListening(EventName.CljKeyMatched, CheckClear);
-            EventManager.StartListening(EventName.CljLockOpened, CheckClear);
+            // CljBoardChanged fires AFTER a key/lock is removed from the board, so the clear-check sees the
+            // final state (KeyMatched/LockOpened fire before removal and would miss the last match).
+            EventManager.StartListening(EventName.CljBoardChanged, CheckClear);
         }
 
         private void OnDisable()
         {
-            EventManager.StopListening(EventName.CljKeyMatched, CheckClear);
-            EventManager.StopListening(EventName.CljLockOpened, CheckClear);
+            EventManager.StopListening(EventName.CljBoardChanged, CheckClear);
             CancelTimer();
         }
 

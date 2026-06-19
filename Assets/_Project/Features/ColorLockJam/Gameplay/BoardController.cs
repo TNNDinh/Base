@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
+using TigerForge;
 using UnityEngine;
 
 namespace ColorLockJam
@@ -38,12 +39,14 @@ namespace ColorLockJam
         {
             _keys.Remove(key);
             if (key != null) Destroy(key.gameObject);
+            EventManager.EmitEvent(EventName.CljBoardChanged);
         }
 
         public void OnLockOpened(Lock lockObj)
         {
             _locks.Remove(lockObj);
             if (lockObj != null) Destroy(lockObj.gameObject);
+            EventManager.EmitEvent(EventName.CljBoardChanged);
         }
 
         #region Queries (used by boosters)
