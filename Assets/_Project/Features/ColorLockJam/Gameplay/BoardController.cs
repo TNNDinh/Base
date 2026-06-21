@@ -25,6 +25,10 @@ namespace ColorLockJam
         private float _cell = 1f;
         private readonly Dictionary<Vector2Int, Key> _occupied = new();
 
+        public int Cols => _cols;
+        public int Rows => _rows;
+        public float CellSize => _cell;
+
         public void ConfigureGrid(int cols, int rows, float cell)
         {
             _cols = cols;

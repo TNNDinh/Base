@@ -11,7 +11,6 @@ namespace ColorLockJam
     [RequireComponent(typeof(Key))]
     public class KeyDragInput : MonoBehaviour
     {
-        [SerializeField] private float _dockRadius = 1.0f;
         [SerializeField] private int _snapSearch = 4;
 
         private Key _key;
@@ -45,8 +44,8 @@ namespace ColorLockJam
             var desired = PointerWorld() + _grabOffset;
             MoveTowardBlocked(new Vector3(desired.x, desired.y, transform.position.z));
 
-            // Pressing the head against a matching lock opening on the wall docks the key.
-            var lockObj = FindNearestLock();
+            // Pressing the key's HEAD against a matching lock opening on the wall docks the key.
+            var lockObj = FindDockLock();
             if (lockObj != null)
             {
                 _dragging = false;
@@ -119,22 +118,21 @@ namespace ColorLockJam
             _key.PlaceAt(found ? best : _key.Anchor);
         }
 
-        private Lock FindNearestLock()
+        /// <summary>The lock the key's head is currently pressed into (correct head direction + wall edge), or null.</summary>
+        private Lock FindDockLock()
         {
-            Lock best = null;
-            float bestDist = _dockRadius;
-            foreach (var lockObj in _key.Board.Locks)
+            var board = _key.Board;
+            float cell = board.CellSize;
+            // World position of the head tip, then the grid cell it is over.
+            var headWorld = transform.position + (Vector3)(_key.HeadDir * ((_key.Length - 1) * 0.5f * cell));
+            var headCell = board.WorldToCell(headWorld);
+
+            foreach (var lockObj in board.Locks)
             {
-                if (lockObj == null || lockObj.IsOpen || !lockObj.CanAccept(_key.MatchColorId)) continue;
-                float d = Vector3.Distance(transform.position, lockObj.transform.position);
-                if (d <= bestDist)
-                {
-                    bestDist = d;
-                    best = lockObj;
-                }
+                if (lockObj != null && lockObj.AcceptsHead(_key, headCell)) return lockObj;
             }
 
-            return best;
+            return null;
         }
     }
 }

@@ -10,7 +10,7 @@ namespace ColorLockJam
     public class KeySpec
     {
         public int colorId = 1;
-        public KeyOrientation orientation = KeyOrientation.Horizontal;
+        public HeadDirection head = HeadDirection.Right; // tip direction (implies orientation); must face its lock's wall
         public int length = 2;
         public int anchorX;
         public int anchorY;

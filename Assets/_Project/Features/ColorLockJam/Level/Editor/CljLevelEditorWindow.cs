@@ -71,7 +71,7 @@ namespace ColorLockJam.EditorTools
                 using (new EditorGUILayout.HorizontalScope("box"))
                 {
                     k.colorId = EditorGUILayout.Popup(k.colorId - 1, ColorNames, GUILayout.Width(80)) + 1;
-                    k.orientation = (KeyOrientation)EditorGUILayout.EnumPopup(k.orientation, GUILayout.Width(90));
+                    k.head = (HeadDirection)EditorGUILayout.EnumPopup(k.head, GUILayout.Width(90));
                     k.length = Mathf.Max(2, EditorGUILayout.IntField("Len", k.length, GUILayout.Width(70)));
                     k.anchorX = EditorGUILayout.IntField("X", k.anchorX, GUILayout.Width(60));
                     k.anchorY = EditorGUILayout.IntField("Y", k.anchorY, GUILayout.Width(60));
@@ -120,9 +120,10 @@ namespace ColorLockJam.EditorTools
             var occupied = new HashSet<Vector2Int>();
             foreach (var k in _level.keys)
             {
+                bool horizontal = k.head is HeadDirection.Left or HeadDirection.Right;
                 for (int i = 0; i < Mathf.Max(2, k.length); i++)
                 {
-                    var c = k.orientation == KeyOrientation.Horizontal
+                    var c = horizontal
                         ? new Vector2Int(k.anchorX + i, k.anchorY)
                         : new Vector2Int(k.anchorX, k.anchorY + i);
                     if (c.x < 0 || c.x >= _level.grid || c.y < 0 || c.y >= _level.grid)

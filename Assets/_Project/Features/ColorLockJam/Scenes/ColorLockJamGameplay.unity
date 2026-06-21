@@ -1489,7 +1489,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ColorLockJam.CljSceneBootstrap
   _board: {fileID: 1978223545}
   _gameplay: {fileID: 1978223544}
-  _level: {fileID: 11400000, guid: 1e79532fb6df3314baf2d8a367216511, type: 2}
+  _level: {fileID: 0}
   _grid: 5
   _cell: 1
 --- !u!114 &1978223544
