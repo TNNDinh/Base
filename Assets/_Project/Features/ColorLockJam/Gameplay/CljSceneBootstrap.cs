@@ -1,12 +1,12 @@
-using System.Collections.Generic;
 using UnityEngine;
 
 namespace ColorLockJam
 {
     /// <summary>
-    /// Self-assembling PLACEHOLDER gameplay scene for Color Lock Jam (no art required). Spawns colored cube
-    /// keys + locks, registers them with the board, and starts the level. Replace with art prefabs + a
-    /// level-data driven board (LevelConfig .asset) once available.
+    /// Self-assembling PLACEHOLDER gameplay scene for Color Lock Jam (no art required).
+    /// Builds a walled board: a grid floor framed by walls, colored LOCKS mounted on the walls (facing in),
+    /// and colored KEYS sitting inside the board. Keys drag to a same-color lock on the wall.
+    /// Replace cubes with art prefabs + a LevelConfig-driven board once available.
     /// </summary>
     public class CljSceneBootstrap : MonoBehaviour
     {
@@ -14,19 +14,21 @@ namespace ColorLockJam
         [SerializeField] private GameplayController _gameplay;
 
         [Header("Placeholder layout")]
-        [SerializeField] private int _colorCount = 3;
-        [SerializeField] private int _pairsPerColor = 1;
-        [SerializeField] private float _spacing = 1.6f;
+        [SerializeField] private int _colorCount = 4;
+        [SerializeField] private float _boardSize = 5f; // NxN grid (world units, cell = 1)
 
         // Placeholder palette (id -> color). Mirrors the first ColorConfig entries until the .asset exists.
         private static readonly Color[] PALETTE =
         {
-            new Color(1f, 0.17f, 0.09f), // 1 red
+            new Color(1f, 0.17f, 0.09f),    // 1 red
             new Color(0.11f, 0.51f, 0.99f), // 2 blue
             new Color(0.60f, 0.98f, 0.25f), // 3 green
-            new Color(1f, 0.45f, 0.14f), // 4 orange
-            new Color(0.61f, 0.21f, 1f), // 5 purple
+            new Color(1f, 0.45f, 0.14f),    // 4 orange
+            new Color(0.61f, 0.21f, 1f),    // 5 purple
         };
+
+        private static readonly Color WallColor = new Color(0.45f, 0.47f, 0.55f);
+        private static readonly Color FloorColor = new Color(0.86f, 0.87f, 0.90f);
 
         private void Awake()
         {
@@ -56,44 +58,77 @@ namespace ColorLockJam
         {
             if (_board == null) return;
 
+            float half = _boardSize * 0.5f;
+            BuildWalls(half);
+
             int colors = Mathf.Clamp(_colorCount, 1, PALETTE.Length);
-            int total = colors * _pairsPerColor;
-            int index = 0;
 
-            for (int c = 0; c < colors; c++)
+            // Locks are mounted ON the walls (facing inward); keys sit INSIDE the board.
+            var lockSlots = new[]
             {
-                int colorId = c + 1;
-                for (int p = 0; p < _pairsPerColor; p++)
-                {
-                    float x = (index - (total - 1) * 0.5f) * _spacing;
+                new Vector3(-1.5f, half, -0.3f),  // top wall
+                new Vector3(1.5f, half, -0.3f),   // top wall
+                new Vector3(-half, 0.8f, -0.3f),  // left wall
+                new Vector3(half, -0.8f, -0.3f),  // right wall
+                new Vector3(0f, -half, -0.3f),    // bottom wall
+            };
+            var keyCells = new[]
+            {
+                new Vector3(-1.5f, 1.0f, -0.5f),
+                new Vector3(1.5f, -1.0f, -0.5f),
+                new Vector3(-1.0f, -1.2f, -0.5f),
+                new Vector3(1.2f, 1.2f, -0.5f),
+                new Vector3(0f, 0f, -0.5f),
+            };
 
-                    var lockObj = CreateCube($"Lock_{colorId}_{p}", new Vector3(x, _spacing, 0f), PALETTE[c]);
-                    var lockComp = lockObj.AddComponent<Lock>();
-                    lockComp.Init(colorId, 1);
-                    _board.RegisterLock(lockComp);
+            for (int i = 0; i < colors; i++)
+            {
+                int colorId = i + 1;
+                var color = PALETTE[i];
 
-                    var keyObj = CreateCube($"Key_{colorId}_{p}", new Vector3(x, -_spacing, 0f), PALETTE[c]);
-                    var keyComp = keyObj.AddComponent<Key>();
-                    keyComp.Init(colorId);
-                    keyObj.AddComponent<KeyDragInput>();
-                    _board.RegisterKey(keyComp);
+                var lockGo = CreateBox($"Lock_{colorId}", lockSlots[i], new Vector3(0.85f, 0.6f, 0.3f), color, true);
+                var lockComp = lockGo.AddComponent<Lock>();
+                lockComp.Init(colorId, 1);
+                _board.RegisterLock(lockComp);
 
-                    index++;
-                }
+                var keyGo = CreateBox($"Key_{colorId}", keyCells[i], new Vector3(0.45f, 0.9f, 0.3f), color, true);
+                var keyComp = keyGo.AddComponent<Key>();
+                keyComp.Init(colorId);
+                keyGo.AddComponent<KeyDragInput>();
+                _board.RegisterKey(keyComp);
             }
         }
 
-        private static GameObject CreateCube(string name, Vector3 pos, Color color)
+        private void BuildWalls(float half)
+        {
+            const float t = 0.6f;
+            float wc = half + t * 0.5f;
+            float span = _boardSize + 2f * t;
+
+            CreateBox("Board_Floor", new Vector3(0f, 0f, 0.5f), new Vector3(_boardSize, _boardSize, 0.1f), FloorColor, false);
+            CreateBox("Wall_Top", new Vector3(0f, wc, 0f), new Vector3(span, t, 0.5f), WallColor, false);
+            CreateBox("Wall_Bottom", new Vector3(0f, -wc, 0f), new Vector3(span, t, 0.5f), WallColor, false);
+            CreateBox("Wall_Left", new Vector3(-wc, 0f, 0f), new Vector3(t, span, 0.5f), WallColor, false);
+            CreateBox("Wall_Right", new Vector3(wc, 0f, 0f), new Vector3(t, span, 0.5f), WallColor, false);
+        }
+
+        private static GameObject CreateBox(string name, Vector3 pos, Vector3 scale, Color color, bool keepCollider)
         {
             var go = GameObject.CreatePrimitive(PrimitiveType.Cube);
             go.name = name;
             go.transform.position = pos;
+            go.transform.localScale = scale;
+
+            if (!keepCollider)
+            {
+                var col = go.GetComponent<Collider>();
+                if (col != null) Destroy(col);
+            }
 
             var shader = Shader.Find("Sprites/Default") ?? Shader.Find("Unlit/Color");
             if (shader != null)
             {
-                var mat = new Material(shader) { color = color };
-                go.GetComponent<Renderer>().material = mat;
+                go.GetComponent<Renderer>().material = new Material(shader) { color = color };
             }
             else
             {

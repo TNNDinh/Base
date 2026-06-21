@@ -8,6 +8,12 @@
 **Description:**
 Màn gameplay cốt lõi của Color Lock Jam. Trên một board cho sẵn có N chìa khóa (key) màu và N ổ khóa (lock) màu. Người chơi drag một key vào một lock: nếu **cùng màu** thì cả key và lock biến mất; nếu khác màu thì không có gì xảy ra. Hết tất cả key/lock trong thời gian quy định → thắng; hết giờ mà còn key/lock → thua. Đây là nền cho tất cả mechanic và booster, nên cần kiến trúc mở rộng (key type, lock type, board loader từ level data).
 
+**Cấu trúc board (bổ sung từ ref game — GDD gốc thiếu):**
+- Board có **tường bao quanh** (wall border) tạo thành khung kín.
+- **Key chỉ nằm TRONG lòng board** (các ô lưới bên trong), không ra ngoài.
+- **Lock gắn TRÊN tường** (mounted trên viền tường, hướng vào trong); key được kéo ra phía lock trên tường để mở.
+- Key/Lock có nhiều hình dạng khác nhau (art) — placeholder mô tả bằng cube là chấp nhận được.
+
 **Context & Constraints:**
 - Pattern: `FeatureBaseController` cho UI scene, `UIManager.Show/Hide`, `UniTask` cho async, `TigerForge`+`EventName` cho event (KeyMatched, KeyMoved, LevelWin, LevelLose), DOTween cho anim drag/snap.
 - Board/level data nạp từ level config (xem task `level-config-csv`). Mỗi lock có thuộc tính số key chứa được (1/2/3).
