@@ -12,7 +12,8 @@ namespace ColorLockJam
     {
         [SerializeField] private BoardController _board;
         [SerializeField] private GameplayController _gameplay;
-        [SerializeField] private int _grid = 5;       // NxN cells
+        [SerializeField] private LevelData _level;    // optional — when set, the board is built from it
+        [SerializeField] private int _grid = 5;       // NxN cells (overridden by _level.grid)
         [SerializeField] private float _cell = 1f;
 
         private static readonly Color Red = new Color(1f, 0.17f, 0.09f);
@@ -20,6 +21,15 @@ namespace ColorLockJam
         private static readonly Color Green = new Color(0.60f, 0.98f, 0.25f);
         private static readonly Color WallColor = new Color(0.45f, 0.47f, 0.55f);
         private static readonly Color FloorColor = new Color(0.86f, 0.87f, 0.90f);
+
+        // Palette indexed by colorId (1-based): red, blue, green, orange, purple, teal.
+        private static readonly Color[] Palette =
+        {
+            new Color(1f, 0.17f, 0.09f), new Color(0.11f, 0.51f, 0.99f), new Color(0.60f, 0.98f, 0.25f),
+            new Color(1f, 0.45f, 0.14f), new Color(0.61f, 0.21f, 1f), new Color(0.01f, 0.97f, 0.64f),
+        };
+
+        private static Color ColorOf(int id) => Palette[Mathf.Clamp(id - 1, 0, Palette.Length - 1)];
 
         private const float WallThickness = 0.6f;
         private const float Depth = 2f;
@@ -34,8 +44,54 @@ namespace ColorLockJam
         private void Start()
         {
             EnsurePlayerData();
-            BuildPlaceholderBoard();
-            if (_gameplay != null) _gameplay.StartLevel();
+
+            if (_level != null)
+            {
+                BuildFromLevel(_level);
+                if (_gameplay != null) _gameplay.StartLevel(_level.timerSeconds);
+            }
+            else
+            {
+                BuildPlaceholderBoard();
+                if (_gameplay != null) _gameplay.StartLevel();
+            }
+        }
+
+        private void BuildFromLevel(LevelData level)
+        {
+            _grid = Mathf.Max(2, level.grid);
+            float half = _grid * _cell * 0.5f;
+            BuildWalls(half);
+            _board.ConfigureGrid(_grid, _grid, _cell);
+
+            foreach (var l in level.locks)
+            {
+                ComputeLockTransform(l, half, out var pos, out var scale);
+                SpawnLock(l.colorId, Mathf.Max(1, l.capacity), pos, scale, ColorOf(l.colorId));
+            }
+
+            foreach (var k in level.keys)
+            {
+                SpawnKey(k.colorId, ColorOf(k.colorId), k.orientation, Mathf.Max(2, k.length),
+                    new Vector2Int(k.anchorX, k.anchorY));
+            }
+        }
+
+        private void ComputeLockTransform(LockSpec spec, float half, out Vector3 pos, out Vector3 scale)
+        {
+            float along = (spec.slot - (_grid - 1) * 0.5f) * _cell;
+            float lengthAlong = spec.capacity * 0.75f + 0.4f;
+            switch (spec.side)
+            {
+                case WallSide.Bottom:
+                    pos = new Vector3(along, -half, -0.3f); scale = new Vector3(lengthAlong, WallThickness, Depth); break;
+                case WallSide.Left:
+                    pos = new Vector3(-half, along, -0.3f); scale = new Vector3(WallThickness, lengthAlong, Depth); break;
+                case WallSide.Right:
+                    pos = new Vector3(half, along, -0.3f); scale = new Vector3(WallThickness, lengthAlong, Depth); break;
+                default: // Top
+                    pos = new Vector3(along, half, -0.3f); scale = new Vector3(lengthAlong, WallThickness, Depth); break;
+            }
         }
 
         private void EnsurePlayerData()

@@ -58,11 +58,13 @@ namespace ColorLockJam
             foreach (var c in toRemove) _occupied.Remove(c);
         }
 
-        public Vector3 FootprintCenter(Key key, float z)
+        public Vector3 FootprintCenter(Key key, float z) => FootprintCenterAt(key, key.Anchor, z);
+
+        public Vector3 FootprintCenterAt(Key key, Vector2Int anchor, float z)
         {
             Vector3 sum = Vector3.zero;
             int n = 0;
-            foreach (var c in key.Footprint()) { sum += CellToWorld(c, z); n++; }
+            foreach (var c in key.FootprintAt(anchor)) { sum += CellToWorld(c, z); n++; }
             sum /= Mathf.Max(1, n);
             sum.z = z;
             return sum;

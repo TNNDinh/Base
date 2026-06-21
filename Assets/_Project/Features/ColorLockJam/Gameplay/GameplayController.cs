@@ -51,6 +51,15 @@ namespace ColorLockJam
             RunTimer().Forget();
         }
 
+        /// <summary>Start with an explicit timer (used by the LevelData-driven placeholder scene).</summary>
+        public void StartLevel(int timerSeconds)
+        {
+            _ended = false;
+            _paused = false;
+            _remainingSeconds = timerSeconds > 0 ? timerSeconds : 60;
+            RunTimer().Forget();
+        }
+
         public void Pause() => _paused = true;
         public void Resume() => _paused = false;
 
