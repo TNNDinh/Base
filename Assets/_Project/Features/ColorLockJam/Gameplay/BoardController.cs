@@ -42,6 +42,16 @@ namespace ColorLockJam
             EventManager.EmitEvent(EventName.CljBoardChanged);
         }
 
+        /// <summary>
+        /// A key was docked into a lock (still alive, attached to it). Remove it from the loose/draggable set;
+        /// the lock destroys it when it opens. The board is only cleared once all locks are open.
+        /// </summary>
+        public void OnKeyAttached(Key key)
+        {
+            _keys.Remove(key);
+            EventManager.EmitEvent(EventName.CljBoardChanged);
+        }
+
         public void OnLockOpened(Lock lockObj)
         {
             _locks.Remove(lockObj);

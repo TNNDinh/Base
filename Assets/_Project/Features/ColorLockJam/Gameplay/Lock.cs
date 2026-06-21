@@ -1,11 +1,13 @@
+using System.Collections.Generic;
 using TigerForge;
 using UnityEngine;
 
 namespace ColorLockJam
 {
     /// <summary>
-    /// A colored lock with N key-slots (capacity 1/2/3). A correctly-colored key fills one slot;
-    /// when all slots are filled the lock opens, despawns, and emits CljLockOpened.
+    /// A colored lock mounted on a wall with N key-slots. A correctly-colored key ATTACHES into a slot and
+    /// stays there; only when ALL slots are filled does the lock open and remove itself together with every
+    /// attached key. Mechanics that consume a key without leaving an object (Linked/Multi) use <see cref="FillSlot"/>.
     /// </summary>
     public class Lock : MonoBehaviour
     {
@@ -14,6 +16,7 @@ namespace ColorLockJam
 
         private int _filled;
         private bool _isOpen;
+        private readonly List<Key> _attached = new();
 
         public int ColorId => _colorId;
         public int Capacity => _capacity;
@@ -34,23 +37,33 @@ namespace ColorLockJam
         public bool CanAccept(int keyColorId) => !_isOpen && keyColorId == _colorId && FreeSlots > 0;
 
         /// <summary>
-        /// Try to insert a key of the given color. Returns true if accepted (slot filled).
-        /// Opens the lock when the last slot is filled.
+        /// Attach a persistent key into a slot. The key stays docked on the lock until the lock fills and opens.
+        /// Returns false if the color/capacity does not allow it.
         /// </summary>
-        public bool TryAccept(int keyColorId)
+        public bool AttachKey(Key key)
         {
-            if (!CanAccept(keyColorId)) return false;
+            if (key == null || !CanAccept(key.MatchColorId)) return false;
 
+            DockKey(key, _filled);
+            _attached.Add(key);
             _filled++;
-            if (_filled >= _capacity)
-            {
-                Open();
-            }
-
+            if (_filled >= _capacity) Open();
             return true;
         }
 
-        /// <summary>Open this lock regardless of keys (used by the Unlock booster).</summary>
+        /// <summary>
+        /// Fill one slot without docking a persistent key object (used by mechanics that destroy/transform
+        /// the inserted key, e.g. Linked/Multi). Returns false if not acceptable.
+        /// </summary>
+        public bool FillSlot(int keyColorId)
+        {
+            if (!CanAccept(keyColorId)) return false;
+            _filled++;
+            if (_filled >= _capacity) Open();
+            return true;
+        }
+
+        /// <summary>Open this lock regardless of fill (Unlock booster): also removes any docked keys.</summary>
         public void ForceOpen()
         {
             if (_isOpen) return;
@@ -58,10 +71,26 @@ namespace ColorLockJam
             Open();
         }
 
+        private void DockKey(Key key, int slotIndex)
+        {
+            // Park the key against the lock (slight inward fan per slot) and freeze it.
+            key.transform.SetParent(transform, true);
+            float offset = (slotIndex - (_capacity - 1) * 0.5f) * 0.28f;
+            key.transform.localPosition = new Vector3(offset, 0f, -0.1f);
+            key.OnAttached();
+        }
+
         private void Open()
         {
             _isOpen = true;
             EventManager.EmitEvent(EventName.CljLockOpened);
+
+            foreach (var key in _attached)
+            {
+                if (key != null) Destroy(key.gameObject);
+            }
+            _attached.Clear();
+
             Board?.OnLockOpened(this);
         }
     }

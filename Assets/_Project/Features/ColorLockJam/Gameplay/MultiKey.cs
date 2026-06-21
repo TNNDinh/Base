@@ -25,7 +25,7 @@ namespace ColorLockJam
         public override bool TryInsert(Lock targetLock)
         {
             if (targetLock == null || _colors.Count == 0) return false;
-            if (!targetLock.TryAccept(_colors[0])) return false;
+            if (!targetLock.FillSlot(_colors[0])) return false;
 
             EventManager.EmitEvent(EventName.CljKeyMatched);
             _colors.RemoveAt(0);

@@ -24,13 +24,13 @@ namespace ColorLockJam
         {
             if (targetLock == null) return false;
 
-            if (targetLock.TryAccept(_colorId))
+            if (targetLock.FillSlot(_colorId))
             {
                 Resolve(_colorB);
                 return true;
             }
 
-            if (targetLock.TryAccept(_colorB))
+            if (targetLock.FillSlot(_colorB))
             {
                 Resolve(_colorId);
                 return true;
