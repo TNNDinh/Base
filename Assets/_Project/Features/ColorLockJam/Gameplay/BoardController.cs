@@ -6,9 +6,8 @@ using UnityEngine;
 namespace ColorLockJam
 {
     /// <summary>
-    /// Owns the active keys and locks of the current level. Tracks clear state and answers
-    /// color/slot queries used by boosters. Prefab spawning from level data is wired in the scene
-    /// (see <see cref="LoadLevel"/> — prefab map pending art assets).
+    /// Owns the active keys/locks and the board GRID. Keys occupy cells and move cell-to-cell, blocked by
+    /// other keys and the grid bounds (no pushing). Also answers color/slot queries used by boosters.
     /// </summary>
     public class BoardController : MonoBehaviour
     {
@@ -18,8 +17,58 @@ namespace ColorLockJam
         public IReadOnlyList<Key> Keys => _keys;
         public IReadOnlyList<Lock> Locks => _locks;
 
-        /// <summary>Board is cleared when no keys and no unopened locks remain.</summary>
         public bool IsCleared => _keys.Count == 0 && _locks.All(l => l == null || l.IsOpen);
+
+        #region Grid
+
+        private int _cols, _rows;
+        private float _cell = 1f;
+        private readonly Dictionary<Vector2Int, Key> _occupied = new();
+
+        public void ConfigureGrid(int cols, int rows, float cell)
+        {
+            _cols = cols;
+            _rows = rows;
+            _cell = cell;
+            _occupied.Clear();
+        }
+
+        public Vector3 CellToWorld(Vector2Int c, float z) =>
+            new Vector3((c.x - (_cols - 1) * 0.5f) * _cell, (c.y - (_rows - 1) * 0.5f) * _cell, z);
+
+        public Vector2Int WorldToCell(Vector3 w) => new Vector2Int(
+            Mathf.RoundToInt(w.x / _cell + (_cols - 1) * 0.5f),
+            Mathf.RoundToInt(w.y / _cell + (_rows - 1) * 0.5f));
+
+        public bool InBounds(Vector2Int c) => c.x >= 0 && c.x < _cols && c.y >= 0 && c.y < _rows;
+
+        public bool CellFree(Vector2Int c, Key self) =>
+            InBounds(c) && (!_occupied.TryGetValue(c, out var k) || k == self);
+
+        public bool CanPlace(Key key, Vector2Int anchor) => key.FootprintAt(anchor).All(c => CellFree(c, key));
+
+        public void Occupy(Key key)
+        {
+            foreach (var c in key.Footprint()) _occupied[c] = key;
+        }
+
+        public void Vacate(Key key)
+        {
+            var toRemove = _occupied.Where(kv => kv.Value == key).Select(kv => kv.Key).ToList();
+            foreach (var c in toRemove) _occupied.Remove(c);
+        }
+
+        public Vector3 FootprintCenter(Key key, float z)
+        {
+            Vector3 sum = Vector3.zero;
+            int n = 0;
+            foreach (var c in key.Footprint()) { sum += CellToWorld(c, z); n++; }
+            sum /= Mathf.Max(1, n);
+            sum.z = z;
+            return sum;
+        }
+
+        #endregion
 
         public void RegisterKey(Key key)
         {
@@ -37,17 +86,16 @@ namespace ColorLockJam
 
         public void OnKeyConsumed(Key key)
         {
+            Vacate(key);
             _keys.Remove(key);
             if (key != null) Destroy(key.gameObject);
             EventManager.EmitEvent(EventName.CljBoardChanged);
         }
 
-        /// <summary>
-        /// A key was docked into a lock (still alive, attached to it). Remove it from the loose/draggable set;
-        /// the lock destroys it when it opens. The board is only cleared once all locks are open.
-        /// </summary>
+        /// <summary>A key docked into a lock (still alive, attached). Free its cells + drop from the loose set.</summary>
         public void OnKeyAttached(Key key)
         {
+            Vacate(key);
             _keys.Remove(key);
             EventManager.EmitEvent(EventName.CljBoardChanged);
         }
@@ -63,26 +111,18 @@ namespace ColorLockJam
 
         public int CountKeysOfColor(int colorId) => _keys.Count(k => k != null && k.MatchColorId == colorId);
 
-        /// <summary>Total free slots across unopened locks of a color (keys still needed to open them all).</summary>
         public int CountLockSlotsOfColor(int colorId) =>
             _locks.Where(l => l != null && !l.IsOpen && l.ColorId == colorId).Sum(l => l.FreeSlots);
 
-        /// <summary>Locks that currently have enough matching keys on the board to be fully opened.</summary>
         public IEnumerable<Lock> LocksOpenableNow() =>
             _locks.Where(l => l != null && !l.IsOpen && CountKeysOfColor(l.ColorId) >= l.FreeSlots);
 
-        /// <summary>True if there are enough keys of a color to fully open every lock of that color.</summary>
         public bool HasEnoughKeysForColor(int colorId) =>
             CountKeysOfColor(colorId) >= CountLockSlotsOfColor(colorId);
 
-        /// <summary>
-        /// Magnet effect: suck away all keys of a color; open as many locks of that color as the available
-        /// keys allow (smallest first). Locks that still lack keys are left untouched.
-        /// </summary>
         public void ApplyMagnet(int colorId)
         {
             int available = CountKeysOfColor(colorId);
-
             var colorLocks = _locks
                 .Where(l => l != null && !l.IsOpen && l.ColorId == colorId)
                 .OrderBy(l => l.FreeSlots)
@@ -103,23 +143,11 @@ namespace ColorLockJam
 
         #endregion
 
-        /// <summary>
-        /// Spawn the board for a level. Actual prefab instantiation depends on art prefabs + a prefab map,
-        /// wired in the scene; this base records intent and is overridden/extended there.
-        /// </summary>
         public virtual void LoadLevel(LevelConfigModel level)
         {
-            // Prefab spawning pending art assets (task: import-wire-3d-assets) and scene wiring.
+            // Prefab spawning pending art assets + scene wiring.
         }
 
-        /// <summary>
-        /// Spawn a plain key of the given color at a world position and register it (used by Linked Key).
-        /// Returns null until a key prefab map is wired in the scene (override there).
-        /// </summary>
-        public virtual Key SpawnKey(int colorId, Vector3 worldPosition)
-        {
-            // Prefab instantiation pending art assets + scene wiring.
-            return null;
-        }
+        public virtual Key SpawnKey(int colorId, Vector3 worldPosition) => null;
     }
 }

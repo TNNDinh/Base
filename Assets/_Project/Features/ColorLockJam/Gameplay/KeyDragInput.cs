@@ -3,44 +3,34 @@ using UnityEngine;
 namespace ColorLockJam
 {
     /// <summary>
-    /// Physics drag for a <see cref="Key"/>. The key is moved by setting its Rigidbody velocity toward the
-    /// pointer, so keys collide and SLIDE past each other (sphere colliders) and stay inside the walls.
-    /// On release it docks into the nearest same-color <see cref="Lock"/> within range; otherwise it rests.
-    /// Requires a Rigidbody + Collider (set up by the spawner).
+    /// Grid drag for a <see cref="Key"/>. The key slides cell-by-cell toward the pointer, stopping when a
+    /// cell is occupied or out of bounds (keys block but never push each other) and always snaps to the grid.
+    /// On release it docks into the nearest same-color <see cref="Lock"/> within range. Needs a Collider on
+    /// the key root to receive pointer events (set up by the spawner).
     /// </summary>
     [RequireComponent(typeof(Key))]
-    [RequireComponent(typeof(Rigidbody))]
     public class KeyDragInput : MonoBehaviour
     {
-        [SerializeField] private float _snapRadius = 0.9f;
-        [SerializeField] private float _followGain = 14f;
-        [SerializeField] private float _maxSpeed = 22f;
+        [SerializeField] private float _dockRadius = 1.4f;
 
         private Key _key;
-        private Rigidbody _rb;
         private Camera _cam;
         private bool _dragging;
         private float _screenZ;
-        private Vector3 _target;
+        private Vector2Int _grabOffset;
 
         private void Awake()
         {
             _key = GetComponent<Key>();
-            _rb = GetComponent<Rigidbody>();
             _cam = Camera.main;
-
-            _rb.useGravity = false;
-            _rb.constraints = RigidbodyConstraints.FreezePositionZ | RigidbodyConstraints.FreezeRotation;
-            _rb.interpolation = RigidbodyInterpolation.Interpolate;
-            _rb.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
         }
 
         private void OnMouseDown()
         {
-            if (_key == null || !_key.CanDrag) return;
+            if (_key == null || _key.Board == null || !_key.CanDrag) return;
             if (_cam == null) _cam = Camera.main;
             _screenZ = _cam.WorldToScreenPoint(transform.position).z;
-            _target = transform.position;
+            _grabOffset = PointerCell() - _key.Anchor;
             _dragging = true;
         }
 
@@ -48,42 +38,61 @@ namespace ColorLockJam
         {
             if (!_dragging) return;
 
-            var sp = Input.mousePosition;
-            sp.z = _screenZ;
-            var world = _cam.ScreenToWorldPoint(sp);
-            _target = new Vector3(world.x, world.y, transform.position.z);
+            var desired = PointerCell() - _grabOffset;
+            StepToward(desired);
 
             if (!Input.GetMouseButton(0)) Release();
         }
 
-        private void FixedUpdate()
+        private Vector2Int PointerCell()
         {
-            if (!_dragging) return;
-            var delta = _target - _rb.position;
-            delta.z = 0f;
-            var vel = Vector3.ClampMagnitude(delta * _followGain, _maxSpeed);
-            _rb.linearVelocity = vel;
+            var sp = Input.mousePosition;
+            sp.z = _screenZ;
+            var w = _cam.ScreenToWorldPoint(sp);
+            return _key.Board.WorldToCell(new Vector3(w.x, w.y, 0f));
+        }
+
+        /// <summary>Slide one cell at a time toward the target along X then Y, stopping at the first blocked cell.</summary>
+        private void StepToward(Vector2Int desired)
+        {
+            var board = _key.Board;
+            int guard = 0;
+            if (_key.CanMoveAxis(true))
+            {
+                while (_key.Anchor.x != desired.x && guard++ < 32)
+                {
+                    int sx = desired.x > _key.Anchor.x ? 1 : -1;
+                    var next = new Vector2Int(_key.Anchor.x + sx, _key.Anchor.y);
+                    if (!board.CanPlace(_key, next)) break;
+                    _key.PlaceAt(next);
+                }
+            }
+            if (_key.CanMoveAxis(false))
+            {
+                while (_key.Anchor.y != desired.y && guard++ < 64)
+                {
+                    int sy = desired.y > _key.Anchor.y ? 1 : -1;
+                    var next = new Vector2Int(_key.Anchor.x, _key.Anchor.y + sy);
+                    if (!board.CanPlace(_key, next)) break;
+                    _key.PlaceAt(next);
+                }
+            }
         }
 
         private void Release()
         {
             _dragging = false;
-            if (_rb != null) _rb.linearVelocity = Vector3.zero;
 
             var target = FindNearestLock();
-            if (target != null && _key.IsMoveAllowed(transform.position, target.transform.position))
-            {
-                _key.TryInsert(target);
-            }
+            if (target != null) _key.TryInsert(target);
         }
 
         private Lock FindNearestLock()
         {
             Lock best = null;
-            float bestDist = _snapRadius;
-            foreach (var col in Physics.OverlapSphere(transform.position, _snapRadius))
+            float bestDist = _dockRadius;
+            foreach (var lockObj in _key.Board.Locks)
             {
-                var lockObj = col.GetComponentInParent<Lock>();
                 if (lockObj == null || lockObj.IsOpen || !lockObj.CanAccept(_key.MatchColorId)) continue;
                 float d = Vector3.Distance(transform.position, lockObj.transform.position);
                 if (d <= bestDist)

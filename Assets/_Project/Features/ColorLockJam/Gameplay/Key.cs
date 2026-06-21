@@ -1,12 +1,15 @@
+using System.Collections.Generic;
 using TigerForge;
 using UnityEngine;
 
 namespace ColorLockJam
 {
+    public enum KeyOrientation { Horizontal, Vertical }
+
     /// <summary>
-    /// A colored key. Dragging it onto a same-colored <see cref="Lock"/> with a free slot DOCKS it into the
-    /// lock (it stays attached); the lock removes its docked keys only once every slot is filled. Subclasses
-    /// (Direction/Linked/Frozen/Multi) override movement and match behavior.
+    /// A colored key occupying a line of grid cells (length >= 2). It moves by snapping cell-to-cell on the
+    /// board grid and is blocked by other keys/walls (no pushing). Dragging it onto a same-colored
+    /// <see cref="Lock"/> docks it into a slot; the lock removes its docked keys only when every slot is full.
     /// </summary>
     public class Key : MonoBehaviour
     {
@@ -17,26 +20,50 @@ namespace ColorLockJam
         public int ColorId => _colorId;
         public BoardController Board { get; set; }
 
-        public virtual void Init(int colorId)
+        public KeyOrientation Orientation { get; private set; } = KeyOrientation.Horizontal;
+        public int Length { get; private set; } = 2;
+        public Vector2Int Anchor { get; private set; }
+
+        public virtual void Init(int colorId) => _colorId = colorId;
+
+        public void InitGrid(KeyOrientation orientation, int length, Vector2Int anchor)
         {
-            _colorId = colorId;
+            Orientation = orientation;
+            Length = Mathf.Max(2, length);
+            Anchor = anchor;
         }
 
-        /// <summary>Color id used when matching against a lock (Multi Key overrides to use its head color).</summary>
         public virtual int MatchColorId => _colorId;
-
-        /// <summary>Whether the player may drag this key (false once docked, or while a Frozen Key is frozen).</summary>
         public virtual bool CanDrag => !_attached;
-
         public bool IsAttached => _attached;
 
-        /// <summary>Whether a drag from start to a target is a legal move (Direction Key restricts this).</summary>
-        public virtual bool IsMoveAllowed(Vector3 from, Vector3 to) => true;
+        /// <summary>Whether this key may step along the given grid axis (Direction Key restricts to one).</summary>
+        public virtual bool CanMoveAxis(bool horizontal) => true;
 
-        /// <summary>
-        /// Attempt to dock this key into a lock. Returns true if accepted. The key stays attached; the lock
-        /// destroys it when all slots are filled.
-        /// </summary>
+        /// <summary>Cells this key would occupy if anchored at <paramref name="a"/>.</summary>
+        public IEnumerable<Vector2Int> FootprintAt(Vector2Int a)
+        {
+            for (int i = 0; i < Length; i++)
+                yield return Orientation == KeyOrientation.Horizontal
+                    ? new Vector2Int(a.x + i, a.y)
+                    : new Vector2Int(a.x, a.y + i);
+        }
+
+        public IEnumerable<Vector2Int> Footprint() => FootprintAt(Anchor);
+
+        /// <summary>Move the key to a grid anchor: update occupancy and snap the transform to the footprint centre.</summary>
+        public void PlaceAt(Vector2Int anchor)
+        {
+            Board?.Vacate(this);
+            Anchor = anchor;
+            if (Board != null)
+            {
+                Board.Occupy(this);
+                transform.position = Board.FootprintCenter(this, transform.position.z);
+            }
+        }
+
+        /// <summary>Dock into a lock (color must match + free slot). The key stays attached until the lock fills.</summary>
         public virtual bool TryInsert(Lock targetLock)
         {
             if (targetLock == null) return false;
@@ -47,23 +74,12 @@ namespace ColorLockJam
             return true;
         }
 
-        /// <summary>Called by the lock when this key is docked: lock movement/physics so it rests in the slot.</summary>
+        /// <summary>Called by the lock when docked: stop input so the key rests in the slot.</summary>
         public virtual void OnAttached()
         {
             _attached = true;
-
             var drag = GetComponent<KeyDragInput>();
             if (drag != null) drag.enabled = false;
-
-            var rb = GetComponent<Rigidbody>();
-            if (rb != null)
-            {
-                rb.linearVelocity = Vector3.zero;
-                rb.isKinematic = true;
-            }
-
-            var col = GetComponent<Collider>();
-            if (col != null) col.enabled = false;
         }
     }
 }
