@@ -58,6 +58,36 @@ namespace ColorLockJam
             foreach (var c in toRemove) _occupied.Remove(c);
         }
 
+        /// <summary>Half-extent of the board (interior) in world units.</summary>
+        public float Half => _cols * _cell * 0.5f;
+
+        /// <summary>
+        /// True if a key with its centre at <paramref name="center"/> would overlap a wall (board bounds)
+        /// or any cell occupied by another key. Used for continuous, no-tunnelling drag collision.
+        /// </summary>
+        public bool WouldOverlap(Key key, Vector3 center)
+        {
+            const float skin = 0.98f;
+            float hx = (key.Orientation == KeyOrientation.Horizontal ? key.Length : 1) * _cell * 0.5f * skin;
+            float hy = (key.Orientation == KeyOrientation.Horizontal ? 1 : key.Length) * _cell * 0.5f * skin;
+            float half = Half;
+
+            if (center.x - hx < -half || center.x + hx > half ||
+                center.y - hy < -half || center.y + hy > half)
+                return true; // hits a wall
+
+            float cellHalf = _cell * 0.5f * skin;
+            foreach (var kv in _occupied)
+            {
+                if (kv.Value == key) continue;
+                var cc = CellToWorld(kv.Key, center.z);
+                if (Mathf.Abs(center.x - cc.x) < hx + cellHalf && Mathf.Abs(center.y - cc.y) < hy + cellHalf)
+                    return true; // overlaps another key
+            }
+
+            return false;
+        }
+
         public Vector3 FootprintCenter(Key key, float z) => FootprintCenterAt(key, key.Anchor, z);
 
         public Vector3 FootprintCenterAt(Key key, Vector2Int anchor, float z)

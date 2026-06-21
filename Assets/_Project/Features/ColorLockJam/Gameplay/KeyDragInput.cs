@@ -40,11 +40,12 @@ namespace ColorLockJam
         {
             if (!_dragging) return;
 
-            // Free continuous follow — no grid snapping during the drag.
-            var p = PointerWorld() + _grabOffset;
-            transform.position = new Vector3(p.x, p.y, transform.position.z);
+            // Continuous follow with collision: slide toward the pointer but never pass through walls or
+            // other keys. No grid snapping during the drag (that happens on release).
+            var desired = PointerWorld() + _grabOffset;
+            MoveTowardBlocked(new Vector3(desired.x, desired.y, transform.position.z));
 
-            // Pushing the head into a matching lock opening docks the key.
+            // Pressing the head against a matching lock opening on the wall docks the key.
             var lockObj = FindNearestLock();
             if (lockObj != null)
             {
@@ -54,6 +55,27 @@ namespace ColorLockJam
             }
 
             if (!Input.GetMouseButton(0)) Release();
+        }
+
+        /// <summary>Move toward the target in small steps, resolving X and Y independently so the key slides
+        /// along obstacles and never tunnels through a wall or another key.</summary>
+        private void MoveTowardBlocked(Vector3 target)
+        {
+            var board = _key.Board;
+            var pos = transform.position;
+            float remaining = Vector3.Distance(pos, target);
+            int steps = Mathf.Clamp(Mathf.CeilToInt(remaining / 0.1f), 1, 64);
+
+            for (int i = 0; i < steps; i++)
+            {
+                var next = Vector3.MoveTowards(pos, target, 0.1f);
+                var tryX = new Vector3(next.x, pos.y, pos.z);
+                if (!board.WouldOverlap(_key, tryX)) pos = tryX;
+                var tryY = new Vector3(pos.x, next.y, pos.z);
+                if (!board.WouldOverlap(_key, tryY)) pos = tryY;
+            }
+
+            transform.position = pos;
         }
 
         private Vector3 PointerWorld()
